@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/frameLayout" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/background_image" android:background="@drawable/app_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+        <ImageView android:background="@drawable/faded_background_transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/content_main" />
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
