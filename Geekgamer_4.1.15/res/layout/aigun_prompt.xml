@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@drawable/location_prompt_shape" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="vertical" android:layout_width="380.0dp" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/tv_aigun_prompt_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/aigun_prompt_title" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:textAllCaps="false" />
+        <ScrollView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginTop="8.0dp" android:layout_above="@id/ll_aigun_prompt_check" android:layout_below="@id/tv_aigun_prompt_title">
+            <TextView android:textSize="12.0sp" android:textColor="@color/black" android:gravity="start" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/aigun_prompt_content" android:lineSpacingMultiplier="1.2" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" />
+        </ScrollView>
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_aigun_prompt_check" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="12.0dp" android:layout_alignParentBottom="true">
+            <CheckBox android:id="@id/aigun_prompt_cb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/aigun_nolooger_prompt" android:layout_marginStart="8.0dp" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/white" android:id="@id/aigun_prompt_btn" android:background="@drawable/location_prompt_button_shape_ok" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/prompt_got" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" android:layout_marginStart="64.0dp" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

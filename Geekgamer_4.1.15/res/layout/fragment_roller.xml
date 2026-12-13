@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.padtool.geekgamer.widget.SlowScrollView android:background="@color/float_content_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/fragment_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="30.0dp">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:id="@id/tv_roller" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="20.0dp" android:text="@string/rollerproperties" />
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="10.0dp" android:text="@string/radius" android:layout_below="@id/tv_roller" />
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="10.0dp" android:text="@string/time" android:layout_toRightOf="@id/roller_radius_seekbar" android:layout_below="@id/tv_roller" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/roller_radius_seekbar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="25.0dp" android:layout_below="@id/tv_roller" app:seekbarstyle="seekbar_light" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/roller_time_seekbar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="25.0dp" android:layout_toRightOf="@id/roller_radius_seekbar" android:layout_below="@id/tv_roller" app:seekbarstyle="seekbar_light" />
+            </RelativeLayout>
+        </LinearLayout>
+        <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="28.0dp" android:layout_marginTop="20.0dp" android:text="@string/function_introduction" />
+        <TextView android:textSize="11.0sp" android:textColor="#999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="28.0dp" android:layout_marginTop="8.0dp" />
+    </LinearLayout>
+</com.padtool.geekgamer.widget.SlowScrollView>

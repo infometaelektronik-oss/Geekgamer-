@@ -1,0 +1,1785 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="AK47">AK47</string>
+    <string name="AK47_function_introduce">AKM:反動抑制の範囲は0100です。反動抑制の数値が高いほど、反動抑制効果が強くなります。ゲーム中で1 (主武器) + F3または2 (副武器) + F3を押すと、AKMの反動抑制効果が有効になります。</string>
+    <string name="Check_type">バージョンチェック</string>
+    <string name="Config_File_No_Exists">設定ファイルが存在しません</string>
+    <string name="Config_activing">設定の書き込み中...</string>
+    <string name="Config_no_selected">設定が選択されていません</string>
+    <string name="Config_point_too_many">設定ポイントが多すぎます</string>
+    <string name="Config_write_exception">設定の書き込み中に例外が発生しました</string>
+    <string name="Config_write_fail">設定の書き込みに失敗しました。設定ポイントが多すぎるか、Bluetoothが接続されていない可能性があります</string>
+    <string name="Config_write_over">設定の書き込みに成功しました</string>
+    <string name="Configid_was_Morethan">ユーザー設定の上限に達しました</string>
+    <string name="Configname_is_exit">その設定名はすでに存在しています</string>
+    <string name="Equipment_name">デバイス名</string>
+    <string name="Equipment_type">デバイスモデル</string>
+    <string name="FPS">FPS</string>
+    <string name="Foreground_service_waring">ゲーム中はこのサービスを終了しないでください</string>
+    <string name="It_is">現在は</string>
+    <string name="JL_OTA_CHECK">OTA検証中</string>
+    <string name="JL_OTA_UPDATING">OTA更新中</string>
+    <string name="LG_about_phone_open_developer">&lt;span style=color:red>[ソフトウェア情報]を クリックして、[内部バージョン番号]を10回連続クリック&lt;/span>、システムから「あなたは開発者になりました!」と通知されます</string>
+    <string name="Left_mouse_button_casting">マウス左クリック：キャスト</string>
+    <string name="MCU_update">新しいMCUにアップグレードしますか?</string>
+    <string name="MCU_update_failed">MCUアップグレードに失敗しました</string>
+    <string name="My_Config">マイ設定</string>
+    <string name="OTA_update">新しいファームウェアを検出しました。アップグレードしますか?</string>
+    <string name="OTA_update_failed">OTAアップグレードに失敗しました</string>
+    <string name="Official_Config">公式設定</string>
+    <string name="Official_Config_cannot_commit">公式の設定は送信できません</string>
+    <string name="Open_the_game_please">ゲームを開いてください</string>
+    <string name="Perspective_mode">パースペクティブ モード</string>
+    <string name="Save_as_configuration">設定を別名で保存</string>
+    <string name="Save_configuration">設定を保存</string>
+    <string name="Screen_Projection_Setting">画面投影設定</string>
+    <string name="Toped">既にトップです</string>
+    <string name="UsbModeNotSupport">有線モードではサポートされていない操作です</string>
+    <string name="VerListNoDowned">バージョンリストがダウンロードされていません。デバイスのネットワークが正常であることを確認してください。</string>
+    <string name="WASD_properties">WASD属性</string>
+    <string name="a_8s_reboot">8秒間長押しして、デバイスをリセットしてから再試行してください!</string>
+    <string name="a_activation_recognition">システム認識</string>
+    <string name="a_allow_background">完全なバックグラウンド動作を許可</string>
+    <string name="a_allow_background_tip">このアプリのバックグラウンドでの実行を制限しませんが、バッテリー消費量が増加する可能性があります。</string>
+    <string name="a_application_information">アプリ情報</string>
+    <string name="a_ble_disconnect">Bluetoothの接続が切断されました</string>
+    <string name="a_click_add">キーを押して追加してください</string>
+    <string name="a_click_up_desc">"画面をタッチし、瞬時に離します。長押しはサポートしていません。
+通常は'シングルクリック'と組み合わせて使います。同じキーを設定しても競合しません。"</string>
+    <string name="a_clicks_desc">画面を連続的にタッチをシミュレートします</string>
+    <string name="a_connecting">接続中...</string>
+    <string name="a_down_desc">キーを押すと一連のアクションが実行されます。1つのマクロで最大16のサブアクションをサポートしています</string>
+    <string name="a_download">ダウンロード中</string>
+    <string name="a_download_failure">ダウンロードに失敗しました</string>
+    <string name="a_download_success">ダウンロード完了</string>
+    <string name="a_downup_desc">キーを離すと一連のアクションが実行されます。1つのマクロで最大16のサブアクションをサポートしています</string>
+    <string name="a_fire_desc">バトロワゲームの発射キーで、連射設定ができます</string>
+    <string name="a_floating_window">フローティングウィンドウの許可</string>
+    <string name="a_floating_window_tip">この許可は、アプリが他のアプリの上に表示されることを許可します。他のアプリの表示に影響を与える可能性があります</string>
+    <string name="a_getotafile_failure">ファームウェアの取得に失敗しました</string>
+    <string name="a_import_record">記録したマクロをインポート</string>
+    <string name="a_keyimport_macro">キーからマクロをインポート</string>
+    <string name="a_location_information">位置情報</string>
+    <string name="a_location_information_tip">地理的位置に基づく機能やサービスを提供するために使用されます</string>
+    <string name="a_long_click_desc">画面をタッチし続ける長押しをシミュレートします</string>
+    <string name="a_look_over">表示する</string>
+    <string name="a_moment_tips">少々お待ちください</string>
+    <string name="a_name">名称</string>
+    <string name="a_noinput_combo">コンボが入力されていません。キャンセルをクリックしてください</string>
+    <string name="a_noota_file">アップグレード用のファームウェアがありません</string>
+    <string name="a_norecord_macro">マクロの記録がありません</string>
+    <string name="a_permission_request">権限リクエスト</string>
+    <string name="a_permission_request_subtitle">墨魚ゲームアシスタントは以下の権限を使用する必要があります。許可を開けてください</string>
+    <string name="a_presson_desc">キーを押し続けると一連のアクションが繰り返し実行されます。1つのマクロで最大16のサブアクションをサポートしています</string>
+    <string name="a_quick_view_app">アプリの詳細情報を素早く表示する</string>
+    <string name="a_rechoose_config">設定を再度選択してください</string>
+    <string name="a_record_time">記録時間</string>
+    <string name="a_screen_recognition">画面録画認識</string>
+    <string name="a_sight_desc">バトロワゲームの照準キーで、押すと反動制御ができます</string>
+    <string name="a_start_upgrade">アップグレードを開始します</string>
+    <string name="a_stop_gun_desc">反動制御を一時停止するキーで、弾薬の補充やレーザー発射などに使えます</string>
+    <string name="a_the_model_no_activate">画面録画モードはアクティベーションが不要です</string>
+    <string name="a_to_turn_on">オンにする</string>
+    <string name="a_turn_desc">キーを順番に押すと一連のアクションが実行されます。1つのマクロで最大16のサブアクションをサポートしています</string>
+    <string name="a_turned_on">オンになっています</string>
+    <string name="a_upgrade_cancel">アップグレードをキャンセルしました</string>
+    <string name="a_upgrade_cancel_retry">ファームウェアのアップグレードがキャンセルされました。再試行してください!</string>
+    <string name="a_upgrade_failed">アップグレードに失敗しました</string>
+    <string name="a_upgrade_failed_connect">ファームウェアのアップグレードに失敗しました。Bluetoothに接続してから再試行してください!</string>
+    <string name="a_upgrade_failed_retry">ファームウェアのアップグレードに失敗しました。再試行してください!</string>
+    <string name="a_upgrade_success">アップグレードに成功しました!</string>
+    <string name="a_upgrade_success_reboot">ファームウェアのアップグレードが完了しました。デバイスを再起動してご使用ください.</string>
+    <string name="a_upgrading">アップグレード中...</string>
+    <string name="a_usage_access">使用状況へのアクセス許可</string>
+    <string name="a_usage_access_tip">この許可は、アプリが他のアプリの使用行動や使用頻度、また通信事業者や言語設定などの詳細情報を追跡することを許可します</string>
+    <string name="about">について</string>
+    <string name="about_phone_open_developer">&lt;span style=color:red>設定の[バージョン番号]を 10回連続クリック&lt;/span>、システムから「今開発者モードになっています」という通知が表示されるまで</string>
+    <string name="aboutgeekgamer">ゲームギークについて</string>
+    <string name="accessories_bar">アクセサリバー</string>
+    <string name="activate_method_tips">"1、有線アクティベーションにはデータケーブルでアクティベーションポートと端末を接続する必要があります;
+ 2、無線アクティベーションはAndroid 11以降のシステム専用のアクティベーション方式で、ペアリングコードを入力してアクティベーションを行い、Wi-Fiホットスポットに接続する必要があります。"</string>
+    <string name="activate_port">アクティベーションポート:</string>
+    <string name="activate_port_tips">" この機能は無線アクティベーションを選択したユーザーのみを対象としています。アクティベーション完了後も未アクティベーションと表示されている場合は、ポート番号を手動で入力してください
+ ヒント: ポート番号はシステム設定の【開発者オプション】-【無線デバッグ】ページの【IPアドレスとポート】項目の:の後ろの5桁の数字です "</string>
+    <string name="activate_process">アクティベーション手順</string>
+    <string name="activate_step_five">5、アクティベーション成功のポップアップが表示されない場合は、ケーブルを抜き差ししてください</string>
+    <string name="activate_step_four">4、6秒ほど待つと、アプリに「アクティベーション成功」とポップアップが表示されます</string>
+    <string name="activate_step_one">1、純正のデータケーブルでアクティベーションポートに接続することをおすすめします</string>
+    <string name="activate_step_one_ah">1、データケーブルと変換アダプター、コントローラーを図のように接続してください(コントローラーの電池残量が十分あることを確認してください)</string>
+    <string name="activate_step_one_aobing">1、コントローラーの&lt;span style=color:red>BACK&lt;/span>ボタンを押し続け、電源ケーブルを接続すると、コントローラーが&lt;span style=color:red>アクティベーションモード&lt;/span>になります(現在電源ケーブルが接続されている場合は、一度抜いて&lt;span style=color:red>BACK&lt;/span>ボタンを押しながら再接続してください)</string>
+    <string name="activate_step_one_th15">1、アクティベーションケーブルを電源、スマートフォン、コントローラーに接続してください:&lt;br> - a.アクティベーションケーブルのUSBプラグを電源に接続&lt;br> - b.アクティベーションケーブルのmicro/Type-cプラグをコントローラーに接続&lt;br> - c.アクティベーションケーブルのmicro/Type-cプラグをスマートフォンに接続</string>
+    <string name="activate_step_three">3、スマートフォンに「USBデバッグを許可」の確認画面が表示されたら、「この端末での常時デバッグを許可」を選択して OK をクリックしてください</string>
+    <string name="activate_step_two">2、スマートフォンにUSB接続方式の選択画面が表示されたら、&lt;span style=color:red>ファイルの転送&lt;/span>を選択してください</string>
+    <string name="activate_step_two_huawei">2、スマートフォンにUSB接続方式の選択画面が表示されたら、&lt;span style=color:red>充電のみ&lt;/span>を選択してください</string>
+    <string name="activate_wz_mapping_mode_step_five">5. 6 - 10 秒待つと、アプリに「アクティベーション成功」のポップアップが表示されます（ポップアップが表示されない場合は、ケーブルを抜き差ししてみてください）。</string>
+    <string name="activate_wz_mapping_mode_step_four">4. 携帯電話に「USBデバッグを許可」というプロンプトが表示されたら、「このコンピューターからのデバッグを常に許可」にチェックを入れ、[OK]をクリックしてください。</string>
+    <string name="activate_wz_mapping_mode_step_one">1. キーボードのCtrl+F3を押して、ワザを「マッピングモード」にした後、Bluetoothで接続し、ホーム画面の「クリックしてアクティベート」からアクティベーションガイドに進んでください（既にマッピングモードの場合は、2 番目のステップから始めてください）。</string>
+    <string name="activate_wz_mapping_mode_step_three">3. 携帯電話のUSB接続方式が表示されたら、&lt;span style=color:red>ファイル転送&lt;/span>を選択してください。</string>
+    <string name="activate_wz_mapping_mode_step_three_hw">3. 携帯電話のUSB接続方式が表示されたら、&lt;span style=color:red>充電のみ&lt;/span>を選択してください。</string>
+    <string name="activate_wz_mapping_mode_step_two">2. 純正データケーブルを使用して、携帯電話とアクティベーションポートを接続してください。</string>
+    <string name="activate_wz_step_four">4. 6 - 10 秒待つと、アプリに「アクティベーション成功」のポップアップが表示されます（ポップアップが表示されない場合は、ケーブルを抜き差ししてみてください）。</string>
+    <string name="activate_wz_step_one">1. 純正データケーブルを使用して、キーボード/マウスポートと携帯電話を接続してください。</string>
+    <string name="activate_wz_step_three">3. 携帯電話に「USBデバッグを許可」というプロンプトが表示されたら、「このコンピューターからのデバッグを常に許可」にチェックを入れ、[OK]をクリックしてください。</string>
+    <string name="activate_wz_step_two">2. 携帯電話のUSB接続方式が表示されたら、&lt;span style=color:red>ファイル転送&lt;/span>を選択してください。</string>
+    <string name="activate_wz_step_two_hw">2. 携帯電話のUSB接続方式が表示されたら、&lt;span style=color:red>充電のみ&lt;/span>を選択してください。</string>
+    <string name="activated">アクティブ化済み</string>
+    <string name="activated_tip">注意:端末を再起動すると、再度有効化する必要があります</string>
+    <string name="activation_pager">アクティベーションページ</string>
+    <string name="activator_failed">アクティベーションが失敗しました</string>
+    <string name="activator_successed">アクティベーションが成功しました</string>
+    <string name="active">適用</string>
+    <string name="active_config">設定を適用</string>
+    <string name="activing">アクティブ化中...</string>
+    <string name="ad_game_download_tips">"     遠征2はまだインストールされていません。今すぐダウンロードしてインストールしますか？
+ #160;    注意: Wi-Fi環境でのダウンロードをお勧めします!"</string>
+    <string name="ad_game_download_title">遠征2のダウンロード</string>
+    <string name="ad_jump">スキップ</string>
+    <string name="adaptive_projection">Nubia/OnePlus/Xiaomi の画面投影では、キーが無効になる場合があります。</string>
+    <string name="add">追加</string>
+    <string name="add_as">に追加</string>
+    <string name="add_config">設定を追加</string>
+    <string name="add_key_tips">キーを押して追加してください</string>
+    <string name="add_wasd">WASDに追加</string>
+    <string name="added">追加済み</string>
+    <string name="addgame">ゲームを追加</string>
+    <string name="ai_click">連射</string>
+    <string name="ai_click_adjust_tips">連射機能をオンにしてから調整してください</string>
+    <string name="ai_click_title">連射</string>
+    <string name="ai_notice">スマート射撃のお知らせ</string>
+    <string name="ai_peijian_switch_tips">【アクセサリー認識】をオフにすると、銃口、グリップ、ストックなどのアクセサリー情報が認識されなくなります</string>
+    <string name="ai_probe_sight">プローブスコープ認識</string>
+    <string name="ai_probe_sight_tips">ゲームの設定で「プローブ自動スコープ」を有効にする必要があります</string>
+    <string name="ai_probe_sight_tips_title">プローブスコープ認識について</string>
+    <string name="ai_quick_sight">スコープ認識</string>
+    <string name="ai_sight_switch_tips">【スコープ認識】をオフにすると、銃器のスコープ情報が認識されなくなります</string>
+    <string name="ai_sights_vibration">スコープ認識振動</string>
+    <string name="ai_touch_area">タッチ押下エリア</string>
+    <string name="ai_touch_rect_ad_tips">"タッチ押下エリアの説明:
+ デフォルトでは右半画面、ハンドルボタンで発射する際、指が範囲内でタッチスクリーンを押し下げることができます。操作習慣に合わせてこの範囲を調整してください。"</string>
+    <string name="ai_weapon_param">パラメータ選択</string>
+    <string name="ai_weapon_param_1">リコイル設定1</string>
+    <string name="ai_weapon_param_2">リコイル設定2</string>
+    <string name="ai_weapon_param_3">リコイル設定3</string>
+    <string name="ai_weapon_param_tip_1">武器ボタン+F1</string>
+    <string name="ai_weapon_param_tip_2">武器ボタン+F2</string>
+    <string name="ai_weapon_param_tip_3">武器ボタン+F3</string>
+    <string name="aigun_active_prompt_content">    スマート銃圧制御機能を有効化する必要があります。有効化していないことを検出しました。有効化しますか？</string>
+    <string name="aigun_active_title">スマート銃圧制御の有効化</string>
+    <string name="aigun_go_active">有効化する</string>
+    <string name="aigun_gun_left_probe">左プローブ</string>
+    <string name="aigun_gun_no_bullet">弾薬なし</string>
+    <string name="aigun_gun_rect1">武器1</string>
+    <string name="aigun_gun_rect2">武器2</string>
+    <string name="aigun_gun_rect_size">認識フレームサイズ</string>
+    <string name="aigun_gun_right_probe">右プローブ</string>
+    <string name="aigun_identify_prompt">以下の設定を完了してください: 1. 各認識枠をゲームアイコンに合わせて位置調整してください。枠が重複しないようにしてください。 2. 各ゲームアイコンのサイズと透明度を100%に復元し、他のアイコンで隠れないようにしてください。</string>
+    <string name="aigun_identify_size_scale_prompt">アイコンサイズの校正: 1. この手順を行う前に、武器とアクセサリの枠選択が完了している必要があります。 2. メイン武器の位置にM416などの武器を置いてください。 3. メイン武器にグリップを装備してください。 4. アクセサリサイズの校正にはバッグを開く必要があります。 5. 校正完了後は退出できます。</string>
+    <string name="aigun_no_modify">無修正</string>
+    <string name="aigun_nolooger_prompt">これ以降表示しない</string>
+    <string name="aigun_peijian_identify_switch">アクセサリ認識</string>
+    <string name="aigun_prompt_content">" 1. ゲローバルの感度は、デフォルトで［中］または［30％］に設定されています
+ 2. ゲームのデフォルトキー設定に復元: ゲーム設定 -> 操作設定 -> 3種類目のモードを選択 -> カスタムレイアウト -> キーマップのリセット（武器フレーム、しゃがみ/伏せキーの透明度、サイズを必ず100%のデフォルトに設定）
+ 3. アクセサリの認識に対応: バッグを開閉すると、素早く武器のアクセサリを認識できます
+ 4. 銃圧制御の調整精度が不十分な場合は、~キー+Wで増加、~キー+Sで減少させることで、パラメーターを変更できます
+ 5. ~キー+F1でスマート銃圧制御の有効化/表示/非表示を切り替えられます
+ 6. ~キー+F2でスマート編集ウィンドウを開き、~キー+F3で浮動ウィンドウの表示/非表示を切り替えられます
+ 7. ゲーム開始後にスマート銃圧制御機能をオンにすることをお勧めします
+ 8. ゲーム中に認識の異常が発生した場合は、浮動ウィンドウでスマート銃圧制御機能をオフにしてから、再度オンにしてください "</string>
+    <string name="aigun_prompt_title">スマート銃圧制御設定のヒント</string>
+    <string name="aigun_range_reset0">スプレー制御パラメーターをリセット</string>
+    <string name="aigun_range_reset1">リセット</string>
+    <string name="aigun_range_reset_prompt">リセットすると、スプレー制御パラメーターがすべてデフォルトに戻ります。慎重にクリックしてください</string>
+    <string name="aigun_sensitivity_30">30%</string>
+    <string name="aigun_sensitivity_m">中</string>
+    <string name="aigun_sight_ad_down">63下</string>
+    <string name="aigun_sight_ad_up">63上</string>
+    <string name="aigun_sight_identify_switch">スコープ認識</string>
+    <string name="aigun_sight_opt_invalid">スコープ認識が有効のため、この操作は無効です</string>
+    <string name="aigun_sights_ad_tips">1. まずバッグを開いてキャリブレーションを行ってください。まず右側の「弾薬」アイテムボックスをゲームアイテムボックスに合わせてください。 2. 下記の校正対象を選択し、枠1を上部のガンアクセサリに、枠2を下部のガンアクセサリに合わせて保存してください。枠の選択は下図を参照してください:</string>
+    <string name="aigun_sights_ad_warning">注意: バッグ認識が正常な場合は「キャンセル」をクリックして直接このページを終了してください</string>
+    <string name="aigun_size_calibration"><u>サイズ校正</u></string>
+    <string name="aigun_touch_adjust"><u>タッチ押下領域のカスタマイズ</u></string>
+    <string name="allow">許可</string>
+    <string name="allow_floatview_on_setting">設定上にフロートビューを表示することを許可</string>
+    <string name="already_owned">すでに所有しています</string>
+    <string name="android_s_ai_weapon_tip">Android 12 適合中...</string>
+    <string name="answer1">"1.ダイレクトプレイモードはMTKのスマートフォンプロセッサをサポートしていません。携帯電話のプロセッサタイプがMTKかどうかを確認してください。
+ 2.アプリを起動してBluetooth接続が正常かどうかを確認する
+ 3. 新手指引 -> ゲームインターフェイス設定に従って設定をする
+ 4.画面が反転していないか確認する
+ 5.ゲームインターフェイスとマッピングアイコンが整列していることを確認し、整列していない場合は、ボタンの位置を正確に調整する必要がある。"</string>
+    <string name="answer2">"武器を変更したり狙撃パラメーターを調整した場合、狙撃効果を再度有効にする必要があります。
+ 1+F1:主武器+狙撃モード有効(サブマシンガン)
+ 1+F2:主武器+狙撃モード有効(ライフル)
+ 1+F3:主武器+狙撃モード有効(AK) 
+ 1+ESC:主武器+狙撃モード無効
+ 2+F1:副武器+狙撃モード有効(サブマシンガン)
+ 2+F2:副武器+狙撃モード有効(ライフル)
+ 2+F3:副武器+狙撃モード有効(AK)
+ 2+ESC:副武器+狙撃モード無効"</string>
+    <string name="answer3">マウスの中ボタンをクリックするとマウスポインターが表示され、同じ操作で非表示にできます(ポインターが表示されるとキーボードが無効になり、非表示にするとキーボードが復活します)</string>
+    <string name="answer4">Ctrl+Xを押すと削除できます</string>
+    <string name="answer5">ゲームの設定で車両モードを第2のものに変更してください</string>
+    <string name="answer6">スコープを使わずに撃つと、Rキーを押すとリコイル効果がなくなり、スコープを使えば自動的にリコイル効果が復活します</string>
+    <string name="answer8">"ゲームの最適化の問題により、一部のデバイスでは車両に乗っているときとそうでないときでは操縦桿の位置が異なり、車両に乗っているときに右にずれる現象が発生します。解決策は以下のとおりです:
+ 1、ゲームに入った後、訓練場で車両を操縦し、AIアシスタントの設定を編集して、WASD キーの位置を操縦桿の位置に合わせて調整する
+ 2、ゲームの設定 - カスタムレイアウト - 操縦桿の位置を左に少し調整して、WASD キーと一致させる"</string>
+    <string name="app_can_update">アプリをアップデートできます</string>
+    <string name="app_deleted">アプリが削除されました</string>
+    <string name="app_downloading">アプリをダウンロード中...</string>
+    <string name="app_exit">アプリを終了</string>
+    <string name="app_name">スマートなアシスタント</string>
+    <string name="app_name_beta">墨汁の試食版</string>
+    <string name="app_name_debug">スマートなアシスタント・テスト版</string>
+    <string name="app_name_global">スマートなアシスタントグローバル</string>
+    <string name="app_name_screen">墨汁</string>
+    <string name="app_name_trial">スマートなアシスタント体験版</string>
+    <string name="app_update">新しいバージョンがあります</string>
+    <string name="app_updated">アプリは最新バージョンです</string>
+    <string name="app_version">Appバージョン</string>
+    <string name="apply">適用</string>
+    <string name="apply_success">適用成功</string>
+    <string name="appversionname">アプリバージョン</string>
+    <string name="are_you_sure_exit_app">本当にアプリを終了しますか?</string>
+    <string name="auto_shoot_mode">オートシュートモード</string>
+    <string name="auto_shoot_mode_hint">オートシュートモードではマウスとのリンクはサポートされていません!</string>
+    <string name="back_pack_set">1. バックパックを開いてください。2. 右側の「弾薬」アイテムボックスをゲームのアイテムボックスに合わせてください。3. 選択する必要のある内容（スコープ/アクセサリー）を開いてください。例の画像を参考に、1と2でマークされた認識ボックスを上下の武器のスコープ/アクセサリーボックスに合わせて保存してください。</string>
+    <string name="back_to_app">アプリに戻る</string>
+    <string name="banner_jump">スキップ</string>
+    <string name="banner_not_tip">再度表示しない</string>
+    <string name="banner_open_game">ゲームを開く</string>
+    <string name="banner_step_four">感度の設定</string>
+    <string name="banner_step_one">ゲームの操作設定</string>
+    <string name="banner_step_three">乗り物の設定</string>
+    <string name="banner_step_two">レイアウトのリセット設定</string>
+    <string name="banner_test">テスト</string>
+    <string name="bind_email">メールアドレスのバインド</string>
+    <string name="bind_phone">携帯電話のバインド</string>
+    <string name="blackshark_about_phone_open_developer">&lt;span style=color:red>[私の端末]->[全てのパラメータ]->[JOYUI バージョン]を10回連続クリック&lt;/span>、システムから「今開発者モードになっています」という通知が表示されるまで</string>
+    <string name="bluetooth_cab_mode_tip">スマートフォンにケーブルを接続する必要があります</string>
+    <string name="bluetooth_mt_mode">Bluetoothケーブルモード</string>
+    <string name="bluetooth_rebond">Bluetoothの再接続</string>
+    <string name="boot_device_connect_timeout">接続がタイムアウトしました。デバイス情報画面でデバイススキャンとアップグレードを行ってください。</string>
+    <string name="boot_scan_timeout">デバイススキャンがタイムアウトしました。</string>
+    <string name="box_set">1. 対応するゲームアイコンに認識ボックスをドラッグしてください。認識ボックスを重ねないでください。2. 対応するゲームアイコンのサイズと透明度を100%に戻し、他のアイコンに隠れないようにしてください。</string>
+    <string name="buqiang">ライフル</string>
+    <string name="buqiang_function_introduce">ライフル:反動抑制の範囲は0100です。反動抑制の数値が高いほど、反動抑制効果が強くなります。ゲーム中で1 (主武器1) + F2または2 (副武器) + F2を押すと、ライフルの反動抑制効果が有効になります。</string>
+    <string name="butt1">ストック1</string>
+    <string name="butt2">ストック2</string>
+    <string name="butt_qt">銃床</string>
+    <string name="butt_tsb">チークパッド</string>
+    <string name="butt_zsqt">戦術ストック</string>
+    <string name="buttstock">ストック</string>
+    <string name="c_WASD_radius">WASD半径</string>
+    <string name="c_activation_methods">呼気の方法</string>
+    <string name="c_add">追加</string>
+    <string name="c_ai_switch">リコイル制御の切り替え</string>
+    <string name="c_ai_switch_tip">リコイル制御のオン/オフを切り替えるために使用できます。オフにするとリコイル制御は無効になります。</string>
+    <string name="c_all">すべて選択</string>
+    <string name="c_alpha_too_low">ボタンの透明度が10%未満です。使用に影響がある可能性があります。透明度を上げてください。</string>
+    <string name="c_android_mode">HIDモード</string>
+    <string name="c_android_mode_desc">ネイティブコントローラ、エミュレータに適用され、互換性が高いです。</string>
+    <string name="c_apply">適用</string>
+    <string name="c_apply_save">適用して保存</string>
+    <string name="c_argument">パラメーター</string>
+    <string name="c_arrow_key">方向キー</string>
+    <string name="c_auto_press_gun">自動リコイル制御</string>
+    <string name="c_basic_macro">基本マクロ</string>
+    <string name="c_bind_keys">キーをバインド：</string>
+    <string name="c_binding_rocker">ジョイスティックの関連付け</string>
+    <string name="c_binding_rocker_desc">王者などのMOBAゲームの方向指定スキルに使用されます。ボタンとジョイスティックを関連付けると、ボタンを押したままジョイスティックを動かすことでスキルの発動方向を制御できます。左ジョイスティックまたは右ジョイスティックの関連付けに対応しています。</string>
+    <string name="c_binding_rocker_desc1">王者などのMOBAゲームの方向指定スキルに使用されます。</string>
+    <string name="c_cancel">キャンセル</string>
+    <string name="c_cancel_skill">スキルのキャンセル</string>
+    <string name="c_cannot_add">このキーはもう追加できません</string>
+    <string name="c_cannot_same">同じキーは割り当てできません</string>
+    <string name="c_cannot_same_bind">ポインターのキーと同じキーは使えません</string>
+    <string name="c_cannot_same_btn">同じキーは使えません</string>
+    <string name="c_cannot_same_stop">同じキーは終了キーとして使えません</string>
+    <string name="c_center_radius">ちゅうしんはんけい</string>
+    <string name="c_click_button">ボタンをクリック</string>
+    <string name="c_click_desc">画面をタップする</string>
+    <string name="c_clicks_speed">クリック速度</string>
+    <string name="c_clicks_switch_tip">キーの連続クリック機能のオン/オフに使用します。通常の連続クリックまたは射撃キーの連続クリック効果を設定できます。オフの場合、通常のクリックになります。</string>
+    <string name="c_clicks_tip">キーを押し続けると、画面を連続的にクリックしている状態と同じになります。</string>
+    <string name="c_clicks_vibration">連打に応じた振動</string>
+    <string name="c_clicks_vibration_tip">振動機能をトリガーするためのボタンです。コントローラの振動フィードバックは、ボタンの連続クリック速度に応じて変化します。</string>
+    <string name="c_close">閉じる</string>
+    <string name="c_combo">コンボ</string>
+    <string name="c_combo_input_help">"コンビネーションキーは複数のトリガー方法をサポートしています:
+AとBを同時に押すと、コンビネーションキーA+Bがトリガーされます。
+両方のキーが応答します: A、B、およびA+Bのマッピングが同時に応答します。
+単一キーはトリガーしません: A+Bのコンビネーションキーのマッピングのみ応答します。
+キー2はトリガーしません: AおよびA+Bのコンビネーションキーの2つのマッピングにのみ応答します。
+キー1はトリガーしません: BおよびA+Bのコンビネーションキーの2つのマッピングにのみ応答します(基本マクロ機能の説明を参照)"</string>
+    <string name="c_combo_use_desc">スキルマップボックスを使用すると、後でマクロ定義設定を迅速かつ正確に追加またはインポートできます。スキルボックスを対応するゲームアイコンにドラッグ＆ドロップしてください。</string>
+    <string name="c_config_cloud">クラウド設定</string>
+    <string name="c_config_gun_warn">注意：スマートリコイルパラメータは複数のセットに対応していません。インポートすると元のパラメータが直接上書きされます。</string>
+    <string name="c_config_import">インポート</string>
+    <string name="c_config_local">ローカル設定</string>
+    <string name="c_config_share">設定の共有</string>
+    <string name="c_configuration_information">設定情報</string>
+    <string name="c_configuration_instructions">設定の説明</string>
+    <string name="c_confirm">確認</string>
+    <string name="c_continuous_key">連続キー</string>
+    <string name="c_continuous_switch">連続キーの切り替え</string>
+    <string name="c_copy">コピー</string>
+    <string name="c_create">新規作成</string>
+    <string name="c_current_duration">現在のアクションの持続時間</string>
+    <string name="c_cycles">ループ回数</string>
+    <string name="c_default_config">デフォルトの設定</string>
+    <string name="c_default_stand_squat">デフォルトのスタンド・しゃがみキー</string>
+    <string name="c_delay_response">おうとうちえん</string>
+    <string name="c_delay_seconds">遅延秒数</string>
+    <string name="c_delay_time">応答遅延</string>
+    <string name="c_delete">削除</string>
+    <string name="c_delete_config">この設定を削除してもよろしいですか？</string>
+    <string name="c_delete_config_tip">この設定を削除すると、その設定を使用できなくなります</string>
+    <string name="c_direct_mode">Bluetooth Android直接プレイモード</string>
+    <string name="c_direct_mode_desc">アプリのキーマッピングを使用して、ネイティブでゲームパッド非対応のゲームに使用します。</string>
+    <string name="c_direction_key">方向キー</string>
+    <string name="c_dock_click_tip">人の手のクリックを模倣し、キーの長押しをサポートします</string>
+    <string name="c_dock_lift_click">リフトクリック</string>
+    <string name="c_dock_macro_desc">キーを押すと、一連のアクションがトリガされる機能です。マクロは最大で16個のサブアクションをサポートします</string>
+    <string name="c_dock_press">長押し</string>
+    <string name="c_dock_quick_clicks">クイッククリック</string>
+    <string name="c_dock_rocker_tip">キャラクターの移動を制御するために、ゲームのスティックと合わせる必要があります。</string>
+    <string name="c_dock_roller_tip">マウスのスクロールで上下にスライドする効果を実現します。</string>
+    <string name="c_dock_single_click">単一クリック</string>
+    <string name="c_dock_vision_tip">PUBGなどのゲームでキャラクターの視点を制御するために使用します。</string>
+    <string name="c_down">下方向</string>
+    <string name="c_down_up_desc">キーを押して離すと、瞬時に2回画面をタッチします。ページのON/OFFや戦績の確認などに使えます</string>
+    <string name="c_down_vibration">押下時の振動</string>
+    <string name="c_down_vibration_tip">振動機能をトリガーするためのボタンです。ボタンを長押しまたは短押ししても、コントローラは一度だけ振動フィードバックを行います。</string>
+    <string name="c_download">ダウンロード</string>
+    <string name="c_download_cloud">クラウド設定をダウンロード</string>
+    <string name="c_download_cover_same">同じ設定をダウンロードすると上書きされますので、ご注意ください</string>
+    <string name="c_download_gun_refresh">パラメータが更新されました。スマートリコイルを再起動してください。</string>
+    <string name="c_edit">編集</string>
+    <string name="c_edit_macro">マクロの編集</string>
+    <string name="c_end">終</string>
+    <string name="c_exclusive">独占</string>
+    <string name="c_exe_speed_sub">実行速度の倍率を調整します。</string>
+    <string name="c_exe_times_sub">ループ実行時にいつでも中断できます。</string>
+    <string name="c_execution_delay">実行遅延</string>
+    <string name="c_execution_delay_sub">キーを押すとマクロの実行が遅れます。</string>
+    <string name="c_execution_speed">実行速度</string>
+    <string name="c_execution_times">実行回数</string>
+    <string name="c_exit">終了</string>
+    <string name="c_export">エクスポート</string>
+    <string name="c_export_macro">マクロのエクスポート</string>
+    <string name="c_fail">失敗</string>
+    <string name="c_fire_key">射撃キー</string>
+    <string name="c_fire_tip">射撃ゲームの射撃キーに使用します。リコイル制御の振れ幅の値が大きいほど、リコイル制御の効果が強くなります。連続クリックもサポートしています。</string>
+    <string name="c_fps_subweapon_desc">バトロワゲームの副武器キーに使用します</string>
+    <string name="c_frequency">回</string>
+    <string name="c_function_description">機能の説明</string>
+    <string name="c_game">ゲーム</string>
+    <string name="c_genera_macro_help">"1つのキーを押すと、一連の操作が実行される機能です。各サブアクションのキー属性と時間設定を調整できます。1つのマクロに最大16のサブアクションをサポートしています。
+トリガーを押す：キーを押す瞬間にマクロがトリガーされます。
+トリガーを離す：キーを離す瞬間にマクロがトリガーされます。
+押し続ける：キーを押し続けると、マクロのアクションがループし、キーを離すとマクロのアクションが停止します。
+マクロの停止キー：マクロを起動した後、停止キーを押すとマクロのアクションが中断されます。
+
+連続攻撃：スキルマッピングボックスをゲームのスキルアイコンに合わせて配置し、テキスト入力でスキルの順序を出力する一連の連続攻撃マクロを作成できます。マクロのキー位置は自動的にスキルボックスに合わせられます。"</string>
+    <string name="c_genera_macro_tip">1つのキーを押すと、一連のアクションが実行される機能で、1つのマクロに最大16のサブアクションをサポートしています。</string>
+    <string name="c_general_button_tip">画面をタップするのと同じ効果があります。タップが必要なほとんどのボタンに適用できます。長押し効果もサポートしています。</string>
+    <string name="c_general_click_tip">画面を指でタップするのと同じ効果があります。インターバル時間と継続時間は、実際のゲーム効果に合わせて調整してください。短いほど良いというわけではありません。</string>
+    <string name="c_gun_parameters">リコイル制御パラメータ</string>
+    <string name="c_gun_parameters_onlyone">複数のリコイル制御パラメータの同時ダウンロードはサポートされていません。スマートリコイルパラメータのオプションを確認してください。</string>
+    <string name="c_gun_parameters_tip">ここは通常のリコイル制御のパラメータの編集です。3つのセットのパラメータを設定できます。各セットは立ち姿勢、しゃがみ姿勢、うつ伏せ姿勢の3つのパラメータをサポートしています。</string>
+    <string name="c_gun_range">リコイル制御の振れ幅</string>
+    <string name="c_gun_switch_tip">射撃キーのリコイル制御機能のオン/オフに使用します。射撃キーと一緒に使用する必要があります。</string>
+    <string name="c_gyro_gun">モーションでのエイミング</string>
+    <string name="c_gyro_gun_tip">押し続けたボタンに応じて予め設定された反動によるエイミングを行いながら、コントローラを振って視点を操作することができます。</string>
+    <string name="c_gyro_help">"銃を撃つときにコントローラを振ることで反動制御を行います。
+モーションでのエイミング：押し続けたボタンに応じて予め設定された反動によるエイミングを行いながら、コントローラを振って視点を操作することができます。
+モーションでの視点操作：押し続けたボタンによってモーションをオンにし、コントローラを振ってゲームの視点を操作することができます。ボタンを離すとモーションがオフになります。
+モーション常時オン：設定後、このボタンを押してモーションを常時オンにすることができます。再度押すとモーションがオフになります。"</string>
+    <string name="c_gyro_model">モーションモード</string>
+    <string name="c_gyro_on">モーション常時オン</string>
+    <string name="c_gyro_on_tip">設定後、このボタンを押してモーションを常時オンにすることができます。再度押すとモーションがオフになります。</string>
+    <string name="c_gyro_sensitivity">モーション感度</string>
+    <string name="c_gyro_sensitivity_lr">モーション感度（左右）</string>
+    <string name="c_gyro_sensitivity_ud">モーション感度（上下）</string>
+    <string name="c_gyro_set">モーション設定</string>
+    <string name="c_gyro_visual">モーションでの視点操作</string>
+    <string name="c_gyro_visual_tip">押し続けたボタンによってモーションをオンにし、コントローラを振ってゲームの視点を操作することができます。ボタンを離すとモーションがオフになります。</string>
+    <string name="c_hasgun_savecover">"取得した設定に【スマートリコイルパラメータ】の情報が含まれています。
+保存後、元のパラメータが上書きされます。保存しますか？"</string>
+    <string name="c_hold_trigger">トリガーを押し続ける</string>
+    <string name="c_id_masking">IDの隠蔽</string>
+    <string name="c_import">インポート</string>
+    <string name="c_import_by_box">スキルマップボックスに基づいてインポート（推奨）</string>
+    <string name="c_import_code_err">インポートされた設定情報が見つかりませんでした。設定コードが正しく入力されているか確認してください。</string>
+    <string name="c_import_default">デフォルトインポート</string>
+    <string name="c_import_method">インポート方法を選択</string>
+    <string name="c_in_turn">順次トリガ</string>
+    <string name="c_input_code">設定コードを入力</string>
+    <string name="c_input_code_here">ここに設定コードを入力してください</string>
+    <string name="c_input_combo">マクロコンボを入力してください：</string>
+    <string name="c_input_macro_desc">マクロの説明を入力してください</string>
+    <string name="c_input_macro_name">マクロ名を入力してください</string>
+    <string name="c_joystick_association">ジョイスティック関連</string>
+    <string name="c_joystick_radius">ジョイスティックの半径</string>
+    <string name="c_joystick_sensitivity">ジョイスティック感度</string>
+    <string name="c_joystick_sensitivity_lr">ジョイスティック感度（左右）</string>
+    <string name="c_joystick_sensitivity_ud">ジョイスティック感度（上下）</string>
+    <string name="c_keep_vibration">持続的な振動</string>
+    <string name="c_keep_vibration_tip">振動機能をトリガーするためのボタンです。設定したボタンを長押しすると、コントローラは持続的に振動します。ボタンを離すと振動が停止します。</string>
+    <string name="c_key_combination_editing">コンビネーションキー編集</string>
+    <string name="c_key_mode">キーモード</string>
+    <string name="c_key_property_setting">キープロパティの設定</string>
+    <string name="c_key_too_many">このタイプのキーが多すぎます</string>
+    <string name="c_key_type">キータイプ</string>
+    <string name="c_left">左方向</string>
+    <string name="c_left_down">左下方向</string>
+    <string name="c_left_joystick">左ジョイスティック</string>
+    <string name="c_left_up">左上方向</string>
+    <string name="c_lie">うつ伏せ</string>
+    <string name="c_lift_side">画面端で持ち上げる</string>
+    <string name="c_load_cloud_failed">クラウド設定の読み込みに失敗しました</string>
+    <string name="c_load_cloud_success">クラウド設定の読み込みに成功しました</string>
+    <string name="c_local_conflict">ローカル設定ファイル名の衝突</string>
+    <string name="c_local_conflict_cover">ローカル設定に同じ名前の設定が既に存在しています。ダウンロードを続行すると、元のローカル設定が上書きされます。ダウンロードを続行しますか？</string>
+    <string name="c_long_press">長押し</string>
+    <string name="c_macro_action">マクロアクション</string>
+    <string name="c_macro_definition">マクロの定義</string>
+    <string name="c_macro_desc">マクロの説明</string>
+    <string name="c_macro_name_title">マクロ名（必須）</string>
+    <string name="c_main_weapon">メインウェポン</string>
+    <string name="c_main_weapon_tip">チキンゲームのメインウェポンキーに使用されます</string>
+    <string name="c_mapping_mode">マッピングモード</string>
+    <string name="c_mapping_mode_desc">アクティベーションが必要なため、MTK携帯電話に適用されます。</string>
+    <string name="c_mirror_key">照準キー</string>
+    <string name="c_most_16">最大16個のマクロアクションをサポートしています</string>
+    <string name="c_mouse_delay">マウスの応答遅延</string>
+    <string name="c_mouse_sensitivity">マウス感度</string>
+    <string name="c_mouse_sensitivity_setting">ここはマウス感度のクイック設定です</string>
+    <string name="c_my_config">マイ設定</string>
+    <string name="c_my_macro">マイマクロ</string>
+    <string name="c_new_config">✚ 新しい設定</string>
+    <string name="c_no_macro_action">マクロアクションキーがありません</string>
+    <string name="c_nomatch_game">設定情報がゲームと一致しません。設定コードが正しく入力されているか確認してください。</string>
+    <string name="c_normal_button">通常のボタン</string>
+    <string name="c_normal_click">通常クリック</string>
+    <string name="c_normal_slide">通常のスライド</string>
+    <string name="c_normal_slide_tip">画面をスライドするシミュレーションで、スライド方向は常にボタン本体から終点に向かって行われます。</string>
+    <string name="c_ns_mode">NSモード</string>
+    <string name="c_ns_mode_desc">Switch本体に対応しています。</string>
+    <string name="c_official_configuration">公式の設定</string>
+    <string name="c_official_macro">公式マクロ</string>
+    <string name="c_other_login">アカウントは他のデバイスでログインされています。自分の操作であることを確認するか、パスワードをすぐに変更してください！</string>
+    <string name="c_parallel_sliding">平行スライド</string>
+    <string name="c_phone_info">携帯電話情報</string>
+    <string name="c_please_select_config">設定を選択してください</string>
+    <string name="c_pointer_binding_key">ポインターのバインドキー</string>
+    <string name="c_pointer_sensitivity">マウスポインタ感度</string>
+    <string name="c_pointer_slide">ポインタースライド</string>
+    <string name="c_pointer_slide_tip">ボタンから終点に向かってスライドし、再度押し下げると終点からボタンに戻ってスライドします。</string>
+    <string name="c_pointer_speed">ポインタ連続クリック速度を切り替える</string>
+    <string name="c_pointer_style">ポインター スタイル</string>
+    <string name="c_position_mode">位置モード</string>
+    <string name="c_press_lift">押下・リフト</string>
+    <string name="c_press_repeat">押下繰り返し</string>
+    <string name="c_press_trigger">押下トリガ</string>
+    <string name="c_preview">プレビュー</string>
+    <string name="c_preview_record">マクロのプレビュー</string>
+    <string name="c_previous_intervals">前のアクションとの間隔</string>
+    <string name="c_ps_mode">PSモード</string>
+    <string name="c_ps_mode_desc">Type-CのAppleデバイスに適用されます。</string>
+    <string name="c_quick_settings">クイック設定</string>
+    <string name="c_raise_trigger">リフトトリガ</string>
+    <string name="c_re_record">再録音</string>
+    <string name="c_record_macro">マクロの録音</string>
+    <string name="c_record_macro_edit_speed">速度の倍数</string>
+    <string name="c_record_macro_help">"プレイヤーは録画機能を使用して、画面をタップする動作を録画し、この動作をマクロとして保存できます。事前に設定したキーでトリガーできます。スピードの変更もサポートしています。
+
+トリガーを押す：キーを押す瞬間にマクロがトリガーされます。
+トリガーを離す：キーを離す瞬間にマクロがトリガーされます。
+押し続ける：キーを押し続けると、マクロのアクションがループし、キーを離すとマクロのアクションが停止します。
+
+マクロの停止キー：マクロを起動した後、停止キーを押すとマクロのアクションが中断されます。"</string>
+    <string name="c_record_macro_tip">録画機能を使用して、画面をタップする動作を録画し、この動作をマクロとして保存できます。事前に設定したキーでトリガーできます。スピードの変更もサポートしています。</string>
+    <string name="c_recording_not_started">"変更がない場合、保存をクリックすると新しい録音がありません。'終了'をクリックしてください。"</string>
+    <string name="c_relation_direction">関連方向</string>
+    <string name="c_relation_pointer">ポインタと関連付け</string>
+    <string name="c_relation_vision">視点と関連付け</string>
+    <string name="c_replace">置き換え</string>
+    <string name="c_reset_shadow_key">シャドウキーの削除</string>
+    <string name="c_reset_shadow_key_tip">すべてのゲームのシャドウキー設定をクリアします</string>
+    <string name="c_reverse">反転</string>
+    <string name="c_rifle">ライフル</string>
+    <string name="c_right">右方向</string>
+    <string name="c_right_Joystick">右ジョイスティック</string>
+    <string name="c_right_down">右下方向</string>
+    <string name="c_right_up">右上方向</string>
+    <string name="c_rocker_effect_tip">ダッシュでは半径を増やし、静かに歩くと半径を減らすことができます。</string>
+    <string name="c_rocker_key_tip">ジョイスティックを上下左右に分けて4つの独立したボタンにマッピングし、各ボタンに個別のキー属性を設定できます。</string>
+    <string name="c_rocker_monopoly">ジョイスティックの排他利用</string>
+    <string name="c_rocker_radius">スティックの半径</string>
+    <string name="c_rocker_radius_setting">仮想スティックの半径のクイック設定</string>
+    <string name="c_rocker_relation_help">"ゲーム内の一部の方向指示スキルに使用します。キーの方向はジョイスティックの方向に従います。
+
+独占：独占を選択すると、スキル方向をトリガーしたときに、キャラクターの移動を制御するジョイスティックは移動しないため、魔法使いタイプのキャラクターがその場で魔法を使うのに適しています。
+反転：反転を選択すると、キーの方向はジョイスティックの反対方向になります。"</string>
+    <string name="c_rocker_reverse">ジョイスティックの反転</string>
+    <string name="c_rocker_switch_tip">運転/乗車/降車時のジョイスティックの遅延を解消します。</string>
+    <string name="c_rocker_tip">ゲームの仮想ジョイスティックを模倣し、キャラクターの移動を制御します。半径が大きいほど、ジョイスティックの範囲も大きくなります。</string>
+    <string name="c_rocker_vision_tip">射撃ゲームに適用されます。選択後、ジョイスティックで視点を制御できます。感度が高いほど、視点の移動が速くなります。ジョイスティックアイコンは画面の中央からやや右に配置することをおすすめします。</string>
+    <string name="c_roller_radius">ローラーの半径</string>
+    <string name="c_save">保存</string>
+    <string name="c_save_as">別名で保存</string>
+    <string name="c_save_configuration">設定を保存</string>
+    <string name="c_screenshot">スクリーンショットキー</string>
+    <string name="c_screenshot_tip">スクリーンショットキーに設定すると、キーがスクリーンショットに使用されます。この機能はすべての機種でサポートされていない場合があります。</string>
+    <string name="c_second">秒</string>
+    <string name="c_secondary_weapon">サブウェポン</string>
+    <string name="c_select_configuration">設定を選択</string>
+    <string name="c_sensitivity">感度</string>
+    <string name="c_sensitivity_lr">左右感度</string>
+    <string name="c_sensitivity_ud">上下感度</string>
+    <string name="c_shadow_key">シャドウキー</string>
+    <string name="c_share">共有</string>
+    <string name="c_sharer">共有者</string>
+    <string name="c_sharing_failed">共有に失敗しました</string>
+    <string name="c_single_click">押す</string>
+    <string name="c_skill_map_box">スキルマップボックス</string>
+    <string name="c_slide_back_forth">往復スライド</string>
+    <string name="c_slide_back_forth_tip">画面をスライドするシミュレーションで、最初の押し下げはボタンから終点に向かってスライドし、再度押し下げると終点からボタンに戻ってスライドします。</string>
+    <string name="c_slide_button">ボタンをスライド</string>
+    <string name="c_slide_key_limit">最大8個のスライドキーがサポートされています</string>
+    <string name="c_slide_mode">スライドモード</string>
+    <string name="c_slide_tip_down">画面を下方向にスライドする</string>
+    <string name="c_slide_tip_left">画面を左方向にスライドする</string>
+    <string name="c_slide_tip_left_down">画面を左下方向にスライドする</string>
+    <string name="c_slide_tip_left_up">画面を左上方向にスライドする</string>
+    <string name="c_slide_tip_right">画面を右方向にスライドする</string>
+    <string name="c_slide_tip_right_down">画面を右下方向にスライドする</string>
+    <string name="c_slide_tip_right_up">画面を右上方向にスライドする</string>
+    <string name="c_slide_tip_up">画面を上方向にスライドする</string>
+    <string name="c_sliding_direction">スライド方向</string>
+    <string name="c_sliding_distance">スライド距離</string>
+    <string name="c_sliding_mode">スライド方法</string>
+    <string name="c_speed">速度倍率</string>
+    <string name="c_sprint">ダッシュ</string>
+    <string name="c_squat">しゃがむ</string>
+    <string name="c_stand">立ち</string>
+    <string name="c_stand_squat_lie_settings">立ち・しゃがみ・うつ伏せの設定</string>
+    <string name="c_stand_squat_lie_tip">キー設定は、ゲーム内で使用されているキーと一致させてください</string>
+    <string name="c_standard_mode">Xboxモード</string>
+    <string name="c_standard_mode_desc">ネイティブコントローラ、ストリーミング、エミュレータに適用されます。ネイティブのバイブレーションに対応しています。</string>
+    <string name="c_start_recording">画面をタップして録音を開始します</string>
+    <string name="c_stop_gun">リコイル制御停止</string>
+    <string name="c_stop_key">停止キー</string>
+    <string name="c_submachine_gun">サブマシンガン</string>
+    <string name="c_success">成功</string>
+    <string name="c_swipe_direction">スワイプの方向</string>
+    <string name="c_swipe_mode">スワイプモード</string>
+    <string name="c_swipe_radius">スワイプの半径</string>
+    <string name="c_swipe_screen_tip">画面をスワイプする動作を模倣します。</string>
+    <string name="c_swipe_time">スワイプ時間</string>
+    <string name="c_times">倍</string>
+    <string name="c_tips">ヒント</string>
+    <string name="c_toggle_key">切り替えキー</string>
+    <string name="c_toggle_vison_sensitivity">視野切り替え後の感度</string>
+    <string name="c_touch">タッチ</string>
+    <string name="c_transition_effect">切り替え効果</string>
+    <string name="c_trigger_method">トリガ方法</string>
+    <string name="c_turn_trigger">順番にトリガーを押す</string>
+    <string name="c_unmodified_recording">"変更がない場合、保存をクリックすると新しい録音がありません。'終了'をクリックしてください。"</string>
+    <string name="c_up">上方向</string>
+    <string name="c_up_vibration">離す時の振動</string>
+    <string name="c_up_vibration_tip">振動機能をトリガーするためのボタンです。ボタンを離すときにのみ、コントローラは振動フィードバックを行います。</string>
+    <string name="c_upload">アップロード</string>
+    <string name="c_upload_cover_same">同じ設定をアップロードすると上書きされますので、ご注意ください</string>
+    <string name="c_upload_local_config">ローカル設定をアップロード</string>
+    <string name="c_vibration_key">振動ボタン</string>
+    <string name="c_vibration_switch">振動スイッチ</string>
+    <string name="c_view_map">マップの表示</string>
+    <string name="c_view_map_desc">王者などのMOBAゲームでマップを表示するために使用されます。キーを画面の右上にドラッグし、キーを押したままジョイスティックを動かしてマップを表示します。</string>
+    <string name="c_view_mode">ビューモード</string>
+    <string name="c_virtual_joystick">仮想ジョイスティック</string>
+    <string name="c_vision_radius">視野の半径</string>
+    <string name="c_vision_switch_tip">運転/乗車/降車/投擲時のカメラビューの遅延を解消します。</string>
+    <string name="c_vison_sensitivity">視点感度</string>
+    <string name="c_vison_sensitivity2">変更後の視点感度</string>
+    <string name="c_walk_quietly">静かに歩く</string>
+    <string name="c_weapon_F1">武器キー+F1</string>
+    <string name="c_weapon_F2">武器キー+F2</string>
+    <string name="c_weapon_F3">武器キー+F3</string>
+    <string name="c_wheel_key">ホイールキー</string>
+    <string name="c_wired_mode">有線Android直接プレイモード</string>
+    <string name="c_wired_mode_desc">アプリのキーマッピングを使用して、ネイティブでゲームパッド非対応のゲームに使用します。</string>
+    <string name="cable_play_model">有線モード</string>
+    <string name="calibrate_result">校正結果</string>
+    <string name="can_open_bluetooth">外部デバイスBluetooth接続の許可</string>
+    <string name="cancel">キャンセル</string>
+    <string name="cancellation_of_skills_model">スキルキャンセルモード</string>
+    <string name="cancellation_of_skills_model_function_introduce">一般的にはMOBAゲームで使用され、このキーをスキルキャンセル位置に設定します。スキル発動中に急いでキャンセルしたい場合は、まずスキルキャンセルキーを押し、その後スキルキーを離すことで、スキルをキャンセルできます。</string>
+    <string name="cfg_clear_prompt">設定をクリアした後、アプリを閉じて再起動してください</string>
+    <string name="cfg_page_common_param">クイック設定</string>
+    <string name="cfg_page_key_add">追加</string>
+    <string name="cfg_page_key_delete">削除</string>
+    <string name="cfg_page_key_edit">編集</string>
+    <string name="cfg_page_select">設定ページの選択</string>
+    <string name="cfg_page_select_advanced_mode">高度モード</string>
+    <string name="cfg_page_select_advanced_mode_tips">現在は【高度モード】で、ボタンの全機能属性の設定ができます。</string>
+    <string name="cfg_page_select_fast_mode">高速モード</string>
+    <string name="cfg_page_select_fast_mode_tips">現在は高速モードの説明です。現在は高速モードの説明です。現在は高速モードの説明です。</string>
+    <string name="cfg_page_select_simple_mode">簡易モード</string>
+    <string name="cfg_page_select_simple_mode_tips">現在は【簡易モード】で、便利で分かりやすいボタン属性の設定ができます。現在対応しているゲームは、平和精鋭/PUBGです。</string>
+    <string name="change_config">設定を調整</string>
+    <string name="change_nick">ニックネームの変更</string>
+    <string name="change_pwd">パスワードの変更</string>
+    <string name="character_position_attribute">キャラクターの位置属性</string>
+    <string name="check_newversion">新しいファームウェアバージョンを検出しました：</string>
+    <string name="checkfloathint">アプリケーションが正常に動作するには、フローティングウィンドウアクセスを許可してください。</string>
+    <string name="checkusagehint">アプリケーションが正常に動作するには、システムアプリケーション実行状態アクセスを許可してください。</string>
+    <string name="chongfengqiang">サブマシンガン</string>
+    <string name="chongfengqiang_function_introduce">サブマシンガン:反動抑制の範囲は0100です。反動抑制の数値が高いほど、反動抑制効果が強くなります。ゲーム中で1 (主武器) + F1または2 (副武器) + F1を押すと、サブマシンガンの反動抑制効果が有効になります。</string>
+    <string name="click_connect_bluetooth">Bluetoothに接続をクリックしてください</string>
+    <string name="click_to_view">確認>></string>
+    <string name="close">閉じる</string>
+    <string name="close_cancel">閉じる &amp; キャンセル</string>
+    <string name="close_normal_button">通常ボタンの効果を閉じる</string>
+    <string name="close_screening">スクリーンキャストを終了</string>
+    <string name="combi_key_hint_a1">キー2はトリガーされません：AとA+Bのマッピングポイントにのみ応答します</string>
+    <string name="combi_key_hint_ab">すべてのキーがトリガーされます：A、B、およびA+Bの3つのマッピングポイントが同時に応答します</string>
+    <string name="combi_key_hint_ab1">単独キーはトリガーされません：A+Bのコンビネーションキーの1つのマッピングポイントにのみ応答します</string>
+    <string name="combi_key_hint_b1">キー1はトリガーされません：BとA+Bのマッピングポイントにのみ応答します</string>
+    <string name="combi_key_hint_sub">AとBを同時に押すことで、コンビネーションキーA+Bがトリガーされるとき</string>
+    <string name="combi_key_hint_title">コンビネーションキーは複数のトリガー方法をサポートしています：</string>
+    <string name="combo_skill_1">スキル1</string>
+    <string name="combo_skill_2">スキル2</string>
+    <string name="combo_skill_3">スキル3</string>
+    <string name="combo_skill_4">スキル4</string>
+    <string name="combo_skill_attack">通常攻撃A</string>
+    <string name="combo_skill_blink">ブリンクF</string>
+    <string name="commit_config_app_name">スマートな設定の送信</string>
+    <string name="commit_config_user_app_name">ユーザーのスマートな設定の送信</string>
+    <string name="commit_fail">送信に失敗しました</string>
+    <string name="commit_success">送信に成功しました</string>
+    <string name="commom_question">よくある質問</string>
+    <string name="common_handle_answer_eight">"（1）まずBluetoothコントローラーの接続を有効にし、スマートガームアシスタントアプリでBluetoothを接続してゲームに入る
+ （2）次に2つ目のBluetoothコントローラーを接続し、スマートガームアシスタントアプリで検出して接続。ゲームで両方のコントローラーが認識される
+ （3）これで2つのコントローラーを同時に使用できるようになる"</string>
+    <string name="common_handle_answer_eleven">"（1）端末に「フローティングボール」機能が有効になっていないかを確認し、有効な場合は無効化してからUSBケーブルを再接続し、再度アクティベーションを試みる
+ （2）上記の対応で問題が解決しない場合は、スマートガームアシスタントアプリが関与している可能性があるため、一旦アプリを終了してからUSBケーブルを再接続し、再度アクティベーションを試みる"</string>
+    <string name="common_handle_answer_five">(1) キーテストページを開き、ボタンを押すと白い点が表示されることを確認します。 (2) スマートフォンの解像度の違いによりマクロアクションに偏りが生じやすいため、微調整が必要です:ゲームトレーニングキャンプ - 浮遊ウィンドウをクリック - [設定の編集] - キーを押してキー編集ページに進む - [マクロ定義] - [マクロの編集] - [アイコンの位置調整] - 保存確定</string>
+    <string name="common_handle_answer_four">(1) 上下の圧縮量は、ゲーム設定の [圧縮パラメーター] と、ゲーム設定の発射レンズ感度で主に制御できます。 (2) 現在のハンドルでは1つの圧縮パラメーターしか設定できないため、異なる銃やズームに合わせるには、ゲーム設定の発射レンズ感度を調整する必要があります。 (3) 発射時にガンマウスが上に浮いている場合は、対応するズームの発射レンズ感度を上げ、下に浮いている場合は下げます。 (4) 左右に揺れる場合は、ゲームのジャイロスコープを有効にして対処する必要があります。</string>
+    <string name="common_handle_answer_nine">ダブルコントロールモードとは、コントローラーのボタン操作とタッチスクリーン操作が同時に有効となり、相互干渉することなく両者を組み合わせて操作できる機能のことです</string>
+    <string name="common_handle_answer_one">"(1) Bluetoothのペアリングを解除する
+ (2) コントローラーを再起動する
+ (3) 携帯電話のBluetoothを再度検索してペアリングする"</string>
+    <string name="common_handle_answer_seven">"（1）【スマートガームアシスタント】アプリをホワイトリストに追加する
+ （2）【スマートガームアシスタント】のフローティングウィンドウ権限が有効になっているかを確認する
+ （3）有効な場合で異常が発生したら、一度フローティングウィンドウ権限を無効にしてから再度有効にする。それでも直らない場合はアプリを再起動し、最終的に端末を再起動する（主にOPPO端末の対応）
+ （4）バックグラウンドの電池最適化を無効にする"</string>
+    <string name="common_handle_answer_six">(1) 通常の起動状態では、アクティベーションポートとスマートフォンが接続されており、スマートフォンは充電状態になり、USBデバッグウィンドウが表示されます。 (2) ハンドルの電池残量が十分にあること。 (3) 純正のデータケーブルを使用すること。 (4) アクティベーション時にハンドルのアクティベーションポートを軽く揺らして、接触不良を防ぐ。 (5) 必要なオプションが無効になっていないことを確認する。 (6) 上記の条件を満たしているにもかかわらず反応がない場合は、カスタマーサポートに問い合わせてください。</string>
+    <string name="common_handle_answer_ten">コントローラーがレイクモードの場合、手動でのグレネード投擲は推奨されません。その場合はタッチスクリーンからグレネード投擲を行ってください</string>
+    <string name="common_handle_answer_three">(1) 設定を編集し、発射キー (デフォルトはA) をクリックし、キーのプロパティが発射キーに設定されていることと、圧縮パラメーターが正しく設定されていることを確認します。 (2) 発射キーのアイコンAをゲームの発射キーのアイコンと合わせてドラッグします。 (3) ハンドルの電源ボタンを1秒間押すと、ハンドルが圧縮モードに切り替わります (Bluetoothインジケーターが点灯)。 (4) Androidの場合: 画面の右半分をタッチし、発射して圧縮効果を確認します。 (5) 素手で攻撃する視点を下にスライドすると、現在の圧縮モードが正常であることを示します。</string>
+    <string name="common_handle_answer_two">"(1) Bluetoothで接続し、ゲームを追加してゲームに入る
+ (2) 【フローティングウィンドウ】-【設定の調整】をクリックすると、設定編集ページに入ります
+ (3) ボタンを追加: 画面を長押しすると赤い疑問符が表示されるので、コントローラーのボタンを押すと対応するボタンのアイコンが表示されます
+ (4) 追加したアイコンをクリックすると、【ボタンプロパティ編集ページ】に入ります
+ (5) ボタンプロパティを【圧射モード】に設定し、発射ボタンを選択し、圧射幅を調整します。連打の場合は必要に応じて調整できます
+ (6) 公式設定のアイコンをドラッグする方法をおすすめします"</string>
+    <string name="common_handle_question_eight">2つのコントローラーを同時に使うにはどうすればよいか?</string>
+    <string name="common_handle_question_eleven">「ある アプリが権限リクエストウィンドウを遮っている」と表示される。どのように解決すればよいか?</string>
+    <string name="common_handle_question_five">王者の一キー連携/一キー購入の設定が効果がない。どのように対処すればよいか?</string>
+    <string name="common_handle_question_four">リコイル制御が安定しない。どのように解決すればよいか?</string>
+    <string name="common_handle_question_nine">「双控モード」とは何を意味しているのか?</string>
+    <string name="common_handle_question_one">Bluetoothが接続できない。どのように対処すればよいか?</string>
+    <string name="common_handle_question_seven">ポップアップウィンドウと設定が異常に消えてしまう。どのように解決すればよいか?</string>
+    <string name="common_handle_question_six">活性化の手順に従っても活性化できない。どのように解決すればよいか?</string>
+    <string name="common_handle_question_ten">手榴弾を投げるときに視点が下を向く。どのように解決すればよいか?</string>
+    <string name="common_handle_question_three">リコイル制御ができない。どのように解決すればよいか?</string>
+    <string name="common_handle_question_two">設定はどのように調整すればよいか?</string>
+    <string name="common_problem">よくある問題</string>
+    <string name="complete">完了</string>
+    <string name="config_does_not_exist">設定が存在しません</string>
+    <string name="config_remote_gun">銃</string>
+    <string name="config_remote_item_desc">解像度</string>
+    <string name="config_remote_key">キー</string>
+    <string name="config_remote_macro">マクロ</string>
+    <string name="configname_cannot_space">設定名にはスペースを使用できません</string>
+    <string name="configname_isempty">設定名を入力してください</string>
+    <string name="confirm">確認</string>
+    <string name="continuous_click">連続クリック</string>
+    <string name="continuous_click_function_introduce">連続クリック: キーを押し続けると、連続で高速にクリックできます。例: 荒野行動のSKS、M16A4、Miniなどの連射。注: ゲームのフレームレートを上げると効果がよりよくなります。デフォルトでは33回の連続クリックで、クリック速度はスマートフォンのフレームレートによって異なり、これは正常な現象です。</string>
+    <string name="copied">コピーしました</string>
+    <string name="copy_info">一括コピー情報</string>
+    <string name="copy_success">コピー成功</string>
+    <string name="copyright">深圳市스마트플레이 Innovation Technology Co., Ltd.の著作権</string>
+    <string name="create_random">ランダムコードを生成</string>
+    <string name="current_version">現在のファームウェアバージョン：</string>
+    <string name="d_closeDebug">デバッグモードを終了する</string>
+    <string name="d_openDebug">デバッグモードを開始する</string>
+    <string name="data_clear">クリア</string>
+    <string name="data_read_failed">データの読み取りに失敗しました。再試行してください。</string>
+    <string name="datareading">データ読み込み中...</string>
+    <string name="deferred_response">遅延レスポンス</string>
+    <string name="define_hint">「+」と「-」をクリックしてマクロアクションの数を設定し、ボタンを選択してマクロを編集してイベントを設定する</string>
+    <string name="define_link_right_rocker_function_introduce">右スティックはデフォルトで、ターゲティングスキルの方向制御や視野確認に使用されます。</string>
+    <string name="delay_out_time">遅延レスポンス時間</string>
+    <string name="delay_time">遅延時間</string>
+    <string name="delete">削除</string>
+    <string name="delete_or_not">削除しますか?</string>
+    <string name="delete_success">削除成功</string>
+    <string name="developer_guide_title">以下のオプションを全てチェックしてください</string>
+    <string name="developer_mode">開発者モード</string>
+    <string name="device_back_in_connection">デバイスの再接続中</string>
+    <string name="device_connect">デバイスが接続されています</string>
+    <string name="device_disconnect">デバイスが接続されていません</string>
+    <string name="device_info">デバイス情報</string>
+    <string name="device_info_permission">デバイス情報権限</string>
+    <string name="device_info_permission_tip">デバイス情報内容の確認を許可</string>
+    <string name="device_mode_switch_failed">モードの切り替えに失敗しました。再試行してください。</string>
+    <string name="device_mode_switching">デバイス モードの切り替え中...</string>
+    <string name="device_type_pad">タブレット</string>
+    <string name="device_type_phone">スマートフォン</string>
+    <string name="device_version_is_new">デバイスのバージョンは最新です</string>
+    <string name="devices_activation">アクティベーション状態</string>
+    <string name="devices_firmware">ファームウェアバージョン</string>
+    <string name="devices_info">デバイス情報</string>
+    <string name="devices_mode">接続モード</string>
+    <string name="devices_model">デバイスモデル</string>
+    <string name="devices_name">デバイス名</string>
+    <string name="direct_play_mode">ダイレクトプレイモード</string>
+    <string name="direct_play_mode_tip">アクティブ化なしでゲームを楽しめます。</string>
+    <string name="direct_play_opened">公式ネイティブゲームをサポートしています</string>
+    <string name="down_sliding_screen_function_introduce">下にスクロール: 手で下にスワイプするのを模倣します。</string>
+    <string name="down_sliding_screen_mode">下にスワイプ</string>
+    <string name="downloadfailed">ファイルのダウンロードに失敗しました</string>
+    <string name="downloading_firmware">ファームウェアのダウンロード中</string>
+    <string name="drop_key">終了キー:</string>
+    <string name="drop_key_function_introduce">マクロ中断キー:マクロ実行中に、マクロ中断キーを押すと、その後のマクロアクションの実行が中止されます。MOBAゲームの場合、マクロ連携をリリース トリガーで設定した場合、最初のマクロアクション(スキル)が照準状態になりますが、マクロ全体の実行を中止するには、スキルのキャンセルキーとマクロ中断キーを同じにする必要があります。例えば、スキルキャンセルキーがAで、マクロ中断キーがBの場合、Aはマクロの最初のアクション(スキル)のみをキャンセルでき、Bでないと後続のマクロアクションを中止できません。</string>
+    <string name="duration">持続時間</string>
+    <string name="dynamic_adjust_apply_success">適用/保存に成功しました</string>
+    <string name="dynamic_adjust_ratio">調整比率</string>
+    <string name="dynamic_cancel_edit_tips">現在の編集を取り消してよろしいですか？</string>
+    <string name="dynamic_cancel_reset_tips">デフォルト値にリセットしてよろしいですか？</string>
+    <string name="dynamic_cost_time">掛かり時間</string>
+    <string name="dynamic_enter_no_weapon_tips">銃器が認識されません</string>
+    <string name="dynamic_range_reset_success">リセットに成功しました</string>
+    <string name="edit_ai_param">リコイル設定</string>
+    <string name="edit_bluetoothname">Bluetoothの名前を入力してください</string>
+    <string name="edit_configname">設定名を編集</string>
+    <string name="edit_key_properties">ボタン特性を編集</string>
+    <string name="edit_macro">マクロを編集</string>
+    <string name="eightfold">8倍ズーム</string>
+    <string name="enter_bluetooth_null">Bluetoothの名前は空欄にできません</string>
+    <string name="err_1">アカウントまたはパスワードが間違っています</string>
+    <string name="err_2">繰り返しのログアウトです</string>
+    <string name="err_3">ログアウトに失敗しました</string>
+    <string name="et_bluetoothname_hint">416桁の英数字を入力してください</string>
+    <string name="exclusive_mode">専有モード</string>
+    <string name="exclusive_mode_function_introduce">独占リンク:スティックを動かしてもキャラクターは動きませんが、スキルの照準を動かすことができます。主に魔法使いの予想スキルに適しています。</string>
+    <string name="exit">終了</string>
+    <string name="explanation_of_preventing_visual_angle_failure">視角障害防止の説明:</string>
+    <string name="explanation_of_preventing_visual_angle_failure_five">5. リセット時間:画面から手を離した時間をシミュレートするものです。防止オプションを選択しても障害が発生する場合は、リセット時間を適度に増やすことができますが、あまり大きくは変更しないでください。</string>
+    <string name="explanation_of_preventing_visual_angle_failure_four">4. 押下/リリース+マウスのリセット+WASD のリセット:通常、マウスとWASDの両方が障害の場合(乗降時)に使用します。</string>
+    <string name="explanation_of_preventing_visual_angle_failure_one">1. 押下/リリースの視角障害防止単一選択では無効で、WASD/マウスのリセットと組み合わせる必要があります。</string>
+    <string name="explanation_of_preventing_visual_angle_failure_six">6. 一部の古いデバイスでは、このボタンの視角障害防止機能はサポートされていません。FPS 内の視角障害防止のみサポートされていますので、デバイスのバージョンアップを待っていただければと思います。</string>
+    <string name="explanation_of_preventing_visual_angle_failure_three">3. 押下/リリース+WASD のリセット:通常、WASD の障害時(ジャンプ)に使用します。</string>
+    <string name="explanation_of_preventing_visual_angle_failure_two">2. 押下/リリース+マウスのリセット:通常、マウスの障害時(競技の復活、しゃがみの取り消し、スコープ、アイテムの拾い上げなどの視角障害)に使用します。</string>
+    <string name="export_macro">マクロを書き出す</string>
+    <string name="export_macro_success">マクロの書き出しに成功しました</string>
+    <string name="external_cache_dir_not_exist">外部キャッシュフォルダの取得に失敗しました</string>
+    <string name="f1_hint">ショートカット:武器キー + F1</string>
+    <string name="f2_hint">ショートカット:武器キー + F2</string>
+    <string name="f3_hint">ショートカット:武器キー + F3</string>
+    <string name="fang_zhi_shi_jiao_qia_si">視点カーソルロックを防ぐモード</string>
+    <string name="fang_zhi_shi_jiao_qia_si_function_introduce">視点のカクつきを防ぐモード: 乗り降りや包囲、手りゅう弾の使用時に視点が固まって動かなくなる問題を防ぐため、このモードを設定すると、一度クリックすると視点が再び動くようになります。</string>
+    <string name="feedback">フィードバック</string>
+    <string name="fenghao_tip">ヒント:連射機能を有効にするとゲームの制限に引っかかる可能性があるため、各ゲームの方針に合わせて慎重に使用することをおすすめします。</string>
+    <string name="firearms">銃器識別</string>
+    <string name="firekey">発射キー</string>
+    <string name="firekey_function_introduce">発射キー:このキーを発射キーの位置に移動すると、このキーのアイコンが赤く変わります。ゲーム中で発射すると、自動的に反動抑制効果がトリガーされます。反動抑制の程度は、自分で設定した値に応じて変化し、連続クリック回数は033の範囲内です。発射キーを長押ししたままにすると、設定した回数の連射効果が発動します。</string>
+    <string name="firmware_update">ファームウェアアップデート</string>
+    <string name="firmware_upgrade">ファームウェアアップグレード</string>
+    <string name="firmware_version">ファームウェアバージョン</string>
+    <string name="firmware_version_code">ファームウェアバージョンコード：</string>
+    <string name="first_ai_notice">1. スマート射撃を有効にするには、画面録画の権限が必要です</string>
+    <string name="fitting_rect">アクセサリー選択</string>
+    <string name="float_permission_tips">インテリジェンスゲームエルフには、フローティングウィンドウ、アプリケーション使用状況の読み取り、および完全なバックグラウンド動作の権限が必要です。今すぐ有効にしますか?</string>
+    <string name="float_request_tips">インテリジェンスゲームエルフには、フローティングウィンドウの権限が必要です。今すぐ有効にしますか?</string>
+    <string name="float_usage_request_tips">インテリジェンスゲームエルフには、フローティングウィンドウとアプリケーション使用状況の読み取りの権限が必要です。今すぐ有効にしますか?</string>
+    <string name="footer_retry">再試行</string>
+    <string name="forget_pwd">パスワードをお忘れですか？</string>
+    <string name="fourfold">4倍ズーム</string>
+    <string name="function_introduction">機能紹介</string>
+    <string name="functon_tip_title">機能説明</string>
+    <string name="fuwuqi">副武器キー</string>
+    <string name="fuwuqi_function_introduce">副武器キー:このキーを主武器2キーの範囲に移動すると、このキーのアイコンが赤く変わります。その後、2 + (F1 submachine gun、F2 rifle、F3 AK)を押すと、反動抑制効果がトリガーされます。反動抑制の程度は、自分で設定した値に応じて変化します。</string>
+    <string name="game_activity_settings">その他の設定を確認 >></string>
+    <string name="game_activity_settings_title">ゲームインターフェイス設定</string>
+    <string name="game_sensitivity">感度:</string>
+    <string name="game_sensitivity_prompt_30" formatted="false">30%感度に設定するには、ゲームの照準、ホロ、2倍、3倍、4倍、6倍の感度パラメータを全て30%に設定する必要があります</string>
+    <string name="game_sensitivity_prompt_m">【中】感度に設定するには、ゲームのデフォルトグローバル感度を【中】に設定する必要があります</string>
+    <string name="game_sensitivity_set">ゲームの感度</string>
+    <string name="geekgamer_name">スマートなアシスタント</string>
+    <string name="geekgamer_name_debug">スマートなアシスタント内部テスト</string>
+    <string name="geekgamer_name_global">スマートなアシスタントグローバル</string>
+    <string name="geekgamer_name_trial">スマートなアシスタント使い放題</string>
+    <string name="gesture_recognition">状態認識:</string>
+    <string name="get_local_information">本機情報取得</string>
+    <string name="get_mobile_info">本機情報取得</string>
+    <string name="get_mobile_info_tip">イカゲームアシスタントが本機のデバイス情報、本機情報、権限情報を確認することを許可しますか？</string>
+    <string name="get_sms">認証コードを取得</string>
+    <string name="grip">グリップ</string>
+    <string name="grip1">グリップ1</string>
+    <string name="grip2">グリップ2</string>
+    <string name="grip_bjswb">ハーフグリップ</string>
+    <string name="grip_czwb">垂直グリップ</string>
+    <string name="grip_mzwb">親指グリップ</string>
+    <string name="grip_qxwb">軽量グリップ</string>
+    <string name="grip_zjqwb">直角前握り</string>
+    <string name="guide">わからない?ここをクリック</string>
+    <string name="hand_device">ハンドコントローラー</string>
+    <string name="harmony_system_ver">HarmonyOSバージョン</string>
+    <string name="hide_ai_float_view">フローティングウィンドウを非表示</string>
+    <string name="hide_ai_float_view_tips">フローティングバールと編集ウィンドウを非表示にします。設定する際はこのオプションをオンにする必要があります</string>
+    <string name="hide_config">設定を非表示</string>
+    <string name="hint_nick">ニックネームを入力してください</string>
+    <string name="hint_phone">携帯番号を入力してください</string>
+    <string name="history_Version">過去のバージョン</string>
+    <string name="hit_count">1回のクリック回数</string>
+    <string name="hold_down_the_loop">ループを押し続ける</string>
+    <string name="hold_down_the_loop_function_introduce">押し続けループ:キーを押し続けるとマクロがループ実行され、キーを離すとマクロが停止します。</string>
+    <string name="hongdingyi">マクロ</string>
+    <string name="hongdingyi_function_introduce">マクロとは、複数のキー操作を組み合わせて1つの指令として実行することです。1つのキーを押すことで、複数のキー操作が連続して実行されます。マクロ内の各キー操作をマクロアクションと呼び、それぞれのマッピング属性やマクロ時間を個別に調整できます。1つのマクロには最大16のマクロアクションを設定できます。</string>
+    <string name="host_device">ホストデバイス</string>
+    <string name="huanzidan">リロードキー</string>
+    <string name="huanzidan_function_introduce">リロードキー:このキーをリロードキーの位置に移動すると、このキーのアイコンが赤く変わります。ゲーム中でリロードキーを押すと、自動的に反動抑制効果が一時停止されます。これにより、スコープ無しでの反動抑制や、走行中の加速、長押しでの手榴弾投擲時のスクリーン下方移動効果を防ぐことができます。</string>
+    <string name="huanzidanhint">リロード中はリコイルコントロールが一時的に無効になる</string>
+    <string name="huawei_handle_answer_eight">"(1) 「ウルフランジャー」アプリを許可リストに追加する
+ (2) 「ウルフランジャー」のフローティングウィンドウ権限が有効になっているかを確認する
+ (3) 有効な場合でも異常が発生する場合は、フローティングウィンドウ権限を一旦無効にしてから再度有効にし、アプリを再起動する。それでも解決しない場合はスマートフォンの再起動が必要
+ (4) バックグラウンドのバッテリー最適化を無効にする"</string>
+    <string name="huawei_handle_answer_eleven">"(1) まず1台目のハンドルのBluetoothを有効にし、ウルフランジャーアプリを使って接続し、ゲーム設定を行う
+ (2) 次に2台目のハンドルのBluetoothを有効にし、ウルフランジャーアプリを使って接続する。ウルフランジャーはこの2台のハンドルを認識し、ゲーム設定を適用する
+ (3) これで2台のハンドルを同時に使用できるようになる"</string>
+    <string name="huawei_handle_answer_five">(1) 設定を編集し、射撃ボタンをクリックして、ボタンプロパティが射撃ボタンに設定されており、射撃抑制パラメータが適切に設定されていることを確認する (2) 射撃ボタンのアイコンAを、ゲームの射撃ボタンのアイコンに合わせて配置する (3) コントローラーの電源ボタンを1秒間押して切り替えると、コントローラーが射撃抑制モードに切り替わる(Bluetoothインジケーターが常時点灯) (4) Androidの場合: 画面の右側半分に指を置いて射撃し、射撃抑制効果を確認する (5) 空中で拳を振る視点を下に動かすと、現在の射撃抑制モードが正常に機能していることがわかる</string>
+    <string name="huawei_handle_answer_four">(1) Bluetoothで接続し、ゲームを追加してゲームに入る (2) 「フローティングウィンドウ」-「設定の調整」をクリックすると、編集ページに入る (3) ボタンを追加: 画面を長押しすると赤い疑問符が表示されるので、コントローラーのボタンを押すとそのボタンのアイコンが表示される (4) 追加したアイコンをクリックすると、「ボタンプロパティ編集」ページに移動する (5) ボタン プロパティを「射撃モード」に設定し、射撃ボタンを選択し、射撃抑制の程度を調整する。連射の場合は必要に応じて調整する (6) 公式の設定をドラッグしてアイコンの位置を調整することをお勧めします</string>
+    <string name="huawei_handle_answer_nine">ハンドルが連射モードになっている場合、ハンドルを使ってフラッシュグレネードを投げるのは避けたほうがいい。代わりに手動で投げる操作を行うことをおすすめします</string>
+    <string name="huawei_handle_answer_one">"（1）目前対応しているゲームは、和平精英（PUBG Mobile）、王者荣耀などです。
+ （2）アプリを再起動するか、アプリを再インストールすると、状況が改善される可能性があります。
+ （3）華為（Huawei）スマートフォンのゲームプロファイルを確認する: 設定 - ユーザーとアカウント - マルチユーザー - メインアカウントに切り替えてください。"</string>
+    <string name="huawei_handle_answer_seven">"（1）ボタンテストページを開き、ボタンを押して、白い点が出ないかを確認します
+ （2）携帯電話の解像度の違いにより、マクロアクションにズレが生じる可能性があるので、微調整が必要です:
+ （3）ゲームトレーニングキャンプ — 浮遊ウィンドウをクリック — 【設定の編集】 — ボタンをクリックして【ボタンの編集ページ】に入る — 【マクロ定義】 — 【マクロの編集】 — 【アイコンの位置調整】 — 保存確定"</string>
+    <string name="huawei_handle_answer_six">(1) 上下の射撃抑制幅は、ゲームの設定の「射撃抑制パラメータ」とゲーム設定の射撃時のカメラ感度によって主に制御される (2) 現在のコントローラーは1つの射撃抑制パラメータしかサポートしていないため、銃やスコープが異なる場合は、ゲームの設定で射撃時のカメラ感度を調整する必要がある (3) 射撃時に銃口が上に上がる場合は、対応するスコープのカメラ感度を上げ、下に下がる場合は下げる (4) 左右に振れる場合は、ゲームの ジャイロスコープを有効にすることで解決できる</string>
+    <string name="huawei_handle_answer_ten">デュアルコントロールモードでは、ハンドルのボタンと画面タッチが同時に機能し、両者は干渉し合うことはありません</string>
+    <string name="huawei_handle_answer_three">(1) コントローラーが正常にアクティベーションされ、接続ポートにスマートフォンが接続されていて、スマートフォンが充電状態になり、USB デバッグウィンドウが表示されること (2) コントローラーの電池残量が十分あること (3) スマートフォンの純正のデータケーブルを使用すること (4) アクティベーションポートにコントローラーを軽く動かして、接触不良を防ぐこと (5) アクティベーションに必要なオプションが無効になっていないことを確認すること (6) 上記の条件がすべて満たされているにもかかわらず反応がない場合は、カスタマーサポートに連絡して解決してもらう</string>
+    <string name="huawei_handle_answer_twelve">"(1) スマートフォンの「フローティングボール」機能が有効になっていないかを確認し、有効な場合はそれを無効にしてからUSBケーブルを再接続し、再度アクティベーションを試みる
+ (2) 上記の対処法でも問題が解決しない場合は、ウルフランジャーアプリが原因の可能性があるため、ウルフランジャーアプリを終了させてからUSBケーブルを再接続し、再度アクティベーションを試みる"</string>
+    <string name="huawei_handle_answer_two">"（1）Bluetoothのペアリングを解除する
+ （2）コントローラーを再起動する
+ （3）スマートフォンのBluetoothを再度オンにして、再接続を行う"</string>
+    <string name="huawei_handle_question_eight">フローティングウィンドウと設定が異常に消えました。どうすればいいですか？</string>
+    <string name="huawei_handle_question_eleven">2つのコントローラーを同時に使うには?</string>
+    <string name="huawei_handle_question_five">リコイルコントロールができません。どうすればいいですか？</string>
+    <string name="huawei_handle_question_four">設定をどのように調整すればいいですか?</string>
+    <string name="huawei_handle_question_nine">手榴弾を投げるときビューが下を向きます。どうすればいいですか？</string>
+    <string name="huawei_handle_question_one">ゲームに公式の設定がありません。どうすればいいですか？</string>
+    <string name="huawei_handle_question_seven">王者の一括連係/一括購買設定が効果がありません。</string>
+    <string name="huawei_handle_question_six">リコイルコントロールが安定しません。どうすればいいですか?</string>
+    <string name="huawei_handle_question_ten">ダブルコントロールモードとは何ですか？</string>
+    <string name="huawei_handle_question_three">アクティベーションの手順に従ってもアクティベーションできません。どうすればいいですか？</string>
+    <string name="huawei_handle_question_twelve">「ある アプリが権限リクエストウィンドウを操作しているため...」と表示されます。どうすればいいですか?</string>
+    <string name="huawei_handle_question_two">Bluetoothが接続できません。どうすればいいですか？</string>
+    <string name="identify_calibration">識別フレーム</string>
+    <string name="import_macro">マクロをインポート</string>
+    <string name="inactivated">未アクティブ化</string>
+    <string name="individual">個</string>
+    <string name="input_pwd">パスワードを入力してください</string>
+    <string name="input_sms">認証コードを入力してください</string>
+    <string name="intelligent_press_gun">スマート射撃</string>
+    <string name="jl_boot_device_reconnecting">ブルートゥース接続中</string>
+    <string name="jl_boot_device_scanning">ブルートゥースデバイススキャン中</string>
+    <string name="jl_ota_stop">更新失敗</string>
+    <string name="jump_developer_activity">開発者オプション</string>
+    <string name="just_charge_mode_allow_adb">"'充電のみ'モードでADBを許可"</string>
+    <string name="kaijing">スコープキー</string>
+    <string name="kaijing_1">自動リコイルコントロールキー</string>
+    <string name="kaijing_function_introduce">スコープキー:このキーをスコープキーの位置に移動すると、このキーのアイコンが赤く変わります。ゲーム中でスコープを使用すると、自動的に反動抑制効果がトリガーされます。反動抑制の程度は、自分で設定した値に応じて変化します。</string>
+    <string name="kaijinghint">スコープを使うとリコイルコントロールが自動的に有効になる</string>
+    <string name="kaijinghint_1">このキーを使ってリコイルコントロールをオン/オフにする</string>
+    <string name="key_attr_edit_title">キーの設定</string>
+    <string name="key_down_mode">押下モード</string>
+    <string name="key_edit_common">クイック設定</string>
+    <string name="key_edit_mouse_sensitivity">マウス感度</string>
+    <string name="key_edit_wasd_radius">WASD半径</string>
+    <string name="key_exception">このキーは現在サポートされていません</string>
+    <string name="key_map_cfg">キー設定</string>
+    <string name="key_map_cfg_reset">キー設定をクリア</string>
+    <string name="key_up_mode">リリースモード</string>
+    <string name="keycount_max">これ以上キーを追加できません</string>
+    <string name="km_device">キーボード/マウス</string>
+    <string name="l_and">および</string>
+    <string name="l_close_account">アカウントの削除</string>
+    <string name="l_close_account_info">"1. アカウントの削除は元に戻すことができない操作です。アカウントが削除されると、ログインやそのアカウントに関連する情報、データ、資産の回復や処理はできません。再登録しても、新しいアカウントとして扱われます。
+2. 削除が完了すると、墨魚游戏助手は法律および規制に従って、個人情報を削除または匿名化処理しますが、法律や規制により別の規定がある場合はその限りではありません。
+3. 削除申請の14日以内に、再度ログインしてアカウントを回復することができます。期限が過ぎた場合、アカウントはクリアされます。
+4. 削除申請を取り消す 再考する"</string>
+    <string name="l_email">メールアドレス</string>
+    <string name="l_fail_edit">変更に失敗しました</string>
+    <string name="l_failed">失敗</string>
+    <string name="l_login_failed">ログインに失敗しました</string>
+    <string name="l_login_incorrect">ログインに失敗しました。アカウントまたはパスワードが間違っています。</string>
+    <string name="l_login_lock">アカウントがロックされています。パスワードを変更してから再度ログインしてください</string>
+    <string name="l_login_success">ログインに成功しました</string>
+    <string name="l_logout">ログアウト</string>
+    <string name="l_logout_tip">現在のログインを終了しますか？</string>
+    <string name="l_modified_relogin">変更が成功しました。もう一度ログインしてください</string>
+    <string name="l_no_user">アカウントが存在しません</string>
+    <string name="l_notice_users">ユーザーノート：</string>
+    <string name="l_password_hit">変更するパスワードを入力してください</string>
+    <string name="l_password_len_tip">パスワードは8桁以上に設定してください</string>
+    <string name="l_privacy_policy">「プライバシーポリシー」</string>
+    <string name="l_read_agreen">私は次のものを読み、同意します</string>
+    <string name="l_registration_failed">登録に失敗しました</string>
+    <string name="l_registration_success">登録に成功しました</string>
+    <string name="l_risks_confirm">リスクを了承し、確認する</string>
+    <string name="l_successflu">成功</string>
+    <string name="l_successfully_modified">変更に成功しました</string>
+    <string name="l_user_agreement">「利用規約」</string>
+    <string name="l_user_exists">ユーザーは既に存在しています</string>
+    <string name="l_verification_code_failed">認証コードの取得に失敗しました</string>
+    <string name="l_verification_code_successfully">認証コードの取得に成功しました</string>
+    <string name="lastactiontime">前のアクションからの時間間隔</string>
+    <string name="left_down_sliding_screen_function_introduce">左下にスクロール: 手で左下にスワイプするのを模倣します。</string>
+    <string name="left_down_sliding_screen_mode">左下にスワイプ</string>
+    <string name="left_handle">コントローラ - 左 ></string>
+    <string name="left_handle_hint">L1/L2ボタンを追加できます</string>
+    <string name="left_handle_title">左手コントローラ</string>
+    <string name="left_right_sliding_screen_mode">左右スライドスクリーンモード</string>
+    <string name="left_rocker">左スティック</string>
+    <string name="left_sliding_screen_function_introduce">左にスクロール: 手で左にスワイプするのを模倣します。</string>
+    <string name="left_sliding_screen_mode">左にスワイプ</string>
+    <string name="left_up_sliding_screen_function_introduce">左上にスクロール: 手で左上にスワイプするのを模倣します。</string>
+    <string name="left_up_sliding_screen_mode">左上にスワイプ</string>
+    <string name="lift_to_prevent_failure_of_visual_angle">視角障害を防ぐには持ち上げる</string>
+    <string name="lift_up_click">リリースクリック</string>
+    <string name="lift_up_click_function_introduce">離す時にクリック効果が発生: 持続時間が0の場合は離した瞬間に1回クリックしますが、別の値の場合は、離した後の持続時間(例: 6秒)だけクリック効果が持続します。</string>
+    <string name="link_fangxiangjian">WASDとリンク</string>
+    <string name="link_left_rocker">左スティックとリンク</string>
+    <string name="link_mouse">マウスを関連付ける</string>
+    <string name="link_mouse_point">マウスポインターとリンク</string>
+    <string name="link_mouse_point_function_introduce">このキーを押すとマウスカーソルが表示されます。</string>
+    <string name="link_mouse_sight">マウス視点とリンク</string>
+    <string name="link_mouse_weight_function_introduce">マウス視点と連携: このキーを押しながらマウスを動かすと、その範囲内でマウス視点が移動します。小さな視野内で周囲を見渡せるようになります。</string>
+    <string name="link_person_location">人物の位置を関連付ける</string>
+    <string name="link_right_rocker">右スティックとリンク</string>
+    <string name="link_rocker">スティックとリンク</string>
+    <string name="link_shift">走行キーとリンク</string>
+    <string name="link_shift_function_introduce">疾走キーと連携: このキーを押すと、WASDの操作範囲が一時的に拡大され、スピード歩行が可能になります。</string>
+    <string name="link_shift_silence_move">静穏移動とリンク</string>
+    <string name="link_silence_move_introduce">静歩行と連携: このキーを押すと、操作範囲が狭くなり静かに歩くことができます。</string>
+    <string name="link_to_usb_tip">ステップ2: データケーブルを使って携帯電話とデバイスインターフェースを接続し、USBデバッグの承認ポップアップが表示されたら「OK」を選択します。成功したら、ケーブルを抜いてください。</string>
+    <string name="loading">読み込み中...</string>
+    <string name="loading_game">開始</string>
+    <string name="location_deny_tips">Bluetoothスキャンには位置情報の許可が必要です</string>
+    <string name="location_prompt">システム設定で智游精灵の位置情報の権限を有効にしてください。ありがとうございます。</string>
+    <string name="location_request">智游精灵は、ゲームの過程で発生するBluetooth接続の異常切断後に、迅速にデバイスを検索（Bluetoothの検索にはロケーション権限が必要）し、自動的に接続するため、本アプリケーションでは位置情報の権限を有効にする必要があります。権限を許可しますか？</string>
+    <string name="logcat">バージョンログ</string>
+    <string name="login">ログイン</string>
+    <string name="logout_fail">ログアウトに失敗しました</string>
+    <string name="logout_success">ログアウトが成功しました</string>
+    <string name="m__bilateral_handle">両手コントローラ</string>
+    <string name="m_about">について</string>
+    <string name="m_about_device">デバイスについて</string>
+    <string name="m_accessories">アクセサリ</string>
+    <string name="m_accessories_resources">アクセサリリソース</string>
+    <string name="m_activate_mode">システム認識モード</string>
+    <string name="m_activated">アクティブ済み</string>
+    <string name="m_actived_desc1">マッピングモードは、ゲームを起動するためにアクティブ化する必要があります</string>
+    <string name="m_actived_desc2">より多くの機能をアクティブ化する</string>
+    <string name="m_actived_desc3">デュアルコントロールは、ゲームを起動するためにアクティブ化する必要があります</string>
+    <string name="m_add_device">デバイスを追加</string>
+    <string name="m_add_game">ゲームを追加</string>
+    <string name="m_add_game_tip">追加するゲームを選択してください。縦画面のゲームは現在サポートされていません</string>
+    <string name="m_add_success">追加が成功しました</string>
+    <string name="m_ai_mode_switch">スマートリコイルモード切替</string>
+    <string name="m_all_devices">全デバイス</string>
+    <string name="m_app_uninstall">アプリがアンインストールされており、追加されていません</string>
+    <string name="m_ble_dis_re">Bluetoothが切断されました。Bluetoothを再接続してください。</string>
+    <string name="m_ble_new_name">Bluetoothが切断されます。新しい名前で再接続してください</string>
+    <string name="m_ble_off">Bluetooth未オン</string>
+    <string name="m_ble_on">Bluetoothがオンになっています</string>
+    <string name="m_bluetooth_mapping_mode">Bluetoothマッピングモード</string>
+    <string name="m_bluetooth_mapping_mode_tip">アクティベーションが必要で、MTK携帯電話に適しています</string>
+    <string name="m_cancel">キャンセル</string>
+    <string name="m_close">閉じる</string>
+    <string name="m_close2">閉じました</string>
+    <string name="m_close_">閉じる</string>
+    <string name="m_collect_log">ログの収集</string>
+    <string name="m_common_question">よくある質問</string>
+    <string name="m_confirm">確認</string>
+    <string name="m_conn_failed">接続に失敗しました</string>
+    <string name="m_conn_start">ゲームを開始する前にデバイスに接続してください</string>
+    <string name="m_conn_toactive">デバイスに接続してアクティベートしてください</string>
+    <string name="m_connecting">デバイス接続中...</string>
+    <string name="m_current_mode">現在のモード</string>
+    <string name="m_developer_required">開発者アクティベーションが必要です</string>
+    <string name="m_device_info">デバイス情報</string>
+    <string name="m_device_manager">デバイスマネージャー</string>
+    <string name="m_device_type">デバイスモデル</string>
+    <string name="m_device_upgrade">デバイスアップグレード</string>
+    <string name="m_directly_mode">Bluetooth直接プレイモード</string>
+    <string name="m_directly_mode_tip">Bluetooth接続で即座にプレイできます</string>
+    <string name="m_download">ダウンロード済み</string>
+    <string name="m_dual_control_mode">デュアルコントロールモード</string>
+    <string name="m_firearms">銃器</string>
+    <string name="m_firearms_esources">銃器リソース</string>
+    <string name="m_firmware_version">新しいファームウェアバージョン</string>
+    <string name="m_found_new_version">新しいバージョンが見つかりました</string>
+    <string name="m_free_mode">アクティベーション不要モード</string>
+    <string name="m_game_mode">ゲームモード</string>
+    <string name="m_game_start">開始</string>
+    <string name="m_goto">移動</string>
+    <string name="m_gun_device_use">スマートリコイルデバイス専用</string>
+    <string name="m_gun_paramters">スマートリコイルパラメータ</string>
+    <string name="m_handle_not_support">コントローラはまだサポートされていません</string>
+    <string name="m_historic_version">過去のバージョン</string>
+    <string name="m_inactive">アクティブ化する</string>
+    <string name="m_input_ble_name">Bluetooth名の変更</string>
+    <string name="m_input_ble_name_hit">4から16桁の数字または英字を入力してください</string>
+    <string name="m_intelligent_firearm_identification">スマートな銃器識別</string>
+    <string name="m_international">国際版</string>
+    <string name="m_isupgrade_toota">現在、アップグレード待ちのデバイスが検出されました。正常に使用するために、アップグレード待ちのデバイスをクリックしてアップグレードを完了してください</string>
+    <string name="m_keep_flash">2. 点滅して接続待ち状態であることを確認してください</string>
+    <string name="m_keep_power_on">1. デバイスの電源をオンにしてください</string>
+    <string name="m_keep_power_on_sub">キーボードやマウスデバイスは電源に接続しており、コントローラデバイスは十分な電力があることを確認してください</string>
+    <string name="m_km_device">キーボードとマウス</string>
+    <string name="m_left_hand_mode">左手モード</string>
+    <string name="m_left_hand_mode_tip">L1/L2ボタンを追加できます</string>
+    <string name="m_local_information">ローカル情報</string>
+    <string name="m_log">ログ</string>
+    <string name="m_log_file">ログファイル</string>
+    <string name="m_login_toast1">ログインしていません。ログインしてください。</string>
+    <string name="m_mapping_need_enable">マッピングモードを使用するにはアクティベーションが必要です</string>
+    <string name="m_mirror">アイアンサイト</string>
+    <string name="m_mirror_res">アイアンサイトリソース</string>
+    <string name="m_mirror_res_tip">スマートなアイアンサイト識別</string>
+    <string name="m_mode_not_support">現在のモードではこの機能はサポートされていません</string>
+    <string name="m_mode_switching">モード切替中...</string>
+    <string name="m_more_settings">その他の設定</string>
+    <string name="m_my_config">マイ設定</string>
+    <string name="m_my_game">マイゲーム</string>
+    <string name="m_national">国内版</string>
+    <string name="m_nav_device">デバイス</string>
+    <string name="m_nav_my">マイ</string>
+    <string name="m_new_noupgrade">バージョンは最新です。アップグレードは不要です</string>
+    <string name="m_new_version">新しいバージョン</string>
+    <string name="m_new_version_desc">更新内容</string>
+    <string name="m_newbie_guide">初心者ガイド</string>
+    <string name="m_no_add_game">ゲームが追加されていません</string>
+    <string name="m_no_found_device">デバイスが見つかりません</string>
+    <string name="m_no_game">現在、ゲームが検出されていません。ホームページでゲームを追加してください</string>
+    <string name="m_no_grant">すべての権限が許可されていません</string>
+    <string name="m_no_login">未ログインです。再度ログインしてください。</string>
+    <string name="m_no_rename">現在のデバイスは名前の変更に対応していません</string>
+    <string name="m_no_tip">次回から表示しない</string>
+    <string name="m_no_trial_version">体験版はありません</string>
+    <string name="m_nofound_title1">1. デバイスが点滅し、検出されない</string>
+    <string name="m_nofound_title11">Bluetoothペアリングに失敗しました。システムのBluetoothペアリングを解除し、接続を完了させてください</string>
+    <string name="m_nofound_title2">2. デバイスが点灯しているが、携帯電話と接続されていない</string>
+    <string name="m_nofound_title22">デバイスが他の携帯電話に接続されていないか確認してください</string>
+    <string name="m_nofound_title3">3. デバイスのランプが点灯していません</string>
+    <string name="m_nofound_title33">キーボードやマウスデバイスの電源ケーブル接続を確認してください。コントローラデバイスの電力が十分か確認してください</string>
+    <string name="m_nohistorical_version">利用可能な過去のバージョンはありません</string>
+    <string name="m_none">なし</string>
+    <string name="m_not_download">未ダウンロード</string>
+    <string name="m_notice">通知</string>
+    <string name="m_ns_mode">NSモード</string>
+    <string name="m_open">オープン</string>
+    <string name="m_open2">オープン済み</string>
+    <string name="m_open_gps">GPSをオンにしてください</string>
+    <string name="m_ota_version_info">【バージョン情報】</string>
+    <string name="m_parameter_update_restart">スマートリコイルパラメータが更新されました</string>
+    <string name="m_permission_request">スマートトラベラーの許可リクエスト</string>
+    <string name="m_persion_failed">権限の取得に失敗しました</string>
+    <string name="m_perssion_denied">永久に拒否された権限です。手動で権限を許可してください</string>
+    <string name="m_please_activate">まずアクティベートしてください</string>
+    <string name="m_please_connect">デバイスに接続してください</string>
+    <string name="m_please_connect_device">デバイスを接続してください</string>
+    <string name="m_recognition_accessories">スマートなアクセサリ識別</string>
+    <string name="m_register_login">登録/ログイン</string>
+    <string name="m_remove_nowork">このゲームを削除すると、設定を使用できなくなります</string>
+    <string name="m_remove_ok">削除を確認</string>
+    <string name="m_request_ble_permission">Bluetoothデバイスを追加するために、デバイスの位置情報と近くのデバイスへのアクセス権限をリクエストします</string>
+    <string name="m_request_permission_ins">権限リクエストの説明</string>
+    <string name="m_res_manager">リソースマネージャ</string>
+    <string name="m_rescan">再スキャン</string>
+    <string name="m_resolution">解像度:</string>
+    <string name="m_right_hand_mode">右手モード</string>
+    <string name="m_right_hand_mode_tip">R1/R2ボタンを追加できます</string>
+    <string name="m_saved">保存済み</string>
+    <string name="m_scan_device">デバイスを検出</string>
+    <string name="m_scanning_device">Bluetoothデバイスをスキャン中...</string>
+    <string name="m_screen_record_mode">画面録画認識モード</string>
+    <string name="m_select_game">ゲームを選択してください</string>
+    <string name="m_sight">スコープ</string>
+    <string name="m_sight_res">スコープリソース</string>
+    <string name="m_sight_res_tip">スマートなスコープ識別</string>
+    <string name="m_single_handle">片手コントローラ</string>
+    <string name="m_sleep_30">自動スリープ（30分）</string>
+    <string name="m_space_station">墨魚ゲームスペースステーション</string>
+    <string name="m_standard_mode">標準コントローラモード</string>
+    <string name="m_standard_mode_tip">Android、iOS、ネイティブゲームに対応しています</string>
+    <string name="m_switch_android_mode">デバイスモードをAndroidモードに切り替えてください</string>
+    <string name="m_switch_device_mode">ゲームデバイスモード切替</string>
+    <string name="m_switch_game_mode">ゲームモード切替</string>
+    <string name="m_switch_mode_tip">Switch本体に対応しています</string>
+    <string name="m_test">テスト</string>
+    <string name="m_tips">ヒント</string>
+    <string name="m_to_request">リクエストする</string>
+    <string name="m_to_turn_on">有効にする</string>
+    <string name="m_to_upgrade">アップグレード</string>
+    <string name="m_trial_version">体験版</string>
+    <string name="m_trial_version_tip">現在は体験版です。最新機能を体験するためにアップグレードできますが、機能には不安定な場合があります。正式版をお楽しみください。体験版にアップグレードした後は、過去のバージョンに戻すこともできます</string>
+    <string name="m_two_point_handle">2点コントローラ</string>
+    <string name="m_unpair">ペアリング解除</string>
+    <string name="m_upgrad_tip">アップグレードのヒント</string>
+    <string name="m_upgrade">アップグレード待ち</string>
+    <string name="m_upgrade_immediately">すぐにアップグレード</string>
+    <string name="m_upgrade_now">今すぐアップグレード</string>
+    <string name="m_upgrade_state">デバイスがアップグレード状態にあることが検出されました。アップグレードを完了してください！</string>
+    <string name="m_upgrade_tip1">アップグレード中は、アプリを終了せず、デバイスを閉じないでください</string>
+    <string name="m_upgrade_tip2">アップグレードが成功した場合は、通知が表示されますので、しばらくお待ちください</string>
+    <string name="m_upgrading">アップグレード中...</string>
+    <string name="m_version_info">バージョン情報：</string>
+    <string name="m_waiting">読み込み中...</string>
+    <string name="m_wired_mode">有線モード</string>
+    <string name="m_wired_mode_tip">USBデータケーブルでプラグアンドプレイ</string>
+    <string name="macro_action">マクロアクション:</string>
+    <string name="macro_introduction">マクロの紹介</string>
+    <string name="macro_invalid_key_tips">無効なボタンです</string>
+    <string name="macro_no_select">マクロが選択されていません</string>
+    <string name="macro_out_of_max_tips">上限を超えています</string>
+    <string name="main_feedbackhint">ご意見をお聞かせください。最低10文字でお願いします。</string>
+    <string name="main_feedbacksend">送信</string>
+    <string name="mapping_mode">マッピングモード</string>
+    <string name="mapping_mode_tip">マッピングを有効にすると、ゲームを正常に起動してプレイできます(ダイレクトプレイモードで正常に使えない場合は、マッピングを選択することをおすすめします)</string>
+    <string name="mapping_opened">マッピングモードが開始されました</string>
+    <string name="mcuupdate">MCUアップグレード中...</string>
+    <string name="miui_about_phone_open_developer">&lt;span style=color:red>[私の端末]->[全てのパラメータ]->[MIUI バージョン]を10回連続クリック&lt;/span>、システムから「今開発者モードになっています」という通知が表示されるまで</string>
+    <string name="moba">MOBA向け</string>
+    <string name="moba_link_left_rocker_function_introduce">左スティックはデフォルトで上下左右のキーにマッピングされています。</string>
+    <string name="moba_link_right_rocker_function_introduce">右スティックはデフォルトで、ターゲティングスキルの方向制御や視野確認に使用されます。</string>
+    <string name="mobile_battery_optimization">完全な背景動作</string>
+    <string name="mobile_brands">携帯電話ブランド</string>
+    <string name="mobile_cpu">プロセッサ</string>
+    <string name="mobile_developer_option">開発者向けオプション</string>
+    <string name="mobile_display">ディスプレイ解像度</string>
+    <string name="mobile_floatview_permission">フロートビューの権限</string>
+    <string name="mobile_info_permission">本機情報権限</string>
+    <string name="mobile_info_permission_tip">本機情報内容の確認を許可</string>
+    <string name="mobile_local_information">モバイル端末情報</string>
+    <string name="mobile_model">携帯電話モデル</string>
+    <string name="mobile_network_point">ネットワークポートの状態</string>
+    <string name="mobile_repeat_activation">再度アクティベーションしますか</string>
+    <string name="mobile_system">システムバージョン</string>
+    <string name="mobile_usage_stats">使用状況統計の権限</string>
+    <string name="mobile_usb_debugging">USBデバッグ</string>
+    <string name="mobile_usb_debugging_secure">USBデバッグ(セキュアモード)</string>
+    <string name="mode_is_active">アクティブ化済み</string>
+    <string name="mode_is_active_to_play">アクティブ化されてゲームを遊べます</string>
+    <string name="mode_is_not_active">アクティブ化をクリック</string>
+    <string name="more_setting">その他の設定</string>
+    <string name="mouse_left">マウス左</string>
+    <string name="mouse_middle">マウス中央</string>
+    <string name="mouse_middle_key_link_pointer">マウス中ボタンとポインターリンク</string>
+    <string name="mouse_mode">マウスモード</string>
+    <string name="mouse_pointer_properties">マウスポインター属性</string>
+    <string name="mouse_pointer_sensitivity">ポインターの感度</string>
+    <string name="mouse_right">マウス右</string>
+    <string name="mouse_sensitivity">視点感度</string>
+    <string name="mouse_sensitivity_switch_key">切替キー:</string>
+    <string name="mouse_side_down">マウスサイド下</string>
+    <string name="mouse_side_up">マウスサイド上</string>
+    <string name="mouse_sight_sensitivity">視点切替速度</string>
+    <string name="mouse_sight_speed">マウス視点速度</string>
+    <string name="mouse_switch_sensitivity_tips">切替キーを押し続けると視点切替速度を変更できます</string>
+    <string name="mouse_switching">マウスを切り替え中...</string>
+    <string name="moving_ratio">キャラクターの移動速度</string>
+    <string name="mut_contorl_mode">デュアルコントロールモード</string>
+    <string name="muzzle">マズル</string>
+    <string name="muzzle1">銃口1</string>
+    <string name="muzzle2">銃口2</string>
+    <string name="muzzle_bcq">補償器</string>
+    <string name="muzzle_xyan">フラッシュハイダー</string>
+    <string name="muzzle_xyin">サプレッサー</string>
+    <string name="my_macro">自作マクロ</string>
+    <string name="mygame">私のゲーム</string>
+    <string name="name_exit">名前は既に存在しています</string>
+    <string name="need_open_gps">アプリがあなたのGPSを開きたがっています</string>
+    <string name="negativemouse">バーチャルマウス</string>
+    <string name="network_err">ネットワークエラーが発生しました。後でもう一度お試しください。</string>
+    <string name="newbie_guide">初心者ガイド</string>
+    <string name="next_step">次のステップ</string>
+    <string name="nick">ニックネーム</string>
+    <string name="no_develop_tips">関連する開発者オプションをまず有効にしてください</string>
+    <string name="no_firmware">新しいバージョンはありません</string>
+    <string name="no_key_edit_tips">調整はありません。キャンセルをクリックして終了してください</string>
+    <string name="no_longer_prompt">これ以降表示しない</string>
+    <string name="no_macro_key_tips">マクロボタンがありません</string>
+    <string name="no_quick_sight_rect_tips">スコープの位置を選択してください</string>
+    <string name="no_upgrade_required">アップグレードは必要ありません</string>
+    <string name="none">なし</string>
+    <string name="normal_key_mode">通常キーモード</string>
+    <string name="normalkey">基本モード</string>
+    <string name="normalkey_function_introduce">通常キーモード: 画面をタップするのを模倣します。ほとんどのタッチ操作に適しています。</string>
+    <string name="normalpress">通常クリック</string>
+    <string name="not_optimized">最適化されていません</string>
+    <string name="not_owned">所有していません</string>
+    <string name="notification">通知:</string>
+    <string name="now_update">今すぐアップグレード</string>
+    <string name="office_mode">Office Mode</string>
+    <string name="official_macro">公式マクロ</string>
+    <string name="official_macro_config">公式マクロ設定</string>
+    <string name="only_mouse_button_association_is_supported">マウスボタンの関連付けのみサポートされています</string>
+    <string name="open_active">ゲームを起動するにはアクティブ化が必要です</string>
+    <string name="open_deceloper_hint">次の操作を行うには、開発者オプションの権限が必要です。以下のオプションを全て有効にしてください</string>
+    <string name="open_deceloper_pager">開発者モードを有効にする</string>
+    <string name="open_deceloper_tip">開発者オプションのチュートリアルを開く>></string>
+    <string name="open_map">マップを表示</string>
+    <string name="open_screening">スクリーンキャストを開始</string>
+    <string name="opened">オープン</string>
+    <string name="oppo_handle_answer_eight">"（1）ボタンテストページを開き、ボタンを押すと白点が表示されるかを確認する
+ （2）携帯電話の解像度の違いにより、マクロアクションにずれが生じる可能性があるため、微調整が必要:
+ トレーニングキャンプに入る - 浮動ウィンドウをクリック - 【設定の編集】 - ボタンをクリックして【ボタン編集ページ】に入る - 【マクロ定義】 - 【マクロの編集】 - 【アイコンの位置を調整】 - 保存する"</string>
+    <string name="oppo_handle_answer_eleven">"（1）最初にBluetoothを介して1つのハンドルを接続し、Smartsportsアプリで接続してゲームに適用する
+ （2）2つ目のハンドルのBluetoothを接続し、Smartsportsアプリが2つ目のハンドルの接続を認識し、ゲームに適用する
+ （3）この方法で2つのハンドルを同時に使用することができる"</string>
+    <string name="oppo_handle_answer_five">"（1）Bluetoothで接続し、ゲームを追加してゲームに入る
+ （2）【浮遊窓】-【設定の調整】をクリックすると、編集ページに移動する
+ （3）ボタンを追加する: 画面を長押しすると赤い疑問符が表示されるので、ゲームコントローラーのボタンを押すと対応するボタンのアイコンが表示される
+ （4）追加したアイコンをクリックすると【ボタン属性の編集ページ】に移動する
+ （5）ボタンの属性を【発射抑制モード】に設定し、発射キーを選択して、発射抑制の度合いを調整する。連打の場合は必要に応じて調整できる
+ （6）公式の設定を参考にしてアイコンの位置を調整することをおすすめする"</string>
+    <string name="oppo_handle_answer_four">"（1）通常の起動状態では、接続したポートとスマートフォンが充電状態になり、スマートフォンにUSBデバッグのウィンドウが表示される
+ （2）ゲームコントローラーの電池残量が十分にある
+ （3）スマートフォンの純正データケーブルを使用する
+ （4）起動時にゲームコントローラーのポートを軽く動かすと、接触不良を防げる
+ （5）必要な設定オプションが無効になっていないことを確認する
+ （6）上記の条件が全て満たされているにもかかわらず反応がない場合は、カスタマーサポートに連絡する"</string>
+    <string name="oppo_handle_answer_nine">ハンドルが反動モードの場合、ハンドルを使ってグレネードを投げるのは推奨されません。ユーザーは手動で操作する必要があります。</string>
+    <string name="oppo_handle_answer_one">Oppoスマートフォンの「ゲームスペース」を開き、右上の【+】ボタンをクリックして、ゲームをゲームスペースから移動する</string>
+    <string name="oppo_handle_answer_seven">"（1）上下の反動幅は、ゲームの設定にある「反動パラメーター」と、ゲームの設定にある発射時の視野感度によって主に制御される
+ （2）現時点ではハンドルは1つの反動パラメーターしか設定できないため、異なる銃やスコープに合わせるには、ゲームの設定で発射時の視野感度を調整する必要がある
+ （3）発射時に銃口が上に浮いている場合は発射時の視野感度を上げ、下に下がっている場合は発射時の視野感度を下げる
+ （4）左右の揺れがある場合は、ゲームの ジャイロスコープ機能をオンにすることで解決できる"</string>
+    <string name="oppo_handle_answer_six">"（1）設定を編集し、発射キー（デフォルトではA）をクリックし、キー属性が発射キーに設定されているか、反動パラメーターが適切に設定されているかを確認する
+ （2）発射キーAのアイコンをゲームの発射キーアイコンに合わせてドラッグする
+ （3）ハンドルの電源ボタンを1秒間押して、ハンドルを反動モードに切り替える（Bluetoothインジケーターが点灯したままになる）
+ （4）Androidでは、携帯電話の右半分の画面に指を触れて発射し、反動の効果を確認する
+ （5）空手の拳撃ビューで下にスライドすると、現在の反動モードが正常であることが分かる"</string>
+    <string name="oppo_handle_answer_ten">デュアルコントロールモードでは、ハンドルのボタンとタッチスクリーンの両方が携帯電話の画面に作用し、相互に干渉することなく共存することができます。</string>
+    <string name="oppo_handle_answer_three">"（1）Bluetoothのペアリングを解除する
+ （2）ゲームコントローラーを再起動する
+ （3）スマートフォンのBluetoothを再度検索して接続する"</string>
+    <string name="oppo_handle_answer_twelve">"（1）携帯電話に「フロートボール」機能がオンになっていないことを確認し、オフにしてからUSBケーブルを再接続して、再度アクティブ化を試してみる
+ （2）上記の手順でも解決できない場合は、Smartsportsアプリが原因の可能性があるので、Smartsportsアプリを終了してからUSBケーブルを再接続し、再度アクティブ化を試す"</string>
+    <string name="oppo_handle_answer_two">"（1）【スマート ゲームアシスタント】アプリを白リストに追加する
+ （2）【スマート ゲームアシスタント】の浮遊窓権限が有効かどうかを確認する
+ （3）有効な場合でも異常が発生する場合は、浮遊窓権限を一度無効にしてから再度有効にし、アプリを再起動する。それでも回復しない場合はスマートフォンの再起動が必要（主にOppoスマートフォンの場合）
+ （4）スマートフォンの設定->バッテリー->アプリの凍結->【スマート ゲームアシスタント】の凍結を無効にする"</string>
+    <string name="oppo_handle_question_eight">王者の一括連係/一括購買設定が効果がありません。</string>
+    <string name="oppo_handle_question_eleven">2つのコントローラーを同時に使うには?</string>
+    <string name="oppo_handle_question_five">設定をどのように調整すればいいですか?</string>
+    <string name="oppo_handle_question_four">アクティベーションの手順に従ってもアクティベーションできません。どうすればいいですか?</string>
+    <string name="oppo_handle_question_nine">手榴弾を投げるときビューが下を向きます。どうすればいいですか?</string>
+    <string name="oppo_handle_question_one">ゲームのボタンが効かず、プレイできません。どうすればいいですか?</string>
+    <string name="oppo_handle_question_seven">リコイルコントロールが安定しません。どうすればいいですか?</string>
+    <string name="oppo_handle_question_six">リコイルコントロールができません。どうすればいいですか?</string>
+    <string name="oppo_handle_question_ten">ダブルコントロールモードとは何ですか?</string>
+    <string name="oppo_handle_question_three">Bluetoothが接続できません。どうすればいいですか?</string>
+    <string name="oppo_handle_question_twelve">「ある アプリが権限リクエストウィンドウを操作しているため...」と表示されます。どうすればいいですか?</string>
+    <string name="oppo_handle_question_two">フローティングウィンドウが異常に消えました。どうすればいいですか?</string>
+    <string name="optimized">最適化されています</string>
+    <string name="option_guide">操作手順:</string>
+    <string name="ota_note">更新履歴</string>
+    <string name="other_settings">その他設定</string>
+    <string name="page_close_key">ページ-閉じる</string>
+    <string name="page_open_key">ページ-開く</string>
+    <string name="peijian_calibration"><u>装備校正</u></string>
+    <string name="peijian_size_calibration"><u>アクセサリ校正</u></string>
+    <string name="peijie_rect_reset_tips">リセットしてよろしいですか</string>
+    <string name="permission_allow">許可</string>
+    <string name="permission_info">権限情報</string>
+    <string name="permission_infos">権限情報</string>
+    <string name="permission_infos_tip">権限情報内容の確認を許可</string>
+    <string name="permission_request">権限要求</string>
+    <string name="personalized_recommendation">パーソナライズ推奨</string>
+    <string name="personalized_recommendation_tip">有効にすると、本アプリ内での使用情報を使ってパーソナライズされたコンテンツを推奨し、本アプリの体験を向上させます</string>
+    <string name="perspective_properties">パースペクティブ プロパティ</string>
+    <string name="phone_info">携帯情報</string>
+    <string name="pick_up_weapon_tips">武器を拾ってください</string>
+    <string name="please_add_game">このアプリをゲームリストに追加してください</string>
+    <string name="please_check_get_app_running_permission">アプリの実行権限が開かれていません!</string>
+    <string name="please_connect_activator">もう一度ケーブルの抜き差しをしてください</string>
+    <string name="please_connect_device">デバイスに接続してください</string>
+    <string name="please_connect_usb">USBに接続してください</string>
+    <string name="please_create_random">ランダムコードを作成してください</string>
+    <string name="please_input_configuration_name">設定名を入力してください</string>
+    <string name="please_open_developer_option">開発者オプションを開いてください</string>
+    <string name="please_reactivate">再度アクティブ化してください</string>
+    <string name="please_use_data_line_to_link_device">データケーブルでデバイスに接続してください</string>
+    <string name="pls_input_passwd">ペアリングコードを入力してください</string>
+    <string name="pls_input_port">ポート番号を入力してください</string>
+    <string name="pls_select_activate_method">アクティベーション方式を選択してください</string>
+    <string name="pls_select_edit_key">操作するキーを選択してください</string>
+    <string name="position_of_characters">キャラクターの位置</string>
+    <string name="pre_use_instructions">使用前に設定が必要:</string>
+    <string name="press_click">押下クリック</string>
+    <string name="press_click_function_introduce">押し続ける時間: キーを押している間、クリック効果が持続します。持続時間が0の場合はデフォルトで1回クリックします。持続時間が別の値の場合は、押し続けた時間の長さ(例: 6秒)だけクリック効果が持続します。</string>
+    <string name="press_open_lift_close">押下オープン/リリースクローズ</string>
+    <string name="press_open_or_close">押下ON/OFF</string>
+    <string name="press_to_prevent_visual_angle_failure">視角障害を防ぐには押す</string>
+    <string name="press_trigger">トリガーを押す</string>
+    <string name="press_trigger_function_introduce">押下トリガー:キーを押した瞬間にマクロがトリガーされます。</string>
+    <string name="press_up_click">押下リリースクリック</string>
+    <string name="press_up_click_function_introduce">押すときと離すときの両方でクリック効果が発生: 持続時間が0の場合は押す時と離す時に各1回クリックしますが、別の値の場合は、押し続けた時間(例: 6秒)だけクリック効果が持続し、離した後も同じ時間(6秒)だけ持続します。</string>
+    <string name="presss_gun_force">射撃制御パラメータ</string>
+    <string name="prevent_view_failure_tips">1. 押下/リリースの視角障害防止単一選択では無効で、WASD/マウスのリセットと組み合わせる必要があります。 2. 押下/リリース+マウスのリセット:通常、マウスの障害時(競技の復活、しゃがみの取り消し、スコープ、アイテムの拾い上げなどの視角障害)に使用します。 3. 押下/リリース+WASD のリセット:通常、WASD の障害時(ジャンプ)に使用します。 4. 押下/リリース+マウスのリセット+WASD のリセット:通常、マウスとWASDの両方が障害の場合(乗降時)に使用します。 5. リセット時間:画面から手を離した時間をシミュレートするものです。防止オプションを選択しても障害が発生する場合は、リセット時間を適度に増やすことができますが、あまり大きくは変更しないでください。 6. 一部の古いデバイスでは、このボタンの視角障害防止機能はサポートされていません。FPS 内の視角障害防止のみサポートされていますので、デバイスのバージョンアップを待っていただければと思います。</string>
+    <string name="privacy_agree">同意</string>
+    <string name="privacy_policy">プライバシーポリシー</string>
+    <string name="privacy_policy_detail">" &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;スマートスピリットのプライバシーポリシー&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;スマートスピリット(以下「本アプリ」)は、本アプリのサービスを利用するすべてのユーザーのプライバシー権を尊重し、保護します。より正確で個性化されたサービスを提供するために、本アプリはプライバシーポリシーに従ってユーザーの個人情報を使用および開示します。本アプリは、これらの情報に対して高度の勤勉と注意義務を持って対処します。プライバシーポリシーに別途規定されている場合を除き、事前にユーザーの許可を得ずに、これらの情報を外部に開示したり第三者に提供したりすることはありません。必要に応じて、本プライバシーポリシーを随時更新します。ユーザーが本アプリのネットワークサービス利用規約に同意した時点で、本プライバシーポリシーの全内容にも同意したものとみなされます。本プライバシーポリシーは、本アプリのネットワークサービス利用規約の不可分の一部であり、本アプリを利用する前に「スマートスピリットプライバシーポリシー」を注意深くお読みください。&lt;br/>&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、ユーザーが個人情報の収集と使用を承認する場合&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;個人情報とは、電子的またはその他の方法で記録され、特定の自然人の身元を単独で、または他の情報と組み合わせて特定したり、特定の自然人の活動状況を反映したりするあらゆる種類の情報を指します。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;スマートスピリットは、ツールタイプの製品です。基本機能および追加機能を提供するために、ユーザーは以下の関連情報の収集、保存、および使用を承認することができます。 これらの情報の提供を拒否した場合、関連する追加機能を正常に使用することはできませんが、基本機能の使用には影響しません。これらの情報には主に以下のようなものが含まれます:&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(1) 当社の製品には、Umeng+ SDKが組み込まれています。Umeng+ SDKは、デバイスのMACアドレス、一意のデバイス識別子(IMEI/Android ID/IDFA/OPENUDID/GUID、SIMカードのIMSI情報)、ログ情報を収集し、統計分析サービスを提供し、地理位置情報を使用して報告データの精度を高め、基本的な不正行為防止機能を提供します。詳細はUmengのプライバシーポリシーをご確認ください。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(2) 当社のアプリ製品を使用する過程で、ユーザーのスマートフォンデバイスのアプリインストールリストにアクセスする必要があります。アプリは、ユーザーがブルーツースデバイスの設定を定義した後、インストールされているゲームと関連付けることができ、次回のアプリ設定時にユーザーの操作を簡略化するためにゲームの起動を支援します。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(3) アプリがバックグラウンド状態でユーザーのデバイスのMACアドレス、IMEI情報、メーカー情報、デバイスモデル情報を取得します。ブルーツースデバイスアシストツールアプリとして、バックグラウンド状態でも既にペアリングされたブルーツースデバイスと必要な情報やコンフィギュレーションの交換を行っています。この過程では、スマートフォンとの互換性の問題が関係するため、アプリの異常な動作が見られるスマートフォンデバイスの記録を取り、後々の互換性の改善に役立てます。&lt;br/>&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、個人情報の利用方法&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、サービスの提供のため&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(1) サービス提供時の記録およびバックアップ作成による安全性の確保&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(2) データ分析によるサービス改善&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(3) ユーザーの使用状況の把握から個別ニーズに対応したサービスの提供(言語設定、位置設定、パーソナライズされたサポートなど)&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(4) ソフトウェアの認証や更新管理&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(5) 製品やサービスに関するアンケートへの参加&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(6) その他ユーザーが許可した個人情報の利用&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、収集した個人情報は匿名化処理を行い、その情報は個人を識別できない状態で利用させていただきます。また、関連法令に基づき、ユーザー全体のデータ分析と活用を行う場合があります。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;3、本ポリシーに記載のない目的での利用には、事前にユーザーの同意を得ます。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;4、以下の場合は、ユーザーの同意なしに個人情報を利用することができます:：&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(1) 国家安全保障または国防に関連する場合&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(2) 公共の安全、公衆衛生、重大な公共の利益に関連する場合&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(3) 犯罪捜査、起訴、裁判、判決執行に関連する場合&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(4) 本人の同意が得られない場合であっても、個人情報主体やその他個人の生命、財産等の重大な正当な利益を守るために必要な場合&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(5) 個人情報主体自らが公開した個人情報の場合&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(6) 合法的に公開された情報(報道、政府情報公開など)から収集した個人情報の場合&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(7) 契約締結に必要な場合&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(8) サービスの安全性維持に必要な場合(故障発見・対処など)&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(9) 正当な報道活動に必要な場合&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(10) 学術研究機関による公益目的の統計処理や研究で、個人が特定されないよう処理した場合&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(11) その他法令で定められた場合&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;3、個人情報の共有、譲渡、公開について&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、共有&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;私たちはスマートスピリットの外部の企業、組織、個人と皆さんの個人情報を共有することはありませんが、以下の場合は例外とします:&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(1) 明示的な同意に基づいて共有する場合: 皆さんの明示的な同意を得た上で、他者と皆さんの個人情報を共有します。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(2) 法令や政府機関の要請に基づいて共有する場合: 法令に基づいたり、政府当局の強制的な要請に応じて、皆さんの個人情報を共有することがあります。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(3) 関連会社との共有: 皆さんの個人情報は、私たちの関連会社と共有されることがあります。必要最小限の個人情報のみを共有し、ユーザープライバシーポリシーに定める目的の範囲内で取り扱います。関連会社が個人情報の取り扱い目的を変更する場合は、再度皆さんの承認を得ます。私たちの関連会社には、スマートスピリットが現在または将来的に支配、被支配、または共同支配する会社や団体、およびそれらの適法な承継人が含まれます。ここで「支配」とは、所有権、議決権株式、契約その他の法的に認められた方法により、直接的または間接的に、当該会社の経営に影響を及ぼす能力を指します。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(4) 認定パートナーとの共有: 本ポリシーで述べた目的を達成するために、一部のサービスは認定パートナーが提供しています。皆さんの明示的な同意を得た上で、より良いカスタマーサービスやユーザーエクスペリエンスを提供するために、必要な個人情報をパートナーと共有することがあります。例えば、私たちのクライアントからの商品購入や業務の注文の際、配送業者と個人情報を共有して配送手配をする必要があります。私たちは、適法、適正、必要最小限、特定かつ明確な目的でのみ皆さんの個人情報を共有し、サービス提供に必要な範囲でのみ共有します。パートナーは共有された個人情報を他の目的で使用することはできません。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、個人情報の移転&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;弊社は、特に以下の場合を除いて、お客様の個人情報を他の企業、組織、個人に移転することはありません:&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(1) 明示的な同意を得た上での移転: お客様の明確な同意を得た上で、他者に個人情報を移転します。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(2) 合併、買収、倒産清算の場合: 個人情報の移転が発生する場合は、新しい保有者にこのプライバシーポリシーの拘束力が及ぶよう要求します。それ以外の場合は、新しい保有者に再度お客様の承認を得るよう求めます。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;3、公開開示&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;以下の場合を除いては、お客様の個人情報を公開開示することはありません:&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(1) お客様の明確な同意を得た場合&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(2) 法的開示の必要がある場合: 法律、法的手続き、訴訟、または政府機関の要請がある場合は、お客様の個人情報を公開開示する可能性があります。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;4、お客様の個人情報の保護方法&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、関連法令に従い、情報セキュリティ体制を構築し、技術的措置および其の他の必要な措置を講じてお客様の個人情報の安全性を確保します。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、本ポリシーに記載された目的を達成するために必要な期間のみ、お客様の個人情報を保持します。法令による保持期間の延長や許可がある場合を除きます。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;3、インターネット環境は完全に安全ではないことをご理解ください。弊社は、お客様から提供いただいた情報の安全性確保に最大限努めますが、技術的な限界や悪意ある行為などから、情報の100%の安全性を保証することはできません。個人情報の安全性に関する事故が発生した場合には、法令に基づき、事故の概要、影響、弊社の対応、お客様ご自身で行える予防策、救済措置などを、メール、書面、電話、プッシュ通知などの適切な方法でお知らせします。個人情報主体全員への個別の通知が困難な場合は、合理的で効果的な方法で公表します。また、監督当局の要請に応じて事故対応状況を報告します。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;5、あなたの権利&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、以下の場合、個人情報の削除を私たちに要求することができます：&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(1) 私たちの個人情報の取り扱いが法律や規制に違反している場合&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(2) 私たちがあなたの同意なく個人情報を収集、使用している場合&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(3) 私たちの個人情報の取り扱いがあなたとの契約に違反している場合&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(4) あなたがもはや私たちのサービスを利用せず、アカウントを削除した場合&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;(5) 私たちがもはやあなたにサービスを提供しない場合&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;あなたが私たちのサービスから情報を削除した後、私たちはただちにバックアップシステムからその情報を削除できないかもしれませんが、バックアップの更新時に削除します。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、アカウントを解約した後、私たちはあなたにサービスの提供を停止し、法律で別途定められている場合を除き、あなたの要求に応じて個人情報を削除します。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;六、本ポリシーの更新&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;ユーザー プライバシー ポリシーは変更される可能性があります。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;明示的にあなたの同意を得ることなく、ポリシーに基づいてあなたに保証されている権利を減らすことはありません。私たちは、本ポリシーに対するいかなる変更も通知の形で公表します。この場合、あなたが引き続きサービスを利用すれば、改訂後のプライバシー ポリシーに同意したことになります。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;七、アプリケーション権限&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、android.permission.ACCESS_NETWORK_STATE&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;権限の説明: ネットワークの状態を表示する&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;必要理由: アプリはインターネットに接続する必要があるため、現在のネットワーク環境を判断する必要があります。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、android.permission.ACCESS_WIFI_STATE&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;権限の説明: Wi-Fiの状態を表示する&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;必要理由: アプリは高品質なネットワーク環境を必要とするため、現在のネットワーク信号を判断する必要があります。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;3、android.permission.READ_PHONE_STATE&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;権限の説明: 携帯電話の状態と ID を読み取る&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;必要理由: 重複を防止するために、ユーザーの携帯電話の状態を読み取る必要があります。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;4、android.permission.INTERNET&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;権限の説明: インターネットにアクセスする&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;必要理由: デバイス設定データのダウンロードやアップロード、関連データの収集を行うために必要です。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;5、android.permission.WRITE_EXTERNAL_STORAGE&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;権限の説明: SDカードの内容を変更/削除する&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;説明: 智游精灵デバイス設定データのダウンロードや更新時にこの権限が必要&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;6、android.permission.BLUETOOTH&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;権限の説明: Bluetoothの検索、接続、通信&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;説明: デバイス設定データの変更とファームウェアアップグレードに使用される&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;7、android.permission.MANAGE_EXTERNAL_STORAGE&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;権限の説明: Android 11に対応して、SDカードの内容を変更/削除する&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;説明: Android 11に対応して、本アプリ対応のデバイス設定データのダウンロードや更新時にこの権限が必要&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;8、android.permission.QUERY_ALL_PACKAGES&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;権限の説明: お使いのデバイスのアプリインストール一覧を取得する&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;説明: ユーザーがBluetoothデバイス設定を定義した後、インストール済みのゲームと関連付けることができ、次回設定時にユーザーの操作を簡略化するためにゲームを起動できる&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;9、android.permission.ACCESS_FINE_LOCATION&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;権限の説明: 正確な位置情報アクセス権限&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;説明: Bluetoothスキャン時に位置情報権限が必要&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;10、android.permission.ACCESS_COARSE_LOCATION&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;権限の説明: おおまかな位置情報アクセス権限&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;説明: Bluetoothスキャン時に位置情報権限が必要&lt;br/>&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;ユーザー利用規約&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;本規約は、智游精灵(以下「本アプリ」)の著作権所有者とお客様の間で締結される契約であり、法的拘束力を持ちます。よくお読みください。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、本規約の内容には、規約本文および本アプリがこれまでに公開または今後公開する可能性のある各種規則が含まれます。すべての規則は本規約の不可分の一部であり、規約本文と同等の法的効力を有します。規約について質問がある場合は、本アプリの運営会社にお問い合わせください。お客様が本アプリのサービスを利用する場合、本規約が適用されます。この際、お客様は本規約の内容を読んでいないこと、または本アプリの回答を得られなかったことを理由に、本規約の無効を主張したり、本規約の撤回を求めることはできません。本規約の条項は、双方の権利義務を扱う契約であり、常に有効です。法令の強行規定または両当事者の特別な合意がある場合を除き、本規約に従うものとします。お客様は本規約の定めを受け入れ、遵守することに同意します。本規約に同意できない場合は、直ちに本アプリのサービスの利用を停止してください。本アプリは、必要に応じて本規約および/または各種規則を随時制定・変更し、アプリ上で公開することができます。その場合、変更された規約および規則は即時効力を生じます。変更に同意できない場合は、直ちに本アプリのサービスの利用を停止してください。お客様が本アプリのサービスを継続して利用される場合、変更後の規約および規則に同意したものとみなされます。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、本アプリのプラットフォームに掲載されているすべての資料および図表は参考用です。お客様は、本アプリのサービスを利用する際のリスクを完全に自己の責任で負うものとし、その結果についても自己の責任を負うものとします。本アプリは、お客様に対して一切の責任を負いません。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;3、本アプリは、ユーザーの事前の同意なく、ユーザーの情報を第三者に漏洩することは絶対にありません。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;4、政府の司法機関が法定の手続きに基づいて本アプリへの個人情報の開示を要求した場合、法執行機関の要請に応じて、または公共の安全を目的として、個人情報を提供することがあります。この場合の開示については、本アプリは責任を負いません。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;5、黒客攻撃、コンピューターウイルスの侵入や発生、政府規制による一時的な閉鎖など、ネットワークの通常の運営を妨害する不可抗力による個人情報の漏えい、紛失、盗用、改ざんなどについては、本アプリプラットフォームは責任を負いません。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;6、本アプリプラットフォームにリンクされている他のWebサイトによる個人情報の漏洩、およびそれに起因するあらゆる法的紛争と結果については、本アプリプラットフォームは責任を負いません。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;7、本アプリプラットフォームがシステムのメンテナンスやアップグレードのために一時的にサービスを停止する必要がある場合は、事前に通知します。回線やハードウェアの故障、その他の不可抗力によってサービスが停止した場合、その間の不便や損失について、本アプリプラットフォームは一切責任を負いません。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;8、本声明に違反したことで現地の法律に抵触した本アプリプラットフォームのユーザーは、その結果について自らの責任を負うものとし、本アプリプラットフォームは一切責任を負いません。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;9、本アプリプラットフォームのコンテンツを直接的または間接的に使用する者は、本アプリプラットフォームの声明の拘束を自発的に受け入れたものとみなされます。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;10、本声明に言及されていない問題については、該当する国の関連法規に従うものとし、本声明と当該国の法律が矛盾する場合は、当該国の法律が優先するものとします。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;11、本アプリプラットフォームは、ネットワークサービスが必ずユーザーの要求を満たすことを保証するものではなく、ネットワークサービスの中断を保証するものでもありません。またネットワークサービスの適時性、安全性、正確性についても保証するものではありません。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;12、本アプリプラットフォームは、ユーザーの利便性のために設置した外部リンクの正確性と完全性を保証するものではありません。また、これらの外部リンク先のWebページやプラットフォームのコンテンツについて、本アプリプラットフォームは一切責任を負いません。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;13、不可抗力や本アプリプラットフォームの管理できない理由によるネットワークサービスの中断や他の欠陥については、本アプリプラットフォームは一切責任を負いませんが、それによりユーザーに与える損失や影響を最小限に抑えるよう努めます。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;14、本アプリプラットフォームのすべてのページのレイアウトや画像の著作権は本アプリプラットフォームに帰属しており、許可なく本アプリプラットフォーム以外のサイトで使用することはできません。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;15、本アプリプラットフォームの声明およびその修正、更新、最終的な解釈権は本アプリプラットフォームが有します。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;16、深圳市智玩创新科技有限公司は、上記の各条項と内容について最終的な解釈権を有します。&lt;br/>&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;連絡先&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;ユーザーの個人情報の取り扱いに関する苦情や報告をされる場合は、メール（jimmyli0621@163.com）で弊社にご連絡ください。本人確認後、5 営業日以内に回答し、可能な限り解決させていただきます。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;電話番号: 13927470783&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;会社名: 深圳市智玩创新科技有限公司&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;会社住所: 广东深圳市宝安区新安街道海汇路华创达文化科技产业园F栋408&lt;br/> "</string>
+    <string name="privacy_protection">『ゲームギークプライバシーポリシー』</string>
+    <string name="privacy_reject">拒否</string>
+    <string name="privacy_review">契約を確認する</string>
+    <string name="privacy_tips">" &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;お客様の個人情報とプライバシーをより良く保護するために、国の関連する法律と基準に基づいて、&lt;a href=http://fmns.zikway.com/policy/moyu/agreement.php>「智游精灵ユーザー利用規約」&lt;/a>と&lt;a href=http://fmns.zikway.com/policy/moyu/privacypolicy.php>「智游精灵ユーザープライバシーポリシー」&lt;/a>を制定しました。ご使用前によくお読みください。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;智游精灵にはUMENG+SDKが組み込まれており、UMENG+SDKはご使用端末のMAC アドレスと固有の端末ID を収集し、統計分析サービスを提供する必要があります。詳細は&lt;a href=https://www.umeng.com/page/policy>「UMENG プライバシーポリシー」&lt;/a>をお読みください。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;智游精灵をご使用いただく際には、以下の権限をご許可ください。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;ストレージアクセス権限:アプリデータの保存に使用。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;バイブレーション権限:通知に使用。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;ネットワーク権限:関連設定情報のダウンロードと送信に使用。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;位置情報権限:アプリ内のBluetoothの検索に使用。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;浮動ウィンドウ権限:ゲーム内の設定表示に使用。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;アプリ状態権限:インストールされているゲームとその状態取得に使用。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;お客様の同意なく、第三者からお客様の情報を取得、共有、提供することはありません。上記のプライバシーポリシーに同意いただける場合は「同意する」をクリックし、私たちの製品とサービスのご利用を開始してください。 "</string>
+    <string name="privacy_tips1">プライバシーポリシーに同意いただけない場合、誠に申し訳ございませんが当社のサービスをご利用いただけません。再度確認ください。</string>
+    <string name="privacy_title">ユーザー規約&amp; プライバシーポリシー</string>
+    <string name="privacy_title1">プライバシーポリシーに同意しない限り続行できません</string>
+    <string name="prompt_got">わかりました</string>
+    <string name="properties">プロパティ</string>
+    <string name="q1">ゲームができない、ボタンが効かない?</string>
+    <string name="q2">どのように狙撃を設定するのか?</string>
+    <string name="q3">マウスポインターの表示/非表示方法は?</string>
+    <string name="q4">キーボードとマウスの操作が反対になった?</string>
+    <string name="q5">運転できない</string>
+    <string name="q6">スコープを開かずに撃つと、視点が下に押し下げられる</string>
+    <string name="q7">「和平精英」公式のデフォルトキーボード説明</string>
+    <string name="q8">運転中わずかに右へ偏る、どうすればいい?</string>
+    <string name="quick_casting_skills">クイックキャスト</string>
+    <string name="quick_click_mode">クイッククリックモード</string>
+    <string name="quick_sight_rect_tips">スコープ</string>
+    <string name="quicksight_size_calibration"><u>照準器校正</u></string>
+    <string name="radius">半径</string>
+    <string name="range_of_skills">スキル範囲</string>
+    <string name="reach_edge_lift">端まで行ったら離す</string>
+    <string name="reactivation_notice">&lt;span style=color:red>注: 携帯電話を再起動したり、USBデバッグを無効にしたりした場合は、再度アクティベーションが必要になります。&lt;/span></string>
+    <string name="read_agree">まず「利用規約」と「プライバシーポリシー」をお読みいただき、同意してください</string>
+    <string name="reboot_app_or_bluetooth">未知のエラーが発生しました。アプリを再起動するか、Bluetoothをオン/オフしてから再試行してください</string>
+    <string name="recommend_manage">おすすめ管理</string>
+    <string name="record_log">ログを記録中</string>
+    <string name="recording_screen">画面録画中</string>
+    <string name="red_dot">レッドドット</string>
+    <string name="refuse">拒否</string>
+    <string name="register">登録</string>
+    <string name="release_trigger">トリガーを離す</string>
+    <string name="release_trigger_function_introduce">リリース トリガー:キーを離した瞬間にマクロがトリガーされます。</string>
+    <string name="reset_defalut_params">デフォルトに復元</string>
+    <string name="reset_mouse">マウスをリセット</string>
+    <string name="reset_time">時間をリセット</string>
+    <string name="reset_wasd">WASDをリセット</string>
+    <string name="restartGame">ゲームに再度参加してください</string>
+    <string name="restart_app">アプリを停止して再起動してください</string>
+    <string name="restart_app_tips">アプリを再起動してください</string>
+    <string name="restartup_tips">設定が完了しました。アプリを強制終了してから再度起動してください</string>
+    <string name="retry">再試行</string>
+    <string name="reverse_mode">リバース モード</string>
+    <string name="reverse_mode_function_introduce">逆方向リンク:選択するとスキルの方向がスティックの移動方向と逆になります。例えば、ハンビンの2番目のスキルでは、スティックの移動方向とキャラクターの移動方向を一致させることができます。</string>
+    <string name="right_down_sliding_screen_function_introduce">右下にスクロール: 手で右下にスワイプするのを模倣します。</string>
+    <string name="right_down_sliding_screen_mode">右下にスワイプ</string>
+    <string name="right_handle">コントローラ - 右 ></string>
+    <string name="right_handle_hint">R1/R2ボタンを追加できます</string>
+    <string name="right_handle_title">右手コントローラ</string>
+    <string name="right_rocker">右スティック</string>
+    <string name="right_sliding_screen_function_introduce">右にスクロール: 手で右にスワイプするのを模倣します。</string>
+    <string name="right_sliding_screen_mode">右にスワイプ</string>
+    <string name="right_up_sliding_screen_function_introduce">右上にスクロール: 手で右上にスワイプするのを模倣します。</string>
+    <string name="right_up_sliding_screen_mode">右上にスワイプ</string>
+    <string name="rockerpropertiessetting">スティックの設定</string>
+    <string name="rollerkey">スクロールホイールキー</string>
+    <string name="rollerproperties">スクロールホイールの設定</string>
+    <string name="rollerpropertiessetting">スクロールホイールの設定</string>
+    <string name="routine_casting_skills">通常キャスト</string>
+    <string name="running">開始済み</string>
+    <string name="samsung_about_phone_open_developer">&lt;span style=color:red>[ソフトウェア情報]を クリックして、[ビルド番号]を10回連続クリック&lt;/span>、システムから「今開発者モードになっています」という通知が表示されるまで</string>
+    <string name="save">保存</string>
+    <string name="save_apply">適用して保存</string>
+    <string name="save_failed">保存に失敗しました</string>
+    <string name="save_success">保存成功</string>
+    <string name="sc_30_">30%</string>
+    <string name="sc_30_sensitivity">30%の感度</string>
+    <string name="sc_Identification_box">識別ボックス選択</string>
+    <string name="sc_accessories_frame_selection">アクセサリーフレーム選択</string>
+    <string name="sc_adjust_size">サイズ調整</string>
+    <string name="sc_ai_backpack_off">バックパックオフ</string>
+    <string name="sc_ai_backpack_on">バックパックオン</string>
+    <string name="sc_ai_bcq">コンペンセーター</string>
+    <string name="sc_ai_bjswb">バイポッド</string>
+    <string name="sc_ai_czwb">縦握</string>
+    <string name="sc_ai_db">刃</string>
+    <string name="sc_ai_gxue">人間工</string>
+    <string name="sc_ai_jd">箭袋</string>
+    <string name="sc_ai_jguang">レーザー</string>
+    <string name="sc_ai_lie">うつ伏せ姿勢</string>
+    <string name="sc_ai_lprobe">左探知</string>
+    <string name="sc_ai_mzwb">親指握り</string>
+    <string name="sc_ai_none">なし</string>
+    <string name="sc_ai_qguan">銃身</string>
+    <string name="sc_ai_qt">銃床</string>
+    <string name="sc_ai_qxwb">軽型</string>
+    <string name="sc_ai_reload">リロード</string>
+    <string name="sc_ai_rprobe">右探知</string>
+    <string name="sc_ai_scope">スコープ</string>
+    <string name="sc_ai_scope_off">スコープオフ</string>
+    <string name="sc_ai_scope_on">スコープオン</string>
+    <string name="sc_ai_squat">しゃがみ姿勢</string>
+    <string name="sc_ai_ssq">収束</string>
+    <string name="sc_ai_stand">立ち姿勢</string>
+    <string name="sc_ai_touch_box">タッチ圧力エリア</string>
+    <string name="sc_ai_touch_title">"タッチ圧力エリアに関する説明：
+デフォルトでは右半分の画面です。トリガーボタンを押すと、エリア内で指をタッチして圧力を感知できます。操作の習慣に合わせてこのエリアを調整してください。"</string>
+    <string name="sc_ai_tsb">頬当て板</string>
+    <string name="sc_ai_xyang">フラッシュハイダー</string>
+    <string name="sc_ai_xying">サプレッサー</string>
+    <string name="sc_ai_yz">カモ</string>
+    <string name="sc_ai_zdd">弾帯</string>
+    <string name="sc_ai_zjqwb">直角前握り</string>
+    <string name="sc_ai_zsqt">戦術</string>
+    <string name="sc_ai_ztui">制退</string>
+    <string name="sc_ai_zx">重</string>
+    <string name="sc_apply">適用</string>
+    <string name="sc_backpack_selection">バックパック選択</string>
+    <string name="sc_cancel">キャンセル</string>
+    <string name="sc_continuous_click">連続クリック</string>
+    <string name="sc_example">例</string>
+    <string name="sc_fire_sensitivity">射撃感度</string>
+    <string name="sc_fire_sensitivity_tip">"お客様には「全般 - 中」の感度をご使用いただくことをお勧めします。
+後でアプリの「その他の設定」で変更できます。"</string>
+    <string name="sc_gun_identification">銃の識別</string>
+    <string name="sc_gun_parameters">銃のパラメータ</string>
+    <string name="sc_m_">中</string>
+    <string name="sc_m_sensitivity">全般 - 中程度の感度</string>
+    <string name="sc_magnification_frame_selection">倍率フレーム選択</string>
+    <string name="sc_matters_needing_attention">注意事項</string>
+    <string name="sc_medium">中</string>
+    <string name="sc_mirror_recognition">ミラー識別</string>
+    <string name="sc_pad">タブレット</string>
+    <string name="sc_parameter_selection">パラメータ選択</string>
+    <string name="sc_phone">スマートフォン</string>
+    <string name="sc_position_adjustment">位置調整</string>
+    <string name="sc_probe_mirror_recognition">プローブミラー識別</string>
+    <string name="sc_recognition_speed">識別速度</string>
+    <string name="sc_reset">リセット</string>
+    <string name="sc_reset_gun_parameter">現在の銃のパラメータをリセットしますか？</string>
+    <string name="sc_reset_gun_parameter_tip">リセットすると、現在の銃のすべての反動制御値がデフォルトに戻りますが、他の銃のパラメータには影響しません。</string>
+    <string name="sc_reset_identification_box">識別ボックスをリセット</string>
+    <string name="sc_reset_identification_box_tip">現在の選択状態をリセットし、デフォルトの状態に戻します。</string>
+    <string name="sc_sure">確認</string>
+    <string name="sc_terminal_type">端末タイプ</string>
+    <string name="sc_terminal_type_tip">"異なる端末タイプによって、反動制御の値が異なる場合があります。
+後でアプリの「その他の設定」で変更できます。"</string>
+    <string name="sc_tip_dialog_content">"1. 識別ボックスをそれぞれ対応するゲームアイコンにドラッグして配置してください。
+ 識別ボックスが重ならないようにしてください。
+2. 関連するゲームアイコンのサイズと透明度を100%に戻し、
+ 他のアイコンに隠れていないことを確認してください。"</string>
+    <string name="sc_touch_down_area">タッチ圧力エリアのカスタマイズ</string>
+    <string name="sc_vibration">振動</string>
+    <string name="scan_device_update">デバイススキャンとアップデート</string>
+    <string name="scan_success">デバイススキャン成功、少々お待ちください</string>
+    <string name="screen_projection_size_title">画面投影解像度設定</string>
+    <string name="screen_set">スクリーン設定</string>
+    <string name="screen_set_flip">画面の向きを設定</string>
+    <string name="screen_set_flip_prompt">キーボードマウス変換器を使用する一部のデバイスでは、画面の向きが正しくない場合があります。画面の反転モードを選択できます</string>
+    <string name="screen_size_manual_input">手動入力</string>
+    <string name="screenresolution">画面解像度</string>
+    <string name="sdouble">2倍ズーム</string>
+    <string name="second_ai_notice">2. スマート射撃を有効にすると、ゲーム中に自動小銃とサブマシンガンが自動的に識別され、初回の識別成功後に射撃制御が自動的に調整されます。アクセサリを変更した場合は、ユーザーが「適用」をクリックして変更を適用する必要があります。</string>
+    <string name="select_config">設定を選択</string>
+    <string name="select_config_title">設定を選択</string>
+    <string name="select_handle">コントローラの選択</string>
+    <string name="select_mode">モードを選択</string>
+    <string name="sensitivity">感度</string>
+    <string name="set_android_mt_mode">Androidダイレクトプレイモードを設定</string>
+    <string name="setting">設定</string>
+    <string name="setting_up_screen">スクリーンキャスト設定</string>
+    <string name="show_config">設定を表示</string>
+    <string name="shubiaoshijiao">マウスビュー</string>
+    <string name="sight">ADS</string>
+    <string name="sight1">照準器1</string>
+    <string name="sight2">照準器2</string>
+    <string name="sight_off">ADS OFF</string>
+    <string name="sight_sensitivity">視点の感度</string>
+    <string name="sight_turn_on">ADS ON</string>
+    <string name="sights_off">スコープ解除</string>
+    <string name="simple_edit_common_support_tips">一般設定で変更してください</string>
+    <string name="simple_edit_no_support_tips">現在のモードではこのキーの編集はサポートされていません</string>
+    <string name="simple_key_edit_common">通常のキー</string>
+    <string name="simple_key_edit_common_tips">画面をタッチするのと同等で、ほとんどのクリック操作に使用できます。長押しにも対応</string>
+    <string name="simple_key_edit_direction_tips">DNFなどのゲームに適用され、キーを押すと同時に方向キーを押すことで、特定のスキルを素早く発動することができます</string>
+    <string name="simple_key_edit_eye_visual">広範囲の視野</string>
+    <string name="simple_key_edit_eye_visual_tips">バトルロワイヤルゲームで視野を確認する際に、ボタンを押しながらマウスを動かすことで、周囲を見渡せます</string>
+    <string name="simple_key_edit_mouse_pointer">マウスポインタの切り替え</string>
+    <string name="simple_key_edit_mouse_pointer_tips">ボタンを押すとマウスポインタが表示され、もう一度押すと非表示になります。ポインタを使ってタッチ操作ができます</string>
+    <string name="simple_key_edit_on_off_car">乗り降りキー</string>
+    <string name="simple_key_edit_on_off_car_tips">バトルロワイヤルゲームの乗降に使用でき、マウスやコントローラーの機能を素早く復元できます</string>
+    <string name="simple_key_edit_page_click">ページの切り替え</string>
+    <string name="simple_key_edit_page_click_tips">同じボタンを2つ設定し、1つをページ-開く、もう1つをページ-閉じるに設定すると、ページの開閉に使えます。地図の表示や戦績の確認などに便利です。</string>
+    <string name="simple_key_edit_single_click">シングルクリックキー</string>
+    <string name="simple_key_edit_single_click_tips">"通常のクリックよりも高速ですが、長押しには対応していません。
+アイテム拾いなど視野に影響しないクリックに適しています"</string>
+    <string name="simple_key_edit_smart_click">連続クリックキー</string>
+    <string name="simple_key_edit_smart_click_tips">画面を連続的にタッチするのと同等の動作です</string>
+    <string name="simple_key_edit_smart_visual_angle">視野の固定解除</string>
+    <string name="simple_key_edit_smart_visual_angle_tips">バトルロワイヤルゲームでよくある視野の固定解除に適しています。乗り降り、降下、手榴弾の取り消しなどで使用できます。素早い復元にも使えます</string>
+    <string name="simple_key_edit_stop_ai_weapon">発射の一時停止</string>
+    <string name="simple_key_edit_stop_ai_weapon_tips">バトルロワイヤルゲームの連射の一時停止に使用できます</string>
+    <string name="single_side_handle">片手コントローラー</string>
+    <string name="sixfold">6倍ズーム</string>
+    <string name="slidingscreen">スワイプ</string>
+    <string name="slidingscreenmode">スワイプモード</string>
+    <string name="smart_click_speed">連続クリック速度</string>
+    <string name="space">スペース</string>
+    <string name="spaces_are_not_allowed_for_naming">名称にスペースは使用できません</string>
+    <string name="speed_1">遅い</string>
+    <string name="speed_2">普通</string>
+    <string name="speed_3">推奨</string>
+    <string name="speed_4">速い</string>
+    <string name="speed_5">超高速</string>
+    <string name="start_developer_activity">開発者オプションページを起動</string>
+    <string name="start_developer_activity_title">ステップ1: 開発者オプションページに以下のオプションがある場合は、すべて選択してください。</string>
+    <string name="start_wireless_activate">アクティベーション</string>
+    <string name="step">ステップ数</string>
+    <string name="str_device_connect">現在接続中のデバイス:</string>
+    <string name="straight_click_switch">連射スイッチ</string>
+    <string name="straight_click_switch_tips">この機能を使うと、M16A4、Mini14、QBU、SKS、SLR、Mk14、Mk47などの武器で連射をオン/オフできます</string>
+    <string name="suitable_huawei_phone_headset">Huawei携帯画面投影時、イヤホン出力に適応しています。切り替え後はイヤホンを抜き差ししてください。</string>
+    <string name="sure">はい</string>
+    <string name="switch_android_title">"現在のデバイスモードはiOSモードになっています。
+Androidモードに切り替える必要があります!"</string>
+    <string name="switch_mode">モードを切り替える</string>
+    <string name="switch_mouse">マウスを切り替える</string>
+    <string name="switch_mouse_title">マウスモードを切り替える</string>
+    <string name="system_mouse">システムマウス</string>
+    <string name="systemmouse">システムマウス</string>
+    <string name="test">キーテスト</string>
+    <string name="theactiontime">現在のアクションの継続時間</string>
+    <string name="threefold">3倍ズーム</string>
+    <string name="time">時間</string>
+    <string name="timeout">接続タイムアウト</string>
+    <string name="times_mirror_rect">倍率ミラー選択</string>
+    <string name="to_open">開始する</string>
+    <string name="to_up">トップに移動</string>
+    <string name="toast_1">同じバージョンのため、アップグレードは不要です</string>
+    <string name="toast_2">Bluetoothが切断されました。Bluetoothを再接続してください。</string>
+    <string name="today_show">今日は表示しない</string>
+    <string name="trail_tip">ご注意: 現在のバージョンは試用版です。ユーザーは最新の機能を体験できますが、機能が不安定になる可能性があります。正式版をお待ちください。 試用版にアップグレードした後、[過去のバージョンを確認]をクリックすると、以前のバージョンにダウングレードできます。</string>
+    <string name="trial_version">試用版</string>
+    <string name="turn_off">オフです</string>
+    <string name="turn_on">オンにしました</string>
+    <string name="tv_cancel_skill_desc">"設定したキーを画面の右上に配置すると、スキルのキャンセルに使用できます。 
+注意：スキルをキャンセルするためには、スキルキーを押したままキャンセルキーを押してからスキルキーを離す必要があります。"</string>
+    <string name="tv_screen_size_setting_prompt">画面投影の最適化のために、解像度を設定または手入力してください。設定が合わないとキー位置がずれる可能性があります。</string>
+    <string name="tv_vison_sensitivity_tip2">関連付けた切り替えキーを押すと、ジョイスティックの感度を切り替えることができます。一般的にはスコープの微調整に使用されます。</string>
+    <string name="two_point_handle">両手コントローラー</string>
+    <string name="unknown">不明</string>
+    <string name="unopened">無効</string>
+    <string name="unpair_bluetooth">Bluetoothのペアリングを解除してください</string>
+    <string name="unsupport_ota_update">ファームウェアアップデートに対応していません</string>
+    <string name="up_down_sliding_screen_mode">上下スライドスクリーンモード</string>
+    <string name="up_sliding_screen_function_introduce">上にスクロール: 手で上にスワイプするのを模倣します。</string>
+    <string name="up_sliding_screen_mode">上にスワイプ</string>
+    <string name="update_version">アップデートバージョン</string>
+    <string name="update_waring">アップグレード中は、アプリを終了したり、デバイスの電源を切らないでください</string>
+    <string name="updating">アップグレード中...</string>
+    <string name="upgrade">アップグレード</string>
+    <string name="upgrade_file">ファイルのアップグレード中</string>
+    <string name="upgrade_success">アップグレード成功</string>
+    <string name="upgrade_title">アップグレード中</string>
+    <string name="usage_request_tips">インテリジェンスゲームエルフには、アプリケーション使用状況の読み取りの権限が必要です。今すぐ有効にしますか?</string>
+    <string name="usb_connected">USB接続済み</string>
+    <string name="usb_debug_mode">USBデバッグモード</string>
+    <string name="usb_debugging_is_open">USBデバッグが有効になっています</string>
+    <string name="usb_device">USBデバイス</string>
+    <string name="usb_disconnect">USB接続解除</string>
+    <string name="usb_line_mode">USB有线モード</string>
+    <string name="usb_security_mode">USBデバッグ(セキュア モード)</string>
+    <string name="usb_simulation_click">USBシミュレーションクリック</string>
+    <string name="used_to_control_skill_direction">スキルの方向を制御するのに使用</string>
+    <string name="user_agreement">ユーザー規約</string>
+    <string name="user_confirm_tips">ご自身で確認してください</string>
+    <string name="user_info">個人情報</string>
+    <string name="user_register">新規ユーザー登録</string>
+    <string name="using">使用中</string>
+    <string name="using_the_wizard">ウィザードの使用</string>
+    <string name="verification_file">ファイルの検証中</string>
+    <string name="version_code">バージョンコード</string>
+    <string name="version_info">[バージョン情報]</string>
+    <string name="versionupdate">バージョンアップデート</string>
+    <string name="view_historyVersion">過去のバージョンを確認</string>
+    <string name="virtual_mouse">仮想マウス</string>
+    <string name="vivo_about_phone_open_developer">&lt;span style=color:red>[ソフトウェアバージョン番号]を10回連続クリック&lt;/span>、システムから「今開発者モードになっています」という通知が表示されるまで</string>
+    <string name="vivo_handle_answer_eight">"（1）キー テスト ページを開き、ボタンを押して白ドットが表示されるかどうかを確認してください
+ （2）スマートフォンの解像度の違いにより、マクロアクションにずれが生じやすいので、微調整が必要です:ゲームのトレーニングキャンプに入り、フローティングウィンドウをクリック—【設定の編集】—ボタンをクリックして【ボタンの編集ページ】に入る—【マクロ定義】—【マクロの編集】—【アイコンの位置を調整】—保存して完了"</string>
+    <string name="vivo_handle_answer_eleven">"（1）まず1つのコントローラーのBluetooth をオンにし、SmarterPlayアプリでBluetooth を接続してゲームに入る
+ （2）2つ目のコントローラーのBluetooth をオンにし、SmarterPlayアプリでBluetooth を接続すると、2つ目のコントローラーが認識され、ゲームに同時に使用できるようになります
+ （3）2つのコントローラーを同時に使用できるようになります"</string>
+    <string name="vivo_handle_answer_five">"(1) Bluetoothで接続し、ゲームを追加してゲームに入る
+ (2) 「フロートウィンドウ」 - 「設定の調整」をクリックすると、編集ページに入る
+ (3) ボタンを追加: 長押しすると赤い疑問符が表示されるので、コントローラーのボタンを押すと、対応するボタンのアイコンが表示される
+ (4) 追加したアイコンをクリックすると、「ボタンプロパティ編集」ページに入る
+ (5) ボタンプロパティを「リコイル制御モード」に設定し、発射ボタンを選択し、リコイルの程度を調整する。連打は必要に応じて調整できる
+ (6) 公式の設定アイコンの位置を調整するのをおすすめする"</string>
+    <string name="vivo_handle_answer_four">"(1) 正常にアクティベートされた状態で、アクティベーションポートと携帯電話を接続すると、携帯電話が充電状態になり、USB デバッグウィンドウが表示される
+ (2) コントローラーの電池残量を十分に確保する
+ (3) 携帯電話のオリジナルデータケーブルを使用する
+ (4) アクティベーション時に、アクティベーションポートを少し動かして接触不良を防ぐ
+ (5) 必要なオプションが無効になっていないことを確認する
+ (6) 上記条件がすべて満たされているのに反応がない場合は、カスタマーサービスに連絡して解決する"</string>
+    <string name="vivo_handle_answer_nine">コントローラーがプルアップモードのときは、手動によるグレネード投擲をお勧めします。ユーザーは手動で投擲動作を行うことができます</string>
+    <string name="vivo_handle_answer_one">"(1) 「スマートゲームアシスト」をホワイトリストに追加する
+ (2) i管理者 - 権限管理 - アプリ - 「スマートゲームアシスト」のすべての権限を有効にする
+ (3) 設定 - バッテリー - バックグラウンド高電力消費 - 「スマートゲームアシスト」のバックグラウンド高電力消費を許可する
+ (4) 設定を開き、ゲームボックスを見つけ、eSportsモードをオフにする
+ (5) またはゲームボックスからゲームを削除する: ゲームボックスアプリを開き、追加ボタンを押し、ゲームのチェックを外す"</string>
+    <string name="vivo_handle_answer_seven">"（1）上下压枪の振幅の主要の制御は、ゲーム設定の【プルアップ パラメータ】とゲーム設定の発射望遠鏡の感度によって行われます
+ （2）現在のコントローラーはプルアップパラメーターを1つしかサポートしていないため、異なる銃器と倍率に適合するには、ゲーム設定で発射望遠鏡の感度を調整する必要があります
+ （3）発射時に銃口が上に浮くほど、対応する倍率の発射望遠鏡の感度を上げ、下に浮くほど発射望遠鏡の感度を下げます
+ （4）プルアップ時の左右の揺れには、ゲームのジャイロを有効にして解決する必要があります"</string>
+    <string name="vivo_handle_answer_six">"(1) 設定を編集し、発射ボタンをクリックして、ボタンプロパティが発射ボタンに設定されていること、リコイルパラメーターが適切に設定されていることを確認する
+ (2) 発射ボタンのアイコンAを、ゲームの発射ボタンのアイコンに合わせてドラッグする
+ (3) コントローラーの電源ボタンを1秒押してリコイルモードに切り替える (Bluetoothインジケーターが点灯)
+ (4) Android: 画面の右半分をタッチして発射し、リコイル効果を確認する
+ (5) 空手の視点で下にスワイプすると、現在のリコイルモードが正常であることがわかる"</string>
+    <string name="vivo_handle_answer_ten">デュアルコントロールモードとは、コントローラーのボタン入力とタッチスクリーン入力が同時にスマートフォンの画面に反映される機能のことで、両者は干渉しません</string>
+    <string name="vivo_handle_answer_three">"(1) Bluetoothのペアリングを解除する
+ (2) コントローラーを再起動する
+ (3) 携帯電話のBluetoothを再度検索し接続する"</string>
+    <string name="vivo_handle_answer_twelve">"（1）スマートフォンに「フローティングボール」機能がオンになっているかを確認し、設定でオフにしてから、再度USBケーブルを接続して再試行してください
+ （2）上記の方法でも解決できない場合、SmarterPlayアプリの干渉が原因と考えられますので、SmarterPlayアプリを終了してからUSBケーブルを再接続し、再試行してください。"</string>
+    <string name="vivo_handle_answer_two">開発者オプションに「USBシミュレーションクリック」または「セキュリティ設定」のオプションがあるかどうかを確認し、それらを有効にする必要がある</string>
+    <string name="vivo_handle_question_eight">王者の一キー連携/一キー購入の設定が効果がない。どのように対処すればよいか?</string>
+    <string name="vivo_handle_question_eleven">2つのコントローラーを同時に使うにはどうすればよいか?</string>
+    <string name="vivo_handle_question_five">設定はどのように調整すればよいか?</string>
+    <string name="vivo_handle_question_four">活性化の手順に従っても活性化できない。どのように解決すればよいか?</string>
+    <string name="vivo_handle_question_nine">手榴弾を投げるときに視点が下を向く。どのように解決すればよいか?</string>
+    <string name="vivo_handle_question_one">ゲームに入ると、AIアシスタントのポップアップウィンドウが異常に消えてしまう。どのように解決すればよいか?</string>
+    <string name="vivo_handle_question_seven">リコイル制御が安定しない。どのように解決すればよいか?</string>
+    <string name="vivo_handle_question_six">リコイル制御ができない。どのように解決すればよいか?</string>
+    <string name="vivo_handle_question_ten">「双控モード」とは何を意味しているのか?</string>
+    <string name="vivo_handle_question_three">Bluetoothが接続できない。どのように対処すればよいか?</string>
+    <string name="vivo_handle_question_twelve">「ある アプリが権限リクエストウィンドウを遮っている」と表示される。どのように解決すればよいか?</string>
+    <string name="vivo_handle_question_two">ゲームに入ると固まってしまい、画面をタッチできない。どのように解決すればよいか?</string>
+    <string name="wait_moment">クリックが早すぎます。少し待ってから試してください</string>
+    <string name="watch_logcat">バージョンログを見る>></string>
+    <string name="watch_map">地図を確認する</string>
+    <string name="wave_keylink_pointer">波動キーとポインターリンク</string>
+    <string name="weapon_size_calibration"><u>武器校正</u></string>
+    <string name="whether_to_repeat_the_prompt_or_not">プロンプトを繰り返すかどうか</string>
+    <string name="wifi_active">ネットワークアクティベーション</string>
+    <string name="wifi_connect_adb">ワイヤレスデバッグ</string>
+    <string name="wire_activate_passwd">ペアリングコード:</string>
+    <string name="wire_active">有線アクティベーション</string>
+    <string name="wire_pair_port">ポート番号:</string>
+    <string name="wired_office">Wired Office</string>
+    <string name="wireless_active">ワイヤレスアクティベーション</string>
+    <string name="wireless_active_success">" アクティベーションに成功しました:&lt;br/> 1、【無線デバッグ】-【IPアドレスとポート】の項目の: の後ろの5桁のポート番号が入力欄に表示されているものと一致しているかを確認してください。一致していない場合は手動で入力してください&lt;br/> 2、注意: ここで確認するポート番号は【無線デバッグ】ページのポート番号で、ペアリング時のポート番号ではありません "</string>
+    <string name="wireless_active_tips">"操作步骤:
+ 1、进入【無線デバッグ】
+ 2、【ペアリングコードを使ってデバイスをペアリング】をクリック
+ 3、入力フィールドに6桁のWLANペアリングコードを入力します"</string>
+    <string name="wireless_active_tips1">" 操作手順:&lt;br/> 1、【無線デバッグ】に入る&lt;br/> 2、【ペアリングコードを使ってデバイスをペアリング】をクリック&lt;br/> 3、入力フィールドに6桁のWLANペアリングコードを入力する&lt;br/> &lt;span style=color:green>4、ポート番号が取得できない場合は、IPアドレスの後の5桁のポート番号を手動で入力してください&lt;/span> "</string>
+    <string name="wireless_office">Wireless Office</string>
+    <string name="write_pemission_denied">アプリ管理画面で読み書き権限を許可してください</string>
+    <string name="xiaomi_handle_answer_eight">"(1) 上下のリコイルの強さは、ゲームの設定の「リコイルパラメーター」と、ゲームの設定の発射時の視点の感度で調整できます。
+ (2) 現在のコントローラーは1つのリコイルパラメーターしかサポートしていないため、異なる銃器やスコープに合わせて調整する場合は、ゲームの設定で発射時の視点の感度を調整する必要があります。
+ (3) 発射時に銃口が上に跳ねる場合は発射時の視点の感度を上げ、下に跳ねる場合は下げます。
+ (4) 左右に揺れる場合はゲームの ジャイロスコープ機能をオンにすることで解決できます。"</string>
+    <string name="xiaomi_handle_answer_eleven">ゲームコントローラーが「発射抑制」モードになっている場合、ゲームコントローラーを使ってグレネードを投げ込むことはお勧めできません。代わりにタッチスクリーンを直接操作してグレネードを投げるようユーザーに提案します</string>
+    <string name="xiaomi_handle_answer_five">"(1) 正常にアクティブ化されている状態で、アクティブ化ポートとスマートフォンを接続すると、スマートフォンが充電状態となり、USB デバッグのウィンドウが表示されます。
+ (2) コントローラーの電池残量が十分にあります。
+ (3) 純正のデータケーブルを使用して接続します。
+ (4) アクティブ化するときに、アクティブ化ポートを軽く動かして、接続不良を防ぎます。
+ (5) アクティブ化に必要なオプションが無効になっていないことを確認します。
+ (6) 上記の条件が全て満たされているにも関わらず反応がない場合は、カスタマーサービスに連絡して解決を図ります。"</string>
+    <string name="xiaomi_handle_answer_four">"(1) Bluetooth のペアリングを解除する
+ (2) ハンドルを再起動する
+ (3) スマートフォンのBluetooth を再び検索・接続する"</string>
+    <string name="xiaomi_handle_answer_fourteen">"（1）スマートフォンの「フローティングボール」機能が有効になっていないかを確認し、もしあれば設定で無効にしてからUSBケーブルを再接続し、再試行する
+ （2）上記の手順で解決されない場合は、スマート ゲームアシスタントアプリが原因と考えられるため、アプリを一旦終了してからUSBケーブルを再接続し、再試行する"</string>
+    <string name="xiaomi_handle_answer_nine">"(1) ボタンテストページを開き、ボタンを押すと白い点が表示されるか確認します。
+ (2) 端末の解像度の違いにより、マクロアクションがずれる可能性があるので、微調整が必要です: トレーニングモードに入る - 「フローティングウィンドウ」をクリック - 「設定の編集」 - ボタンをクリックして「ボタン編集ページ」に入る - 「マクロ定義」 - 「マクロの編集」 - 「アイコンの位置調整」 - 保存する"</string>
+    <string name="xiaomi_handle_answer_one">"(1) Mi アカウントにログインする
+ (2) 開発者オプション - USB デバッグ（セキュリティ設定）を有効にする"</string>
+    <string name="xiaomi_handle_answer_seven">"(1) 設定を編集し、発射ボタンをクリックして、ボタンプロパティが発射ボタンに設定されていること、リコイルの設定が正しいことを確認します。
+ (2) 発射ボタンAのアイコンをゲームの発射ボタンと位置を合わせます。
+ (3) コントローラーの電源ボタンを1秒間押して、リコイルモードに切り替えます (Bluetoothインジケーターが点灯します)。
+ (4) Androidの場合: 画面の右半分を触ると発射できるはずです。
+ (5) 空手パンチのビューを下にスライドさせると、現在のリコイルモードが正常に機能していることがわかります。
+ (6) 発射時にタッチスクリーンの発射が中断される場合は、「Mi アカウントにログイン」や「USB (セキュリティ設定)」が開いているかどうかを確認してください。
+ (7) 6 の対処をしても解決しない場合は、お使いのスマートフォンモデルをカスタマーサービスに報告してください。"</string>
+    <string name="xiaomi_handle_answer_six">"(1) Bluetooth で接続し、ゲームを追加してゲームに入ります。
+ (2) 「フローティングウィンドウ」 - 「設定の調整」をクリックすると、編集画面に入ります。
+ (3) ボタンの追加: 画面を長押しすると赤い疑問マークが表示されるので、コントローラーのボタンを押すと対応するボタンのアイコンが表示されます。
+ (4) 追加したアイコンをクリックすると、「ボタンプロパティの編集」ページに入ります。
+ (5) ボタンのプロパティを「リコイルモード」に設定し、発射ボタンを選択して、リコイルの強さを調整します。連打可能です。
+ (6) 公式の設定をドラッグして位置を調整することをお勧めします。"</string>
+    <string name="xiaomi_handle_answer_ten">"（1）【スマート ゲームアシスタント】アプリを白リストに追加する
+ （2）【スマート ゲームアシスタント】の浮遊窓権限が有効かどうかを確認する
+ （3）有効な場合でも異常が発生する場合は、浮遊窓権限を一度無効にしてから再度有効にし、アプリを再起動する。それでも回復しない場合はスマートフォンの再起動が必要（主にOppoスマートフォンの場合）
+ （4）節電の無制限を設定する"</string>
+    <string name="xiaomi_handle_answer_thirteen">"（1）まず1つのゲームコントローラーのBluetoothを有効にし、スマート ゲームアシスタントアプリに接続してゲームに入る
+ （2）2つ目のゲームコントローラーのBluetoothを有効にすると、スマート ゲームアシスタントアプリが2つ目のコントローラーの接続を検知し、ゲームに適用できるよう設定される
+ （3）この結果、2つのゲームコントローラーを同時に使用できるようになる"</string>
+    <string name="xiaomi_handle_answer_three">"(1) 現在公式で対応しているゲームは、荒野行動と王者の剣
+ (2) アプリを再インストールして、状況が改善されるか確認する
+ (3) Mi スマートフォンのゲームスペースを切り替える: 設定 - 便利な機能 - ゲームスペース - その他の設定 - スペースを切り替える"</string>
+    <string name="xiaomi_handle_answer_twelve">デュアルコントロールモードでは、ゲームコントローラーのボタンとスマートフォンのタッチスクリーンが同時に機能し、両者は干渉し合わずに共存することができます</string>
+    <string name="xiaomi_handle_answer_two">"(1) バッテリー設定: ホーム画面の「ウルフランジャー」を長押し - アプリ情報 - バッテリー最適化 - 無制限に設定する
+ (2) 「ウルフランジャー」をホワイトリストに登録する"</string>
+    <string name="xiaomi_handle_question_eight">リコイルコントロールが安定しません。どうすればいいですか?</string>
+    <string name="xiaomi_handle_question_eleven">手榴弾を投げるときビューが下を向きます。どうすればいいですか?</string>
+    <string name="xiaomi_handle_question_five">アクティベーションの手順に従ってもアクティベーションできません。どうすればいいですか？</string>
+    <string name="xiaomi_handle_question_four">Bluetoothが接続できません。どうすればいいですか？</string>
+    <string name="xiaomi_handle_question_fourteen">「ある アプリが権限リクエストウィンドウを操作しているため...」と表示されます。どうすればいいですか?</string>
+    <string name="xiaomi_handle_question_nine">王者の一括連係/一括購買設定が効果がありません。</string>
+    <string name="xiaomi_handle_question_one">ゲームのボタンが効かず、プレイできません。どうすればいいですか？</string>
+    <string name="xiaomi_handle_question_seven">リコイルコントロールができません。どうすればいいですか?</string>
+    <string name="xiaomi_handle_question_six">設定をどのように調整すればいいですか?</string>
+    <string name="xiaomi_handle_question_ten">フローティングウィンドウと設定が異常に消えました。どうすればいいですか?</string>
+    <string name="xiaomi_handle_question_thirteen">2つのコントローラーを同時に使うには?</string>
+    <string name="xiaomi_handle_question_three">ゲームに公式の設定がありません。どうすればいいですか？</string>
+    <string name="xiaomi_handle_question_twelve">ダブルコントロールモードとは何ですか?</string>
+    <string name="xiaomi_handle_question_two">ゲーム中、アクティベーションが外れてしまいます。どうすればいいですか？</string>
+    <string name="xinshouzhiyin">はじめてお使いの方へ</string>
+    <string name="yaqiang">反動設定</string>
+    <string name="yaqiang_ak">AK</string>
+    <string name="yaqiang_down">伏せる</string>
+    <string name="yaqiang_f1_hint">武器ボタン+F1</string>
+    <string name="yaqiang_f2_hint">武器ボタン+F2</string>
+    <string name="yaqiang_f3_hint">武器ボタン+F3</string>
+    <string name="yaqiang_function_introduce">反動設定:反動の範囲は0100まで、数値が高いほど反動が強くなります。</string>
+    <string name="yaqiang_middle">しゃがむ</string>
+    <string name="yaqiang_new_introduction">立ち、しゃがみ、伏せの反動制御機能の紹介:</string>
+    <string name="yaqiang_new_introduction_step_one">1. 立ち、しゃがみ、伏せのボタン設定: デフォルトでは「立つ:スペースキー」、「しゃがむ:Cキー」、「伏せる:Zキー」ですが、ユーザーが自由にカスタマイズできます。「削除」をクリックすると「?」が表示され、キーボードのキーを押すと再設定できます。</string>
+    <string name="yaqiang_new_introduction_step_three">3. 1/2+F1/F2/F3で反動制御機能をオンにしてから、立つ、しゃがむ、伏せるボタンを押すと、その姿勢に合わせた反動パラメータが適用され、適切な反動制御が行われます。</string>
+    <string name="yaqiang_new_introduction_step_two">2. 立ち、しゃがみ、伏せの姿勢それぞれに反動パラメータが設定されており、ユーザーは実際の使用状況に合わせて9つのパラメータを調整できます。</string>
+    <string name="yaqiang_new_introduction_title">反動制御は立ち、しゃがみ、伏せの姿勢を自動識別し、姿勢に合わせた反動パラメータを適用します</string>
+    <string name="yaqiang_params_title">反動調整パラメータの設定</string>
+    <string name="yaqiang_rifle">ライフル</string>
+    <string name="yaqiang_submachine_gun">サブマシンガン</string>
+    <string name="yaqiang_up">立つ</string>
+    <string name="yaqiangfudu">リコイルの強さ</string>
+    <string name="yaqiangmodel">リコイルコントロールモード</string>
+    <string name="zhuwuqi">主武器キー</string>
+    <string name="zhuwuqi_function_introduce">主武器キー:このキーを主武器1キーの範囲に移動すると、このキーのアイコンが赤く変わります。その後、1 + (F1 submachine gun、F2 rifle、F3 AK)を押すと、反動抑制効果がトリガーされます。反動抑制の程度は、自分で設定した値に応じて変化します。</string>
+</resources>

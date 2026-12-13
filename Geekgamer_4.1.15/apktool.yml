@@ -1,0 +1,22 @@
+version: 3.0.3
+apkFileName: 1797152261274-df09ced5695c0755b71894a3dcb40cda-Geekgamer_4.1.15.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 26
+  targetSdkVersion: 33
+versionInfo:
+  versionCode: 426
+  versionName: 4.1.15
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- gif
+- jpg
+- png
+- so
+- webp
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm

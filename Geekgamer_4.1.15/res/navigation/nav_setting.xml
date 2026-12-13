@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_setting" app:startDestination="@id/userInfoFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="UserInfoFragment" android:name="com.zhiwan.module_login.setting.userInfo.UserInfoFragment" android:id="@id/userInfoFragment">
+        <action android:id="@id/action_userInfoFragment_to_setNickFragment" app:destination="@id/setNickFragment" app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left" app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right" />
+        <action android:id="@id/action_userInfoFragment_to_forgetPwdFragment" app:destination="@id/forgetPwdFragment" app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left" app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right" />
+        <action android:id="@id/action_userInfoFragment_to_closeAccountFragment" app:destination="@id/closeAccountFragment" app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left" app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+    <fragment android:label="SetNickFragment" android:name="com.zhiwan.module_login.setting.userInfo.nick.SetNickFragment" android:id="@id/setNickFragment">
+        <action android:id="@id/action_setNickFragment_to_userInfoFragment" app:destination="@id/userInfoFragment" app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left" app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+    <fragment android:label="ForgetPwdFragment" android:name="com.zhiwan.module_login.forgetPwd.ForgetPwdFragment" android:id="@id/forgetPwdFragment">
+        <action android:id="@id/action_forgetPwdFragment_to_userInfoFragment" app:destination="@id/userInfoFragment" app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left" app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right" />
+        <action android:id="@id/action_forgetPwdFragment_to_webFragment" app:destination="@id/webFragment" app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left" app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+    <fragment android:label="WebFragment" android:name="com.zhiwan.library_base.ui.webview.WebFragment" android:id="@id/webFragment" />
+    <fragment android:label="CloseAccountFragment" android:name="com.zhiwan.module_login.setting.userInfo.logout.CloseAccountFragment" android:id="@id/closeAccountFragment">
+        <action android:id="@id/action_closeAccountFragment_to_userInfoFragment" app:destination="@id/userInfoFragment" app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left" app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+</navigation>

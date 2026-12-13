@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@android:color/background_light" android:layout_width="match_parent" android:layout_height="match_parent" android:keepScreenOn="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/titlebar" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/common_titlebar">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="80.0dp">
+            <TextView android:textSize="13.0sp" android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="@string/Equipment_type" android:layout_centerVertical="true" />
+            <TextView android:textSize="11.0sp" android:textColor="#808080" android:id="@id/tv_equipment_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="80.0dp" android:onClick="ChangeBlueName">
+            <TextView android:textSize="13.0sp" android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="@string/Equipment_name" android:layout_centerVertical="true" />
+            <TextView android:textSize="11.0sp" android:textColor="#808080" android:id="@id/tv_equipment_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="80.0dp" android:onClick="CheckOTA">
+            <TextView android:textSize="13.0sp" android:textColor="#333333" android:id="@id/tv_check_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="@string/Check_type" android:layout_centerVertical="true" />
+            <TextView android:textSize="13.0sp" android:textColor="@android:color/white" android:id="@id/tv_new" android:background="@drawable/new_bg" android:paddingLeft="4.0dp" android:paddingRight="4.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="new" android:layout_toRightOf="@id/tv_check_version" android:layout_centerVertical="true" />
+            <TextView android:textSize="11.0sp" android:textColor="#808080" android:id="@id/tv_cversion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/ScanningDeviceUpgrade" android:layout_width="match_parent" android:layout_height="80.0dp" android:onClick="scanDeviceForUpgrade">
+            <TextView android:textSize="13.0sp" android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/scan_device_update" android:layout_centerVertical="true" android:layout_marginStart="20.0dp" />
+            <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <RelativeLayout android:id="@id/ll_open_gps" android:background="@color/light_black" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/normal_dialog_shape" android:layout_width="200.0dp" android:layout_height="100.0dp" android:layout_centerInParent="true">
+            <TextView android:textStyle="bold" android:textColor="#000000" android:gravity="center" android:layout_width="match_parent" android:layout_height="0.0dp" android:text="@string/need_open_gps" android:layout_weight="1.0" />
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.100000024dp" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <TextView android:gravity="center" android:id="@id/tv_refuse" android:background="@drawable/dialog_left_button_selector" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/refuse" android:layout_weight="1.0" />
+                    <View android:layout_gravity="center_horizontal" android:background="#cccccc" android:layout_width="0.100000024dp" android:layout_height="match_parent" />
+                    <TextView android:gravity="center" android:id="@id/tv_allow" android:background="@drawable/dialog_right_button_selector" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/allow" android:layout_weight="1.0" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

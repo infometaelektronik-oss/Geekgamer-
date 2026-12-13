@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:keepScreenOn="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/update_toolbar" android:layout_width="match_parent" android:layout_height="72.0dp" app:contentInsetStart="0.0dp">
+        <RelativeLayout android:gravity="bottom" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="9.0dp">
+                <TextView android:textSize="19.0sp" android:textColor="#ff000000" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/firmware_upgrade" android:layout_centerHorizontal="true" />
+                <ImageView android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@mipmap/app_ic_back" android:onClick="onUpdateBack" android:layout_marginStart="20.0dp" />
+                <TextView android:textSize="16.0sp" android:textColor="#ff000000" android:id="@id/tv_showTrialVersion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/trial_version" android:layout_centerVertical="true" android:layout_marginEnd="16.0dp" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </androidx.appcompat.widget.Toolbar>
+    <RelativeLayout android:id="@id/rl_ota_root" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/rl_firmware_upgrade" android:background="@drawable/update_shadow" android:layout_width="120.0dp" android:layout_height="120.0dp" android:layout_marginTop="20.0dp" android:layout_centerHorizontal="true">
+            <ImageView android:layout_width="75.0dp" android:layout_height="75.0dp" android:src="@mipmap/firmware_upgrade" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_current_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_below="@id/rl_firmware_upgrade" android:layout_centerHorizontal="true">
+            <TextView android:textSize="18.0sp" android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/current_version" />
+            <TextView android:textSize="18.0sp" android:textColor="#333333" android:id="@id/tv_current_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="null" />
+        </LinearLayout>
+        <View android:id="@id/iv_firmware_line" android:background="#000000" android:layout_width="match_parent" android:layout_height="0.100000024dp" android:layout_marginTop="20.0dp" android:layout_below="@id/ll_current_version" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_new_version" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_below="@id/iv_firmware_line">
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/firmware_version" android:layout_marginStart="30.0dp" />
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#333333" android:id="@id/tv_new_version" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <com.padtool.geekgamer.widget.SlowScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:layout_marginRight="30.0dp" android:layout_marginBottom="10.0dp" android:layout_below="@id/ll_new_version">
+            <TextView android:textSize="16.0sp" android:textColor="#333333" android:id="@id/tv_update_content" android:paddingLeft="6.0dp" android:paddingTop="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </com.padtool.geekgamer.widget.SlowScrollView>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="120.0dp" android:layout_marginBottom="25.0dp" android:layout_alignParentBottom="true">
+            <TextView android:textSize="18.0sp" android:textColor="#333333" android:id="@id/tv_view_historyVersion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/view_historyVersion" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+            <Button android:textSize="18.0sp" android:textColor="@color/white" android:id="@id/bt_now_update" android:background="@mipmap/bt_active" android:layout_width="200.0dp" android:layout_height="50.0dp" android:layout_marginBottom="20.0dp" android:text="@string/now_update" android:layout_above="@id/tv_view_historyVersion" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <ImageView android:id="@id/iv_networkerror" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@mipmap/network_error" />
+</LinearLayout>

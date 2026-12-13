@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/titlebar" />
+    <ScrollView android:orientation="vertical" android:id="@id/ll_root_del" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_second" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp">
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_mouse_mode" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/mouse_mode" android:layout_marginStart="20.0dp" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/prompt_content_color" android:gravity="center_vertical" android:id="@id/tv_mouse_mode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/It_is" android:layout_marginStart="20.0dp" />
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="50.0dp">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/prompt_content_color" android:gravity="center" android:id="@id/tv_mouse" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/system_mouse" android:layout_marginStart="20.0dp" />
+                    <Button android:textSize="13.0sp" android:textColor="@color/prompt_content_color" android:background="@drawable/bt_selector" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/switch_mouse" android:layout_centerVertical="true" android:onClick="SwitchMouse" android:layout_marginEnd="25.0dp" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+                <View android:background="@color/other_setting_dip_color" android:layout_width="match_parent" android:layout_height="@dimen/other_setting_dip" android:layout_marginTop="@dimen/other_setting_margin_top" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_screen_set" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/Screen_Projection_Setting" android:layout_marginStart="20.0dp" />
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/prompt_content_color" android:layout_width="200.0dp" android:layout_height="wrap_content" android:text="@string/adaptive_projection" android:layout_marginStart="20.0dp" />
+                    <Switch android:id="@id/sw_projection" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_centerVertical="true" android:layout_marginEnd="25.0dp" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/prompt_content_color" android:layout_width="200.0dp" android:layout_height="wrap_content" android:text="@string/suitable_huawei_phone_headset" android:layout_marginStart="20.0dp" />
+                    <Switch android:id="@id/sw_huawei" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_centerVertical="true" android:layout_marginEnd="25.0dp" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/prompt_content_color" android:layout_width="200.0dp" android:layout_height="wrap_content" android:text="@string/screen_projection_size_title" android:layout_centerVertical="true" android:layout_marginStart="20.0dp" />
+                        <Switch android:id="@id/sw_screen_size" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_centerVertical="true" android:layout_marginEnd="25.0dp" android:layout_alignParentEnd="true" />
+                    </RelativeLayout>
+                    <TextView android:textSize="12.0sp" android:textColor="@color/other_setting_prompt_color" android:gravity="left" android:id="@id/tv_screen_size_setting_prompt" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tv_screen_size_setting_prompt" android:layout_marginStart="20.0dp" android:layout_marginEnd="160.0dp" />
+                    <LinearLayout android:id="@id/ll_edit_screen_size" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <Spinner android:textSize="12.0sp" android:id="@id/sp_edit_screen_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:dividerHeight="14.0dp" android:layout_marginStart="6.0dp" />
+                        <LinearLayout android:id="@id/ll_screen_setting_input" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <EditText android:textSize="12.0sp" android:gravity="center" android:id="@id/et_screen_setting_width" android:layout_width="60.0dp" android:layout_height="wrap_content" android:text="1080" android:numeric="integer" android:layout_marginStart="6.0dp" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" />
+                            <EditText android:textSize="12.0sp" android:gravity="center" android:id="@id/et_screen_setting_height" android:layout_width="60.0dp" android:layout_height="wrap_content" android:text="1920" android:numeric="integer" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+                <View android:background="@color/other_setting_dip_color" android:layout_width="match_parent" android:layout_height="@dimen/other_setting_dip" android:layout_marginTop="@dimen/other_setting_margin_top" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_activate_port" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/activate_port" android:layout_marginStart="20.0dp" />
+                    <EditText android:theme="@style/AdbPairEditText" android:enabled="true" android:textSize="14.0sp" android:textColor="@color/black" android:textColorHint="@color/aigun_status_textColor" android:gravity="center" android:id="@id/edt_adb_conn_port" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="120.0dp" android:layout_height="wrap_content" android:hint="@string/pls_input_port" android:digits="0123456789" android:layout_marginStart="8.0dp" />
+                </LinearLayout>
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+                    <TextView android:textSize="12.0sp" android:textColor="@color/other_setting_prompt_color" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/activate_port_tips" android:layout_marginStart="20.0dp" android:layout_marginEnd="6.0dp" android:layout_toStartOf="@id/btn_activate_port_save" />
+                    <Button android:textSize="13.0sp" android:textColor="@color/prompt_content_color" android:id="@id/btn_activate_port_save" android:background="@drawable/bt_selector" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/save" android:layout_alignParentTop="true" android:layout_centerVertical="true" android:onClick="keyMapCfgReset" android:layout_marginEnd="25.0dp" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+                <View android:background="@color/other_setting_dip_color" android:layout_width="match_parent" android:layout_height="@dimen/other_setting_dip" android:layout_marginTop="@dimen/other_setting_margin_top" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_aigun_set" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/intelligent_press_gun" android:layout_marginStart="20.0dp" />
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_sensitivity_set" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="50.0dp">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:gravity="center" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/game_sensitivity_set" android:layout_marginStart="20.0dp" />
+                        <Button android:textSize="13.0sp" android:textColor="@color/prompt_content_color" android:id="@id/btn_sensitivity" android:background="@drawable/bt_selector" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/aigun_sensitivity_30" android:layout_centerVertical="true" android:onClick="gameSensitivityChangeClick" android:layout_marginEnd="25.0dp" android:layout_alignParentEnd="true" />
+                    </RelativeLayout>
+                    <TextView android:textSize="12.0sp" android:textColor="@color/other_setting_prompt_color" android:gravity="left" android:id="@id/tv_sensitivity_prompt" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/game_sensitivity_prompt_30" android:layout_marginStart="20.0dp" android:layout_marginEnd="160.0dp" />
+                </LinearLayout>
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="50.0dp">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/black" android:gravity="center" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/aigun_range_reset0" android:layout_marginStart="20.0dp" />
+                    <Button android:textSize="13.0sp" android:textColor="@color/prompt_content_color" android:background="@drawable/bt_selector" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/aigun_range_reset1" android:layout_centerVertical="true" android:onClick="AIGunAdjustRangeReset" android:layout_marginEnd="25.0dp" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+                <TextView android:textSize="12.0sp" android:textColor="@color/other_setting_prompt_color" android:gravity="left" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/aigun_range_reset_prompt" android:layout_marginStart="20.0dp" android:layout_marginEnd="160.0dp" />
+                <RelativeLayout android:id="@id/ll_vibration_switch" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/prompt_content_color" android:layout_width="200.0dp" android:layout_height="wrap_content" android:text="@string/ai_sights_vibration" android:layout_centerVertical="true" android:layout_marginStart="20.0dp" />
+                    <Switch android:id="@id/sw_ai_vibration" android:layout_width="wrap_content" android:layout_height="40.0dp" android:checked="true" android:layout_centerVertical="true" android:layout_marginEnd="25.0dp" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_straight_click_switch" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/prompt_content_color" android:layout_width="200.0dp" android:layout_height="wrap_content" android:text="@string/straight_click_switch" android:layout_centerVertical="true" android:layout_marginStart="20.0dp" />
+                        <Switch android:id="@id/sw_straight_click" android:layout_width="wrap_content" android:layout_height="40.0dp" android:checked="true" android:layout_centerVertical="true" android:layout_marginEnd="25.0dp" android:layout_alignParentEnd="true" />
+                    </RelativeLayout>
+                    <TextView android:textSize="12.0sp" android:textColor="@color/other_setting_prompt_color" android:gravity="left" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/straight_click_switch_tips" android:layout_marginStart="20.0dp" android:layout_marginEnd="160.0dp" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_hid_ai_floatview_switch" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/prompt_content_color" android:layout_width="200.0dp" android:layout_height="wrap_content" android:text="@string/hide_ai_float_view" android:layout_centerVertical="true" android:layout_marginStart="20.0dp" />
+                        <Switch android:id="@id/sw_hid_ai_float" android:layout_width="wrap_content" android:layout_height="40.0dp" android:checked="true" android:layout_centerVertical="true" android:layout_marginEnd="25.0dp" android:layout_alignParentEnd="true" />
+                    </RelativeLayout>
+                    <TextView android:textSize="12.0sp" android:textColor="@color/other_setting_prompt_color" android:gravity="left" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/hide_ai_float_view_tips" android:layout_marginStart="20.0dp" android:layout_marginEnd="160.0dp" />
+                </LinearLayout>
+                <View android:background="@color/other_setting_dip_color" android:layout_width="match_parent" android:layout_height="@dimen/other_setting_dip" android:layout_marginTop="@dimen/other_setting_margin_top" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_cfg_page_select" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/cfg_page_select" android:layout_marginStart="20.0dp" />
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+                    <TextView android:textSize="12.0sp" android:textColor="@color/other_setting_prompt_color" android:id="@id/tv_edit_page_mode_tips" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/cfg_page_select_simple_mode_tips" android:layout_marginStart="20.0dp" android:layout_toStartOf="@id/sp_edit_page_mode" />
+                    <Spinner android:id="@id/sp_edit_page_mode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+                <View android:background="@color/other_setting_dip_color" android:layout_width="match_parent" android:layout_height="@dimen/other_setting_dip" android:layout_marginTop="@dimen/other_setting_margin_top" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_cfg_set" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/key_map_cfg" android:layout_marginStart="20.0dp" />
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="50.0dp">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/prompt_content_color" android:gravity="center" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/key_map_cfg_reset" android:layout_marginStart="20.0dp" />
+                    <Button android:textSize="13.0sp" android:textColor="@color/prompt_content_color" android:background="@drawable/bt_selector" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/data_clear" android:layout_centerVertical="true" android:onClick="keyMapCfgReset" android:layout_marginEnd="25.0dp" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+                <View android:background="@color/other_setting_dip_color" android:layout_width="match_parent" android:layout_height="@dimen/other_setting_dip" android:layout_marginTop="@dimen/other_setting_margin_top" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_shadowkey_reset" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/c_shadow_key" android:layout_marginStart="20.0dp" />
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="50.0dp">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/prompt_content_color" android:gravity="center" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/c_reset_shadow_key" android:layout_marginStart="20.0dp" />
+                    <Button android:textSize="13.0sp" android:textColor="@color/prompt_content_color" android:background="@drawable/bt_selector" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/aigun_range_reset1" android:layout_centerVertical="true" android:onClick="shadowKeyReset" android:layout_marginEnd="25.0dp" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+                <View android:background="@color/other_setting_dip_color" android:layout_width="match_parent" android:layout_height="@dimen/other_setting_dip" android:layout_marginTop="@dimen/other_setting_margin_top" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_rotate_cfg_set" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/screen_set" android:layout_marginStart="20.0dp" />
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="50.0dp">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/prompt_content_color" android:gravity="center" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/screen_set_flip" android:layout_marginStart="20.0dp" />
+                    <Button android:textSize="13.0sp" android:textColor="@color/prompt_content_color" android:background="@drawable/bt_selector" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="设置" android:layout_centerVertical="true" android:onClick="rotateSet" android:layout_marginEnd="25.0dp" android:layout_alignParentEnd="true" />
+                    <Switch android:id="@id/sw_screen_flip" android:layout_width="wrap_content" android:layout_height="40.0dp" android:checked="false" android:layout_centerVertical="true" android:layout_marginEnd="25.0dp" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+                <TextView android:textSize="12.0sp" android:textColor="@color/other_setting_prompt_color" android:gravity="left" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/screen_set_flip_prompt" android:layout_marginStart="20.0dp" android:layout_marginEnd="160.0dp" />
+                <View android:background="@color/other_setting_dip_color" android:layout_width="match_parent" android:layout_height="@dimen/other_setting_dip" android:layout_marginTop="@dimen/other_setting_margin_top" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

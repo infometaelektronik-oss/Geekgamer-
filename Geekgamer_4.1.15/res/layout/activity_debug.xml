@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/titlebar" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="10.0dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ZKM协议版本：" />
+        <TextView android:id="@id/tv_zkm_protocol_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0x10" />
+    </LinearLayout>
+    <Switch android:id="@id/sw_ai_sliding_enable" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="倍镜滑动调节识别：" />
+    <Button android:id="@id/btn_open_mcu_bt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="打开MCU蓝牙" android:onClick="openMcuBt" />
+    <Button android:id="@id/btn_screenshot" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="动态压枪调节" android:onClick="enableDynamicAd" />
+    <Button android:id="@id/btn_refresh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="加载图片" android:onClick="refreshGunImg" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/img_gun1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/activing" android:layout_marginStart="10.0dp" />
+        <ImageView android:id="@id/img_gun2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/activing" android:layout_marginStart="10.0dp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <Button android:textSize="12.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="灰度半屏" android:onClick="accessoriesTagShot1" android:layout_marginStart="2.0dp" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lin1识别" android:onClick="accessoriesTagShot2" android:layout_marginStart="2.0dp" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lin2识别" android:onClick="accessoriesTagShot3" android:layout_marginStart="2.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="枪1" android:onClick="accessoriesTagShotWeapon1" android:layout_marginStart="2.0dp" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="枪口1" android:onClick="accessoriesTagShotQiangkou1" android:layout_marginStart="2.0dp" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="握把1" android:onClick="accessoriesTagShotWoba1" android:layout_marginStart="2.0dp" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="枪托1" android:onClick="accessoriesTagShotQiangtuo1" android:layout_marginStart="2.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="枪2" android:onClick="accessoriesTagShotWeapon2" android:layout_marginStart="2.0dp" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="枪口2" android:onClick="accessoriesTagShotQiangkou2" android:layout_marginStart="2.0dp" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="握把2" android:onClick="accessoriesTagShotWoba2" android:layout_marginStart="2.0dp" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="枪托2" android:onClick="accessoriesTagShotQiangtuo2" android:layout_marginStart="2.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="开镜" android:onClick="identifySightOn" android:layout_marginStart="2.0dp" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="蹲" android:onClick="identifySquat" android:layout_marginStart="2.0dp" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="趴" android:onClick="identifyLie" android:layout_marginStart="2.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="倍镜1" android:onClick="accessoriesTagShotSights1" android:layout_marginStart="2.0dp" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="倍镜2" android:onClick="accessoriesTagShotSights2" android:layout_marginStart="2.0dp" />
+        </LinearLayout>
+        <Button android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="清除识别截图" android:onClick="clearShotPic" android:layout_marginStart="2.0dp" />
+        <ImageView android:id="@id/img_accessoriesTag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_logo" android:layout_marginStart="10.0dp" />
+    </LinearLayout>
+</LinearLayout>

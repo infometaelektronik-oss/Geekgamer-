@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/tianmu_include_normal_action_bar" />
+    <ProgressBar android:id="@id/tianmu_library_pb_progress" android:layout_width="match_parent" android:layout_height="2.0dp" android:max="100" android:indeterminateOnly="false" style="?android:progressBarStyleHorizontal" />
+    <WebView android:id="@id/tianmu_webView" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

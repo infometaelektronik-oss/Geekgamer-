@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="50.0dp" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RadioButton android:textSize="13.0sp" android:textColor="@android:color/background_light" android:ellipsize="middle" android:gravity="center" android:id="@id/rb_config_name" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@drawable/radio_button_style" android:maxEms="32" android:singleLine="true" android:layout_centerVertical="true" />
+    <TextView android:textSize="11.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:id="@id/tv_activeconfig" android:background="@drawable/active_config_shape" android:layout_width="67.0dp" android:layout_height="30.0dp" android:text="@string/active_config" android:layout_centerVertical="true" android:layout_marginEnd="48.0dp" android:layout_alignParentEnd="true" />
+</RelativeLayout>

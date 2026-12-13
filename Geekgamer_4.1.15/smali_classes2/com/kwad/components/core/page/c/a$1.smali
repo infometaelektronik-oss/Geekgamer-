@@ -1,0 +1,308 @@
+.class final Lcom/kwad/components/core/page/c/a$1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/kwad/components/core/page/c/a;->aj()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic Ox:Lcom/kwad/components/core/page/recycle/e;
+
+.field final synthetic Oy:Lcom/kwad/components/core/page/c/a;
+
+.field final synthetic sh:Lcom/kwad/sdk/core/response/model/AdInfo;
+
+
+# direct methods
+.method constructor <init>(Lcom/kwad/components/core/page/c/a;Lcom/kwad/sdk/core/response/model/AdInfo;Lcom/kwad/components/core/page/recycle/e;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/kwad/components/core/page/c/a$1;->Oy:Lcom/kwad/components/core/page/c/a;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lcom/kwad/components/core/page/c/a$1;->sh:Lcom/kwad/sdk/core/response/model/AdInfo;
+
+    .line 4
+    .line 5
+    iput-object p3, p0, Lcom/kwad/components/core/page/c/a$1;->Ox:Lcom/kwad/components/core/page/recycle/e;
+
+    .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 3
+
+    .line 1
+    iget-object p1, p0, Lcom/kwad/components/core/page/c/a$1;->sh:Lcom/kwad/sdk/core/response/model/AdInfo;
+
+    .line 2
+    .line 3
+    invoke-static {p1}, Lcom/kwad/sdk/core/response/b/a;->aF(Lcom/kwad/sdk/core/response/model/AdInfo;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    const/16 v0, 0x32
+
+    .line 8
+    .line 9
+    const/4 v1, 0x1
+
+    .line 10
+    if-eqz p1, :cond_0
+
+    .line 11
+    .line 12
+    iget-object p1, p0, Lcom/kwad/components/core/page/c/a$1;->Ox:Lcom/kwad/components/core/page/recycle/e;
+
+    .line 13
+    .line 14
+    iget-object p1, p1, Lcom/kwad/components/core/page/recycle/e;->Kz:Lcom/kwad/components/core/e/d/c;
+
+    .line 15
+    .line 16
+    if-eqz p1, :cond_1
+
+    .line 17
+    .line 18
+    new-instance p1, Lcom/kwad/components/core/e/d/a$a;
+
+    .line 19
+    .line 20
+    iget-object v2, p0, Lcom/kwad/components/core/page/c/a$1;->Oy:Lcom/kwad/components/core/page/c/a;
+
+    .line 21
+    .line 22
+    invoke-virtual {v2}, Lcom/kwad/sdk/mvp/Presenter;->getActivity()Landroid/app/Activity;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v2
+
+    .line 26
+    invoke-direct {p1, v2}, Lcom/kwad/components/core/e/d/a$a;-><init>(Landroid/content/Context;)V
+
+    .line 27
+    .line 28
+    .line 29
+    const/4 v2, 0x0
+
+    .line 30
+    invoke-virtual {p1, v2}, Lcom/kwad/components/core/e/d/a$a;->ao(Z)Lcom/kwad/components/core/e/d/a$a;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p1
+
+    .line 34
+    invoke-virtual {p1, v2}, Lcom/kwad/components/core/e/d/a$a;->ap(Z)Lcom/kwad/components/core/e/d/a$a;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object p1
+
+    .line 38
+    invoke-virtual {p1, v1}, Lcom/kwad/components/core/e/d/a$a;->at(Z)Lcom/kwad/components/core/e/d/a$a;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p1
+
+    .line 42
+    iget-object v1, p0, Lcom/kwad/components/core/page/c/a$1;->Ox:Lcom/kwad/components/core/page/recycle/e;
+
+    .line 43
+    .line 44
+    iget-object v1, v1, Lcom/kwad/components/core/page/recycle/e;->adTemplate:Lcom/kwad/sdk/core/response/model/AdTemplate;
+
+    .line 45
+    .line 46
+    invoke-virtual {p1, v1}, Lcom/kwad/components/core/e/d/a$a;->aq(Lcom/kwad/sdk/core/response/model/AdTemplate;)Lcom/kwad/components/core/e/d/a$a;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object p1
+
+    .line 50
+    invoke-virtual {p1, v2}, Lcom/kwad/components/core/e/d/a$a;->ar(Z)Lcom/kwad/components/core/e/d/a$a;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object p1
+
+    .line 54
+    invoke-static {p1}, Lcom/kwad/components/core/e/d/a;->a(Lcom/kwad/components/core/e/d/a$a;)I
+
+    .line 55
+    .line 56
+    .line 57
+    iget-object p1, p0, Lcom/kwad/components/core/page/c/a$1;->Ox:Lcom/kwad/components/core/page/recycle/e;
+
+    .line 58
+    .line 59
+    iget-object p1, p1, Lcom/kwad/components/core/page/recycle/e;->adTemplate:Lcom/kwad/sdk/core/response/model/AdTemplate;
+
+    .line 60
+    .line 61
+    iget-object v1, p0, Lcom/kwad/components/core/page/c/a$1;->Oy:Lcom/kwad/components/core/page/c/a;
+
+    .line 62
+    .line 63
+    invoke-static {v1}, Lcom/kwad/components/core/page/c/a;->a(Lcom/kwad/components/core/page/c/a;)Lcom/kwad/components/core/widget/FeedVideoView;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object v1
+
+    .line 67
+    invoke-virtual {v1}, Lcom/kwad/sdk/widget/KSFrameLayout;->getTouchCoords()Lcom/kwad/sdk/utils/ac$a;
+
+    .line 68
+    .line 69
+    .line 70
+    move-result-object v1
+
+    .line 71
+    invoke-static {p1, v0, v1}, Lcom/kwad/sdk/core/adlog/c;->a(Lcom/kwad/sdk/core/response/model/AdTemplate;ILcom/kwad/sdk/utils/ac$a;)V
+
+    .line 72
+    .line 73
+    .line 74
+    return-void
+
+    .line 75
+    :cond_0
+    iget-object p1, p0, Lcom/kwad/components/core/page/c/a$1;->Ox:Lcom/kwad/components/core/page/recycle/e;
+
+    .line 76
+    .line 77
+    iget-object p1, p1, Lcom/kwad/components/core/page/recycle/e;->PT:Landroidx/recyclerview/widget/RecyclerView;
+
+    .line 78
+    .line 79
+    if-eqz p1, :cond_1
+
+    .line 80
+    .line 81
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Landroidx/recyclerview/widget/RecyclerView$Adapter;
+
+    .line 82
+    .line 83
+    .line 84
+    move-result-object p1
+
+    .line 85
+    if-eqz p1, :cond_1
+
+    .line 86
+    .line 87
+    iget-object p1, p0, Lcom/kwad/components/core/page/c/a$1;->Ox:Lcom/kwad/components/core/page/recycle/e;
+
+    .line 88
+    .line 89
+    iget-object p1, p1, Lcom/kwad/components/core/page/recycle/e;->PT:Landroidx/recyclerview/widget/RecyclerView;
+
+    .line 90
+    .line 91
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Landroidx/recyclerview/widget/RecyclerView$Adapter;
+
+    .line 92
+    .line 93
+    .line 94
+    move-result-object p1
+
+    .line 95
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->getItemCount()I
+
+    .line 96
+    .line 97
+    .line 98
+    move-result p1
+
+    .line 99
+    if-le p1, v1, :cond_1
+
+    .line 100
+    .line 101
+    iget-object p1, p0, Lcom/kwad/components/core/page/c/a$1;->Ox:Lcom/kwad/components/core/page/recycle/e;
+
+    .line 102
+    .line 103
+    iget-object p1, p1, Lcom/kwad/components/core/page/recycle/e;->PT:Landroidx/recyclerview/widget/RecyclerView;
+
+    .line 104
+    .line 105
+    invoke-virtual {p1, v1}, Landroidx/recyclerview/widget/RecyclerView;->scrollToPosition(I)V
+
+    .line 106
+    .line 107
+    .line 108
+    iget-object p1, p0, Lcom/kwad/components/core/page/c/a$1;->Ox:Lcom/kwad/components/core/page/recycle/e;
+
+    .line 109
+    .line 110
+    iget-object p1, p1, Lcom/kwad/components/core/page/recycle/e;->adTemplate:Lcom/kwad/sdk/core/response/model/AdTemplate;
+
+    .line 111
+    .line 112
+    iget-object v1, p0, Lcom/kwad/components/core/page/c/a$1;->Oy:Lcom/kwad/components/core/page/c/a;
+
+    .line 113
+    .line 114
+    invoke-static {v1}, Lcom/kwad/components/core/page/c/a;->a(Lcom/kwad/components/core/page/c/a;)Lcom/kwad/components/core/widget/FeedVideoView;
+
+    .line 115
+    .line 116
+    .line 117
+    move-result-object v1
+
+    .line 118
+    invoke-virtual {v1}, Lcom/kwad/sdk/widget/KSFrameLayout;->getTouchCoords()Lcom/kwad/sdk/utils/ac$a;
+
+    .line 119
+    .line 120
+    .line 121
+    move-result-object v1
+
+    .line 122
+    invoke-static {p1, v0, v1}, Lcom/kwad/sdk/core/adlog/c;->a(Lcom/kwad/sdk/core/response/model/AdTemplate;ILcom/kwad/sdk/utils/ac$a;)V
+
+    .line 123
+    .line 124
+    .line 125
+    :cond_1
+    return-void
+.end method

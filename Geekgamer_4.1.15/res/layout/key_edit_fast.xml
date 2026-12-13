@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/fast_cfg_ai_weapon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginStart="16.0dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="12.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ai_weapon_param_1" />
+                <TextView android:textSize="10.0sp" android:textColor="#999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="@string/ai_weapon_param_tip_1" />
+            </LinearLayout>
+            <com.padtool.geekgamer.widget.MySeekbar android:id="@id/msb_ai_weapon_range0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="14.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="12.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ai_weapon_param_2" />
+                <TextView android:textSize="10.0sp" android:textColor="#999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="@string/ai_weapon_param_tip_2" />
+            </LinearLayout>
+            <com.padtool.geekgamer.widget.MySeekbar android:id="@id/msb_ai_weapon_range1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="14.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="12.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ai_weapon_param_3" />
+                <TextView android:textSize="10.0sp" android:textColor="#999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="@string/ai_weapon_param_tip_3" />
+            </LinearLayout>
+            <com.padtool.geekgamer.widget.MySeekbar android:id="@id/msb_ai_weapon_range2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="14.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/fast_cfg_mouse_sensitivity" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginStart="16.0dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="12.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sight_sensitivity" />
+            </LinearLayout>
+            <com.padtool.geekgamer.widget.MySeekbar android:id="@id/msb_sight_sensitivity" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="14.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_mouse_pointer_sensitivity" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="12.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mouse_pointer_sensitivity" />
+            </LinearLayout>
+            <com.padtool.geekgamer.widget.MySeekbar android:id="@id/msb_mouse_sensitivity" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="14.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/fast_cfg_wasd_radius" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginStart="16.0dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="12.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_edit_wasd_radius" />
+            </LinearLayout>
+            <com.padtool.geekgamer.widget.MySeekbar android:id="@id/msb_wasd_radius" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="14.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

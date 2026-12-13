@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:tag="layout/my_fragment_0" android:background="@drawable/start_act_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:orientation="horizontal" android:id="@id/fl_login" android:visibility="gone" android:layout_width="match_parent" android:layout_height="56.0dp" android:layout_marginTop="48.0dp" android:layout_marginBottom="32.0dp">
+            <androidx.constraintlayout.utils.widget.ImageFilterView android:layout_gravity="center_vertical" android:id="@id/iv_avatar" android:layout_width="56.0dp" android:layout_height="56.0dp" android:src="@mipmap/ic_avatar" android:scaleType="centerCrop" android:layout_marginStart="20.0dp" app:roundPercent="1.0" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/color_title1" android:layout_gravity="center_vertical" android:id="@id/tv_user_name" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="92.0dp" />
+            <ImageView android:layout_gravity="end|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_next" android:layout_marginEnd="20.0dp" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/fl_myconfig" android:visibility="gone" android:layout_width="match_parent" android:layout_height="48.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_title1" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/m_my_config" android:layout_marginStart="16.0dp" />
+            <ImageView android:layout_gravity="end|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_next" android:layout_marginEnd="20.0dp" />
+        </FrameLayout>
+        <View android:id="@id/line_config" android:background="#d0d0d0" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.30000007dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="20.0dp" />
+        <FrameLayout android:id="@id/fl_guide" android:layout_width="match_parent" android:layout_height="48.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_title1" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/m_newbie_guide" android:layout_marginStart="16.0dp" />
+            <ImageView android:layout_gravity="end|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_next" android:layout_marginEnd="20.0dp" />
+        </FrameLayout>
+        <View android:id="@id/line_guide" android:background="#d0d0d0" android:layout_width="match_parent" android:layout_height="0.30000007dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="20.0dp" />
+        <FrameLayout android:id="@id/fl_qa" android:layout_width="match_parent" android:layout_height="48.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_title1" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/m_common_question" android:layout_marginStart="16.0dp" />
+            <ImageView android:layout_gravity="end|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_next" android:layout_marginEnd="20.0dp" />
+        </FrameLayout>
+        <View android:id="@id/line_qa" android:background="#d0d0d0" android:layout_width="match_parent" android:layout_height="0.30000007dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="20.0dp" />
+        <FrameLayout android:id="@id/fl_phone_info" android:layout_width="match_parent" android:layout_height="48.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_title1" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/m_local_information" android:layout_marginStart="16.0dp" />
+            <ImageView android:layout_gravity="end|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_next" android:layout_marginEnd="20.0dp" />
+        </FrameLayout>
+        <View android:background="#d0d0d0" android:layout_width="match_parent" android:layout_height="0.30000007dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="20.0dp" />
+        <FrameLayout android:visibility="gone" android:layout_width="match_parent" android:layout_height="48.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_title1" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="语言切换" android:layout_marginStart="16.0dp" />
+            <ImageView android:layout_gravity="end|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_next" android:layout_marginEnd="20.0dp" />
+        </FrameLayout>
+        <View android:background="#d0d0d0" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.30000007dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="20.0dp" />
+        <FrameLayout android:id="@id/fl_about" android:layout_width="match_parent" android:layout_height="48.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_title1" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/m_about" android:layout_marginStart="16.0dp" />
+            <ImageView android:layout_gravity="end|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_next" android:layout_marginEnd="20.0dp" />
+        </FrameLayout>
+        <View android:background="#d0d0d0" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.30000007dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="20.0dp" />
+        <FrameLayout android:visibility="gone" android:layout_width="match_parent" android:layout_height="48.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_title1" android:layout_gravity="center_vertical" android:id="@id/tv_appmodel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="智游精灵版本" android:layout_marginStart="16.0dp" />
+            <TextView android:layout_gravity="end|center" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="20.0dp" />
+        </FrameLayout>
+        <View android:background="#d0d0d0" android:layout_width="match_parent" android:layout_height="0.30000007dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="20.0dp" />
+        <FrameLayout android:id="@id/tv_resmanager" android:visibility="visible" android:layout_width="match_parent" android:layout_height="48.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_title1" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/m_res_manager" android:layout_marginStart="16.0dp" />
+            <ImageView android:layout_gravity="end|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_next" android:layout_marginEnd="20.0dp" />
+        </FrameLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

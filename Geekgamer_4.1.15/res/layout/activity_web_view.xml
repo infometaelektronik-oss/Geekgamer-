@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/video_fullView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.appcompat.widget.Toolbar android:id="@id/title_tool_bar" android:background="@color/white" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:contentInsetStartWithNavigation="0.0dp" app:layout_scrollFlags="scroll|enterAlways" app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+            <FrameLayout android:layout_width="30.0dp" android:layout_height="?actionBarSize">
+                <ImageView android:layout_gravity="center" android:id="@id/webview_close" android:layout_width="23.0dp" android:layout_height="wrap_content" android:src="@mipmap/nav_icon_back_nor" />
+            </FrameLayout>
+            <FrameLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="?actionBarSize">
+                <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black" android:ellipsize="marquee" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_gun_title" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" />
+            </FrameLayout>
+            <TextSwitcher android:id="@id/ts_title" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </androidx.appcompat.widget.Toolbar>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <WebView android:scrollbarSize="3.0dp" android:scrollbarThumbVertical="@color/tab_text" android:id="@id/webview_detail" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <ProgressBar android:id="@id/pb_progress" android:visibility="gone" android:layout_width="match_parent" android:layout_height="3.0dp" android:max="100" android:progress="0" android:progressDrawable="@drawable/process_bg" android:layout_alignParentTop="true" style="?android:progressBarStyleHorizontal" />
+        </RelativeLayout>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@mipmap/key_config_bar" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@android:color/background_light" android:id="@id/tv_property_edit_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:layout_centerVertical="true" android:layout_marginStart="36.0dp" />
+        <TextView android:textSize="14.0sp" android:textColor="@android:color/background_light" android:id="@id/tv_property_edit_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@android:color/background_light" android:id="@id/tv_property_edit_confirm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sure" android:layout_centerVertical="true" android:layout_marginEnd="36.0dp" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:background="@mipmap/key_config_menu" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <com.padtool.geekgamer.widget.SlowScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="10.0dp" android:layout_marginEnd="5.0dp">
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_property_item" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </com.padtool.geekgamer.widget.SlowScrollView>
+        </LinearLayout>
+        <RelativeLayout android:gravity="center" android:id="@id/rl_property_content" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="5.0" />
+    </LinearLayout>
+</LinearLayout>

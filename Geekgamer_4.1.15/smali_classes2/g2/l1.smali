@@ -1,0 +1,57 @@
+.class public final synthetic Lg2/l1;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Lh4/p;
+
+
+# instance fields
+.field public final synthetic a:Lcom/padtool/geekgamer/fragment/HongdingyiFragment;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/padtool/geekgamer/fragment/HongdingyiFragment;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lg2/l1;->a:Lcom/padtool/geekgamer/fragment/HongdingyiFragment;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lg2/l1;->a:Lcom/padtool/geekgamer/fragment/HongdingyiFragment;
+
+    .line 2
+    .line 3
+    check-cast p1, Ljava/lang/String;
+
+    .line 4
+    .line 5
+    check-cast p2, Ljava/lang/String;
+
+    .line 6
+    .line 7
+    invoke-static {v0, p1, p2}, Lcom/padtool/geekgamer/fragment/HongdingyiFragment;->f(Lcom/padtool/geekgamer/fragment/HongdingyiFragment;Ljava/lang/String;Ljava/lang/String;)Lz3/z;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p1
+
+    .line 11
+    return-object p1
+.end method

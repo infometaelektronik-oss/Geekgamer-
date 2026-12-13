@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:id="@id/layout_root" android:tag="layout/screen_state_0" android:background="@drawable/bg_ai_state" android:paddingLeft="4.0dp" android:paddingTop="2.0dp" android:paddingRight="4.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="8.0dp" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_gun" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="20.0dp" android:text="无" android:includeFontPadding="false" />
+    <View android:background="#ffffff" android:layout_width="0.5dp" android:layout_height="10.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" />
+    <TextView android:textSize="8.0dp" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_posture" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="站" android:includeFontPadding="false" />
+    <View android:background="#ffffff" android:layout_width="0.5dp" android:layout_height="10.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" />
+    <TextView android:textSize="8.0dp" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_sight" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="20.0dp" android:text="关镜" android:includeFontPadding="false" />
+    <View android:background="#ffffff" android:layout_width="0.5dp" android:layout_height="10.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" />
+    <TextView android:textSize="8.0dp" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_qiangkou" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="20.0dp" android:text="无" android:includeFontPadding="false" />
+    <View android:background="#ffffff" android:layout_width="0.5dp" android:layout_height="10.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" />
+    <TextView android:textSize="8.0dp" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_woba" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="20.0dp" android:text="无" android:includeFontPadding="false" />
+    <View android:background="#ffffff" android:layout_width="0.5dp" android:layout_height="10.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" />
+    <TextView android:textSize="8.0dp" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_qiangtuo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="20.0dp" android:text="无" android:includeFontPadding="false" />
+    <View android:background="#ffffff" android:layout_width="0.5dp" android:layout_height="10.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" />
+    <TextView android:textSize="8.0dp" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_backpack" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="关背包" android:includeFontPadding="false" />
+    <View android:background="#ffffff" android:layout_width="0.5dp" android:layout_height="10.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" />
+    <TextView android:textSize="8.0dp" android:textColor="#00ff47" android:gravity="center" android:id="@id/tv_range" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="20.0dp" android:text="0" android:includeFontPadding="false" />
+</LinearLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:layout_marginRight="6.0dp">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="15.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="15.0dp">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#333333" android:id="@id/tv_firmware_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/version_code" />
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#333333" android:id="@id/tv_version_code" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/tv_firmware_text" />
+            <TextView android:textSize="13.0sp" android:textColor="@android:color/white" android:id="@id/tv_new" android:background="@drawable/new_bg" android:paddingLeft="4.0dp" android:paddingRight="4.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:layout_marginTop="2.0dp" android:text="new" android:layout_toRightOf="@id/tv_version_code" />
+            <TextView android:textSize="18.0sp" android:textColor="#6a00ff" android:gravity="center" android:id="@id/tv_firmware_update" android:background="@drawable/firmware_update_bg" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/firmware_update" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#4d4d4d" android:id="@id/tv_version_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/version_info" android:layout_below="@id/tv_firmware_text" />
+            <TextView android:textSize="12.0sp" android:textColor="#4d4d4d" android:id="@id/tv_log" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:text="@string/none" android:layout_toLeftOf="@id/tv_firmware_update" android:layout_below="@id/tv_version_info" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <View android:background="#000000" android:layout_width="match_parent" android:layout_height="0.100000024dp" android:layout_marginTop="2.0dp" android:layout_marginBottom="2.0dp" />
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/common_titlebar" android:background="#ffffff" android:layout_width="match_parent" android:layout_height="72.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="bottom" android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="6.0dp">
+        <TextView android:textSize="19.0sp" android:textColor="#ff000000" android:gravity="center" android:id="@id/tv_common_titlebar_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/activation_pager" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/iv_common_titlebar_back" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@mipmap/app_ic_back" android:layout_marginStart="20.0dp" />
+    </RelativeLayout>
+</FrameLayout>

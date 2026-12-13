@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/bg_dialog" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="32.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="32.0dp" android:layout_marginBottom="16.0dp">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="48.0dp">
+            <TextView android:textSize="19.0sp" android:textColor="#ff000000" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bluetooth_rebond" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <ImageView android:layout_gravity="center" android:id="@id/iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/android_bluetooth_zh" android:scaleType="centerInside" />
+        <TextView android:textColor="#6450ff" android:layout_gravity="center_horizontal" android:id="@id/click_connect_bluetooth" android:background="@drawable/btn_start" android:paddingLeft="12.0dp" android:paddingTop="8.0dp" android:paddingRight="12.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0sp" android:layout_marginBottom="16.0sp" android:text="@string/click_connect_bluetooth" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_close" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_close" />
+    </FrameLayout>
+</LinearLayout>

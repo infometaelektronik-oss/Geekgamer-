@@ -1,0 +1,76 @@
+.class public final Lcom/geekwon/library_ai/core/MsgSwitch$Open;
+.super Lcom/geekwon/library_ai/core/MsgSwitch;
+
+
+# annotations
+.annotation build Landroidx/annotation/Keep;
+.end annotation
+
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/geekwon/library_ai/core/MsgSwitch;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Open"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u000c\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\u0008\u00c7\u0002\u0018\u00002\u00020\u0001B\u0007\u0008\u0002\u00a2\u0006\u0002\u0010\u0002\u00a8\u0006\u0003"
+    }
+    d2 = {
+        "Lcom/geekwon/library_ai/core/MsgSwitch$Open;",
+        "Lcom/geekwon/library_ai/core/MsgSwitch;",
+        "()V",
+        "library_ai_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x6,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lcom/geekwon/library_ai/core/MsgSwitch$Open;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcom/geekwon/library_ai/core/MsgSwitch$Open;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/geekwon/library_ai/core/MsgSwitch$Open;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lcom/geekwon/library_ai/core/MsgSwitch$Open;->INSTANCE:Lcom/geekwon/library_ai/core/MsgSwitch$Open;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-direct {p0, v0}, Lcom/geekwon/library_ai/core/MsgSwitch;-><init>(Lkotlin/jvm/internal/g;)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method

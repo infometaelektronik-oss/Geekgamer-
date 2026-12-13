@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@drawable/aigun_status_bar_shape" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:layout_marginStart="80.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/ll_aigun_status_bar_kownGun" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_marginBottom="2.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp">
+        <TextView android:textSize="@dimen/ai_gun_status_bar_textSize" android:textColor="@color/aigun_status_textColor" android:id="@id/tv_aigun_status_bar_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/unknown" />
+        <View android:layout_gravity="center_horizontal" android:background="@color/aigun_status_textColor" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginStart="4.0dp" />
+        <TextView android:textSize="@dimen/ai_gun_status_bar_textSize" android:textColor="@color/aigun_status_textColor" android:id="@id/tv_aigun_status_bar_gesture" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/yaqiang_up" android:layout_marginStart="4.0dp" />
+        <View android:layout_gravity="center_horizontal" android:background="@color/aigun_status_textColor" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginStart="4.0dp" />
+        <TextView android:textSize="@dimen/ai_gun_status_bar_textSize" android:textColor="@color/aigun_status_textColor" android:id="@id/tv_aigun_status_bar_sight" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sight_off" android:layout_marginStart="4.0dp" />
+        <View android:layout_gravity="center_horizontal" android:background="@color/aigun_status_textColor" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginStart="4.0dp" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_aigun_status_bar_peijian" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginStart="4.0dp">
+            <TextView android:textSize="@dimen/ai_gun_status_bar_textSize" android:textColor="@color/aigun_status_textColor" android:id="@id/tv_aigun_status_bar_muzzle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/none" />
+            <View android:layout_gravity="center_horizontal" android:background="@color/aigun_status_textColor" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginStart="4.0dp" />
+            <TextView android:textSize="@dimen/ai_gun_status_bar_textSize" android:textColor="@color/aigun_status_textColor" android:id="@id/tv_aigun_status_bar_grip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/none" android:layout_marginStart="4.0dp" />
+            <View android:layout_gravity="center_horizontal" android:background="@color/aigun_status_textColor" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginStart="4.0dp" />
+            <TextView android:textSize="@dimen/ai_gun_status_bar_textSize" android:textColor="@color/aigun_status_textColor" android:id="@id/tv_aigun_status_bar_butt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/none" android:layout_marginStart="4.0dp" />
+            <View android:layout_gravity="center_horizontal" android:background="@color/aigun_status_textColor" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginStart="4.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_aigun_bar_straight_click" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginStart="4.0dp">
+            <TextView android:textSize="@dimen/ai_gun_status_bar_textSize" android:textColor="@color/aigun_status_textColor" android:id="@id/tv_aigun_bar_straight_click" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ai_click" />
+            <View android:layout_gravity="center_horizontal" android:background="@color/aigun_status_textColor" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginStart="4.0dp" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/ai_gun_status_bar_textSize" android:textColor="@color/aigun_status_textColor" android:id="@id/tv_aigun_status_bar_range" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:layout_marginStart="4.0dp" />
+    </LinearLayout>
+</LinearLayout>

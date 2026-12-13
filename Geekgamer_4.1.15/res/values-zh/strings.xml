@@ -1,0 +1,1411 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="AK47">AK47</string>
+    <string name="AK47_function_introduce">AKM:压枪幅度范围为0~100，压枪幅度数值越高，压枪效果越强，游戏中按1（主武器）+F3或者2（副武器）+F3开启AKM枪压枪效果。</string>
+    <string name="CfgList_No_Found">配置列表未找到</string>
+    <string name="Check_type">检测版本</string>
+    <string name="Config_File_No_Exists">配置文件不存在</string>
+    <string name="Config_activing">配置写入中…</string>
+    <string name="Config_no_selected">配置没选中</string>
+    <string name="Config_point_too_many">配置点过多</string>
+    <string name="Config_write_exception">写入配置异常</string>
+    <string name="Config_write_fail">写入配置失败,原因可能配置点过多或者蓝牙没连接</string>
+    <string name="Config_write_over">写入配置成功</string>
+    <string name="Configid_was_Morethan">用户配置数量用完</string>
+    <string name="Configname_is_exit">配置文件名已经存在</string>
+    <string name="Equipment_name">设备名称</string>
+    <string name="Equipment_type">设备型号</string>
+    <string name="FPS">FPS</string>
+    <string name="Foreground_service_waring">游戏中请勿关闭此服务</string>
+    <string name="Head_CfgFile_No_Exists">总配置文件不存在</string>
+    <string name="It_is">当前为</string>
+    <string name="JL_OTA_CHECK">OTA校验中</string>
+    <string name="JL_OTA_UPDATING">OTA升级中</string>
+    <string name="LG_about_phone_open_developer">&lt;span style=color:red>点击软件信息,连续点击内部版本号10次&lt;/span>，直至系统弹出提示“您已经是开发人员!”</string>
+    <string name="Left_mouse_button_casting">鼠标左键施法</string>
+    <string name="MCU_update">是否升级新MCU</string>
+    <string name="MCU_update_failed">MCU升级失败</string>
+    <string name="My_Config">我的配置</string>
+    <string name="OTA_update">检测到新固件，是否升级</string>
+    <string name="OTA_update_failed">OTA升级失败</string>
+    <string name="Official_Config">官方配置</string>
+    <string name="Official_Config_cannot_commit">官方配置不允许提交</string>
+    <string name="Open_the_game_please">请打开游戏</string>
+    <string name="Perspective_mode">视角模式</string>
+    <string name="Save_as_configuration">将配置另存为</string>
+    <string name="Save_configuration">保存配置</string>
+    <string name="Screen_Projection_Setting">投屏设置</string>
+    <string name="Toped">已经置顶</string>
+    <string name="UsbModeNotSupport">有线模式，不支持该操作</string>
+    <string name="VerListNoDowned">版本列表未下载，请确保设备网络正常</string>
+    <string name="WASD_properties">WASD属性</string>
+    <string name="a_8s_reboot">请长按8秒重置设备后再试!</string>
+    <string name="a_activation_recognition">系统识别</string>
+    <string name="a_allow_background">允许完全后台行为</string>
+    <string name="a_allow_background_tip">不限制该应用在后台的运行，但会导致耗电量增加。</string>
+    <string name="a_application_information">应用信息</string>
+    <string name="a_ble_disconnect">蓝牙断开</string>
+    <string name="a_click_add">请按下按键添加</string>
+    <string name="a_click_up_desc">"模拟人手点击屏幕，抬起按键瞬间点击一次，不支持长按；
+一般与‘单次点击’搭配使用，用于设置两个相同按键，不会相互冲突。"</string>
+    <string name="a_clicks_desc">模拟人手连续点击屏幕</string>
+    <string name="a_connecting">连接中...</string>
+    <string name="a_down_desc">按下按键触发一系列动作的功能，一个宏最多支持16个子动作</string>
+    <string name="a_download">下载中</string>
+    <string name="a_download_failure">下载失败</string>
+    <string name="a_download_success">下载完成</string>
+    <string name="a_downup_desc">松开按键触发一系列动作的功能，一个宏最多支持16个子动作</string>
+    <string name="a_fire_desc">用于吃鸡类游戏的开火键，支持设置连点</string>
+    <string name="a_floating_window">悬浮窗权限</string>
+    <string name="a_floating_window_tip">此权限允许应用在其他应用上层显示，可能会影响其他应用的显示</string>
+    <string name="a_getotafile_failure">获取固件失败</string>
+    <string name="a_import_record">导入录制宏</string>
+    <string name="a_keyimport_macro">键导入宏</string>
+    <string name="a_location_information">位置信息</string>
+    <string name="a_location_information_tip">用于提供基于地理位置的功能或服务</string>
+    <string name="a_long_click_desc">模拟人手点击屏幕，支持按键长按</string>
+    <string name="a_look_over">查看</string>
+    <string name="a_moment_tips">请稍候</string>
+    <string name="a_name">名称</string>
+    <string name="a_noinput_combo">未输入连招,请点击取消</string>
+    <string name="a_noota_file">无升级固件</string>
+    <string name="a_norecord_macro">无录制宏</string>
+    <string name="a_permission_request">权限请求</string>
+    <string name="a_permission_request_subtitle">墨鱼游戏助手需要使用以下权限，请开启</string>
+    <string name="a_presson_desc">按住按键循环触发一系列动作的功能，一个宏最多支持16个子动作</string>
+    <string name="a_quick_view_app">快速查看应用详细信息</string>
+    <string name="a_rechoose_config">请重新选择配置</string>
+    <string name="a_record_time">录制时间</string>
+    <string name="a_screen_recognition">录屏识别</string>
+    <string name="a_sight_desc">用于吃鸡类游戏的开镜键，按下可以开启压枪</string>
+    <string name="a_start_upgrade">开始升级</string>
+    <string name="a_stop_gun_desc">用于暂停压枪效果，适用于吃鸡类换子弹键，切雷键等</string>
+    <string name="a_the_model_no_activate">录屏模式无需激活</string>
+    <string name="a_to_turn_on">去开启</string>
+    <string name="a_turn_desc">依次按下按键触发一系列动作的功能，一个宏最多支持16个子动作</string>
+    <string name="a_turned_on">已开启</string>
+    <string name="a_upgrade_cancel">升级取消</string>
+    <string name="a_upgrade_cancel_retry">固件升级取消,请重试!</string>
+    <string name="a_upgrade_failed">升级失败</string>
+    <string name="a_upgrade_failed_connect">固件升级失败,请连接蓝牙后重试!</string>
+    <string name="a_upgrade_failed_retry">固件升级失败,请重试!</string>
+    <string name="a_upgrade_success">升级成功!</string>
+    <string name="a_upgrade_success_reboot">固件升级成功,请重启设备使用.</string>
+    <string name="a_upgrading">升级中...</string>
+    <string name="a_usage_access">使用情况访问权限</string>
+    <string name="a_usage_access_tip">此权限允许应用跟踪其他应用使用行为和使用频率，以及运营商、语言设置及其他详细信息</string>
+    <string name="about">关于</string>
+    <string name="about_phone_open_developer">&lt;span style=color:red>请到系统设置找到版本号,连续点击版本号10次&lt;/span>，直至系统弹出提示“您现在已处于开发者模式”</string>
+    <string name="aboutgeekgamer">关于智游精灵</string>
+    <string name="accessories_bar">配件栏</string>
+    <string name="activate_method_tips">"1、有线激活需要使用数据线连接激活端口和手机激活；
+ 2、无线激活是安卓11及以上系统专用激活方式，通过输入配对码进行激活，需要连接WiFi热点。"</string>
+    <string name="activate_port">激活端口:</string>
+    <string name="activate_port_tips">"本功能只针对选择无线激活的用户，在激活完成后还提示未激活，请手动输入端口号
+ 提示：端口号在系统设置的【开发者选项】-【无线调试】页面的【IP地址和端口】项下方“:”后面的5位数字"</string>
+    <string name="activate_process">激活流程</string>
+    <string name="activate_step_five">5、如果没弹出激活成功,请拔插数据线</string>
+    <string name="activate_step_four">4、等待6秒,App会弹窗提示\"激活成功\"</string>
+    <string name="activate_step_one">1、建议使用原装数据线连接激活端口</string>
+    <string name="activate_step_one_ah">1、将数据线与转接头、和手柄如图连接（保证手柄电量充足）</string>
+    <string name="activate_step_one_aobing">1、按住手柄&lt;span style=color:red>BACK&lt;/span>键,并连接手柄电源线,手柄进入&lt;span style=color:red>激活模式&lt;/span>(若当前已连接电源线,需要拔出电源线,再按住&lt;span style=color:red>BACK&lt;/span>键后连接手柄电源线)</string>
+    <string name="activate_step_one_th15">1、将激活线与电源、手机和手柄如图连接：&lt;br /> - a.激活线的USB头连接电源&lt;br /> - b.激活线的micro/Type-c头接入手柄&lt;br /> - c.激活线的micro/Type-c头接入手机</string>
+    <string name="activate_step_three">3、当手机弹出\"允许USB调试\"提示,选中一律允许这台计算机进行调试,点击确定</string>
+    <string name="activate_step_two">2、当手机弹出USB连接方式时,选择&lt;span style=color:red>传输文件&lt;/span></string>
+    <string name="activate_step_two_huawei">2、当手机弹出USB连接方式时,选择&lt;span style=color:red>仅充电&lt;/span></string>
+    <string name="activate_wz_mapping_mode_step_five">5、等待6–10秒，App会弹窗提示激活成功”（如果没弹出激活成功，请拔插数据线）</string>
+    <string name="activate_wz_mapping_mode_step_four">4、当手机弹出“允许USB调试”提示，勾选“一律允许这台计算机进行调试”，点击确定</string>
+    <string name="activate_wz_mapping_mode_step_one">1、按下键盘Ctrl+F3，王座进入映射模式后连接蓝牙，在首页【点击激活】进入激活向导（若已是映射模式，请直接从第二步开始）</string>
+    <string name="activate_wz_mapping_mode_step_three">3、当手机弹出USB连接方式时，选择&lt;span style=color:red>传输文件&lt;/span></string>
+    <string name="activate_wz_mapping_mode_step_three_hw">3、当手机弹出USB连接方式时，选择&lt;span style=color:red>仅充电&lt;/span></string>
+    <string name="activate_wz_mapping_mode_step_two">2、通过原装数据线连接手机和激活端口，如图：</string>
+    <string name="activate_wz_step_four">4、等待6–10秒，App会弹窗提示“激活成功”（如果没弹出激活成功，请拔插数据线）</string>
+    <string name="activate_wz_step_one">1、通过原装数据线连接键鼠口和手机，如图：</string>
+    <string name="activate_wz_step_three">3、当手机弹出“允许USB调试”提示，勾选“一律允许这台计算机进行调试”，点击确定</string>
+    <string name="activate_wz_step_two">2、当手机弹出USB连接方式时，选择&lt;span style=color:red>传输文件&lt;/span></string>
+    <string name="activate_wz_step_two_hw">2、当手机弹出USB连接方式时，选择&lt;span style=color:red>仅充电&lt;/span></string>
+    <string name="activated">已激活</string>
+    <string name="activated_tip">注:重启手机后需要重新激活</string>
+    <string name="activation_pager">激活页面</string>
+    <string name="activator_failed">激活失败</string>
+    <string name="activator_successed">激活成功</string>
+    <string name="active">应用</string>
+    <string name="active_config">应用配置</string>
+    <string name="activing">激活中…</string>
+    <string name="ad_game_download_tips">"    远征2暂未安装，是否现在下载安装？
+    注：建议在Wifi环境下下载！"</string>
+    <string name="ad_game_download_title">远征2下载</string>
+    <string name="ad_jump">跳过</string>
+    <string name="adaptive_projection">适配红魔/一加/黑鲨投屏按键无效</string>
+    <string name="add">添加</string>
+    <string name="add_as">添加为</string>
+    <string name="add_config">添加配置</string>
+    <string name="add_key_tips">请按下按键进行添加</string>
+    <string name="add_wasd">添加为WASD</string>
+    <string name="added">已添加</string>
+    <string name="addgame">添加游戏</string>
+    <string name="ai_click">连点</string>
+    <string name="ai_click_adjust_tips">请开启连点功能后进行调节</string>
+    <string name="ai_click_title">连点</string>
+    <string name="ai_notice">智能压枪须知</string>
+    <string name="ai_peijian_switch_tips">关闭【配件识别】将不再识别枪械配件信息！包括枪口、握把、枪托配备信息</string>
+    <string name="ai_probe_sight">探头开镜识别</string>
+    <string name="ai_probe_sight_tips">需要在游戏设置中开启【探头自动开镜】</string>
+    <string name="ai_probe_sight_tips_title">探头开镜识别说明</string>
+    <string name="ai_quick_sight">准镜识别</string>
+    <string name="ai_sight_switch_tips">关闭【倍镜识别】将不再识别枪械倍镜信息！</string>
+    <string name="ai_sights_vibration">倍镜识别震动</string>
+    <string name="ai_touch_area">触摸下压区</string>
+    <string name="ai_touch_rect_ad_tips">"触摸下压区域说明：
+ 默认为右半屏，手柄按键开火时，手指在区域内触屏能够产生下压的动作。请根据操作习惯调整该区域。"</string>
+    <string name="ai_weapon_param">参数选择</string>
+    <string name="ai_weapon_param_1">压枪参数1</string>
+    <string name="ai_weapon_param_2">压枪参数2</string>
+    <string name="ai_weapon_param_3">压枪参数3</string>
+    <string name="ai_weapon_param_tip_1">按武器键+F1</string>
+    <string name="ai_weapon_param_tip_2">按武器键+F2</string>
+    <string name="ai_weapon_param_tip_3">按武器键+F3</string>
+    <string name="aigun_active_prompt_content">    智能压枪功能需要先激活，检测到未激活，是否前往激活？</string>
+    <string name="aigun_active_title">智能压枪激活</string>
+    <string name="aigun_go_active">去激活</string>
+    <string name="aigun_gun_left_probe">左探头</string>
+    <string name="aigun_gun_no_bullet">未装弹</string>
+    <string name="aigun_gun_rect1">枪械1</string>
+    <string name="aigun_gun_rect2">枪械2</string>
+    <string name="aigun_gun_rect_size">识别框大小</string>
+    <string name="aigun_gun_right_probe">右探头</string>
+    <string name="aigun_identify_prompt">"请完成以下设置：
+ 1、请分别拖动识别框至对应的游戏图标，识别框请勿重叠
+ 2、请恢复对应游戏图标大小及透明度为100%，并确保不被其它图标遮挡"</string>
+    <string name="aigun_identify_size_scale_prompt">"图标大小校准：
+ 1、此步骤前请先完成武器、配件框选操作
+ 2、请拾取武器放置主武器位置（建议M416）
+ 3、请为主武器配备任意握把
+ 4、配件大小校准前需要打开背包
+ 5、校准完成后退出即可"</string>
+    <string name="aigun_no_modify">无修改</string>
+    <string name="aigun_nolooger_prompt">不再提示</string>
+    <string name="aigun_peijian_identify_switch">配件识别</string>
+    <string name="aigun_prompt_content" formatted="false">" 1. 游戏全局灵敏度默认设置为［中］或［30%］灵敏度
+ 2. 恢复游戏默认键位：游戏设置->操作设置->选择第三种模式->自定义布局->重置键位（枪械框、蹲趴键透明度、大小务必为默认100%）
+ 3. 支持配件识别：打开背包关闭后快速识别枪械配件
+ 4. 压枪幅度不准情况下可按下“~键+W增大/S减小”进行参数修改
+ 5. ~键+F1可开启智能压枪/显示/隐藏参数框
+ 6. ~键+F2打开智能编辑框，~键+F3显示/隐藏悬浮页面
+ 7. 建议在开始游戏后开启智能压枪功能
+ 8. 若游戏过程中出现识别异常，请在悬浮窗中关闭后重开智能压枪功能 "</string>
+    <string name="aigun_prompt_title">智能压枪设置提示</string>
+    <string name="aigun_range_reset0">重置压枪参数</string>
+    <string name="aigun_range_reset1">重置</string>
+    <string name="aigun_range_reset_prompt">重置后智能压枪参数将全部恢复默认，请谨慎点击</string>
+    <string name="aigun_sensitivity_30">30%</string>
+    <string name="aigun_sensitivity_m">中</string>
+    <string name="aigun_sight_ad_down">63下</string>
+    <string name="aigun_sight_ad_up">63上</string>
+    <string name="aigun_sight_identify_switch">倍镜识别</string>
+    <string name="aigun_sight_opt_invalid">倍镜识别开启，操作无效</string>
+    <string name="aigun_sights_ad_tips">"1. 请先打开背包，进入背包校准，先将右侧“子弹”物品框对准游戏物品框；
+ 2. 选择下面需要框选校准的内容，框1对准上方枪械配件，框2对准下方枪械配件，并保存。框选请参考下图："</string>
+    <string name="aigun_sights_ad_warning">注：背包识别正常用户请点“取消”直接退出该页面</string>
+    <string name="aigun_size_calibration"><u>大小校准</u></string>
+    <string name="aigun_touch_adjust"><u>触摸下压区域自定义</u></string>
+    <string name="allow">允许</string>
+    <string name="allow_floatview_on_setting">"允许在“设置”上重叠显示
+ Allow screen overlays on Settings"</string>
+    <string name="already_owned">已拥有</string>
+    <string name="android_s_ai_weapon_tip">Android12适配中…</string>
+    <string name="answer1">"1.直玩模式不支持MTK的手机处理器 ,确认手机处理器型号不是MTK
+ 2.打开APP检测蓝牙连接正常
+ 3.查看 新手指引—>游戏界面设置, 根据 向导设置游戏
+ 4.屏幕是否翻转
+ 5.确认游戏界面和映射图标是否对齐,如果没对齐，需准确调整按键位置。"</string>
+    <string name="answer2">"若更换武器或者调整压枪参数，需要重新再次激活压枪效果。
+ 1+F1:主武器+打开压枪（冲锋枪压枪）
+ 1+F2:主武器+打开压枪（步枪压枪）
+ 1+F3:主武器+打开压枪（AK压枪）
+ 1+ESC:主武器+关闭压枪
+ 2+F1:副武器+打开压枪（冲锋枪压枪）
+ 2+F2:副武器+打开压枪（步枪压枪）
+ 2+F3:副武器+打开压枪（AK压枪）
+ 2+ESC:副武器+关闭压枪"</string>
+    <string name="answer3">点击鼠标中键可呼出鼠标，同样操作可取消指针（呼出指针后，键盘会失效，取消可恢复）</string>
+    <string name="answer4">按下ctrl+X即可</string>
+    <string name="answer5">将游戏内设置“载具模式”为第二种</string>
+    <string name="answer6">不开镜开枪，点击R键可取消压枪效果，开镜自动恢复压枪效果</string>
+    <string name="answer8">"由于游戏适配问题，部分机型开车与不开车时的轮盘位置不一致，导致开车时右偏现象，解决办法如下：
+ 1、进入游戏后，在训练场驾驶车辆，编辑智游精灵配置，挪动WASD键位置于开车轮盘相同
+ 2、打开游戏设置—自定义布局—将轮盘位置往左微调到与映射的WASD键一致即可。"</string>
+    <string name="app_can_update">应用可更新</string>
+    <string name="app_deleted">应用已经删除</string>
+    <string name="app_downloading">应用下载中…</string>
+    <string name="app_exit">退出应用</string>
+    <string name="app_name">智游精灵</string>
+    <string name="app_name_beta">墨鱼尝鲜版</string>
+    <string name="app_name_debug">墨鱼游戏助手⋅测试版</string>
+    <string name="app_name_global">墨鱼游戏助手全球</string>
+    <string name="app_name_screen">墨鱼</string>
+    <string name="app_name_trial">墨鱼游戏助手体验</string>
+    <string name="app_update">检测到新版本</string>
+    <string name="app_updated">应用已最新</string>
+    <string name="app_version">App版本</string>
+    <string name="apply">应用</string>
+    <string name="apply_success">应用成功</string>
+    <string name="appversionname">应用版本</string>
+    <string name="are_you_sure_exit_app">你确定退出应用吗?</string>
+    <string name="auto_shoot_mode">自动连发模式</string>
+    <string name="auto_shoot_mode_hint">自动连发模式，不支持鼠标关联 ！！</string>
+    <string name="back_to_app">返回应用</string>
+    <string name="banner_jump">跳过</string>
+    <string name="banner_not_tip">不再提示</string>
+    <string name="banner_open_game">打开游戏</string>
+    <string name="banner_step_four">灵敏度设置</string>
+    <string name="banner_step_one">游戏操作设置</string>
+    <string name="banner_step_three">载具设置</string>
+    <string name="banner_step_two">布局重置设置</string>
+    <string name="banner_test">测试</string>
+    <string name="bind_email">邮箱绑定</string>
+    <string name="bind_phone">手机绑定</string>
+    <string name="blackshark_about_phone_open_developer">&lt;span style=color:red>[我的设备]->[全部参数]->连续点击[JOYUI版本]10次&lt;/span>，直至系统弹出提示“您现在已处于开发者模式”</string>
+    <string name="bluetooth_cab_mode_tip">需要用数据线连上手机才可以畅玩</string>
+    <string name="bluetooth_mt_mode">蓝牙有线模式</string>
+    <string name="bluetooth_rebond">蓝牙重绑定</string>
+    <string name="boot_device_connect_timeout">连接超时,请到设备信息界面点扫描设备升级</string>
+    <string name="boot_scan_timeout">扫描升级设备超时</string>
+    <string name="buqiang">步枪</string>
+    <string name="buqiang_function_introduce">步枪:压枪幅度范围为0~100，压枪幅度数值越高，压枪效果越强，游戏中按1（主武器1）+F2或者2（副武器）+F2开启步枪压枪效果。</string>
+    <string name="butt1">枪托1</string>
+    <string name="butt2">枪托2</string>
+    <string name="butt_qt">枪托</string>
+    <string name="butt_tsb">托腮板</string>
+    <string name="butt_zsqt">战术</string>
+    <string name="buttstock">枪托</string>
+    <string name="c_argument">参数</string>
+    <string name="c_cancel">取消</string>
+    <string name="c_cannot_add">此按键不能再添加</string>
+    <string name="c_cannot_same">绑定按键不支持相同按键</string>
+    <string name="c_cannot_same_bind">不能和指针绑定键相同</string>
+    <string name="c_cannot_same_btn">不支持相同按键</string>
+    <string name="c_cannot_same_stop">终止键不支持相同按键</string>
+    <string name="c_down_up_desc">按下和抬起按键瞬间各点击一次屏幕，适用于页面的开关，战绩查看等</string>
+    <string name="c_end">终</string>
+    <string name="c_fps_subweapon_desc">用于吃鸡类游戏副武器键</string>
+    <string name="c_id_masking">ID遮挡</string>
+    <string name="c_key_combination_editing">组合键编辑</string>
+    <string name="c_most_16">最多支持16个宏动作</string>
+    <string name="c_no_macro_action">无宏动作按键</string>
+    <string name="c_replace">替换</string>
+    <string name="c_save_as">另存</string>
+    <string name="c_slide_key_limit">最多支持8个滑动按键</string>
+    <string name="cable_play_model">有线模式</string>
+    <string name="calibrate_result">校准结果</string>
+    <string name="can_open_bluetooth">是否允许打开外设蓝牙</string>
+    <string name="cancel">取消</string>
+    <string name="cancellation_of_skills_model">取消技能模式</string>
+    <string name="cancellation_of_skills_model_function_introduce">一般用于王者荣耀中，将该键设置到取消技能位置，施法途中突然想取消施法时，先按下取消技能键，再松开技能键，达到取消技能效果。</string>
+    <string name="cfg_clear_prompt">清除配置后请关闭应用，请重启应用加载配置</string>
+    <string name="cfg_page_common_param">快捷设置</string>
+    <string name="cfg_page_key_add">添加</string>
+    <string name="cfg_page_key_delete">删除</string>
+    <string name="cfg_page_key_edit">编辑</string>
+    <string name="cfg_page_select">配置页面选择</string>
+    <string name="cfg_page_select_advanced_mode">高级模式</string>
+    <string name="cfg_page_select_advanced_mode_tips">当前为【高级模式】，支持按键的全功能属性设置</string>
+    <string name="cfg_page_select_fast_mode">极速模式</string>
+    <string name="cfg_page_select_fast_mode_tips">当前为极速模式描述，当前为极速模式描述，当前为极速模式描述</string>
+    <string name="cfg_page_select_simple_mode">简易模式</string>
+    <string name="cfg_page_select_simple_mode_tips">当前为【极简模式】，支持便捷易懂的按键属性设置，目前开放的游戏：和平精英/PUBG</string>
+    <string name="change_config">调整配置</string>
+    <string name="change_nick">修改昵称</string>
+    <string name="change_pwd">修改密码</string>
+    <string name="character_position_attribute">人物位置属性</string>
+    <string name="check_newversion">检测到固件新版本：</string>
+    <string name="checkfloathint">请允许获取悬浮窗权限，应用才能正常运行。</string>
+    <string name="checkusagehint">请允许获取系统应用运行状态权限，应用才能正常运行。</string>
+    <string name="chongfengqiang">冲锋枪</string>
+    <string name="chongfengqiang_function_introduce">冲锋枪:压枪幅度范围为0~100，压枪幅度数值越高，压枪效果越强，游戏中按1（主武器）+F1或者2（副武器）+F1开启冲锋枪压枪效果。</string>
+    <string name="click_connect_bluetooth">点击连接蓝牙</string>
+    <string name="click_to_view">点击查看>></string>
+    <string name="close">关闭</string>
+    <string name="close_cancel">关闭&amp;取消</string>
+    <string name="close_normal_button">关闭普通按键效果</string>
+    <string name="close_screening">关闭投屏</string>
+    <string name="combi_key_hint_a1">按键2不触发：只响应A，A+B组合键两个映射点</string>
+    <string name="combi_key_hint_ab">按键均触发： A，B , A+B三个映射点会同时响应</string>
+    <string name="combi_key_hint_ab1">单按键不触发：只响应A+B一个组合键映射点</string>
+    <string name="combi_key_hint_b1">按键1不触发：只响应B，A+B组合键两个映射点</string>
+    <string name="combi_key_hint_sub">同时按下A,B触发组合键A+B时</string>
+    <string name="combi_key_hint_title">组合键支持多种触发方式：</string>
+    <string name="commit_config_app_name">智游提交配置</string>
+    <string name="commit_config_user_app_name">智游用户提交配置</string>
+    <string name="commit_fail">提交失败</string>
+    <string name="commit_success">提交成功</string>
+    <string name="commom_question">常见问题</string>
+    <string name="common_handle_answer_eight">"（1）先打开一个手柄蓝牙，通过智游精灵app连接蓝牙并进入游戏，应用配置
+ （2）打开第二个手柄蓝牙，通过智游精灵app连接蓝牙，智游精灵会识别第二个手柄的蓝牙连接，进入游戏并应用配置
+ （3）两个手柄可同时使用了"</string>
+    <string name="common_handle_answer_eleven">"（1）确认手机是否开启了“悬浮球”功能，若有，先在设置中关闭该功能，重新插入USB线，再次尝试激活
+ （2）第一个步骤无法解决问题，则可能是智游精灵APP遮挡引起，先关闭智游精灵APP，重新插入USB线，再次尝试激活"</string>
+    <string name="common_handle_answer_five">"（1）打开按键测试页，按下按键，查看是否有白点
+ （2）由于手机分辨率差异，宏动作容易存在偏差问题，需要进行微调:
+进入游戏训练营—点击悬浮窗—【编辑配置】—点击按键进入【按键编辑页面】—【宏定义】—【编辑宏】—【挪动图标位置】—确定保存"</string>
+    <string name="common_handle_answer_four">"（1）上下压枪幅度主要由游戏配置里的【压枪参数】和游戏设置中开火镜头灵敏度进行控制
+ （2）目前手柄仅支持设置一个压枪参数，因此适配不同的枪和倍镜，需要到游戏设置调节开火镜头灵敏度
+ （3）开火时枪口往上飘就增大对应倍镜开火镜头灵敏度，往下飘就减小开火镜头灵敏度
+ （4）压枪时左右抖，需要开启游戏陀螺仪，通过陀螺仪去解决问题"</string>
+    <string name="common_handle_answer_nine">双控模式即支持手柄按键和手触屏同时作用于手机屏幕上，两者之间可以共存，不会互相冲突</string>
+    <string name="common_handle_answer_one">"（1）取消配对蓝牙
+ （2）重启手柄
+ （3）重新打开手机蓝牙搜索连接"</string>
+    <string name="common_handle_answer_seven">"（1）将【智游精灵】应用加入白名单
+ （2）检查【智游精灵】悬浮窗权限是否打开
+ （3）若打开的情况下出现异常，尝试将悬浮窗权限关闭后重新打开，重启app看是否恢复，不能恢复需要重启手机（主要为oppo手机)
+ （4）关闭后台电池优化"</string>
+    <string name="common_handle_answer_six">"（1）正常激活状态，连接激活端口和手机，手机会处于充电状态，且手机会弹出USB调试窗口
+ （2）手柄电量保持充足
+ （3）使用手机原装数据线连接
+ （4）激活时晃动一下手柄激活口，以防激活端口松动导致接触不良
+ （5）检查激活需要打开的选项是否被关闭
+ （6）若以上条件均达到要求，仍无反应，联系客服解决"</string>
+    <string name="common_handle_answer_ten">手柄处于压枪模式下，不建议使用手柄进行丢雷动作，用户可用手直接操作，完成丢雷的动作</string>
+    <string name="common_handle_answer_three">"（1）编辑配置，点击开火键（默认为A），查看按键属性是否选择开火键，压枪参数是否设置
+ （2）拖动开火键图标A与游戏开火键图标对齐
+ （3）短按手柄开机键1s切换，手柄切换到压枪模式（蓝牙指示灯常亮
+ （4）安卓：手指触摸手机右半边屏，开火，查看压枪效果
+ （5）空手打拳视角下滑，说明当前压枪模式正常"</string>
+    <string name="common_handle_answer_two">"（1）连接蓝牙，添加游戏并进入游戏
+ （2）点击【悬浮窗】-【调整配置】，会进入编辑配置页面
+ （3）添加按键：长按屏幕，出现红色问号，按下手柄按键，会出来对应的按键图标
+ （4）点击添加的图标，进入到【按键属性编辑页面】
+ （5）设置按键属性为【压枪模式】，选择开火键，调节压枪幅度，连点可根据需要调节
+ （6）建议应用官方配置拖动图标位置"</string>
+    <string name="common_handle_question_eight">怎么同时使用两个手柄？</string>
+    <string name="common_handle_question_eleven">提示“由于某个应用遮挡了权限请求界面…”，怎么解决？</string>
+    <string name="common_handle_question_five">王者的一键连招/一键购买配置没有效果？</string>
+    <string name="common_handle_question_four">压枪不稳，怎么解决?</string>
+    <string name="common_handle_question_nine">双控模式是什么意思？</string>
+    <string name="common_handle_question_one">蓝牙无法连接怎么办？</string>
+    <string name="common_handle_question_seven">悬浮窗和配置异常消失，怎么解决？</string>
+    <string name="common_handle_question_six">按照激活步骤无法激活，如何解决？</string>
+    <string name="common_handle_question_ten">丢雷的时候视角向下，怎么解决？</string>
+    <string name="common_handle_question_three">无法压枪，怎么解决？</string>
+    <string name="common_handle_question_two">怎么调整配置?</string>
+    <string name="common_problem">常见问题</string>
+    <string name="complete">完成</string>
+    <string name="config_does_not_exist">配置不存在</string>
+    <string name="config_remote_gun">枪</string>
+    <string name="config_remote_item_desc">分辨率</string>
+    <string name="config_remote_key">键</string>
+    <string name="config_remote_macro">宏</string>
+    <string name="configname_cannot_space">配置名不允许有空格</string>
+    <string name="configname_isempty">配置名不能为空</string>
+    <string name="confirm">确定</string>
+    <string name="continuous_click">连续点击</string>
+    <string name="continuous_click_function_introduce">连续点击:按住按键后可实现连续快速点击的效果；例：和平精英里SKS射手步枪的速点，M16A4，Mini连发等。注:游戏开高帧率效果更好,默认次数连续点击33次,点击速度的快慢不同手机不同的帧率会有差异,属于正常现象。</string>
+    <string name="copied">已拷貝</string>
+    <string name="copy_info">一键复制信息</string>
+    <string name="copy_success">复制成功</string>
+    <string name="copyright">深圳市智玩创新科技有限公司版权所有</string>
+    <string name="create_random">生成随机码</string>
+    <string name="current_version">当前固件版本：</string>
+    <string name="d_closeDebug">关闭调试模式</string>
+    <string name="d_openDebug">打开调试模式</string>
+    <string name="data_clear">清除</string>
+    <string name="data_read_failed">数据读取失败，请重试</string>
+    <string name="datareading">数据加载中…</string>
+    <string name="deferred_response">延时响应</string>
+    <string name="define_hint">点击“+”和“-”设置宏动作数量，选中按键后，点击编辑宏设置事件。，点击编辑宏设置事件</string>
+    <string name="define_link_right_rocker_function_introduce">右摇杆默认用于关联指向性技能控制技能的释放方向或者查看视野。</string>
+    <string name="delay_out_time">延时响应时间</string>
+    <string name="delay_time">延时时间</string>
+    <string name="delete">删除</string>
+    <string name="delete_or_not">是否删除?</string>
+    <string name="delete_success">删除成功</string>
+    <string name="developer_guide_title">若有以下选项，请全部勾选</string>
+    <string name="developer_mode">开发者模式</string>
+    <string name="device_back_in_connection">设备回连中</string>
+    <string name="device_connect">设备已连接</string>
+    <string name="device_disconnect">设备未连接</string>
+    <string name="device_info">设备信息</string>
+    <string name="device_info_permission">设备信息权限</string>
+    <string name="device_info_permission_tip">允许查看设备信息内容</string>
+    <string name="device_mode_switch_failed">模式切换失败，请重试</string>
+    <string name="device_mode_switching">设备模式切换中......</string>
+    <string name="device_type_pad">平板</string>
+    <string name="device_type_phone">手机</string>
+    <string name="device_version_is_new">设备版本已最新</string>
+    <string name="devices_activation">激活状态</string>
+    <string name="devices_firmware">固件版本</string>
+    <string name="devices_info">设备信息</string>
+    <string name="devices_mode">连接模式</string>
+    <string name="devices_model">设备型号</string>
+    <string name="devices_name">设备名称</string>
+    <string name="direct_play_mode">直玩模式</string>
+    <string name="direct_play_mode_tip">无需激活即可畅玩游戏。</string>
+    <string name="direct_play_opened">支持官方原生态游戏</string>
+    <string name="down_sliding_screen_function_introduce">向下划屏：模拟人手往下划动屏幕。</string>
+    <string name="down_sliding_screen_mode">向下划屏模式</string>
+    <string name="downloadfailed">下载文件失败</string>
+    <string name="downloading_firmware">下载固件中</string>
+    <string name="drop_key">终止键:</string>
+    <string name="drop_key_function_introduce">宏终止键:宏开始后，按下宏终止键，将中断之后所有的宏动作的触发。在王者荣耀中，当选择松开按键触发宏连招的时候，按住宏按键时第一个宏动作（技能）进入瞄准状态，如果想取消整个宏的触发，需要宏终止键和取消技能一致，（默认为A),若取消技能键为A，宏终止键为B,则A只能取消第一个瞄准的宏动作（技能），B只能取消后面宏动作的触发，不能取消第一个宏动作的触发。</string>
+    <string name="duration">持续时间</string>
+    <string name="dynamic_adjust_apply_success">应用/保存成功</string>
+    <string name="dynamic_adjust_ratio">调整比例</string>
+    <string name="dynamic_cancel_edit_tips">确定取消当前编辑吗？</string>
+    <string name="dynamic_cancel_reset_tips">确定重置到默认值吗？</string>
+    <string name="dynamic_cost_time">耗时</string>
+    <string name="dynamic_enter_no_weapon_tips">未识别枪械</string>
+    <string name="dynamic_range_reset_success">重置成功</string>
+    <string name="edit_ai_param">压枪参数</string>
+    <string name="edit_bluetoothname">请输入蓝牙名称</string>
+    <string name="edit_configname">编辑配置名</string>
+    <string name="edit_key_properties">编辑按键属性</string>
+    <string name="edit_macro">编辑宏</string>
+    <string name="eightfold">8倍镜</string>
+    <string name="enter_bluetooth_null">输入蓝牙名不能为空</string>
+    <string name="err_1">账号或密码错误</string>
+    <string name="err_2">重复注销</string>
+    <string name="err_3">注销失败</string>
+    <string name="et_bluetoothname_hint">请输入4至16位数字或字母</string>
+    <string name="exclusive_mode">独占模式</string>
+    <string name="exclusive_mode_function_introduce">独占关联：移动摇杆施法英雄不会跟着移动，而是站在原地，比较适合法师的预瞄性技能。</string>
+    <string name="exit">退出</string>
+    <string name="explanation_of_preventing_visual_angle_failure">防视角失灵说明:</string>
+    <string name="explanation_of_preventing_visual_angle_failure_five">5、重置时间:即模拟人手离开屏幕的时间,如果勾选防失灵选项后还会出卡死可以适量增大重置时间,不建议修改太大.</string>
+    <string name="explanation_of_preventing_visual_angle_failure_four">4、按下/抬起+重置鼠标+重置WASD:一般用于鼠标、WASD都失灵的情况:如上下车.</string>
+    <string name="explanation_of_preventing_visual_angle_failure_one">1、按下/抬起防视角失灵单选无效,需要结合重置WASD/鼠标使用.</string>
+    <string name="explanation_of_preventing_visual_angle_failure_six">6、部分旧版本设备不支持此处的防视角失灵,仅支持FPS中的防视角失灵,敬请期待设备版本更新~</string>
+    <string name="explanation_of_preventing_visual_angle_failure_three">3、按下/抬起+重置WASD:一般用于WASD失灵情况:如跳伞.</string>
+    <string name="explanation_of_preventing_visual_angle_failure_two">2、按下/抬起+重置鼠标:一般用于鼠标失灵情况：如竞技复活、取消掷雷、开镜、物品拾取等卡视角.</string>
+    <string name="export_macro">导出宏</string>
+    <string name="export_macro_success">导出宏成功</string>
+    <string name="external_cache_dir_not_exist">获取外部缓存文件夹失败</string>
+    <string name="f1_hint">快捷键:武器键 + F1</string>
+    <string name="f2_hint">快捷键:武器键 + F2</string>
+    <string name="f3_hint">快捷键:武器键 + F3</string>
+    <string name="fang_zhi_shi_jiao_qia_si">防止视角卡死模式</string>
+    <string name="fang_zhi_shi_jiao_qia_si_function_introduce">视角卡死模式，即上下车，舔包，丢手雷取消时，出现移动视角无法移动问题，设置成防视角卡死模式，默认触发一次点击屏幕再移动视角，防止视角卡死，设置成功后，上下车等移动鼠标视角不会出现视角卡死情况。</string>
+    <string name="feedback">反馈</string>
+    <string name="fenghao_tip">温馨提示:开启连点功能可能会导致游戏方管制,建议严格根据不同游戏政策选择使用。</string>
+    <string name="firearms">枪械识别</string>
+    <string name="firekey">开火键</string>
+    <string name="firekey_function_introduce">开火键:将该键移动到开火键的位置，此时该键图标变红，游戏中开火后自动触发压枪效果，压枪幅度跟随自己所调整的数值变化而变化，连续点击次数范围为0~33，长按开火键不动时触发设置次数相对应的连点效果。</string>
+    <string name="firmware_update">固件更新</string>
+    <string name="firmware_upgrade">固件升级</string>
+    <string name="firmware_version">固件版本</string>
+    <string name="firmware_version_code">固件版本号：</string>
+    <string name="first_ai_notice">1.需要录屏权限才能开启智能压枪</string>
+    <string name="fitting_rect">配件框选</string>
+    <string name="float_permission_tips">    智游精灵需要悬浮窗、读取应用使用情况和完全后台行为权限，是否现在去开启？</string>
+    <string name="float_request_tips">    智游精灵需要悬浮窗权限，是否现在去开启？</string>
+    <string name="float_usage_request_tips">    智游精灵需要悬浮窗和读取应用使用情况权限，是否现在去开启？</string>
+    <string name="footer_retry">重试</string>
+    <string name="forget_pwd">忘记密码？</string>
+    <string name="fourfold">4倍镜</string>
+    <string name="function_introduction">功能介绍</string>
+    <string name="functon_tip_title">功能说明</string>
+    <string name="fuwuqi">副武器键</string>
+    <string name="fuwuqi_function_introduce">副武器键:将该键移动到背包主武器2键的范围，此时该键图标变红，按下2+（F1冲锋枪，F2步枪，F3AK）触发压枪效果，压枪幅度跟随自己所调整的数值变化而变化。</string>
+    <string name="game_activity_settings">查看更多设置 >></string>
+    <string name="game_activity_settings_title">游戏界面设置</string>
+    <string name="game_sensitivity">灵敏度:</string>
+    <string name="game_sensitivity_prompt_30" formatted="false">30%灵敏度需要将游戏开火镜头灵敏度中“红点、全息、2倍、3倍、4倍、6倍”设置参数为30%</string>
+    <string name="game_sensitivity_prompt_m">中灵敏度需要设置游戏默认全局灵敏度为【中】</string>
+    <string name="game_sensitivity_set">游戏灵敏度</string>
+    <string name="geekgamer_name">智游精灵</string>
+    <string name="geekgamer_name_debug">智游精灵内测</string>
+    <string name="geekgamer_name_global">智游精灵全球</string>
+    <string name="geekgamer_name_trial">智游精灵畅玩</string>
+    <string name="gesture_recognition">状态识别:</string>
+    <string name="get_local_information">本机信息获取</string>
+    <string name="get_mobile_info">本机信息获取</string>
+    <string name="get_mobile_info_tip">是否允许“智游精灵”查看本机的设备信息、本机信息、权限信息</string>
+    <string name="get_sms">获取验证码</string>
+    <string name="grip">握把</string>
+    <string name="grip1">握把1</string>
+    <string name="grip2">握把2</string>
+    <string name="grip_bjswb">半截式</string>
+    <string name="grip_czwb">垂直</string>
+    <string name="grip_mzwb">拇指</string>
+    <string name="grip_qxwb">轻型</string>
+    <string name="grip_zjqwb">直角前</string>
+    <string name="guide">不会玩?点这里</string>
+    <string name="hand_device">手柄设备</string>
+    <string name="harmony_system_ver">鸿蒙版本</string>
+    <string name="hide_ai_float_view">隐藏悬浮窗</string>
+    <string name="hide_ai_float_view_tips">隐藏悬浮球和智能编辑窗，设置功能时需开启此选项</string>
+    <string name="hide_config">隐藏配置</string>
+    <string name="hint_nick">请输入昵称</string>
+    <string name="hint_phone">请输入手机号</string>
+    <string name="history_Version">历史版本</string>
+    <string name="hit_count">每次点击次数</string>
+    <string name="hold_down_the_loop">按下循环</string>
+    <string name="hold_down_the_loop_function_introduce">按下循环:按住按键使宏循环进行，松开按键宏停止。</string>
+    <string name="hongdingyi">宏定义</string>
+    <string name="hongdingyi_function_introduce">宏是指多个按键组合在一起，作为一个单独指令完成一系列操作。即按下一个按键，实现多个按键连续按下的效果。宏中每一次的按键操作为宏动作，可以分别调整每个宏动作的映射属性和宏时间，一个宏最多支持16个宏动作。</string>
+    <string name="host_device">主机设备</string>
+    <string name="huanzidan">换子弹键</string>
+    <string name="huanzidan_function_introduce">换子弹键:将该键移动到换子弹键的位置，此时该键图标变红，游戏中按下换子弹键自动暂停压枪效果，防止不开镜压枪，开车按加速，长按丢雷时等自动触发屏幕下滑效果。</string>
+    <string name="huanzidanhint">换弹自动暂停压枪，防止不开镜压枪</string>
+    <string name="huawei_handle_answer_eight">"（1）将【智游精灵】应用加入白名单
+ （2）检查【智游精灵】悬浮窗权限是否打开
+ （3）若打开的情况下出现异常，尝试将悬浮窗权限关闭后重新打开，重启app看是否恢复，不能恢复需要重启手机
+ （4）关闭后台电池优化"</string>
+    <string name="huawei_handle_answer_eleven">"（1）先打开一个手柄蓝牙，通过智游精灵app连接蓝牙并进入游戏，应用配置
+ （2）打开第二个手柄蓝牙，通过智游精灵app连接蓝牙，智游精灵会识别第二个手柄的蓝牙连接，进入游戏并应用配置
+ （3）两个手柄可同时使用了"</string>
+    <string name="huawei_handle_answer_five">"（1）编辑配置，点击开火键，查看按键属性是否选择开火键，压枪参数是否设置
+ （2）拖动开火键图标A与游戏开火键图标对齐
+ （3）短按手柄开机键1s切换，手柄切换到压枪模式（蓝牙指示灯常亮）
+ （4）安卓：手指触摸手机右半边屏，开火，查看压枪效果
+ （5）空手打拳视角下滑，说明当前压枪模式正常"</string>
+    <string name="huawei_handle_answer_four">"（1）连接蓝牙，添加游戏并进入游戏
+ （2）点击【悬浮窗】-【调整配置】，会进入编辑配置页面
+ （3）添加按键：长按屏幕，出现红色问号，按下手柄按键，会出来对应的按键图标
+ （4）点击添加的图标，进入到【按键属性编辑页面】
+ （5）设置按键属性为【压枪模式】，选择开火键，调节压枪幅度，连点可根据需要调节。
+ （6）建议应用官方配置拖动图标位置"</string>
+    <string name="huawei_handle_answer_nine">手柄处于压枪模式下，不建议使用手柄进行丢雷动作，用户可用手直接操作，完成丢雷的动作</string>
+    <string name="huawei_handle_answer_one">"（1）官方配置目前适配的游戏包括：和平精英、王者荣耀
+ （2）重启APP或重装APP，看是否恢复 
+ （3）检查华为手机游戏分身：手机设置—用户和账户—多用户—切换主账户"</string>
+    <string name="huawei_handle_answer_seven">"（1）打开按键测试页，按下按键，查看是否有白点
+ （2）由于手机分辨率差异，宏动作容易存在偏差问题，需要进行微调:
+ （3）进入游戏训练营—点击悬浮窗—【编辑配置】—点击按键进入【按键编辑页面】—【宏定义】—【编辑宏】—【挪动图标位置】—确定保存"</string>
+    <string name="huawei_handle_answer_six">"（1）上下压枪幅度主要由游戏配置里的【压枪参数】和游戏设置中开火镜头灵敏度进行控制
+ （2）目前手柄仅支持设置一个压枪参数，因此适配不同的枪和倍镜，需要到游戏设置调节开火镜头灵敏度
+ （3）开火时枪口往上飘就增大对应倍镜开火镜头灵敏度，往下飘就减小开火镜头灵敏度
+ （4）压枪时左右抖，需要开启游戏陀螺仪，通过陀螺仪去解决问题
+"</string>
+    <string name="huawei_handle_answer_ten">双控模式即支持手柄按键和手触屏同时作用于手机屏幕上，两者之间可以共存，不会互相冲突</string>
+    <string name="huawei_handle_answer_three">"（1）正常激活状态，连接激活端口和手机，手机会处于充电状态，且手机会弹出USB调试窗口
+ （2）手柄电量保持充足
+ （3）使用手机原装数据线连接
+ （4）激活时晃动一下手柄激活口，以防激活端口松动导致接触不良
+ （5）检查激活需要打开的选项是否被关闭
+ （6）若以上条件均达到要求，仍无反应，联系客服解决"</string>
+    <string name="huawei_handle_answer_twelve">"（1）确认手机是否开启了“悬浮球”功能，若有，先在设置中关闭该功能，重新插入USB线，再次尝试激活
+ （2）第一个步骤无法解决问题，则可能是智游精灵APP遮挡引起，先关闭智游精灵APP，重新插入USB线，再次尝试激活。"</string>
+    <string name="huawei_handle_answer_two">"（1）取消配对蓝牙
+ （2）重启手柄
+ （3）重新打开手机蓝牙搜索连接"</string>
+    <string name="huawei_handle_question_eight">悬浮窗和配置异常消失，怎么解决？</string>
+    <string name="huawei_handle_question_eleven">怎么同时使用两个手柄？</string>
+    <string name="huawei_handle_question_five">无法压枪，怎么解决？</string>
+    <string name="huawei_handle_question_four">怎么调整配置?</string>
+    <string name="huawei_handle_question_nine">丢雷的时候视角向下，怎么解决？</string>
+    <string name="huawei_handle_question_one">游戏无官方配置，怎么解决？</string>
+    <string name="huawei_handle_question_seven">王者的一键连招/一键购买配置没有效果？</string>
+    <string name="huawei_handle_question_six">压枪不稳，怎么解决?</string>
+    <string name="huawei_handle_question_ten">双控模式是什么意思？</string>
+    <string name="huawei_handle_question_three">按照激活步骤无法激活，如何解决？</string>
+    <string name="huawei_handle_question_twelve">提示“由于某个应用遮挡了权限请求界面…”，怎么解决？</string>
+    <string name="huawei_handle_question_two">蓝牙无法连接怎么办？</string>
+    <string name="identify_calibration"><u>识别框选</u></string>
+    <string name="import_macro">导入宏</string>
+    <string name="inactivated">未激活</string>
+    <string name="individual">个</string>
+    <string name="input_pwd">请输入密码</string>
+    <string name="input_sms">请输入验证码</string>
+    <string name="intelligent_press_gun">智能压枪</string>
+    <string name="jl_boot_device_reconnecting">蓝牙设备回连中</string>
+    <string name="jl_boot_device_scanning">扫描蓝牙设备中</string>
+    <string name="jl_ota_stop">升级失败</string>
+    <string name="jump_developer_activity">开发者选项</string>
+    <string name="just_charge_mode_allow_adb">"'仅充电'模式允许ADB"</string>
+    <string name="kaijing">开镜键</string>
+    <string name="kaijing_1">自动开关压枪键</string>
+    <string name="kaijing_function_introduce">开镜键:将该键移动到开镜键的位置，此时该键图标变红，游戏中开镜后自动触发压枪效果，压枪幅度跟随自己所调整的数值变化而变化。</string>
+    <string name="kaijinghint">开镜自动激活压抢</string>
+    <string name="kaijinghint_1">通过该键开启/关闭压枪</string>
+    <string name="key_attr_edit_title">键属性设置</string>
+    <string name="key_down_mode">按下模式</string>
+    <string name="key_edit_common">快捷设置</string>
+    <string name="key_edit_mouse_sensitivity">鼠标灵敏度</string>
+    <string name="key_edit_wasd_radius">WASD半径</string>
+    <string name="key_exception">此键暂不支持添加</string>
+    <string name="key_map_cfg">键位配置</string>
+    <string name="key_map_cfg_reset">清除键位配置</string>
+    <string name="key_up_mode">抬起模式</string>
+    <string name="keycount_max">此键不能再添加</string>
+    <string name="km_device">键鼠设备</string>
+    <string name="l_and">和</string>
+    <string name="l_close_account">注销账户</string>
+    <string name="l_close_account_info">"1.注销账号为不可恢复操作，账号一旦注销成功，您将无法登录、使用该账号，也无法找回或者处置该账号中及账号相关的任何内容、信息或资产，即便重新注册也是一个全新的账号; 
+2.注销完成后，墨鱼游戏助手将依法删除您的个人信息或对其进行匿名化处理，法律法规另有规定的除外; 
+3.申请注销14天内，您可通过再次登录进行账户恢复，逾期账户将被清除。 
+4.申请注销 再想想"</string>
+    <string name="l_email">邮箱</string>
+    <string name="l_fail_edit">修改失败</string>
+    <string name="l_failed">失败</string>
+    <string name="l_login_failed">登录失败</string>
+    <string name="l_login_incorrect">登录失败,账号或密码错误.</string>
+    <string name="l_login_lock">账号已锁定,请修改密码后重新登录</string>
+    <string name="l_login_success">登录成功</string>
+    <string name="l_logout">退出登录</string>
+    <string name="l_logout_tip">退出当前登录？</string>
+    <string name="l_modified_relogin">修改成功，请重新登录</string>
+    <string name="l_no_user">账号不存在</string>
+    <string name="l_notice_users">用户须知：</string>
+    <string name="l_password_hit">请输入要修改的密码</string>
+    <string name="l_password_len_tip">密码设置不少于8位数</string>
+    <string name="l_privacy_policy">《隐私政策》</string>
+    <string name="l_read_agreen">我已阅读并同意</string>
+    <string name="l_registration_failed">注册失败</string>
+    <string name="l_registration_success">注册成功</string>
+    <string name="l_risks_confirm">已了解风险，确认</string>
+    <string name="l_successflu">成功</string>
+    <string name="l_successfully_modified">修改成功</string>
+    <string name="l_user_agreement">《服务协议》</string>
+    <string name="l_user_exists">用户已存在</string>
+    <string name="l_verification_code_failed">验证码获取失败</string>
+    <string name="l_verification_code_successfully">验证码获取成功</string>
+    <string name="lastactiontime">与上一动作间隔时间</string>
+    <string name="left_down_sliding_screen_function_introduce">向左下划屏：模拟人手往左下划动屏幕。</string>
+    <string name="left_down_sliding_screen_mode">左下划屏模式</string>
+    <string name="left_handle">手柄设备-左 ></string>
+    <string name="left_handle_hint">可添加 L1/L2 按键</string>
+    <string name="left_handle_title">左手手柄</string>
+    <string name="left_right_sliding_screen_mode">左右划屏模式</string>
+    <string name="left_rocker">左摇杆</string>
+    <string name="left_sliding_screen_function_introduce">向左划屏：模拟人手往左划动屏幕。</string>
+    <string name="left_sliding_screen_mode">向左划屏模式</string>
+    <string name="left_up_sliding_screen_function_introduce">向左上划屏：模拟人手往左上划动屏幕。</string>
+    <string name="left_up_sliding_screen_mode">左上划屏模式</string>
+    <string name="lift_to_prevent_failure_of_visual_angle">抬起防视角失灵</string>
+    <string name="lift_up_click">抬起点击</string>
+    <string name="lift_up_click_function_introduce">抬起时触发点击效果，持续时间为0时，默认触发一次抬起点击效果，持续时间为其他数值时，抬起后，此键的点击效果持续为所设置的时间（持续时间为6，抬起时触发6秒的长按效果）。</string>
+    <string name="link_fangxiangjian">关联WASD</string>
+    <string name="link_left_rocker">关联左摇杆</string>
+    <string name="link_mouse">关联鼠标</string>
+    <string name="link_mouse_point">关联鼠标指针</string>
+    <string name="link_mouse_point_function_introduce">按下此键，可以调出鼠标。</string>
+    <string name="link_mouse_sight">关联鼠标视角</string>
+    <string name="link_mouse_weight_function_introduce">关联鼠标视角，按下该键的同时，移动鼠标，此时鼠标的作用范围会以该键为中心，一般作用于小眼睛，按住小眼睛对应的按键移动鼠标，可以达到观察四周的效果。</string>
+    <string name="link_person_location">关联人物位置</string>
+    <string name="link_right_rocker">关联右摇杆</string>
+    <string name="link_rocker">关联摇杆</string>
+    <string name="link_shift">关联疾跑键</string>
+    <string name="link_shift_function_introduce">疾跑键关联指按下该键时，会触发一段划屏，当WASD属性设置的半径不够长时，按下疾跑键关联触发一段划屏，可以直接让特种兵疾跑起来。</string>
+    <string name="link_shift_silence_move">关联静走</string>
+    <string name="link_silence_move_introduce">按键设置为关联静走时，按下按键会缩短轮盘操作半径，达到静走效果。</string>
+    <string name="link_to_usb_tip">步骤二:使用数据线将手机与设备接口连接, 当USB调试授权弹出时，选择“确定”,成功后拨出数据线即可；</string>
+    <string name="loading">加载中...</string>
+    <string name="loading_game">进入</string>
+    <string name="location_deny_tips">扫描蓝牙需要定位权限</string>
+    <string name="location_prompt">请到系统设置里为智游精灵打开定位权限，谢谢。</string>
+    <string name="location_request">智游精灵为支持游戏过程中蓝牙异常断连后快速搜索设备（蓝牙搜索需要位置权限）并自动连接，本应用需开启定位权限才能正常使用，是否允许？</string>
+    <string name="logcat">版本日志</string>
+    <string name="login">登录</string>
+    <string name="logout_fail">注销失败</string>
+    <string name="logout_success">注销成功</string>
+    <string name="m_about">关于</string>
+    <string name="m_about_device">关于设备</string>
+    <string name="m_accessories">配件</string>
+    <string name="m_accessories_resources">配件资源</string>
+    <string name="m_activate_mode">系统识别模式</string>
+    <string name="m_activated">已激活</string>
+    <string name="m_actived_desc1">映射模式需要激活后才可启动游戏</string>
+    <string name="m_actived_desc2">激活更多功能</string>
+    <string name="m_actived_desc3">手柄双控需要激活后才可启动游戏</string>
+    <string name="m_add_device">添加设备</string>
+    <string name="m_add_game">添加游戏</string>
+    <string name="m_add_game_tip">选择你要添加的游戏，暂不支持竖屏游戏</string>
+    <string name="m_add_success">添加成功</string>
+    <string name="m_ai_mode_switch">智能压枪模式切换</string>
+    <string name="m_app_uninstall">应用已卸载，未添加</string>
+    <string name="m_ble_dis_re">蓝牙已断开,请重新连接蓝牙.</string>
+    <string name="m_ble_new_name">即将断开蓝牙，请重新连接新名称</string>
+    <string name="m_ble_off">蓝牙未打开</string>
+    <string name="m_ble_on">蓝牙已打开</string>
+    <string name="m_bluetooth_mapping_mode">蓝牙映射模式</string>
+    <string name="m_bluetooth_mapping_mode_tip">需要激活才可使用，适用于MTK手机</string>
+    <string name="m_cancel">取消</string>
+    <string name="m_close">关闭</string>
+    <string name="m_close2">已关闭</string>
+    <string name="m_close_">关 闭</string>
+    <string name="m_collect_log">收集日志</string>
+    <string name="m_common_question">常见问题</string>
+    <string name="m_confirm">确定</string>
+    <string name="m_conn_failed">连接失败</string>
+    <string name="m_conn_start">请连接设备后启动游戏</string>
+    <string name="m_conn_toactive">请连接设备后去激活</string>
+    <string name="m_connecting">设备连接中…</string>
+    <string name="m_current_mode">当前模式</string>
+    <string name="m_developer_required">需启动开发者激活</string>
+    <string name="m_device_info">设备信息</string>
+    <string name="m_device_manager">设备管理</string>
+    <string name="m_device_type">设备型号</string>
+    <string name="m_device_upgrade">设备升级</string>
+    <string name="m_directly_mode">蓝牙直玩模式</string>
+    <string name="m_directly_mode_tip">连接蓝牙无需激活即可畅玩</string>
+    <string name="m_download">已下载</string>
+    <string name="m_dual_control_mode">双控模式</string>
+    <string name="m_firearms">枪械</string>
+    <string name="m_firearms_esources">枪械资源</string>
+    <string name="m_firmware_version">新固件版本</string>
+    <string name="m_found_new_version">发现新版本</string>
+    <string name="m_free_mode">免激活模式</string>
+    <string name="m_game_mode">游戏模式</string>
+    <string name="m_game_start">开始</string>
+    <string name="m_goto">前往</string>
+    <string name="m_handle_not_support">手柄暂未支持</string>
+    <string name="m_historic_version">历史版本</string>
+    <string name="m_inactive">去激活</string>
+    <string name="m_input_ble_name">修改蓝牙名称</string>
+    <string name="m_input_ble_name_hit">请输入4至16位数字或字母</string>
+    <string name="m_intelligent_firearm_identification">智能识别枪械使用</string>
+    <string name="m_international">国际服</string>
+    <string name="m_isupgrade_toota">检测到当前有设备处于待升级状态，为了能够正常使用，请点击待升级的设备完成升级</string>
+    <string name="m_keep_flash">2. 确认指示灯处于闪烁待连接状态</string>
+    <string name="m_keep_power_on">1. 请保持设备处于开机状态</string>
+    <string name="m_keep_power_on_sub">键鼠设备需连接电源，手柄设备需要保证电量充足</string>
+    <string name="m_left_hand_mode">左手模式</string>
+    <string name="m_left_hand_mode_tip">可添加L1/L2键</string>
+    <string name="m_local_information">本机信息</string>
+    <string name="m_log">日志</string>
+    <string name="m_log_file">日志文件</string>
+    <string name="m_login_toast1">未登录，请登录</string>
+    <string name="m_mapping_need_enable">使用映射模式仍需激活</string>
+    <string name="m_mirror">准镜</string>
+    <string name="m_mirror_res">准镜资源</string>
+    <string name="m_mirror_res_tip">智能识别准镜使用</string>
+    <string name="m_mode_not_support">当前模式不支持此功能</string>
+    <string name="m_mode_switching">模式切换中...</string>
+    <string name="m_more_settings">更多设置</string>
+    <string name="m_my_config">我的配置</string>
+    <string name="m_my_game">我的游戏</string>
+    <string name="m_national">国服</string>
+    <string name="m_nav_device">设备</string>
+    <string name="m_nav_my">我的</string>
+    <string name="m_new_noupgrade">版本已最新，无需升级</string>
+    <string name="m_new_version">新版本</string>
+    <string name="m_new_version_desc">更新内容</string>
+    <string name="m_newbie_guide">新手指引</string>
+    <string name="m_no_add_game">未添加游戏</string>
+    <string name="m_no_found_device">未发现设备</string>
+    <string name="m_no_game">当前未检测到游戏，请到首页添加游戏</string>
+    <string name="m_no_grant">未授权所有权限</string>
+    <string name="m_no_login">未登录,请重新登录！</string>
+    <string name="m_no_rename">当前设备不支持重命名</string>
+    <string name="m_no_tip">不再提示</string>
+    <string name="m_no_trial_version">暂无体验版本</string>
+    <string name="m_nofound_title1">1. 指示灯闪烁，扫描不到</string>
+    <string name="m_nofound_title11">蓝牙配对失败，请尝试在系统蓝牙取消配对后并完成连接</string>
+    <string name="m_nofound_title2">2. 指示灯常亮但手机未连接</string>
+    <string name="m_nofound_title22">请检查设备是否被其他手机连接</string>
+    <string name="m_nofound_title3">3. 指示灯不亮</string>
+    <string name="m_nofound_title33">键鼠设备请检查电源线连接是否正常，手柄检查电量是否充足</string>
+    <string name="m_nohistorical_version">暂无历史版本</string>
+    <string name="m_none">无</string>
+    <string name="m_not_download">未下载</string>
+    <string name="m_notice">通知</string>
+    <string name="m_ns_mode">NS模式</string>
+    <string name="m_open">打开</string>
+    <string name="m_open2">已打开</string>
+    <string name="m_open_gps">请打开GPS</string>
+    <string name="m_ota_version_info">【版本信息】</string>
+    <string name="m_permission_request">智游精灵权限请求</string>
+    <string name="m_persion_failed">获取权限失败</string>
+    <string name="m_perssion_denied">被永久拒绝授权，请手动授予权限</string>
+    <string name="m_please_activate">请先激活</string>
+    <string name="m_please_connect_device">请连接设备</string>
+    <string name="m_recognition_accessories">智能识别配件使用</string>
+    <string name="m_register_login">注册/登录</string>
+    <string name="m_remove_nowork">移除该游戏后将无法使用配置</string>
+    <string name="m_remove_ok">确定移除</string>
+    <string name="m_request_ble_permission">为了添加蓝牙设备，我们需要申请您设备的位置信息和附近的设备权限</string>
+    <string name="m_request_permission_ins">权限申请说明</string>
+    <string name="m_res_manager">资源管理</string>
+    <string name="m_rescan">重新扫描</string>
+    <string name="m_resolution">分辨率:</string>
+    <string name="m_right_hand_mode">右手模式</string>
+    <string name="m_right_hand_mode_tip">可添加R1/R2键</string>
+    <string name="m_saved">已保存</string>
+    <string name="m_scan_device">发现设备</string>
+    <string name="m_scanning_device">正在扫描蓝牙设备…</string>
+    <string name="m_screen_record_mode">录屏识别模式</string>
+    <string name="m_select_game">请选择游戏</string>
+    <string name="m_sight">倍镜</string>
+    <string name="m_sight_res">倍镜资源</string>
+    <string name="m_sight_res_tip">智能识别倍镜使用</string>
+    <string name="m_sleep_30">自动休眠(30分钟)</string>
+    <string name="m_space_station">墨鱼游戏空间站</string>
+    <string name="m_standard_mode">标准手柄模式</string>
+    <string name="m_standard_mode_tip">支持安卓、IOS、原生游戏</string>
+    <string name="m_switch_android_mode">请切换设备模式为安卓模式</string>
+    <string name="m_switch_device_mode">游戏设备切换</string>
+    <string name="m_switch_game_mode">游戏模式切换</string>
+    <string name="m_switch_mode_tip">支持Switch主机</string>
+    <string name="m_test">测试</string>
+    <string name="m_tips">温馨提示</string>
+    <string name="m_to_request">去申请</string>
+    <string name="m_to_turn_on">去开启</string>
+    <string name="m_to_upgrade">升级</string>
+    <string name="m_trial_version">体验版</string>
+    <string name="m_trial_version_tip">温馨提示：当前为体验版本，用户可升级体验最新功能，功能可能存在不稳定情况，敬请期待正式版本～升级体验版后，可升级回历史版本</string>
+    <string name="m_unpair">取消配对</string>
+    <string name="m_upgrad_tip">升级提示</string>
+    <string name="m_upgrade">待升级</string>
+    <string name="m_upgrade_immediately">立即升级</string>
+    <string name="m_upgrade_now">立即更新</string>
+    <string name="m_upgrade_state">检测到设备处于升级状态，请完成升级！</string>
+    <string name="m_upgrade_tip1">升级过程，请勿退出app或关闭设备</string>
+    <string name="m_upgrade_tip2">升级成功会有提示，请耐心等待</string>
+    <string name="m_upgrading">升级中…</string>
+    <string name="m_version_info">版本信息：</string>
+    <string name="m_waiting">加载中...</string>
+    <string name="m_wired_mode">有线模式</string>
+    <string name="m_wired_mode_tip">USB数据线即插即玩</string>
+    <string name="macro_action">宏动作:</string>
+    <string name="macro_introduction">宏简介</string>
+    <string name="macro_invalid_key_tips">无效按键</string>
+    <string name="macro_no_select">宏没被选中</string>
+    <string name="macro_out_of_max_tips">超出限制</string>
+    <string name="main_feedbackhint">请输入您的反馈，最少10个文字，谢谢!</string>
+    <string name="main_feedbacksend">发送</string>
+    <string name="mapping_mode">映射模式</string>
+    <string name="mapping_mode_tip">需开启映射后,即可正常启动游戏畅玩(在直玩模式下无法正常使用的情况下,建议选择映射)</string>
+    <string name="mapping_opened">已开启映射模式</string>
+    <string name="mcuupdate">MCU升级中……</string>
+    <string name="miui_about_phone_open_developer">&lt;span style=color:red>[我的设备]->[全部参数]->连续点击[MIUI版本]10次&lt;/span>，直至系统弹出提示“您现在已处于开发者模式”</string>
+    <string name="moba">MOBA定制</string>
+    <string name="moba_link_left_rocker_function_introduce">左摇杆默认映射到按键上下左右。</string>
+    <string name="moba_link_right_rocker_function_introduce">右摇杆默认用于关联指向性技能控制技能的释放方向或者查看视野。</string>
+    <string name="mobile_battery_optimization">完全后台行为</string>
+    <string name="mobile_brands">手机品牌</string>
+    <string name="mobile_cpu">处理器</string>
+    <string name="mobile_developer_option">开发者选项</string>
+    <string name="mobile_display">屏幕分辨率</string>
+    <string name="mobile_floatview_permission">悬浮窗权限</string>
+    <string name="mobile_info_permission">本机信息权限</string>
+    <string name="mobile_info_permission_tip">允许查看本机信息内容</string>
+    <string name="mobile_local_information">本机信息</string>
+    <string name="mobile_model">手机型号</string>
+    <string name="mobile_network_point">网络端口状态</string>
+    <string name="mobile_repeat_activation">是否重复激活</string>
+    <string name="mobile_system">系统版本</string>
+    <string name="mobile_usage_stats">运行状态权限</string>
+    <string name="mobile_usb_debugging">USB调试</string>
+    <string name="mobile_usb_debugging_secure">USB调试(安全模式)</string>
+    <string name="mode_is_active">已激活</string>
+    <string name="mode_is_active_to_play">已激活可以玩游戏</string>
+    <string name="mode_is_not_active">点击激活</string>
+    <string name="more_setting">更多设置</string>
+    <string name="mouse_left">鼠标左</string>
+    <string name="mouse_middle">鼠标中</string>
+    <string name="mouse_middle_key_link_pointer">鼠标中键关联指针</string>
+    <string name="mouse_mode">鼠标模式</string>
+    <string name="mouse_pointer_properties">鼠标指针属性</string>
+    <string name="mouse_pointer_sensitivity">指针灵敏度</string>
+    <string name="mouse_right">鼠标右</string>
+    <string name="mouse_sensitivity">视角灵敏度</string>
+    <string name="mouse_sensitivity_switch_key">切换键：</string>
+    <string name="mouse_side_down">鼠标侧下</string>
+    <string name="mouse_side_up">鼠标侧上</string>
+    <string name="mouse_sight_sensitivity">切换视角速度</string>
+    <string name="mouse_sight_speed">鼠标视角速度</string>
+    <string name="mouse_switch_sensitivity_tips">按住切换键可切换视角速度</string>
+    <string name="mouse_switching">鼠标切换中......</string>
+    <string name="moving_ratio">人物移动速度</string>
+    <string name="mut_contorl_mode">双控模式</string>
+    <string name="muzzle">枪口</string>
+    <string name="muzzle1">枪口1</string>
+    <string name="muzzle2">枪口2</string>
+    <string name="muzzle_bcq">补偿</string>
+    <string name="muzzle_xyan">消焰</string>
+    <string name="muzzle_xyin">消音</string>
+    <string name="my_macro">我的宏</string>
+    <string name="mygame">我的游戏</string>
+    <string name="need_open_gps">APP想打开你的GPS</string>
+    <string name="negativemouse">虚拟鼠标</string>
+    <string name="network_err">发生网络错误，请稍后重试</string>
+    <string name="newbie_guide">新手指引</string>
+    <string name="next_step">下一步</string>
+    <string name="nick">昵称</string>
+    <string name="no_develop_tips">请先开启开发者相关选项</string>
+    <string name="no_firmware">暂无新版本</string>
+    <string name="no_key_edit_tips">无调整，退出请点“取消”</string>
+    <string name="no_longer_prompt">不再提示</string>
+    <string name="no_macro_key_tips">当前无宏按键</string>
+    <string name="no_quick_sight_rect_tips">请框选准镜位置</string>
+    <string name="no_upgrade_required">无需升级</string>
+    <string name="none">无</string>
+    <string name="normal_key_mode">普通按键模式</string>
+    <string name="normalkey">基础模式</string>
+    <string name="normalkey_function_introduce">普通按键模式:模拟人手点击屏幕，适用于大部份需要点击的按键。</string>
+    <string name="normalpress">普通点击</string>
+    <string name="not_optimized">未优化</string>
+    <string name="not_owned">未拥有</string>
+    <string name="notification">通知:</string>
+    <string name="now_update">立即升级</string>
+    <string name="office_mode">办公模式</string>
+    <string name="official_macro">官方宏</string>
+    <string name="official_macro_config">官方宏定义</string>
+    <string name="only_mouse_button_association_is_supported">仅支持鼠标按键关联</string>
+    <string name="open_active">需激活后才能启动游戏</string>
+    <string name="open_deceloper_hint">需开启开发者模式权限，才能进行下一步操作。开发者选项页有如下选项的话请都打开</string>
+    <string name="open_deceloper_pager">开启开发者模式</string>
+    <string name="open_deceloper_tip">打开开发者选项教程>></string>
+    <string name="open_map">查看地图</string>
+    <string name="open_screening">开启投屏</string>
+    <string name="opened">已开启</string>
+    <string name="oppo_handle_answer_eight">"（1）打开按键测试页，按下按键，查看是否有白点
+ （2）由于手机分辨率差异，宏动作容易存在偏差问题，需要进行微调:
+ 进入游戏训练营—点击悬浮窗—【编辑配置】—点击按键进入【按键编辑页面】—【宏定义】—【编辑宏】—【挪动图标位置】—确定保存"</string>
+    <string name="oppo_handle_answer_eleven">"（1）先打开一个手柄蓝牙，通过智游精灵app连接蓝牙并进入游戏，应用配置
+ （2）打开第二个手柄蓝牙，通过智游精灵app连接蓝牙，智游精灵会识别第二个手柄的蓝牙连接，进入游戏并应用配置
+ （3）两个手柄可同时使用了"</string>
+    <string name="oppo_handle_answer_five">"（1）连接蓝牙，添加游戏并进入游戏
+ （2）点击【悬浮窗】-【调整配置】，会进入编辑配置页面
+ （3）添加按键：长按屏幕，出现红色问号，按下手柄按键，会出来对应的按键图标
+ （4）点击添加的图标，进入到【按键属性编辑页面】
+ （5）设置按键属性为【压枪模式】，选择开火键，调节压枪幅度，连点可根据需要调节。
+ （6）建议应用官方配置拖动图标位置"</string>
+    <string name="oppo_handle_answer_four">"（1）正常激活状态，连接激活端口和手机，手机会处于充电状态，且手机会弹出USB调试窗口
+ （2）手柄电量保持充足
+ （3）使用手机原装数据线连接
+ （4）激活时晃动一下手柄激活口，以防激活端口松动导致接触不良
+ （5）检查激活需要打开的选项是否被关闭
+ （6）若以上条件均达到要求，仍无反应，联系客服解决"</string>
+    <string name="oppo_handle_answer_nine">手柄处于压枪模式下，不建议使用手柄进行丢雷动作，用户可用手直接操作，完成丢雷的动作</string>
+    <string name="oppo_handle_answer_one">打开oppo手机【游戏空间】，点击右上角【+】符号，将游戏移出游戏空间</string>
+    <string name="oppo_handle_answer_seven">"（1）上下压枪幅度主要由游戏配置里的【压枪参数】和游戏设置中开火镜头灵敏度进行控制
+ （2）目前手柄仅支持设置一个压枪参数，因此适配不同的枪和倍镜，需要到游戏设置调节开火镜头灵敏度
+ （3）开火时枪口往上飘就增大对应倍镜开火镜头灵敏度，往下飘就减小开火镜头灵敏度
+ （4）压枪时左右抖，需要开启游戏陀螺仪，通过陀螺仪去解决问题"</string>
+    <string name="oppo_handle_answer_six">"（1）编辑配置，点击开火键（默认为A），查看按键属性是否选择开火键，压枪参数是否设置
+ （2）拖动开火键图标A与游戏开火键图标对齐
+ （3）短按手柄开机键1s切换，手柄切换到压枪模式（蓝牙指示灯常亮）
+ （4）安卓：手指触摸手机右半边屏，开火，查看压枪效果
+ （5）空手打拳视角下滑，说明当前压枪模式正常"</string>
+    <string name="oppo_handle_answer_ten">双控模式即支持手柄按键和手触屏同时作用于手机屏幕上，两者之间可以共存，不会互相冲突</string>
+    <string name="oppo_handle_answer_three">"（1）取消配对蓝牙
+ （2）重启手柄
+ （3）重新打开手机蓝牙搜索连"</string>
+    <string name="oppo_handle_answer_twelve">"（1）确认手机是否开启了“悬浮球”功能，若有，先在设置中关闭该功能，重新插入USB线，再次尝试激活
+ （2）第一个步骤无法解决问题，则可能是智游精灵APP遮挡引起，先关闭智游精灵APP，重新插入USB线，再次尝试激活。"</string>
+    <string name="oppo_handle_answer_two">"（1）将【智游精灵】应用加入白名单
+ （2）检查【智游精灵】悬浮窗权限是否打开
+ （3）若打开的情况下出现异常，尝试将悬浮窗权限关闭后重新打开，重启app看是否恢复，不能恢复需要重启手机（主要为oppo手机）
+ （4）手机设置->电池->应用速冻->关闭【智游精灵】速冻"</string>
+    <string name="oppo_handle_question_eight">王者的一键连招/一键购买配置没有效果？</string>
+    <string name="oppo_handle_question_eleven">怎么同时使用两个手柄？</string>
+    <string name="oppo_handle_question_five">怎么调整配置?</string>
+    <string name="oppo_handle_question_four">按照激活步骤无法激活，如何解决？</string>
+    <string name="oppo_handle_question_nine">丢雷的时候视角向下，怎么解决？</string>
+    <string name="oppo_handle_question_one">不能玩游戏按键失效，怎么解决？</string>
+    <string name="oppo_handle_question_seven">压枪不稳，怎么解决?</string>
+    <string name="oppo_handle_question_six">无法压枪，怎么解决？</string>
+    <string name="oppo_handle_question_ten">双控模式是什么意思？</string>
+    <string name="oppo_handle_question_three">蓝牙无法连接怎么办？</string>
+    <string name="oppo_handle_question_twelve">提示“由于某个应用遮挡了权限请求界面…”，怎么解决？</string>
+    <string name="oppo_handle_question_two">悬浮窗异常消失，怎么解决？</string>
+    <string name="optimized">已优化</string>
+    <string name="option_guide">操作步骤：</string>
+    <string name="ota_note">更新日志</string>
+    <string name="other_settings">其他设置</string>
+    <string name="page_close_key">  界面-关闭</string>
+    <string name="page_open_key">  界面-开启</string>
+    <string name="peijian_calibration"><u>背包校准</u></string>
+    <string name="peijian_size_calibration"><u>配件校准</u></string>
+    <string name="peijie_rect_reset_tips">请确认是否重置</string>
+    <string name="permission_allow">允许</string>
+    <string name="permission_info">权限信息</string>
+    <string name="permission_infos">权限信息</string>
+    <string name="permission_infos_tip">允许查看权限信息内容</string>
+    <string name="permission_request">权限请求</string>
+    <string name="personalized_recommendation">个性化推荐</string>
+    <string name="personalized_recommendation_tip">开启后，您在本应用内的使用信息将用于个性化内容的推荐，以提升您在本应用的体验</string>
+    <string name="perspective_properties">视角属性</string>
+    <string name="phone_info">手机信息</string>
+    <string name="pick_up_weapon_tips">请先拾取武器</string>
+    <string name="please_add_game">请将此应用添加进游戏列表</string>
+    <string name="please_check_get_app_running_permission">查看应用运行权限未打开!</string>
+    <string name="please_connect_activator">再来一次拔插数据线</string>
+    <string name="please_connect_device">请连接设备</string>
+    <string name="please_connect_usb">请连接usb</string>
+    <string name="please_create_random">请创建随机码</string>
+    <string name="please_input_configuration_name">请输入配置名</string>
+    <string name="please_open_developer_option">请打开开发者选项</string>
+    <string name="please_reactivate">请重新激活</string>
+    <string name="please_use_data_line_to_link_device">请用数据线连接上设备</string>
+    <string name="pls_input_passwd">请输入配对码</string>
+    <string name="pls_input_port">请输入端口号</string>
+    <string name="pls_select_activate_method">请选择激活方式</string>
+    <string name="pls_select_edit_key">请选择要操作的按键</string>
+    <string name="position_of_characters">人物位置</string>
+    <string name="pre_use_instructions">使用前需设置:</string>
+    <string name="press_click">按下点击</string>
+    <string name="press_click_function_introduce">持续时间，按下时触发点击效果，持续时间为0时，默认触发一次按下点击效果，持续时间为其他数值时，按下后，此键的点击效果持续为所设置的时间（持续时间为6，按下时触发6秒的长按效果）。</string>
+    <string name="press_open_lift_close">按下打开/抬起关闭</string>
+    <string name="press_open_or_close">按下开启/关闭</string>
+    <string name="press_to_prevent_visual_angle_failure">按下防视角失灵</string>
+    <string name="press_trigger">按下触发</string>
+    <string name="press_trigger_function_introduce">按下触发:按下按键的瞬间，触发宏。</string>
+    <string name="press_up_click">按下抬起点击</string>
+    <string name="press_up_click_function_introduce">按下时触发一次点击效果，抬起时也触发一次点击效果，持续时间为0时，默认按下抬起各触发一次点击效果，持续时间为其他数值时，按下后，此键的点击效果持续为所设置的时间（持续时间为6，按下时触发6秒的长按效果，抬起时也触发6秒长按效果）。</string>
+    <string name="presss_gun_force">压枪参数</string>
+    <string name="prevent_view_failure_tips">"1、按下/抬起防视角失灵单选无效,需要结合重置WASD/鼠标使用
+2、按下/抬起+重置鼠标:一般用于鼠标失灵情况：如竞技复活、取消掷雷、开镜、物品拾取等卡视角
+3、按下/抬起+重置WASD:一般用于WASD失灵情况:如跳伞
+4、按下/抬起+重置鼠标+重置WASD:一般用于鼠标、WASD都失灵的情况:如上下车
+5、重置时间:即模拟人手离开屏幕的时间,如果勾选防失灵选项后还会出卡死可以适量增大重置时间,不建议修改太大
+6、部分旧版本设备不支持此处的防视角失灵,仅支持FPS中的防视角失灵,敬请期待设备版本更新~"</string>
+    <string name="privacy_agree">同意</string>
+    <string name="privacy_policy">隐私政策</string>
+    <string name="privacy_policy_detail">" &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;智游精灵隐私政策&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;智游精灵(下称本APP)尊重并保护所有使用本APP服务用户的个人隐私权。为了给您提供更准确、更有个性化的服务，本APP会按照本隐私权政策的规定使用和披露您的个人信息。 本APP将以高度的勤勉、审慎义务对待这些信息。除本隐私权政策另有规定外，在未征得您事先许可的情况下，我们不会将这些信息对外披露或向第三方提供。如有需要，我们会及时更新本隐私权政策。 您在同意本APP网络服务使用协议之时，即视为您已经同意本隐私权政策全部内容。本隐私权政策属于本APP网络服务使用协议不可分割的一部分，在您使用本APP前，请仔细阅读《智游精灵隐私政策》。&lt;br/>&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;一、您须授权我们收集和使用您个人信息的情形&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;个人信息是指以电子或者其他方式记录的能够单独或者与其他信息结合识别特定自然人身份或者反映特定自然人活动情况的各种信息。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;智游精灵是一款工具类产品，为实现向您提供我们产品及服务的基本功能及附加功能，您可选择授权我们收集、储存和使用下列与您有关的信息。 如您拒绝提供，您将无法正常使用相关附加功能或无法达到我们拟达到的功能效果，但并不会影响您正常使用我们的基本功能。这些信息主要包括：&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（1） 我们的产品集成友盟+SDK。友盟+SDK需要收集您的设备Mac地址、唯一设备识别码（IMEI/android ID/IDFA/OPENUDID/GUID、SIM 卡 IMSI 信息）、日志信息以提供统计分析服务， 并通过地理位置校准报表数据准确性，提供基础反作弊能力。具体请查看友盟隐私权政策。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（2） 在使用我们应用产品的过程中需要获取您手机设备的软件安装列表信息。APP需要获取您手机设备的软件安装列表信息， 在您定义蓝牙设备配置后可以选择关联到已安装游戏，下次应用配置时可同时辅助用户启动游戏，简化操作流程。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（3） 应用在后台状态下获取您的设备Mac地址、唯一设备识别码IMEI信息、厂商信息、设备型号信息。做为蓝牙设备辅助工具APP，我们在后台状态下仍会与已匹配蓝牙设备做必要的信息及配置交互， 此过程会涉及到手机兼容适配问题，我们会对APP表现异常的手机设备进行手机记录，并在后期进行完善兼容。&lt;br/>&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;二、我们如何使用您的个人信息&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、为您提供服务&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（1）在我们提供服务时，存档和备份用途，确保我们向您提供的产品和服务的安全性；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（2）通过信息数据分析，帮助我们设计新服务，改善我们现有服务；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（3）使我们更加了解您如何使用我们的服务，从而针对性地满足您的个性化需求，例如语言设定、位置设定、个性化的帮助服务和指示，或对您和其他使用我们服务的用户作出其他方面的回应；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（4）软件认证或管理软件升级；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（5）让您参与有关我们产品和服务的调查；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（6）其他您授权同意提供个人信息的情况。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、在收集您的个人信息后，我们将通过技术手段对数据进行去标识化处理，去标识化处理的信息将无法识别主体。请您了解并同意，在此情况下我们有权使用已经去标识化的信息；并在符合相关法律法规的前提下，我们有权对包括您的个人信息在内的用户数据进行整体化分析和利用。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;3、当我们要将信息用于本政策未载明的其它用途时，会事先征求您的同意。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;4、您充分知晓，以下情形中我们使用个人信息无需征得您的授权同意：&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（1）与国家安全、国防安全有关的；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（2）与公共安全、公共卫生、重大公共利益有关的；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（3）与犯罪侦查、起诉、审判和判决执行等有关的；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（4）出于维护个人信息主体或其他个人的生命、财产等重大合法权益但又很难得到本人同意的；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（5）所收集的个人信息是个人信息主体自行向社会公众公开的；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（6）从合法公开披露的信息中收集的您的个人信息的，如合法的新闻报道、政府信息公开等渠道；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（7）根据您的要求签订合同所必需的；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（8）用于维护所提供的产品与/或服务的安全稳定运行所必需的，例如发现、处置产品与/或服务的故障；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（9）为合法的新闻报道所必需的；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（10）学术研究机构基于公共利益开展统计或学术研究所必要，且对外提供学术研究或描述的结果时，对结果中所包含的个人信息进行去标识化处理的；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（11）法律法规规定的其他情形。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;三、我们如何共享、转让、公开披露您的个人信息&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、共享&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;我们不会与智游精灵以外的任何公司、组织和个人分享您的个人信息，但以下情况除外：&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（1）在获取明确同意的情况下共享：获得您的明确同意后，我们会与其他方共享您的个人信息。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（2）我们可能会根据法律法规规定，或按政府主管部门的强制性要求，对外共享您的个人信息。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（3）与我们的关联公司共享：您的个人信息可能会与我们的关联公司共享。我们只会共享必要的个人信息，且受用户隐私政策中所声明目的的约束。 关联公司如要改变个人信息的处理目的，将再次征求您的授权同意。我们的关联公司包括智游精灵现在或将来控制、受控制或与其处于共同控制下的任何公司、机构以及上述公司或机构的合法继承人。 其中“控制”是指直接或间接地拥有影响所提及公司管理的能力，无论是通过所有权、有投票权的股份、合同或其他被人民法院认定的方式。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（4）与授权合作伙伴共享：仅为实现本政策中声明的目的，我们的某些服务将由授权合作伙伴提供。在获得您明确同意的情况下，我们可能会与合作伙伴共享您的某些个人信息， 以提供更好的客户服务和用户体验。例如，在您通过我们的客户端购买商品或订购业务时，我们必须与物流服务提供商共享您的个人信息才能安排送货，或者安排合作伙伴提供服务。 我们仅会出于合法、正当、必要、特定、明确的目的共享您的个人信息，并且只会共享提供服务所必要的个人信息。我们的合作伙伴无权将共享的个人信息用于任何其他用途。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、转让&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;我们不会将您的个人信息转让给任何公司、组织和个人，但以下情况除外：&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（1）在获取明确同意的情况下转让：获得您的明确同意后，我们会向其他方转让您的个人信息；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（2）在涉及合并、收购或破产清算时，如涉及到个人信息转让，我们会在要求新的持有您个人信息的公司、组织继续受此用户隐私政策的约束，否则我们将要求该公司、组织重新向您征求授权同意。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;3、公开披露&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;我们仅会在以下情况下，公开披露您的个人信息：&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（1）获得您明确同意后；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（2）基于法律的披露：在法律、法律程序、诉讼或政府主管部门强制性要求的情况下，我们可能会公开披露您的个人信息。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;四、我们如何保护您的个人信息&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、我们会严格按照当地相关法律法规，建立信息安全保障制度，采取技术措施和其他必要措施保护您的个人信息安全。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、我们只会在达成本政策所述目的所需的期限内保留您的个人信息，除非需要延长保留期或受到法律的允许。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;3、请您理解：互联网环境并非百分之百安全，我们将尽力确保或担保您发送给我们的任何信息的安全性，但由于技术的限制及可能存在的各种恶意手段， 即便竭尽所能加强安全措施，也不可能始终保证信息百分之百安全。在不幸发生个人信息安全事件后，我们将按照法律法规的要求，及时向您告知：安全事件的基本情况和可能的影响、 我们已采取或将要采取的处置措施、您可自主防范和降低风险的建议、对您的补救措施等。我们将及时将事件相关情况以邮件、信函、电话、推送通知等方式告知您，难以逐一告知个人信息主体时， 我们会采取合理、有效的方式发布公告。同时，我们还将按照监管部门要求，主动上报个人信息安全事件的处置情况。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;五、您的权利&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、在以下情形中，您可以向我们提出删除个人信息的请求：&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（1）如果我们处理个人信息的行为违反法律法规；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（2）如果我们收集、使用您的个人信息，却未征得您的同意；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（3）如果我们处理个人信息的行为违反了与您的约定；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（4）如果您不再使用我们的产品或服务，或您注销了账号；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（5）如果我们不再为您提供产品或服务。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;当您从我们的服务中删除信息后，我们可能不会立即备份系统中删除相应的信息，但会在备份更新时删除这些信息。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、您注销账户之后，我们将停止为您提供产品或服务，并依据您的要求，删除您的个人信息，法律法规另有规定的除外。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;六、本政策如何更新&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;我们的用户隐私政策可能变更。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;未经您明确同意，我们不会削减您按照用户隐私政策所应享有的权利。我们会以通告的形式发布对本政策所做的任何变更。 在该种情况下，若您继续使用我们的服务，即表示您同意接受修订后的隐私政策约束。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;七、应用权限&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、android.permission.ACCESS_NETWORK_STATE&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;权限描述：查看网络状态&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在说明：APP使用需要联网，判断当前是否处于网络环境&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、android.permission.ACCESS_WIFI_STATE&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;权限描述：查看 WLAN 状态&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在说明：APP使用需要优质的网络状态，判断当前网络信号&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;3、android.permission.READ_PHONE_STATE&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;权限描述：读取手机状态和身份&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在说明：会读取用户手机状态进行排重&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;4、android.permission.INTERNET&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;权限描述：访问网络&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在说明：下载、上传设备配置数据及相关数据收集&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;5、android.permission.WRITE_EXTERNAL_STORAGE&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;权限描述：修改/删除SD卡中的内容&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在说明：下载、更新智游精灵设备配置数据时需要请求该权限&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;6、android.permission.BLUETOOTH&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;权限描述：蓝牙搜索、连接、通讯&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在说明：修改设备配置数据和设备固件升级时用到&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;7、android.permission.MANAGE_EXTERNAL_STORAGE&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;权限描述：适配Android11，修改/删除SD卡中的内容&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在说明：适配Android11，下载、更新本APP适配的设备配置数据时需要请求该权限&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;8、android.permission.QUERY_ALL_PACKAGES&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;权限描述：获取您手机设备的软件安装列表信息&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在说明：本APP需要获取您手机设备的软件安装列表信息，在您定义蓝牙设备配置后可以选择关联到已安装游戏，下次应用配置时可同时辅助用户启动游戏，简化操作流程&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;9、android.permission.ACCESS_FINE_LOCATION&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;权限描述：精确定位权限&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在说明：蓝牙扫描时需要定位权限&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;10、android.permission.ACCESS_COARSE_LOCATION&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;权限描述：粗略定位权限&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在说明：蓝牙扫描时需要定位权限&lt;br/>&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;用户协议&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;本协议为您与“智游精灵”(下称本APP)版权所有者之间所订立的契约，具有合同的法律效力，请您仔细阅读。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;一、本协议内容包括协议正文及所有本APP已经发布的或将来可能发布的各类规则。所有规则为本协议不可分割的组成部分，与协议正文具有同等法律效力。如您对协议有任何疑问，应向本APP所属公司咨询。只要您使用本APP服务，则本协议即对您产生约束，届时您不应以未阅读本协议的内容或者未获得本APP对您问询的解答等理由，主张本协议无效，或要求撤销本协议。您确认：本协议条款是处理双方权利义务的契约，始终有效，法律另有强制性规定或双方另有特别约定的，依其规定。您承诺接受并遵守本协议的约定。如果您不同意本协议的约定，您应立即停止使用本APP服务。本APP有权根据需要不定期地制订、修改本协议及/或各类规则，并在本APP平台公示，不再另行单独通知用户。变更后的协议和规则一经在APP公布，立即生效。如您不同意相关变更，应当立即停止使用本APP服务。您继续使用本APP平台服务的，即表明您接受修订后的协议和规则。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;二、本APP平台所刊载的所有资料及图表仅供参考使用。用户明确同意其使用本APP平台网络服务所存在的风险将完全由其自己承担；因其使用本APP服务而产生的一切后果也由其自己承担，本 APP平台对用户不承担任何责任。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;三、本APP在未经您同意的情况下，绝对不会将您的任何资料以任何方式泄露给任何第三方。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;四、当政府司法机关依照法定程序要求本APP平台披露个人资料时，我们将根据执法单位之要求或为公共安全之目的提供个人资料。在此情况下之任何披露，本APP平台均得免责。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;五、任何由于黑客攻击、计算机病毒侵入或发作、因政府管制而造成的暂时性关闭等影响网络正常经营的不可抗力而造成的个人资料泄露、丢失、被盗用或被窜改等，本APP平台均得免责。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;六、由于与本APP平台链接的其它网站所造成之个人资料泄露及由此而导致的任何法律争议和后果，本APP平台均得免责。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;七、本APP平台如因系统维护或升级而需暂停服务时，将事先公告。若因线路及非本网站控制范围外的硬件故障或其它不可抗力而导致暂停服务，于暂停服务期间造成的一切不便与损失，本APP平台不负任何责任。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;八、本APP平台使用者因为违反本声明的规定而触犯当地法律的，一切后果自己负责，本APP平台不承担任何责任。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;九、凡以任何方式直接、间接使用本APP平台资料者，视为自愿接受本APP平台声明的约束。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;十、本声明未涉及的问题参见国家有关法律法规，当本声明与当地所属国家法律法规冲突时，以当地国家法律法规为准。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;十一、本APP平台不担保网络服务一定能满足用户的要求，也不担保网络服务不会中断，对网络服务的及时性、安全性、准确性也都不作担保。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;十二、本APP平台不保证为向用户提供便利而设置的外部链接的准确性和完整性，同时，对于该等外部链接指向的不由本APP平台实际控制的任何网页或平台上的内容，本APP平台不承担任何责任。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;十三、对于因不可抗力或本APP平台不能控制的原因造成的网络服务中断或其它缺陷，本APP平台不承担任何责任，但将尽力减少因此而给用户造成的损失和影响。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;十四、本APP平台所有页面的版式、图片版权均为本 APP 平台所有，未经授权，不得用于除本APP平台之外的任何站点。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;十五、本APP平台之声明以及其修改权、更新权及最终解释权均属本APP平台所有。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;十六、深圳市智玩创新科技有限公司对以上各项条款和内容拥有最终解释权。&lt;br/>&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;如何联系我们&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;如果您对于我们的个人信息处理行为存在任何投诉举报需求，您可以通过邮箱（jimmyli0621@163.com）与我们联系，我们将在验证您身份后5个工作日答复您的请求，并尽力解决。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;联系电话：13927470783&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;公司名称：深圳市智玩创新科技有限公司&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;公司地址：广东深圳市宝安区新安街道海汇路华创达文化科技产业园F栋408&lt;br/> "</string>
+    <string name="privacy_protection">《智游精灵隐私保护指引》</string>
+    <string name="privacy_reject">不同意</string>
+    <string name="privacy_review">查看协议</string>
+    <string name="privacy_tips">" &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;我们为了更好的保护您的隐私和个人信息安全，根据国家相关法律规定和标准制定了&lt;a href=http://fmns.zikway.com/policy/agreement-geekgamer.php>《智游精灵用户协议》&lt;/a>和&lt;a href=http://fmns.zikway.com/policy/moyu/privacypolicy.php>《智游精灵用户隐私政策》&lt;/a>，请您在使用前仔细阅读并了解。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;智游精灵集成了友盟+SDK，友盟+SDK需要收集您的设备Mac地址、唯一设备识别码以提供统计分析服务，具体请阅读&lt;a href=https://www.umeng.com/page/policy>《友盟隐私政策》&lt;/a>。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;在您使用本智游精灵时，我们还需要您授权以下权限：&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存储权限：用于应用数据保存。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;震动权限：用于识别提示。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;网络权限：用于下载/上传相关配置信息。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;位置权限：用于应用内蓝牙搜索。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;悬浮窗权限：用于游戏中显示配置相关。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;应用状态权限：用于获取已安装游戏及运行状态。&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;未经您同意，我们不会从第三方处获取、共享或向其提供您的信息。若您同意上述隐私保护政策，请点击”同意”并开始使用我们的产品和服务。 "</string>
+    <string name="privacy_tips1">如您不同意本隐私权限政策，很遗憾我们将无法为您提供服务，请您再次确认</string>
+    <string name="privacy_title">用户协议&amp;隐私政策</string>
+    <string name="privacy_title1">您需要同意本隐私政策才能继续使用</string>
+    <string name="prompt_got">知道了</string>
+    <string name="properties">属性</string>
+    <string name="q1">不能玩游戏,按键失效 ?</string>
+    <string name="q2">如何设置压枪 ?</string>
+    <string name="q3">如何呼出/隐藏鼠标指针 ?</string>
+    <string name="q4">键盘和鼠标操作反了?</string>
+    <string name="q5">无法开车</string>
+    <string name="q6">不开镜开枪,视角会自动往下压</string>
+    <string name="q7">“和平精英”官方默认按键说明</string>
+    <string name="q8">开车时稍微偏右,如何解决？</string>
+    <string name="quick_casting_skills">快捷施法</string>
+    <string name="quick_click_mode">快速点击模式</string>
+    <string name="quick_sight_rect_tips">准镜</string>
+    <string name="quicksight_size_calibration"><u>准镜校准</u></string>
+    <string name="radius">半径</string>
+    <string name="range_of_skills">技能范围</string>
+    <string name="reach_edge_lift">到边抬起</string>
+    <string name="reactivation_notice">&lt;span style=color:red>注：重启手机或关闭USB调试的情况下需要重新激活&lt;/span></string>
+    <string name="read_agree">请先阅读并同意《用户协议》和隐私政策</string>
+    <string name="reboot_app_or_bluetooth">发生未知错误，请重启app或开关蓝牙后重试</string>
+    <string name="recommend_manage">推荐管理</string>
+    <string name="record_log">正在记录日志</string>
+    <string name="recording_screen">录屏中</string>
+    <string name="red_dot">全息/红点</string>
+    <string name="refuse">拒绝</string>
+    <string name="register">注册</string>
+    <string name="release_trigger">松开触发</string>
+    <string name="release_trigger_function_introduce">松开触发:松开按键的瞬间，触发宏。</string>
+    <string name="reset_defalut_params">恢复默认</string>
+    <string name="reset_mouse">重置鼠标</string>
+    <string name="reset_time">重置时间</string>
+    <string name="reset_wasd">重置wasd</string>
+    <string name="restartGame">请重新进入游戏</string>
+    <string name="restart_app">应用管理停止应用，再打开</string>
+    <string name="restart_app_tips">请重启应用再试</string>
+    <string name="restartup_tips">已完成设置，请强制退出应用再进入</string>
+    <string name="retry">重试</string>
+    <string name="reverse_mode">反向模式</string>
+    <string name="reverse_mode_function_introduce">反向关联：选择后技能方向与摇杆方向相反，比如韩信的二技能，可以使韩信的前进方向与关联摇杆的移动方向一致。</string>
+    <string name="right_down_sliding_screen_function_introduce">向右下划屏：模拟人手往右下划动屏幕。</string>
+    <string name="right_down_sliding_screen_mode">右下划屏模式</string>
+    <string name="right_handle">手柄设备-右 ></string>
+    <string name="right_handle_hint">可添加 R1/R2 按键</string>
+    <string name="right_handle_title">右手手柄</string>
+    <string name="right_rocker">右摇杆</string>
+    <string name="right_sliding_screen_function_introduce">向右划屏：模拟人手往右划动屏幕。</string>
+    <string name="right_sliding_screen_mode">向右划屏模式</string>
+    <string name="right_up_sliding_screen_function_introduce">向右上划屏：模拟人手往右上划动屏幕。</string>
+    <string name="right_up_sliding_screen_mode">右上划屏模式</string>
+    <string name="rockerpropertiessetting">摇杆属性设置</string>
+    <string name="rollerkey">滚轮键</string>
+    <string name="rollerproperties">滚轮属性</string>
+    <string name="rollerpropertiessetting">滚轮属性设置</string>
+    <string name="routine_casting_skills">常规施法</string>
+    <string name="running">已开启</string>
+    <string name="samsung_about_phone_open_developer">&lt;span style=color:red>点击软件信息,连续点击编译编号10次&lt;/span>，直至系统弹出提示“您现在已处于开发者模式”</string>
+    <string name="save">保存</string>
+    <string name="save_apply">应用&amp;保存</string>
+    <string name="save_failed">保存失败</string>
+    <string name="save_success">保存成功</string>
+    <string name="scan_device_update">扫描设备升级</string>
+    <string name="scan_success">扫描设备成功,请稍等</string>
+    <string name="screen_projection_size_title">投屏分辨率设置</string>
+    <string name="screen_set">屏幕设置</string>
+    <string name="screen_set_flip">设置屏幕翻转</string>
+    <string name="screen_set_flip_prompt">部分设备使用键鼠转换器时屏幕位置方向不对，可选择屏幕翻转模式</string>
+    <string name="screen_size_manual_input">手动输入</string>
+    <string name="screenresolution">屏幕分辨率</string>
+    <string name="sdouble">2倍镜</string>
+    <string name="second_ai_notice">2.智能压枪开启后,游戏过程识别自动步枪和冲锋枪,首次识别成功会自动修改压枪幅度,捡取配件后，需要用户选择配件,点击应用才能修改压枪幅度.</string>
+    <string name="select_config">选择配置</string>
+    <string name="select_config_title">选择配置</string>
+    <string name="select_handle">选择手柄</string>
+    <string name="select_mode">选择模式</string>
+    <string name="sensitivity">灵敏度</string>
+    <string name="set_android_mt_mode">设置安卓直玩模式</string>
+    <string name="setting">设置</string>
+    <string name="setting_up_screen">投屏设置</string>
+    <string name="show_config">显示配置</string>
+    <string name="shubiaoshijiao">鼠标视角</string>
+    <string name="sight">开镜</string>
+    <string name="sight1">瞄具1</string>
+    <string name="sight2">瞄具2</string>
+    <string name="sight_off">未开镜</string>
+    <string name="sight_sensitivity">视角灵敏度</string>
+    <string name="sight_turn_on">开镜</string>
+    <string name="sights_off">关镜</string>
+    <string name="simple_edit_common_support_tips">请到“通用参数”中设置</string>
+    <string name="simple_edit_no_support_tips">当前模式不支持编辑该按键</string>
+    <string name="simple_key_edit_common">普通按键</string>
+    <string name="simple_key_edit_common_tips">相当于手指点击屏幕，使用于大部分需要点击的按键，支持长按效果</string>
+    <string name="simple_key_edit_eye_visual">小眼睛视野</string>
+    <string name="simple_key_edit_eye_visual_tips">适用于吃鸡类游戏查看视野，按下按键的同时，滑动鼠标可达到勘查四周的效果</string>
+    <string name="simple_key_edit_mouse_pointer">指针开关</string>
+    <string name="simple_key_edit_mouse_pointer_tips">按下按键后可以呼出鼠标指针，再次按下可以关闭鼠标指针，指针可用于点击屏幕</string>
+    <string name="simple_key_edit_on_off_car">上下车按键</string>
+    <string name="simple_key_edit_on_off_car_tips">适用于吃鸡类游戏上车和下车按键，可快速回复鼠标和轮盘效果</string>
+    <string name="simple_key_edit_page_click">界面开关</string>
+    <string name="simple_key_edit_page_click_tips">设置两个相同的按键，一个设置为“界面-开启”，一个设置为“界面-关闭”，分别放置在页面开启和关闭的位置，即可用于页面的开关，如查看地图，查看战绩等。</string>
+    <string name="simple_key_edit_single_click">单击按键</string>
+    <string name="simple_key_edit_single_click_tips">"点击屏幕响应的速度比普通按键快，但不支持长按；
+ 适用于不需要长按且容易影响视角的按键，例如枪战类游戏的物资拾取"</string>
+    <string name="simple_key_edit_smart_click">连击按键</string>
+    <string name="simple_key_edit_smart_click_tips">相当于手指连续点击屏幕</string>
+    <string name="simple_key_edit_smart_visual_angle">防视角卡死</string>
+    <string name="simple_key_edit_smart_visual_angle_tips">适用于恢复吃鸡类游戏中大部分视角卡死的情况，例如换乘、跳伞、取消掷雷等，也可作为一个快速恢复的按键</string>
+    <string name="simple_key_edit_stop_ai_weapon">暂停压枪键</string>
+    <string name="simple_key_edit_stop_ai_weapon_tips">适用于吃鸡类游戏暂停压枪时使用</string>
+    <string name="single_side_handle">单边手柄</string>
+    <string name="sixfold">6倍镜</string>
+    <string name="slidingscreen">划屏</string>
+    <string name="slidingscreenmode">划屏模式</string>
+    <string name="smart_click_speed">连点速度</string>
+    <string name="space">空格</string>
+    <string name="spaces_are_not_allowed_for_naming">命名不允许有空格</string>
+    <string name="start_developer_activity">启动开发者选项页面</string>
+    <string name="start_developer_activity_title">步骤一:如果开发者选项页面有以下选项，请全部勾选。</string>
+    <string name="start_wireless_activate">激活</string>
+    <string name="step">步长</string>
+    <string name="str_device_connect">当前连接设备:</string>
+    <string name="straight_click_switch">连点开关</string>
+    <string name="straight_click_switch_tips">该功能用于使用M16A4/Mini14/QBU/SKS/SLR/Mk14/Mk47等武器开火时打开/关闭自动连点</string>
+    <string name="suitable_huawei_phone_headset">适配华为手机投屏时耳机输出,开关后请拔插耳机!</string>
+    <string name="sure">确认</string>
+    <string name="switch_android_title">"当前设备模式为iOS模式,
+需切回安卓模式 !"</string>
+    <string name="switch_mode">切换模式</string>
+    <string name="switch_mouse">鼠标切换</string>
+    <string name="switch_mouse_title">切换鼠标模式!</string>
+    <string name="system_mouse">系统鼠标</string>
+    <string name="systemmouse">系统鼠标</string>
+    <string name="test">按键测试</string>
+    <string name="theactiontime">当前动作持续时间</string>
+    <string name="threefold">3倍镜</string>
+    <string name="time">时间</string>
+    <string name="timeout">连接超时</string>
+    <string name="times_mirror_rect">倍镜框选</string>
+    <string name="to_open">去开启</string>
+    <string name="to_up">置顶</string>
+    <string name="toast_1">相同版本无需升级</string>
+    <string name="toast_2">蓝牙已断开,请重新连接蓝牙.</string>
+    <string name="today_show">当天不显示</string>
+    <string name="trail_tip">温馨提示： 当前版本为体验版，用户可升级体验最新功能，功能可能会不稳定，敬请期待正式版本~ 升级体验版后，点击【查看历史版本】可升级回原来的版本</string>
+    <string name="trial_version">体验版</string>
+    <string name="turn_off">未开启</string>
+    <string name="turn_on">已开启</string>
+    <string name="tv_screen_size_setting_prompt">用于投屏适配不同分辨率，若投屏后键位不准，可选择或手动输入显示器分辨率</string>
+    <string name="two_point_handle">两点手柄</string>
+    <string name="unknown">未知</string>
+    <string name="unopened">未开启</string>
+    <string name="unpair_bluetooth">请取消配对蓝牙</string>
+    <string name="unsupport_ota_update">不支持固件更新</string>
+    <string name="up_down_sliding_screen_mode">上下划屏模式</string>
+    <string name="up_sliding_screen_function_introduce">向上划屏：模拟人手往上划动屏幕。</string>
+    <string name="up_sliding_screen_mode">向上划屏模式</string>
+    <string name="update_version">更新版本</string>
+    <string name="update_waring">升级过程中,请勿退出APP和关闭设备</string>
+    <string name="updating">正在升级…</string>
+    <string name="upgrade">升级</string>
+    <string name="upgrade_file">升级文件中</string>
+    <string name="upgrade_success">升级成功</string>
+    <string name="upgrade_title">升级中</string>
+    <string name="usage_request_tips">    智游精灵需要读取应用使用情况权限，是否现在去开启？</string>
+    <string name="usb_connected">usb已连接</string>
+    <string name="usb_debug_mode">USB调试模式</string>
+    <string name="usb_debugging_is_open">USB调试已打开</string>
+    <string name="usb_device">USB设备</string>
+    <string name="usb_disconnect">usb已断开</string>
+    <string name="usb_line_mode">usb有线模式</string>
+    <string name="usb_security_mode">USB调试(安全模式)</string>
+    <string name="usb_simulation_click">USB模拟点击</string>
+    <string name="used_to_control_skill_direction">用于控制技能方向</string>
+    <string name="user_agreement">用户协议</string>
+    <string name="user_confirm_tips">请自行确认</string>
+    <string name="user_info">个人信息</string>
+    <string name="user_register">新用户注册</string>
+    <string name="using">使用中</string>
+    <string name="using_the_wizard">使用向导</string>
+    <string name="verification_file">校验文件中</string>
+    <string name="version_code">版本号</string>
+    <string name="version_info">[版本信息]</string>
+    <string name="versionupdate">版本更新</string>
+    <string name="view_historyVersion">查看历史版本</string>
+    <string name="virtual_mouse">虚拟鼠标</string>
+    <string name="vivo_about_phone_open_developer">&lt;span style=color:red>连续点击软件版本号10次&lt;/span>，直至系统弹出提示“您现在已处于开发者模式”</string>
+    <string name="vivo_handle_answer_eight">"（1）打开按键测试页，按下按键，查看是否有白点
+ （2）由于手机分辨率差异，宏动作容易存在偏差问题，需要进行微调:
+进入游戏训练营—点击悬浮窗—【编辑配置】—点击按键进入【按键编辑页面】—【宏定义】—【编辑宏】—【挪动图标位置】—确定保存"</string>
+    <string name="vivo_handle_answer_eleven">"（1）先打开一个手柄蓝牙，通过智游精灵app连接蓝牙并进入游戏，应用配置
+ （2）打开第二个手柄蓝牙，通过智游精灵app连接蓝牙，智游精灵会识别第二个手柄的蓝牙连接，进入游戏并应用配置
+ （3）两个手柄可同时使用了"</string>
+    <string name="vivo_handle_answer_five">"（1）连接蓝牙，添加游戏并进入游戏
+ （2）点击【悬浮窗】-【调整配置】，会进入编辑配置页面
+ （3）添加按键：长按屏幕，出现红色问号，按下手柄按键，会出来对应的按键图标
+ （4）点击添加的图标，进入到【按键属性编辑页面】
+ （5）设置按键属性为【压枪模式】，选择开火键，调节压枪幅度，连点可根据需要调节。
+ （6）建议应用官方配置拖动图标位置"</string>
+    <string name="vivo_handle_answer_four">"（1）正常激活状态，连接激活端口和手机，手机会处于充电状态，且手机会弹出USB调试窗口
+ （2）手柄电量保持充足
+ （3）使用手机原装数据线连接
+ （4）激活时晃动一下手柄激活口，以防激活端口松动导致接触不良
+ （5）检查激活需要打开的选项是否被关闭
+ （6）若以上条件均达到要求，仍无反应，联系客服解决"</string>
+    <string name="vivo_handle_answer_nine">手柄处于压枪模式下，不建议使用手柄进行丢雷动作，用户可用手直接操作，完成丢雷的动作</string>
+    <string name="vivo_handle_answer_one">"（1）将【智游精灵】加入白名单
+ （2）打开i管家——权限管理——应用——【智游精灵】权限全部开启
+ （3）设置——电池——后台高耗电——允许【智游精灵】后台高耗电
+ （4）打开设置，找到游戏魔盒——关闭电竞模式
+ （5）或将游戏移出游戏魔盒：打开游戏魔盒应用，按添加，取消游戏的勾选即可"</string>
+    <string name="vivo_handle_answer_seven">"（1）上下压枪幅度主要由游戏配置里的【压枪参数】和游戏设置中开火镜头灵敏度进行控制
+ （2）目前手柄仅支持设置一个压枪参数，因此适配不同的枪和倍镜，需要到游戏设置调节开火镜头灵敏度
+ （3）开火时枪口往上飘就增大对应倍镜开火镜头灵敏度，往下飘就减小开火镜头灵敏度
+ （4）压枪时左右抖，需要开启游戏陀螺仪，通过陀螺仪去解决问题"</string>
+    <string name="vivo_handle_answer_six">"（1）编辑配置，点击开火键，查看按键属性是否选择开火键，压枪参数是否设置
+ （2）拖动开火键图标A与游戏开火键图标对齐
+ （3）短按手柄开机键1s切换，手柄切换到压枪模式（蓝牙指示灯常亮）
+ （4）安卓：手指触摸手机右半边屏，开火，查看压枪效果
+ （5）空手打拳视角下滑，说明当前压枪模式正常"</string>
+    <string name="vivo_handle_answer_ten">双控模式即支持手柄按键和手触屏同时作用于手机屏幕上，两者之间可以共存，不会互相冲突</string>
+    <string name="vivo_handle_answer_three">"（1）取消配对蓝牙
+ （2）重启手柄
+ （3）重新打开手机蓝牙搜索连接"</string>
+    <string name="vivo_handle_answer_twelve">"（1）确认手机是否开启了“悬浮球”功能，若有，先在设置中关闭该功能，重新插入USB线，再次尝试激活
+ （2）第一个步骤无法解决问题，则可能是智游精灵APP遮挡引起，先关闭智游精灵APP，重新插入USB线，再次尝试激活。"</string>
+    <string name="vivo_handle_answer_two">检查开发者选项中是否有【USB模拟点击】或安全设置的选项，若有，需要开启</string>
+    <string name="vivo_handle_question_eight">王者的一键连招/一键购买配置没有效果？</string>
+    <string name="vivo_handle_question_eleven">怎么同时使用两个手柄？</string>
+    <string name="vivo_handle_question_five">怎么调整配置?</string>
+    <string name="vivo_handle_question_four">按照激活步骤无法激活，如何解决？</string>
+    <string name="vivo_handle_question_nine">丢雷的时候视角向下，怎么解决？</string>
+    <string name="vivo_handle_question_one">进游戏，智游精灵悬浮窗异常消失，怎么解决？</string>
+    <string name="vivo_handle_question_seven">压枪不稳，怎么解决?</string>
+    <string name="vivo_handle_question_six">无法压枪，怎么解决？</string>
+    <string name="vivo_handle_question_ten">双控模式是什么意思？</string>
+    <string name="vivo_handle_question_three">蓝牙无法连接怎么办？</string>
+    <string name="vivo_handle_question_twelve">提示“由于某个应用遮挡了权限请求界面…”，怎么解决？</string>
+    <string name="vivo_handle_question_two">进游戏卡死，无法点击屏幕？</string>
+    <string name="wait_moment">点击太快，稍等一下</string>
+    <string name="watch_logcat">查看版本日志>></string>
+    <string name="watch_map">查看地图</string>
+    <string name="wave_keylink_pointer">波浪键关联指针</string>
+    <string name="weapon_size_calibration"><u>武器校准</u></string>
+    <string name="whether_to_repeat_the_prompt_or_not">是否重复提醒</string>
+    <string name="wifi_active">网络激活</string>
+    <string name="wifi_connect_adb">无线调试</string>
+    <string name="wire_activate_passwd">配对码:</string>
+    <string name="wire_active">有线激活</string>
+    <string name="wire_pair_port">端口号:</string>
+    <string name="wired_office">有线办公</string>
+    <string name="wireless_active">无线激活</string>
+    <string name="wireless_active_success">" 激活成功:&lt;br/> 1、请查看&lt;span style=color:green>【无线调试】-【IP地址和端口】&lt;/span>项下方“:”后面的5位数字跟输入框显示的是否一致，不一致的话请手动输入&lt;br/> 2、注意：此处查看的端口号是&lt;span style=color:green>【无线调试】&lt;/span>页的端口号，不是配对时的端口号 "</string>
+    <string name="wireless_active_tips">"操作步骤:
+ 1、进入【无线调试】
+ 2、点击【使用配对码配对设备】
+ 3、在输入框输入六位WLAN配对码"</string>
+    <string name="wireless_active_tips1">" 操作步骤:&lt;br/> 1、进入【无线调试】&lt;br/> 2、点击【使用配对码配对设备】&lt;br/> 3、在输入框输入六位WLAN配对码&lt;br/> &lt;span style=color:green>4、未获取到端口号的话，请手动输入IP地址“:”后面的5位数字端口号&lt;/span> "</string>
+    <string name="wireless_office">无线办公</string>
+    <string name="write_pemission_denied">请打开应用管理界面授予读写权限</string>
+    <string name="xiaomi_handle_answer_eight">"（1）上下压枪幅度主要由游戏配置里的【压枪参数】和游戏设置中开火镜头灵敏度进行控制
+ （2）目前手柄仅支持设置一个压枪参数，因此适配不同的枪和倍镜，需要到游戏设置调节开火镜头灵敏度
+ （3）开火时枪口往上飘就增大对应倍镜开火镜头灵敏度，往下飘就减小开火镜头灵敏度
+ （4）压枪时左右抖，需要开启游戏陀螺仪，通过陀螺仪去解决问题"</string>
+    <string name="xiaomi_handle_answer_eleven">手柄处于压枪模式下，不建议使用手柄进行丢雷动作，用户可用手直接操作，完成丢雷的动作</string>
+    <string name="xiaomi_handle_answer_five">"（1）正常激活状态，连接激活端口和手机，手机会处于充电状态，且手机会弹出USB调试窗口
+ （2）手柄电量保持充足
+ （3）使用手机原装数据线连接
+ （4）激活时晃动一下手柄激活口，防激活端口松动导致接触不良
+ （5）检查激活需要打开的选项是否被关闭
+ （6）若以上条件均达到要求，仍无反应，联系客服解决"</string>
+    <string name="xiaomi_handle_answer_four">"（1）取消配对蓝牙
+ （2）重启手柄
+ （3）重新打开手机蓝牙搜索连接"</string>
+    <string name="xiaomi_handle_answer_fourteen">"（1）确认手机是否开启了“悬浮球”功能，若有，先在设置中关闭该功能，重新插入USB线，再次尝试激活
+ （2）第一个步骤无法解决问题，则可能是智游精灵APP遮挡引起，先关闭智游精灵APP，重新插入USB线，再次尝试激活。"</string>
+    <string name="xiaomi_handle_answer_nine">"（1）打开按键测试页，按下按键，查看是否有白点
+ （2）由于手机分辨率差异，宏动作容易存在偏差问题，需要进行微调:
+进入游戏训练营—点击悬浮窗—【编辑配置】—点击按键进入【按键编辑页面】—【宏定义】—【编辑宏】—【挪动图标位置】—确定保存"</string>
+    <string name="xiaomi_handle_answer_one">"（1）登录小米账号
+ （2）打开开发者选项—USB调试（安全设置）"</string>
+    <string name="xiaomi_handle_answer_seven">"（1）编辑配置，点击开火键，查看按键属性是否选择开火键，压枪参数是否设置
+ （2）拖动开火键图标A与游戏开火键图标对齐
+ （3）短按手柄开机键1s切换，手柄切换到压枪模式（蓝牙指示灯常亮）
+ （4）安卓：手指触摸手机右半边屏，开火，查看压枪效果
+ （5）空手打拳视角下滑，说明当前压枪模式正常
+ （6）若开火时触屏开火被中断，说明按键作用与手触屏作用冲突，检查是否已登录【小米账号】，【USB（安全设置）】是否打开
+ （7）排查第六步依旧无法恢复，请将手机型号反馈客服"</string>
+    <string name="xiaomi_handle_answer_six">"（1）连接蓝牙，添加游戏并进入游戏
+ （2）点击【悬浮窗】-【调整配置】，会进入编辑配置页面
+ （3）添加按键：长按屏幕，出现红色问号，按下手柄按键，会出来对应的按键图标
+ （4）点击添加的图标，进入到【按键属性编辑页面】
+ （5）设置按键属性为【压枪模式】，选择开火键，调节压枪幅度，连点可根据需要调节。
+ （6）建议应用官方配置拖动图标位置"</string>
+    <string name="xiaomi_handle_answer_ten">"（1）将【智游精灵】应用加入白名单
+ （2）检查【智游精灵】悬浮窗权限是否打开
+ （3）若打开的情况下出现异常，尝试将悬浮窗权限关闭后重新打开，重启app看是否恢复，不能恢复需要重启手机（主要为oppo手机）
+ （4）设置省电无限制"</string>
+    <string name="xiaomi_handle_answer_thirteen">"（1）先打开一个手柄蓝牙，通过智游精灵app连接蓝牙并进入游戏，应用配置
+ （2）打开第二个手柄蓝牙，通过智游精灵app连接蓝牙，智游精灵会识别第二个手柄的蓝牙连接，进入游戏并应用配置
+ （3）两个手柄可同时使用了"</string>
+    <string name="xiaomi_handle_answer_three">"（1）官方配置目前适配的游戏包括：和平精英、王者荣耀
+ （2）重装APP，看是否恢复
+ （3）切换小米手机游戏分身：手机设置—特色功能—手机分身—其他设置—切换分身"</string>
+    <string name="xiaomi_handle_answer_twelve">双控模式即支持手柄按键和手触屏同时作用于手机屏幕上，两者之间可以共存，不会互相冲突</string>
+    <string name="xiaomi_handle_answer_two">"（1）设置电池选项：短按桌面【智游精灵】—应用信息—省电策略—无限制
+ （2）将【智游精灵】加入白名单"</string>
+    <string name="xiaomi_handle_question_eight">压枪不稳怎么办?</string>
+    <string name="xiaomi_handle_question_eleven">丢雷的时候视角向下怎么办？</string>
+    <string name="xiaomi_handle_question_five">按照激活步骤无法激活，如何解决？</string>
+    <string name="xiaomi_handle_question_four">蓝牙无法连接怎么办？</string>
+    <string name="xiaomi_handle_question_fourteen">提示“由于某个应用遮挡了权限请求界面…”，怎么解决？</string>
+    <string name="xiaomi_handle_question_nine">王者的一键连招/一键购买配置没有效果？</string>
+    <string name="xiaomi_handle_question_one">不能玩游戏按键失效，怎么解决？</string>
+    <string name="xiaomi_handle_question_seven">无法压枪怎么办？</string>
+    <string name="xiaomi_handle_question_six">怎么调整配置?</string>
+    <string name="xiaomi_handle_question_ten">悬浮窗和配置异常消失怎么办？</string>
+    <string name="xiaomi_handle_question_thirteen">怎么同时使用两个手柄？</string>
+    <string name="xiaomi_handle_question_three">游戏无官方配置，怎么解决？</string>
+    <string name="xiaomi_handle_question_twelve">双控模式是什么意思？</string>
+    <string name="xiaomi_handle_question_two">游戏过程中掉激活，怎么解决？</string>
+    <string name="xinshouzhiyin">新手指引</string>
+    <string name="xpopup_cancel">取消</string>
+    <string name="xpopup_image_not_exist">图片不存在</string>
+    <string name="xpopup_ok">确定</string>
+    <string name="xpopup_save">保存</string>
+    <string name="xpopup_saved_to_gallery">已保存到相册</string>
+    <string name="yaqiang">压枪参数</string>
+    <string name="yaqiang_ak">AK</string>
+    <string name="yaqiang_down">伏地</string>
+    <string name="yaqiang_f1_hint">武器键+F1</string>
+    <string name="yaqiang_f2_hint">武器键+F2</string>
+    <string name="yaqiang_f3_hint">武器键+F3</string>
+    <string name="yaqiang_function_introduce">压枪参数:压枪幅度范围为0~100，压枪幅度数值越高，压枪效果越强。</string>
+    <string name="yaqiang_middle">下蹲</string>
+    <string name="yaqiang_new_introduction">识别站蹲趴压枪功能介绍：</string>
+    <string name="yaqiang_new_introduction_step_one">1、站蹲趴按键设置：三种姿势默认按键为‘站立空格键’，‘下蹲C键’，‘伏地Z键’，用户也可根据自己的配置进行自定义，点击【删除】，出现问号，按下键盘按键可重新添加；</string>
+    <string name="yaqiang_new_introduction_step_three">3、按下1/2+F1/F2/F3激活压枪功能后，按下站立，蹲下，伏地按键，可以实现站立、下蹲、伏地状态下识别不同的压枪参数，达到不同压枪效果</string>
+    <string name="yaqiang_new_introduction_step_two">2、站立、下蹲、伏地分别对应不同的压枪参数, 用户可跟根据实际情况调整这9个压枪参数；</string>
+    <string name="yaqiang_new_introduction_title">压枪可实现自动识别站立、下蹲、伏地开枪姿态,根据不同姿态选用对应的压枪参数</string>
+    <string name="yaqiang_params_title">压枪参数设置</string>
+    <string name="yaqiang_rifle">步枪</string>
+    <string name="yaqiang_submachine_gun">冲锋枪</string>
+    <string name="yaqiang_up">站立</string>
+    <string name="yaqiangfudu">压枪幅度</string>
+    <string name="yaqiangmodel">压枪模式</string>
+    <string name="zhuwuqi">主武器键</string>
+    <string name="zhuwuqi_function_introduce">主武器键:将该键移动到背包主武器1键的范围，此时该键图标变红，按下1+（F1冲锋枪，F2步枪，F3AK）触发压枪效果，压枪幅度跟随自己所调整的数值变化而变化。</string>
+</resources>

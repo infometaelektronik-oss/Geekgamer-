@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/edit_keyboard_manager_shape" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginStart="1.0dp" android:layout_marginEnd="1.0dp">
+            <RelativeLayout android:id="@id/rv_macro_delete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/cfg_floatview_btn_padding" android:paddingEnd="@dimen/cfg_floatview_btn_padding">
+                <ImageView android:id="@id/iv_macro_delete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/macro_delete" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@dimen/cfg_floatview_textSize" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cfg_page_key_delete" android:layout_below="@id/iv_macro_delete" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rv_macro_add" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/cfg_floatview_btn_padding" android:paddingEnd="@dimen/cfg_floatview_btn_padding">
+                <ImageView android:id="@id/iv_macro_add" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/macro_add" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@dimen/cfg_floatview_textSize" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cfg_page_key_add" android:layout_below="@id/iv_macro_add" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rv_macro_edit" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/cfg_floatview_btn_padding" android:paddingEnd="@dimen/cfg_floatview_btn_padding">
+                <ImageView android:id="@id/iv_macro_property" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/floatview_edit" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@dimen/cfg_floatview_textSize" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/edit_macro" android:layout_below="@id/iv_macro_property" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rv_macro_save" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/cfg_floatview_btn_padding" android:paddingEnd="@dimen/cfg_floatview_btn_padding">
+                <ImageView android:id="@id/iv_macro_save" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/floatview_save" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@dimen/cfg_floatview_textSize" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/complete" android:layout_below="@id/iv_macro_save" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_macro_key_position" android:paddingBottom="1.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="100.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp">
+                <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                        <TextView android:textSize="12.0sp" android:textColor="#ffffff" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:text="X:" />
+                        <TextView android:textSize="12.0sp" android:textColor="#ffffff" android:layout_gravity="center_vertical" android:id="@id/tv_x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:text="0" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                        <TextView android:textSize="12.0sp" android:textColor="#ffffff" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:text="Y:" />
+                        <TextView android:textSize="12.0sp" android:textColor="#ffffff" android:layout_gravity="center_vertical" android:id="@id/tv_y" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:text="0" />
+                    </LinearLayout>
+                </LinearLayout>
+                <RelativeLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="2.0">
+                    <ImageView android:id="@id/iv_edit_macro_up" android:padding="@dimen/cfg_floatview_dir_btn_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/floatview_key_ad_arrow_up" android:layout_above="@id/iv_edit_macro_left" android:layout_centerHorizontal="true" />
+                    <ImageView android:id="@id/iv_edit_macro_left" android:padding="@dimen/cfg_floatview_dir_btn_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/floatview_key_ad_arrow_left" android:layout_toLeftOf="@id/iv_edit_macro_up" android:layout_centerVertical="true" />
+                    <ImageView android:id="@id/iv_edit_macro_right" android:padding="@dimen/cfg_floatview_dir_btn_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/floatview_key_ad_arrow_right" android:layout_toRightOf="@id/iv_edit_macro_up" android:layout_centerVertical="true" />
+                    <ImageView android:id="@id/iv_edit_macro_down" android:padding="@dimen/cfg_floatview_dir_btn_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/floatview_key_ad_arrow_down" android:layout_below="@id/iv_edit_macro_right" android:layout_centerHorizontal="true" />
+                </RelativeLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_macro_position_show_or_hide" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/floatview_show" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</LinearLayout>

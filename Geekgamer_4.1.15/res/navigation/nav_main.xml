@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_main" app:startDestination="@id/mainFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="MainFragment" android:name="com.zhiwan.module_app.ui.MainFragment" android:id="@id/mainFragment">
+        <action android:id="@id/action_mainFragment_to_deviceInfoFragment" app:destination="@id/deviceInfoFragment" app:popUpToInclusive="true" />
+        <action android:id="@id/action_mainFragment_to_webFragment" app:destination="@id/webFragment" app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left" app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right" app:popUpToInclusive="true" />
+        <action android:id="@id/action_mainFragment_to_newbieGuideFragment" app:destination="@id/newbieGuideFragment" />
+        <action android:id="@id/action_mainFragment_to_deviceOTAFragment" app:destination="@id/deviceOTAFragment" app:popUpToInclusive="true" />
+        <action android:id="@id/action_mainFragment_to_resourceFragment" app:destination="@id/resourceFragment" />
+        <action android:id="@id/action_mainFragment_to_permissionFragment" app:destination="@id/permissionFragment" app:popUpToInclusive="true" />
+        <action android:id="@id/action_mainFragment_to_noticeFragment" app:destination="@id/noticeFragment" />
+    </fragment>
+    <fragment android:label="DeviceInfoFragment" android:name="com.zhiwan.module_app.ui.device.deviceinfo.DeviceInfoFragment" android:id="@id/deviceInfoFragment">
+        <action android:id="@id/action_deviceInfoFragment_to_deviceOTAFragment" app:destination="@id/deviceOTAFragment" app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left" app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+    <fragment android:label="WebFragment" android:name="com.zhiwan.library_base.ui.webview.WebFragment" android:id="@id/webFragment" />
+    <fragment android:label="newbie_guide_fragment" android:name="com.zhiwan.module_app.ui.guide.NewbieGuideFragment" android:id="@id/newbieGuideFragment" />
+    <fragment android:label="DeviceOTAFragment" android:name="com.zhiwan.module_app.ui.device.deviceOTA.DeviceOTAFragment" android:id="@id/deviceOTAFragment">
+        <action android:id="@id/action_deviceOTAFragment_to_OTAListFragment" app:destination="@id/OTAListFragment" app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left" app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right" />
+        <action android:id="@id/action_deviceOTAFragment_to_mainFragment" app:destination="@id/mainFragment" />
+    </fragment>
+    <fragment android:label="OTAListFragment" android:name="com.zhiwan.module_app.ui.device.deviceOTA.otalist.OTAListFragment" android:id="@id/OTAListFragment">
+        <action android:id="@id/action_OTAListFragment_to_mainFragment" app:destination="@id/mainFragment" />
+    </fragment>
+    <fragment android:label="ResourceFragment" android:name="com.zhiwan.module_app.ui.resource.ResourceFragment" android:id="@id/resourceFragment" />
+    <fragment android:label="PermissionFragment" android:name="com.zhiwan.module_app.ui.permission.PermissionFragment" android:id="@id/permissionFragment" />
+    <fragment android:label="NoticeFragment" android:name="com.zhiwan.module_app.ui.guide.NoticeFragment" android:id="@id/noticeFragment" />
+</navigation>

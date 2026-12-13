@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/location_prompt_shape" android:layout_width="280.0dp" android:layout_height="wrap_content" android:layout_margin="40.0dp">
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/aigun_active_title" android:textAllCaps="false" />
+        </LinearLayout>
+        <TextView android:textSize="12.0sp" android:textColor="@color/black" android:gravity="start" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/aigun_active_prompt_content" android:lineSpacingMultiplier="1.2" android:layout_marginStart="12.0dp" android:layout_marginEnd="10.0dp" />
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:layout_marginBottom="12.0dp">
+            <TextView android:textSize="14.0sp" android:textColor="@color/prompt_deny" android:gravity="center" android:id="@id/aigun_active_cancel" android:background="@drawable/location_prompt_button_shape_deny" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:paddingStart="22.0dp" android:paddingEnd="22.0dp" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/aigun_go_active_btn" android:background="@drawable/location_prompt_button_shape_ok" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/aigun_go_active" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" android:layout_marginStart="18.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

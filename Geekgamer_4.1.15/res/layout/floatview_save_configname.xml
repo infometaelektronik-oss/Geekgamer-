@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/cfg_save_bg_shape" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_alignParentTop="true">
+        <RelativeLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <TextView android:textSize="16.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/edit_configname" android:layout_centerHorizontal="true" />
+            <ImageView android:id="@id/iv_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_back" android:layout_marginStart="20.0dp" />
+        </RelativeLayout>
+        <View android:background="@drawable/cfg_save_title_dip_shape" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <TextView android:textSize="18.0sp" android:id="@id/tv_packagename" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/toolbar" />
+    <TextView android:textSize="18.0sp" android:id="@id/tv_input_example" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="以和平精英举例保存官方配置:如果是全键盘配置,那么configid=0,包名com.tencent.tmgp.pubgmhd,pubgmhd就是关键字,那么输入pubgmhd._0。如果是保存宏定义,marcoid=0,那么输入pubgmhd._0,如果marcoid=1,输入pubgmhd._1" android:layout_below="@id/tv_packagename" />
+    <RadioGroup android:orientation="vertical" android:id="@id/rg" android:layout_width="160.0dp" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <RadioButton android:textSize="14.0sp" android:textColor="@android:color/background_light" android:id="@id/rb_save" android:layout_width="match_parent" android:layout_height="0.0dp" android:checked="true" android:text="@string/Save_configuration" android:layout_weight="1.0" android:paddingStart="10.0dp" />
+        <EditText android:textSize="12.0sp" android:textColor="@android:color/background_light" android:textColorHint="@android:color/background_light" android:gravity="center" android:id="@id/et_save_input_configuration_name" android:background="@drawable/edit_drawable" android:layout_width="160.0dp" android:layout_height="wrap_content" android:hint="@string/please_input_configuration_name" android:singleLine="true" android:autofillHints="" />
+        <RadioButton android:textSize="14.0sp" android:textColor="@android:color/background_light" android:id="@id/rb_save_as" android:paddingLeft="10.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:text="@string/Save_as_configuration" android:layout_weight="1.0" />
+        <EditText android:textSize="12.0sp" android:textColor="@android:color/background_light" android:textColorHint="@android:color/background_light" android:gravity="center" android:id="@id/et_save_as_input_configuration_name" android:background="@drawable/edit_drawable" android:visibility="gone" android:layout_width="160.0dp" android:layout_height="match_parent" android:hint="@string/please_input_configuration_name" android:singleLine="true" />
+    </RadioGroup>
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:layout_below="@id/rg" android:layout_centerHorizontal="true">
+        <TextView android:textSize="14.0sp" android:textColor="@color/white" android:id="@id/bt_cancel" android:background="@drawable/blue_btn_shape" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/white" android:id="@id/bt_sure" android:background="@drawable/blue_btn_shape" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sure" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" android:layout_marginStart="48.0dp" android:layout_toEndOf="@id/bt_cancel" />
+    </RelativeLayout>
+</RelativeLayout>

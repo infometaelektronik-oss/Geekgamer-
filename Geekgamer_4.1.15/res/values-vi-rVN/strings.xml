@@ -1,0 +1,1880 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="AK47">AK47</string>
+    <string name="AK47_function_introduce">AKM: Phạm vi mức bóp cò là 0100, giá trị mức bóp cò càng cao thì hiệu ứng bóp cò càng mạnh, trong trò chơi nhấn 1 (vũ khí chính) + F3 hoặc 2 (vũ khí phụ) + F3 để kích hoạt hiệu ứng bóp cò AKM.</string>
+    <string name="Check_type">Kiểm tra phiên bản</string>
+    <string name="Config_File_No_Exists">Tệp cấu hình không tồn tại</string>
+    <string name="Config_activing">Đang ghi cấu hình...</string>
+    <string name="Config_no_selected">Chưa chọn cấu hình</string>
+    <string name="Config_point_too_many">Quá nhiều điểm cấu hình</string>
+    <string name="Config_write_exception">Ngoại lệ khi ghi cấu hình</string>
+    <string name="Config_write_fail">Ghi cấu hình thất bại, nguyên nhân có thể do số lượng điểm cấu hình quá nhiều hoặc Bluetooth không kết nối</string>
+    <string name="Config_write_over">Ghi cấu hình thành công</string>
+    <string name="Configid_was_Morethan">Số lượng cấu hình người dùng đã hết</string>
+    <string name="Configname_is_exit">Tên tệp cấu hình đã tồn tại</string>
+    <string name="Equipment_name">Tên thiết bị</string>
+    <string name="Equipment_type">Kiểu thiết bị</string>
+    <string name="FPS">FPS</string>
+    <string name="Foreground_service_waring">Vui lòng không tắt dịch vụ này trong khi chơi game</string>
+    <string name="It_is">Hiện tại là</string>
+    <string name="JL_OTA_CHECK">Đang kiểm tra OTA</string>
+    <string name="JL_OTA_UPDATING">Đang cập nhật OTA</string>
+    <string name="LG_about_phone_open_developer">&lt;span style=color:red>Nhấn vào Thông tin phần mềm, sau đó nhấn 10 lần vào Số phiên bản nội bộ&lt;/span>, cho đến khi hệ thống hiện thông báo Bạn đã là nhà phát triển!</string>
+    <string name="Left_mouse_button_casting">鼠标左键施法</string>
+    <string name="MCU_update">Có muốn nâng cấp MCU mới không?</string>
+    <string name="MCU_update_failed">Nâng cấp MCU thất bại</string>
+    <string name="My_Config">Cấu hình của tôi</string>
+    <string name="OTA_update">Phát hiện phiên bản mới, có muốn nâng cấp không?</string>
+    <string name="OTA_update_failed">Nâng cấp OTA thất bại</string>
+    <string name="Official_Config">Cấu hình chính thức</string>
+    <string name="Official_Config_cannot_commit">Cấu hình chính thức không được phép nộp</string>
+    <string name="Open_the_game_please">Vui lòng mở trò chơi</string>
+    <string name="Perspective_mode">Chế độ góc nhìn</string>
+    <string name="Save_as_configuration">Lưu cấu hình với tên khác</string>
+    <string name="Save_configuration">Lưu cấu hình</string>
+    <string name="Screen_Projection_Setting">Cài đặt chiếu màn hình</string>
+    <string name="Toped">Đã được đưa lên trên cùng</string>
+    <string name="UsbModeNotSupport">Chế độ có dây, không hỗ trợ thao tác này</string>
+    <string name="VerListNoDowned">Danh sách phiên bản chưa tải xuống, vui lòng đảm bảo thiết bị có kết nối mạng</string>
+    <string name="WASD_properties">Thuộc tính WASD</string>
+    <string name="a_8s_reboot">Vui lòng nhấn giữ 8 giây để đặt lại thiết bị và thử lại!</string>
+    <string name="a_activation_recognition">Nhận dạng hệ thống</string>
+    <string name="a_allow_background">Cho phép hoạt động toàn bộ nền</string>
+    <string name="a_allow_background_tip">Không giới hạn ứng dụng này hoạt động trong nền, nhưng có thể làm tăng năng lượng tiêu thụ.</string>
+    <string name="a_application_information">Thông tin ứng dụng</string>
+    <string name="a_ble_disconnect">Ngắt kết nối Bluetooth</string>
+    <string name="a_click_add">Vui lòng nhấn nút để thêm</string>
+    <string name="a_click_up_desc">"Mô phỏng việc người dùng nhấn lên màn hình, ngay khi nhả phím sẽ nhấn một lần, không hỗ trợ nhấn giữ;
+Thường được kết hợp với 'Nhấn một lần' để thiết lập hai phím giống nhau, không xung đột với nhau."</string>
+    <string name="a_clicks_desc">Mô phỏng việc người dùng nhấn liên tục lên màn hình</string>
+    <string name="a_connecting">Đang kết nối...</string>
+    <string name="a_down_desc">Nhấn phím kích hoạt chuỗi hành động, một vĩ mô tối đa 16 hành động con</string>
+    <string name="a_download">Đang tải xuống</string>
+    <string name="a_download_failure">Tải xuống không thành công</string>
+    <string name="a_download_success">Tải xuống hoàn tất</string>
+    <string name="a_downup_desc">Nhả phím kích hoạt chuỗi hành động, một vĩ mô tối đa 16 hành động con</string>
+    <string name="a_fire_desc">Dùng cho phím bắn trong các trò chơi sinh tồn, hỗ trợ cài đặt nhấn lặp lại</string>
+    <string name="a_floating_window">Quyền cửa sổ lơ lửng</string>
+    <string name="a_floating_window_tip">Quyền này cho phép ứng dụng hiển thị trên lớp của các ứng dụng khác, có thể ảnh hưởng đến hiển thị của các ứng dụng khác</string>
+    <string name="a_getotafile_failure">Lấy firmware không thành công</string>
+    <string name="a_import_record">Nhập khẩu macro ghi lại</string>
+    <string name="a_keyimport_macro">Nhập khẩu macro phím</string>
+    <string name="a_location_information">Thông tin vị trí</string>
+    <string name="a_location_information_tip">Dùng để cung cấp chức năng hoặc dịch vụ dựa trên vị trí địa lý</string>
+    <string name="a_long_click_desc">Mô phỏng việc người dùng nhấn giữ màn hình, hỗ trợ phím bấm lâu</string>
+    <string name="a_look_over">Xem</string>
+    <string name="a_moment_tips">Vui lòng chờ một chút</string>
+    <string name="a_name">Tên</string>
+    <string name="a_noinput_combo">Chưa nhập combo, vui lòng nhấn hủy</string>
+    <string name="a_noota_file">Không có firmware nâng cấp</string>
+    <string name="a_norecord_macro">Không có macro đã ghi</string>
+    <string name="a_permission_request">Yêu cầu quyền</string>
+    <string name="a_permission_request_subtitle">Ứng dụng Trợ lý Trò chơi Mực cần sử dụng các quyền sau, vui lòng bật chúng lên</string>
+    <string name="a_presson_desc">Nhấn giữ phím kích hoạt chuỗi hành động lặp lại, một vĩ mô tối đa 16 hành động con</string>
+    <string name="a_quick_view_app">Xem nhanh thông tin chi tiết ứng dụng</string>
+    <string name="a_rechoose_config">Vui lòng chọn lại cấu hình</string>
+    <string name="a_record_time">Thời gian ghi lại</string>
+    <string name="a_screen_recognition">Nhận dạng màn hình ghi</string>
+    <string name="a_sight_desc">Dùng cho phím nhắm trong các trò chơi sinh tồn, nhấn để kích hoạt chống rung</string>
+    <string name="a_start_upgrade">Bắt đầu nâng cấp</string>
+    <string name="a_stop_gun_desc">Dùng để tạm dừng hiệu ứng chống rung, thích hợp cho phím thay đạn, phím cắt trong các trò chơi sinh tồn</string>
+    <string name="a_the_model_no_activate">Chế độ màn hình ghi không cần kích hoạt</string>
+    <string name="a_to_turn_on">Bật ngay</string>
+    <string name="a_turn_desc">Lần lượt nhấn các phím để kích hoạt chuỗi hành động, một vĩ mô tối đa 16 hành động con</string>
+    <string name="a_turned_on">Đã bật</string>
+    <string name="a_upgrade_cancel">Hủy nâng cấp</string>
+    <string name="a_upgrade_cancel_retry">Hủy nâng cấp firmware, vui lòng thử lại!</string>
+    <string name="a_upgrade_failed">Nâng cấp không thành công</string>
+    <string name="a_upgrade_failed_connect">Nâng cấp firmware không thành công, vui lòng kết nối Bluetooth và thử lại!</string>
+    <string name="a_upgrade_failed_retry">Nâng cấp firmware không thành công, vui lòng thử lại!</string>
+    <string name="a_upgrade_success">Nâng cấp thành công!</string>
+    <string name="a_upgrade_success_reboot">Nâng cấp firmware thành công, vui lòng khởi động lại thiết bị để sử dụng.</string>
+    <string name="a_upgrading">Đang nâng cấp...</string>
+    <string name="a_usage_access">Quyền truy cập thông tin sử dụng</string>
+    <string name="a_usage_access_tip">Quyền này cho phép ứng dụng theo dõi hành vi và tần suất sử dụng của các ứng dụng khác, cũng như các thông tin chi tiết về nhà mạng, cài đặt ngôn ngữ và thông tin khác</string>
+    <string name="about">Giới thiệu</string>
+    <string name="about_phone_open_developer">&lt;span style=color:red>Vui lòng vào Cài đặt hệ thống, tìm đến Số phiên bản, sau đó nhấn 10 lần vào&lt;/span>, cho đến khi hệ thống hiện thông báo Bạn đang ở chế độ nhà phát triển</string>
+    <string name="aboutgeekgamer">Về Tinh thần Geek</string>
+    <string name="accessories_bar">Thanh phụ kiện</string>
+    <string name="activate_method_tips">"1. Kích hoạt có dây cần sử dụng cáp dữ liệu để kết nối cổng kích hoạt và điện thoại;
+ 2. Kích hoạt không dây là phương thức chuyên dụng cho hệ thống Android 11 trở lên, thông qua việc nhập mã ghép đôi để kích hoạt, yêu cầu kết nối điểm phát sóng WiFi."</string>
+    <string name="activate_port">Cổng kích hoạt:</string>
+    <string name="activate_port_tips">" Chức năng này chỉ dành cho người dùng lựa chọn kích hoạt không dây, sau khi kích hoạt xong vẫn hiển thị chưa kích hoạt, vui lòng nhập số cổng thủ công
+ Gợi ý: Số cổng nằm ở phần IP địa chỉ và cổng trong mục Tùy chọn dành cho nhà phát triển - Gỡ lỗi không dây của cài đặt hệ thống, sau dấu : là 5 chữ số "</string>
+    <string name="activate_process">Quy trình kích hoạt</string>
+    <string name="activate_step_five">5. Nếu không hiện thông báo kích hoạt thành công, hãy rút và cắm lại dây dữ liệu</string>
+    <string name="activate_step_four">4. Đợi 6 giây, ứng dụng sẽ hiện thông báo Kích hoạt thành công</string>
+    <string name="activate_step_one">1. Khuyến nghị sử dụng dây cáp dữ liệu chính hãng để kết nối cổng kích hoạt</string>
+    <string name="activate_step_one_ah">1. Kết nối dây dữ liệu với bộ chuyển đổi và tay cầm như hình (đảm bảo tay cầm đã sạc đủ pin)</string>
+    <string name="activate_step_one_aobing">1. Nhấn và giữ nút &lt;span style=color:red>BACK&lt;/span> trên tay cầm, sau đó kết nối dây nguồn tay cầm, tay cầm sẽ vào &lt;span style=color:red>chế độ kích hoạt&lt;/span> (nếu hiện tại đã kết nối dây nguồn, cần phải rút dây nguồn ra, sau đó nhấn và giữ nút &lt;span style=color:red>BACK&lt;/span> rồi kết nối lại dây nguồn tay cầm)</string>
+    <string name="activate_step_one_th15">1. Kết nối dây kích hoạt với nguồn điện, điện thoại và tay cầm như hình: - a. Đầu USB của dây kích hoạt kết nối với nguồn điện - b. Đầu micro/Type-c của dây kích hoạt kết nối với tay cầm - c. Đầu micro/Type-c của dây kích hoạt kết nối với điện thoại</string>
+    <string name="activate_step_three">3. Khi điện thoại hiện lên thông báo Cho phép gỡ lỗi USB, hãy chọn Luôn cho phép thiết bị này gỡ lỗi và nhấn OK</string>
+    <string name="activate_step_two">2. Khi điện thoại hiện lên cách kết nối USB, hãy chọn &lt;span style=color:red>Truyền tệp&lt;/span></string>
+    <string name="activate_step_two_huawei">2. Khi điện thoại hiện lên cách kết nối USB, hãy chọn &lt;span style=color:red>Chỉ sạc&lt;/span></string>
+    <string name="activate_wz_mapping_mode_step_five">5. Đợi 6-10 giây, ứng dụng sẽ hiện thông báo Kích hoạt thành công (Nếu không hiện thông báo kích hoạt thành công, vui lòng rút và cắm lại cáp dữ liệu)</string>
+    <string name="activate_wz_mapping_mode_step_four">4. Khi điện thoại hiện lên thông báo Cho phép gỡ lỗi USB, hãy chọn Luôn cho phép máy tính này gỡ lỗi, sau đó nhấn Xác nhận</string>
+    <string name="activate_wz_mapping_mode_step_one">1. Nhấn phím Ctrl + F3 trên bàn phím, thiết bị Vương Tọa đi vào chế độ lập bản đồ, kết nối Bluetooth, trên trang chủ [nhấp vào Kích hoạt] để vào trình hướng dẫn kích hoạt (nếu đã ở chế độ lập bản đồ, vui lòng bắt đầu từ bước 2)</string>
+    <string name="activate_wz_mapping_mode_step_three">3. Khi điện thoại hiện lên chế độ kết nối USB, hãy chọn &lt;span style=color:red>Truyền tệp&lt;/span></string>
+    <string name="activate_wz_mapping_mode_step_three_hw">3. Khi điện thoại hiện lên chế độ kết nối USB, hãy chọn &lt;span style=color:red>Chỉ sạc&lt;/span></string>
+    <string name="activate_wz_mapping_mode_step_two">2. Kết nối điện thoại với cổng kích hoạt bằng cáp dữ liệu gốc, như hình:</string>
+    <string name="activate_wz_step_four">4. Đợi 6-10 giây, ứng dụng sẽ hiện thông báo Kích hoạt thành công (nếu không hiện thông báo, hãy rút và cắm lại dây dữ liệu)</string>
+    <string name="activate_wz_step_one">1. Kết nối cổng phím/chuột và điện thoại bằng dây dữ liệu chính hãng, như hình:</string>
+    <string name="activate_wz_step_three">3. Khi điện thoại hiện lên thông báo Cho phép gỡ lỗi USB, hãy đánh dấu Luôn cho phép thiết bị này gỡ lỗi và nhấn OK</string>
+    <string name="activate_wz_step_two">2. Khi điện thoại hiện lên cách kết nối USB, hãy chọn &lt;span style=color:red>Truyền tệp&lt;/span></string>
+    <string name="activate_wz_step_two_hw">2. Khi điện thoại hiện lên cách kết nối USB, hãy chọn &lt;span style=color:red>Chỉ sạc&lt;/span></string>
+    <string name="activated">Đã kích hoạt</string>
+    <string name="activated_tip">Lưu ý: Sau khi khởi động lại điện thoại, cần phải kích hoạt lại</string>
+    <string name="activation_pager">Trang kích hoạt</string>
+    <string name="activator_failed">Kích hoạt thất bại</string>
+    <string name="activator_successed">Kích hoạt thành công</string>
+    <string name="active">Ứng dụng</string>
+    <string name="active_config">Áp dụng cấu hình</string>
+    <string name="activing">Đang kích hoạt...</string>
+    <string name="ad_game_download_tips">"     Chinh phạt 2 chưa được cài đặt, bạn có muốn tải về và cài đặt ngay không?
+ #160;    Lưu ý: Khuyến nghị tải về trong môi trường WiFi!"</string>
+    <string name="ad_game_download_title">Tải về Chinh phạt 2</string>
+    <string name="ad_jump">Bỏ qua</string>
+    <string name="adaptive_projection">Tương thích với điện thoại Red Magic/OnePlus/Black Shark, phím chiếu màn hình không hiệu quả</string>
+    <string name="add">Thêm</string>
+    <string name="add_as">Thêm thành</string>
+    <string name="add_config">Thêm cấu hình</string>
+    <string name="add_key_tips">Vui lòng nhấn phím để thêm</string>
+    <string name="add_wasd">Thêm thành WASD</string>
+    <string name="added">Đã thêm</string>
+    <string name="addgame">Thêm trò chơi</string>
+    <string name="ai_click">Nhấn liên tục</string>
+    <string name="ai_click_adjust_tips">Vui lòng bật chức năng nhấn liên tục trước khi điều chỉnh</string>
+    <string name="ai_click_title">Nhấn liên tục</string>
+    <string name="ai_notice">Lưu ý về ép súng thông minh</string>
+    <string name="ai_peijian_switch_tips">Tắt【Nhận dạng phụ kiện】sẽ không còn nhận dạng thông tin phụ kiện súng, bao gồm thông tin về cần, tay cầm và nòng</string>
+    <string name="ai_probe_sight">Nhận dạng mở tầm ngắm</string>
+    <string name="ai_probe_sight_tips">Cần bật tính năng [Mở tầm ngắm tự động] trong cài đặt game</string>
+    <string name="ai_probe_sight_tips_title">Hướng dẫn nhận dạng mở tầm ngắm</string>
+    <string name="ai_quick_sight">Nhận dạng ngắm nhanh</string>
+    <string name="ai_sight_switch_tips">Tắt【Nhận dạng ống ngắm】sẽ không còn nhận dạng thông tin ống ngắm của súng!</string>
+    <string name="ai_sights_vibration">Rung ống ngắm nhận dạng</string>
+    <string name="ai_touch_area">Khu vực nhấn xuống</string>
+    <string name="ai_touch_rect_ad_tips">Mô tả khu vực nhấn xuống: Mặc định là nửa màn hình bên phải, khi nhấn nút bắn trên tay cầm, ngón tay chạm trong khu vực này sẽ tạo ra một hành động nhấn xuống. Vui lòng điều chỉnh khu vực này theo thói quen hoạt động của bạn.</string>
+    <string name="ai_weapon_param">Lựa chọn thông số</string>
+    <string name="ai_weapon_param_1">Thông số nén súng 1</string>
+    <string name="ai_weapon_param_2">Thông số nén súng 2</string>
+    <string name="ai_weapon_param_3">Thông số nén súng 3</string>
+    <string name="ai_weapon_param_tip_1">Bấm phím vũ khí + F1</string>
+    <string name="ai_weapon_param_tip_2">Bấm phím vũ khí + F2</string>
+    <string name="ai_weapon_param_tip_3">Bấm phím vũ khí + F3</string>
+    <string name="aigun_active_prompt_content">Chức năng khóa súng thông minh cần được kích hoạt trước, đã nhận thấy chưa được kích hoạt, bạn có muốn đi kích hoạt ngay không?</string>
+    <string name="aigun_active_title">Kích hoạt khóa súng thông minh</string>
+    <string name="aigun_go_active">Đi kích hoạt</string>
+    <string name="aigun_gun_left_probe">Đầu dò trái</string>
+    <string name="aigun_gun_no_bullet">Chưa lên đạn</string>
+    <string name="aigun_gun_rect1">Vũ khí 1</string>
+    <string name="aigun_gun_rect2">Vũ khí 2</string>
+    <string name="aigun_gun_rect_size">Kích thước khung nhận diện</string>
+    <string name="aigun_gun_right_probe">Đầu dò phải</string>
+    <string name="aigun_identify_prompt">Vui lòng hoàn thành các thiết lập sau: 1. Kéo khung nhận diện tới biểu tượng tương ứng trong game, tránh khung chồng lên nhau. 2. Khôi phục kích thước và độ trong suốt 100% cho các biểu tượng tương ứng, đảm bảo không bị che chắn bởi các biểu tượng khác.</string>
+    <string name="aigun_identify_size_scale_prompt">Cân chỉnh kích thước biểu tượng: 1. Trước bước này cần hoàn thành xong việc khung chọn vũ khí, phụ kiện. 2. Vui lòng lấy một vũ khí (khuyến nghị M416) đặt vào vị trí vũ khí chính. 3. Vui lòng trang bị bất kỳ cầm nắm nào cho vũ khí chính. 4. Trước khi cân chỉnh kích thước phụ kiện, cần phải mở balo. 5. Sau khi cân chỉnh xong, thoát ra là được.</string>
+    <string name="aigun_no_modify">Không có thay đổi</string>
+    <string name="aigun_nolooger_prompt">Không nhắc nữa</string>
+    <string name="aigun_peijian_identify_switch">Nhận dạng phụ kiện</string>
+    <string name="aigun_prompt_content" formatted="false">" 1. Độ nhạy toàn cục trong game được đặt mặc định ở mức [Trung] hoặc [30%] nhạy.
+ 2. Khôi phục cài đặt phím mặc định của game: Cài đặt game -> Cài đặt điều khiển -> Chọn cấu hình thứ ba -> Tùy chỉnh bố trí -> Đặt lại phím (khung vũ khí, độ trong suốt của phím blừ, kích thước phải ở mức 100% mặc định).
+ 3. Hỗ trợ nhận diện phụ kiện: Mở balo và đóng lại sẽ nhanh chóng nhận diện phụ kiện của vũ khí.
+ 4. Nếu độ khóa súng không chính xác, có thể nhấn +W để tăng/S để giảm để điều chỉnh thông số.
+ 5. Nhấn +F1 để bật/tắt chức năng khóa súng thông minh/hiển thị/ẩn khung thông số.
+ 6. Nhấn +F2 để mở khung chỉnh sửa thông minh, +F3 để hiện/ẩn trang nổi.
+ 7. Khuyến nghị bật chức năng khóa súng thông minh sau khi bắt đầu chơi game.
+ 8. Nếu xảy ra lỗi nhận diện trong quá trình chơi, vui lòng tắt chức năng khóa súng thông minh ở trang nổi rồi bật lại. "</string>
+    <string name="aigun_prompt_title">Lời nhắc cài đặt khóa súng thông minh</string>
+    <string name="aigun_range_reset0">Đặt lại tham số nén súng</string>
+    <string name="aigun_range_reset1">Đặt lại</string>
+    <string name="aigun_range_reset_prompt">Sau khi đặt lại, tham số nén súng thông minh sẽ được khôi phục về mặc định, vui lòng nhấn cẩn thận</string>
+    <string name="aigun_sensitivity_30">30%</string>
+    <string name="aigun_sensitivity_m">Trung bình</string>
+    <string name="aigun_sight_ad_down">63 xuống</string>
+    <string name="aigun_sight_ad_up">63 lên</string>
+    <string name="aigun_sight_identify_switch">Nhận dạng ống ngắm</string>
+    <string name="aigun_sight_opt_invalid">Nhận dạng ống ngắm đang bật, thao tác không hợp lệ</string>
+    <string name="aigun_sights_ad_tips">" 1. Vui lòng mở balo trước, vào mục cân chỉnh balo, đầu tiên căn chỉnh khung Đạn bên phải với khung vật phẩm trong game; 2. Chọn nội dung cần căn chỉnh khung bên dưới, khung 1 căn chỉnh với phụ kiện vũ khí phía trên, khung 2 căn chỉnh với phụ kiện vũ khí phía dưới, sau đó lưu lại. Tham khảo khung căn chỉnh như hình dưới: "</string>
+    <string name="aigun_sights_ad_warning">Lưu ý: Người dùng bình thường, vui lòng nhấn Hủy để thoát trang này</string>
+    <string name="aigun_size_calibration">Cân chỉnh kích thước</string>
+    <string name="aigun_touch_adjust">Tùy chỉnh khu vực nhấn</string>
+    <string name="allow">Cho phép</string>
+    <string name="allow_floatview_on_setting">" Cho phép hiển thị trên cửa sổ nổi Cài đặt Allow screen overlays on Settings "</string>
+    <string name="already_owned">Đã có</string>
+    <string name="android_s_ai_weapon_tip">Đang thích ứng với Android 12...</string>
+    <string name="answer1">"1. Chế độ chơi trực tiếp không hỗ trợ các điện thoại có vi xử lý MTK, hãy xác nhận vi xử lý của điện thoại bạn không phải MTK
+ 2. Mở ứng dụng và kiểm tra kết nối Bluetooth hoạt động bình thường
+ 3. Xem hướng dẫn mới → Cài đặt giao diện trò chơi, làm theo hướng dẫn để cài đặt trò chơi
+ 4. Xem xét xem màn hình có bị lộn không
+ 5. Xác nhận giao diện trò chơi và biểu tượng bản đồ có căn chỉnh không, nếu không, cần điều chỉnh vị trí phím chính xác."</string>
+    <string name="answer2">"Nếu thay đổi vũ khí hoặc điều chỉnh thông số nén, cần kích hoạt hiệu ứng nén lại
+ 1+F1: Vũ khí chính + Mở nén (Nén súng tiểu liên)
+ 1+F2: Vũ khí chính + Mở nén (Nén súng trường)
+ 1+F3: Vũ khí chính + Mở nén (Nén AK)
+ 1+ESC: Vũ khí chính + Tắt nén
+ 2+F1: Vũ khí phụ + Mở nén (Nén súng tiểu liên)
+ 2+F2: Vũ khí phụ + Mở nén (Nén súng trường)
+ 2+F3: Vũ khí phụ + Mở nén (Nén AK)
+ 2+ESC: Vũ khí phụ + Tắt nén"</string>
+    <string name="answer3">Nhấp chuột giữa sẽ hiện con trỏ chuột, thao tác tương tự sẽ ẩn con trỏ (khi hiện con trỏ, bàn phím sẽ bị vô hiệu, ẩn con trỏ sẽ khôi phục)</string>
+    <string name="answer4">Nhấn Ctrl+X để thực hiện</string>
+    <string name="answer5">Đặt chế độ xe trong cài đặt trò chơi về cách thứ hai</string>
+    <string name="answer6">Không nhắm, bấm phím R sẽ hủy hiệu ứng nén, nhắm mắt sẽ tự động khôi phục hiệu ứng nén</string>
+    <string name="answer8">"Do vấn đề tương thích của trò chơi, một số mẫu điện thoại khi lái xe và không lái xe sẽ có vị trí tay ga khác nhau, dẫn đến hiện tượng lệch sang phải khi lái xe, cách khắc phục như sau:
+ 1. Vào trò chơi, lái xe ở khu huấn luyện, chỉnh sửa cấu hình trợ lý Medusa, di chuyển vị trí WASD về vị trí tay ga tương tự
+ 2. Vào cài đặt trò chơi - Tùy chỉnh bố cục - Điều chỉnh vị trí tay ga nhẹ về bên trái cho khớp với phím WASD đã đánh dấu."</string>
+    <string name="app_can_update">Ứng dụng có thể được cập nhật</string>
+    <string name="app_deleted">Ứng dụng đã bị xóa</string>
+    <string name="app_downloading">Đang tải ứng dụng...</string>
+    <string name="app_exit">Thoát ứng dụng</string>
+    <string name="app_name">Tinh thần Geek</string>
+    <string name="app_name_beta">Phiên bản thử nghiệm bạch tuộc</string>
+    <string name="app_name_debug">Tinh thần Geek · Phiên bản thử nghiệm</string>
+    <string name="app_name_global">Tinh thần Geek toàn cầu</string>
+    <string name="app_name_screen">Bạch tuộc</string>
+    <string name="app_name_trial">Trải nghiệm Tinh thần Geek</string>
+    <string name="app_update">Đã phát hiện phiên bản mới</string>
+    <string name="app_updated">Ứng dụng đã được cập nhật mới nhất</string>
+    <string name="app_version">Phiên bản ứng dụng</string>
+    <string name="apply">Áp dụng</string>
+    <string name="apply_success">Áp dụng thành công</string>
+    <string name="appversionname">Phiên bản ứng dụng</string>
+    <string name="are_you_sure_exit_app">Bạn có chắc muốn thoát ứng dụng?</string>
+    <string name="auto_shoot_mode">Chế độ tự động bắn liên tiếp</string>
+    <string name="auto_shoot_mode_hint">Chế độ tự động bắn liên tiếp, không hỗ trợ liên kết chuột!!</string>
+    <string name="back_pack_set">1. Vui lòng mở túi trước. 2. Căn chỉnh hộp đạn bên phải với hộp mục trong trò chơi. 3. Mở nội dung (kính ngắm/phụ kiện) cần chọn. Tham khảo hình ảnh mẫu và căn chỉnh các khung nhận dạng được đánh số 1 và 2 với các khung kính ngắm/phụ kiện của vũ khí trên và dưới, sau đó lưu lại.</string>
+    <string name="back_to_app">Quay lại ứng dụng</string>
+    <string name="banner_jump">Bỏ qua</string>
+    <string name="banner_not_tip">Không nhắc lại</string>
+    <string name="banner_open_game">Mở game</string>
+    <string name="banner_step_four">Cài đặt độ nhạy</string>
+    <string name="banner_step_one">Cài đặt thao tác game</string>
+    <string name="banner_step_three">Cài đặt phương tiện</string>
+    <string name="banner_step_two">Cài đặt thiết lập bố cục</string>
+    <string name="banner_test">Thử</string>
+    <string name="bind_email">Liên kết email</string>
+    <string name="bind_phone">Liên kết số điện thoại</string>
+    <string name="blackshark_about_phone_open_developer">Trong mục &lt;span style=color:red>[Thông tin điện thoại] -> [Tất cả thông số] -> Nhấn 10 lần vào [Phiên bản JOYUI]&lt;/span>, cho đến khi hệ thống hiện thông báo Bạn đã ở chế độ nhà phát triển</string>
+    <string name="bluetooth_cab_mode_tip">Cần kết nối điện thoại bằng cáp dữ liệu để chơi thoải mái</string>
+    <string name="bluetooth_mt_mode">Chế độ có dây Bluetooth</string>
+    <string name="bluetooth_rebond">Kết nối lại Bluetooth</string>
+    <string name="boot_device_connect_timeout">Kết nối quá thời gian, vui lòng vào phần thông tin thiết bị và nhấn quét thiết bị để cập nhật</string>
+    <string name="boot_scan_timeout">Quá thời gian quét thiết bị để cập nhật</string>
+    <string name="box_set">1. Hãy kéo khung nhận dạng đến biểu tượng trò chơi tương ứng. Không che khuất khung nhận dạng. 2. Khôi phục kích thước và độ trong suốt của biểu tượng trò chơi tương ứng lên 100% và đảm bảo nó không bị che khuất bởi các biểu tượng khác.</string>
+    <string name="buqiang">Súng trường</string>
+    <string name="buqiang_function_introduce">Súng trường: Phạm vi mức bóp cò là 0100, giá trị mức bóp cò càng cao thì hiệu ứng bóp cò càng mạnh, trong trò chơi nhấn 1 (vũ khí chính 1) + F2 hoặc 2 (vũ khí phụ) + F2 để kích hoạt hiệu ứng bóp cò súng trường.</string>
+    <string name="butt1">Gờ tay cầm 1</string>
+    <string name="butt2">Gờ tay cầm 2</string>
+    <string name="butt_qt">Bàn đạn</string>
+    <string name="butt_tsb">Gác má</string>
+    <string name="butt_zsqt">Chiến thuật</string>
+    <string name="buttstock">Bàn thành</string>
+    <string name="c_WASD_radius">Bán kính WASD</string>
+    <string name="c_activation_methods">Cách thở ra</string>
+    <string name="c_add">Thêm</string>
+    <string name="c_ai_switch">Chuyển đổi giảm giật súng</string>
+    <string name="c_ai_switch_tip">Dùng để bật/tắt chức năng giảm giật súng, khi tắt không có hiệu ứng giảm giật</string>
+    <string name="c_all">Chọn tất cả</string>
+    <string name="c_alpha_too_low">Độ trong suốt của nút dưới 10%, có thể ảnh hưởng đến việc sử dụng. Vui lòng tăng độ trong suốt.</string>
+    <string name="c_android_mode">Chế độ HID</string>
+    <string name="c_android_mode_desc">Dành cho tay cầm gốc, giả lập, tương thích tốt</string>
+    <string name="c_apply">Áp dụng</string>
+    <string name="c_apply_save">Áp dụng &amp; Lưu</string>
+    <string name="c_argument">Tham số</string>
+    <string name="c_arrow_key">Phím mũi tên</string>
+    <string name="c_auto_press_gun">Tự động giảm giật súng</string>
+    <string name="c_basic_macro">Macro cơ bản</string>
+    <string name="c_bind_keys">Gán phím:</string>
+    <string name="c_binding_rocker">Liên kết joystick</string>
+    <string name="c_binding_rocker_desc">Dành cho các kỹ năng hướng dẫn trong các trò chơi MOBA như Liên Minh Huyền Thoại, sau khi thiết lập liên kết joystick, bạn có thể giữ nút điều khiển và di chuyển joystick để điều khiển hướng phát triển kỹ năng; hỗ trợ liên kết joystick trái hoặc joystick phải</string>
+    <string name="c_binding_rocker_desc1">Dành cho các kỹ năng hướng dẫn trong các trò chơi MOBA như Liên Minh Huyền Thoại</string>
+    <string name="c_cancel">Hủy</string>
+    <string name="c_cancel_skill">Hủy kỹ năng</string>
+    <string name="c_cannot_add">Không thể thêm nút này nữa</string>
+    <string name="c_cannot_same">Không hỗ trợ phím ràng buộc giống nhau</string>
+    <string name="c_cannot_same_bind">Không thể giống với phím ràng buộc trỏ chuột</string>
+    <string name="c_cannot_same_btn">Không hỗ trợ phím giống nhau</string>
+    <string name="c_cannot_same_stop">Không hỗ trợ phím dừng giống nhau</string>
+    <string name="c_center_radius">Bán kính trung tâm</string>
+    <string name="c_click_button">Nhấp vào nút</string>
+    <string name="c_click_desc">Mô phỏng việc nhấp chuột trên màn hình</string>
+    <string name="c_clicks_speed">Tốc độ nhấn</string>
+    <string name="c_clicks_switch_tip">Sử dụng để bật hoặc tắt chức năng nhấp liên tục của phím, có thể là chế độ nhấp liên tục thông thường hoặc hiệu ứng nhấp liên tục của phím bắn, chế độ tắt là nhấp đơn</string>
+    <string name="c_clicks_tip">Nhấn giữ một phím tương đương với việc nhấn liên tục trên màn hình</string>
+    <string name="c_clicks_vibration">Rung theo nhấp chuột</string>
+    <string name="c_clicks_vibration_tip">Nút được sử dụng để kích hoạt chức năng rung. Phản hồi rung của điều khiển sẽ thay đổi theo tốc độ nhấp chuột liên tiếp trên nút.</string>
+    <string name="c_close">Đóng</string>
+    <string name="c_combo">Combo</string>
+    <string name="c_combo_input_help">"Các phím tổ hợp hỗ trợ nhiều cách kích hoạt:
+Nhấn đồng thời A và B kích hoạt phím tổ hợp A+B.
+Cả hai phím đều phản hồi: A, B và A+B sẽ cùng phản hồi.
+Phím đơn không kích hoạt: chỉ phản hồi cho điểm ánh xạ phím tổ hợp A+B.
+Phím 2 không kích hoạt: chỉ phản hồi cho hai điểm ánh xạ A và A+B.
+Phím 1 không kích hoạt: chỉ phản hồi cho hai điểm ánh xạ B và A+B (tham khảo mô tả chức năng macro cơ bản)"</string>
+    <string name="c_combo_use_desc">Hộp ánh xạ kỹ năng có thể giúp bạn thêm hoặc nhập khẩu cấu hình macro một cách nhanh chóng và chính xác. Hãy giữ và kéo hộp kỹ năng để phù hợp với biểu tượng trò chơi tương ứng.</string>
+    <string name="c_config_cloud">Cấu hình đám mây</string>
+    <string name="c_config_gun_warn">Chú ý: Thông số giảm giật súng thông minh tạm thời không hỗ trợ nhiều bộ cấu hình, việc nhập sẽ ghi đè lên thông số gốc</string>
+    <string name="c_config_import">Nhập khẩu</string>
+    <string name="c_config_local">Cấu hình cục bộ</string>
+    <string name="c_config_share">Chia sẻ cấu hình</string>
+    <string name="c_configuration_information">Thông tin cấu hình</string>
+    <string name="c_configuration_instructions">Hướng dẫn cấu hình</string>
+    <string name="c_confirm">Xác nhận</string>
+    <string name="c_continuous_key">Phím liên tục</string>
+    <string name="c_continuous_switch">Chuyển đổi liên tục</string>
+    <string name="c_copy">Sao chép</string>
+    <string name="c_create">Tạo mới</string>
+    <string name="c_current_duration">Thời gian thực hiện hiện tại</string>
+    <string name="c_cycles">Số lần lặp</string>
+    <string name="c_default_config">Cấu hình mặc định</string>
+    <string name="c_default_stand_squat">Phím mặc định đứng, ngồi xổm, nằm xuống</string>
+    <string name="c_delay_response">Trễ phản hồi</string>
+    <string name="c_delay_seconds">Thời gian trễ (giây)</string>
+    <string name="c_delay_time">Thời gian trễ phản hồi</string>
+    <string name="c_delete">Xóa</string>
+    <string name="c_delete_config">Bạn có chắc muốn xóa cấu hình này không?</string>
+    <string name="c_delete_config_tip">Sau khi xóa cấu hình, bạn sẽ không thể sử dụng cấu hình đó nữa</string>
+    <string name="c_direct_mode">Chế độ chơi trực tiếp Android qua Bluetooth</string>
+    <string name="c_direct_mode_desc">Sử dụng phần mềm ánh xạ phím để chơi các trò chơi gốc không hỗ trợ tay cầm</string>
+    <string name="c_direction_key">Phím hướng</string>
+    <string name="c_dock_click_tip">Mô phỏng việc nhấp chuột trên màn hình, hỗ trợ nhấn lâu phím</string>
+    <string name="c_dock_lift_click">Nhấp nhẹ</string>
+    <string name="c_dock_macro_desc">Chức năng kích hoạt một loạt hành động khi nhấn phím. Một macro có thể chứa tối đa 16 hành động con</string>
+    <string name="c_dock_press">Nhấn lâu</string>
+    <string name="c_dock_quick_clicks">Nhấp nhanh</string>
+    <string name="c_dock_rocker_tip">Điều khiển di chuyển nhân vật, cần trùng với nút điều khiển trong trò chơi</string>
+    <string name="c_dock_roller_tip">Cuộn lên và xuống bằng con lăn chuột để thực hiện cuộn lên và xuống</string>
+    <string name="c_dock_single_click">Nhấp đơn</string>
+    <string name="c_dock_vision_tip">Điều khiển góc nhìn của nhân vật trong trò chơi bắn súng</string>
+    <string name="c_down">Xuống</string>
+    <string name="c_down_up_desc">Nhấn và nhả phím trong nháy mắt mỗi lần nhấn lên màn hình, thích hợp cho các trang web bật/tắt, xem kết quả trận đấu, v.v.</string>
+    <string name="c_down_vibration">Rung khi nhấn</string>
+    <string name="c_down_vibration_tip">Nút được sử dụng để kích hoạt chức năng rung. Bất kể nút được giữ lâu hay nhấn ngắn, điều khiển chỉ cung cấp phản hồi rung duy nhất.</string>
+    <string name="c_download">Tải xuống</string>
+    <string name="c_download_cloud">Tải xuống cấu hình từ đám mây</string>
+    <string name="c_download_cover_same">Lưu ý: Tải xuống một cấu hình giống nhau sẽ ghi đè lên cấu hình hiện có</string>
+    <string name="c_download_gun_refresh">Tham số đã được cập nhật, vui lòng khởi động lại chế độ giảm giật súng thông minh</string>
+    <string name="c_edit">Chỉnh sửa</string>
+    <string name="c_edit_macro">Chỉnh sửa macro</string>
+    <string name="c_end">Kết thúc</string>
+    <string name="c_exclusive">Độc quyền</string>
+    <string name="c_exe_speed_sub">Điều chỉnh tốc độ thực hiện theo tốc độ nhân</string>
+    <string name="c_exe_times_sub">Khi thực hiện vòng lặp, có thể dừng bất cứ lúc nào</string>
+    <string name="c_execution_delay">Độ trễ thực hiện</string>
+    <string name="c_execution_delay_sub">Độ trễ giải phóng macro sau khi nhấn phím</string>
+    <string name="c_execution_speed">Tốc độ thực hiện</string>
+    <string name="c_execution_times">Lần thực hiện</string>
+    <string name="c_exit">Thoát</string>
+    <string name="c_export">Xuất khẩu</string>
+    <string name="c_export_macro">Xuất khẩu macro</string>
+    <string name="c_fail">Thất bại</string>
+    <string name="c_fire_key">Phím bắn</string>
+    <string name="c_fire_tip">Phím bắn trong trò chơi bắn súng, giá trị càng lớn, hiệu ứng bắn càng mạnh, hỗ trợ chế độ nhấp liên tục</string>
+    <string name="c_fps_subweapon_desc">Dùng cho phím vũ khí phụ trong các trò chơi sinh tồn</string>
+    <string name="c_frequency">Lần</string>
+    <string name="c_function_description">Mô tả chức năng</string>
+    <string name="c_game">Trò chơi</string>
+    <string name="c_genera_macro_help">"Nhấn một phím để hoàn thành một loạt hành động, hỗ trợ điều chỉnh các thuộc tính phím và cài đặt thời gian cho mỗi hành động con, một macro có thể chứa tối đa 16 hành động con 
+Kích hoạt khi nhấn: Kích hoạt macro ngay khi nhấn phím; 
+Kích hoạt khi nhả: Kích hoạt macro ngay khi nhả phím; 
+Nhấn và giữ để lặp lại: Lặp lại macro khi giữ phím, dừng lại khi nhả phím 
+Phím kết thúc macro: Khi macro đã được kích hoạt, nhấn phím kết thúc để dừng macro 
+ 
+Combo: Sử dụng để ánh xạ các kỹ năng trong trò chơi bằng cách căn chỉnh biểu tượng kỹ năng và đầu ra một loạt macro theo thứ tự kỹ năng thông qua đầu vào văn bản, vị trí phím macro sẽ tự động căn chỉnh với biểu tượng kỹ năng"</string>
+    <string name="c_genera_macro_tip">Nhấn một phím để hoàn thành một loạt hành động, một macro có thể chứa tối đa 16 hành động con</string>
+    <string name="c_general_button_tip">Tương đương việc nhấn vào màn hình bằng ngón tay, phù hợp với hầu hết các nút cần nhấn, hỗ trợ chế độ nhấn và giữ</string>
+    <string name="c_general_click_tip">"Tương đương việc nhấn vào màn hình bằng ngón tay
+Hãy điều chỉnh thời gian và thời gian liên tục dựa trên hiệu ứng thực tế trong trò chơi, không phải càng ngắn thời gian càng tốt"</string>
+    <string name="c_gun_parameters">Tham số súng</string>
+    <string name="c_gun_parameters_onlyone">Không hỗ trợ tải xuống cùng lúc nhiều thông số giảm giật súng, vui lòng kiểm tra tùy chọn thông số giảm giật súng thông minh</string>
+    <string name="c_gun_parameters_tip">Đây là chỉnh sửa tham số bắn thường, hỗ trợ 3 bộ tham số, mỗi bộ hỗ trợ 3 tham số cho đứng, ngồi xổm và nằm xuống</string>
+    <string name="c_gun_range">Mức độ bắn</string>
+    <string name="c_gun_switch_tip">Sử dụng để bật hoặc tắt chức năng giảm giật súng, cần sử dụng cùng với phím bắn</string>
+    <string name="c_gyro_gun">Điều khiển Mục tiêu bằng Chuyển động</string>
+    <string name="c_gyro_gun_tip">Nhấn và giữ nút để điều khiển mục tiêu dựa trên lực đẩy cài đặt trước. Rung thiết bị để điều khiển hiển thị.</string>
+    <string name="c_gyro_help">"Sử dụng điều khiển chuyển động để điều khiển súng giật khi bắn trong trò chơi. 
+Điều khiển Mục tiêu bằng Chuyển động: Nhấn và giữ nút để điều khiển mục tiêu dựa trên lực đẩy cài đặt trước. Rung thiết bị để điều khiển hiển thị. 
+Điều khiển Hiển thị bằng Chuyển động: Nhấn và giữ nút để bật điều khiển chuyển động. Rung thiết bị để điều khiển hiển thị trò chơi. Nhả nút để tắt điều khiển chuyển động. 
+Bật Chuyển động luôn: Sau khi cài đặt, nhấn nút này để bật chuyển động luôn. Nhấn lại để tắt chuyển động luôn."</string>
+    <string name="c_gyro_model">Chế độ Chuyển động</string>
+    <string name="c_gyro_on">Bật Chuyển động luôn</string>
+    <string name="c_gyro_on_tip">Nhấn nút này sau khi đã cài đặt để bật chuyển động luôn. Nhấn lại để tắt chuyển động luôn.</string>
+    <string name="c_gyro_sensitivity">Độ nhạy Chuyển động</string>
+    <string name="c_gyro_sensitivity_lr">Độ nhạy Chuyển động (Trái-Phải)</string>
+    <string name="c_gyro_sensitivity_ud">Độ nhạy Chuyển động (Lên-Xuống)</string>
+    <string name="c_gyro_set">Cài đặt Chuyển động</string>
+    <string name="c_gyro_visual">Điều khiển Hiển thị bằng Chuyển động</string>
+    <string name="c_gyro_visual_tip">Nhấn và giữ nút để bật điều khiển chuyển động. Rung thiết bị để điều khiển hiển thị trò chơi. Nhả nút để tắt điều khiển chuyển động.</string>
+    <string name="c_hasgun_savecover">Thông tin cấu hình nhận được bao gồm thông số giảm giật súng thông minh. Lưu sau đó sẽ ghi đè lên thông số hiện có. Bạn có chắc chắn muốn lưu không?</string>
+    <string name="c_hold_trigger">Nhấn và giữ để kích hoạt</string>
+    <string name="c_id_masking">Che ID</string>
+    <string name="c_import">Nhập khẩu</string>
+    <string name="c_import_by_box">Nhập khẩu dựa trên hộp ánh xạ kỹ năng (đề xuất)</string>
+    <string name="c_import_code_err">Không tìm thấy thông tin cấu hình để nhập, vui lòng kiểm tra mã cấu hình đã nhập có chính xác hay không</string>
+    <string name="c_import_default">Nhập khẩu mặc định</string>
+    <string name="c_import_method">Chọn phương pháp nhập khẩu</string>
+    <string name="c_in_turn">Kích hoạt lần lượt</string>
+    <string name="c_input_code">Nhập mã cấu hình</string>
+    <string name="c_input_code_here">Nhập mã cấu hình vào đây</string>
+    <string name="c_input_combo">Vui lòng nhập combo macro:</string>
+    <string name="c_input_macro_desc">Vui lòng nhập giới thiệu macro</string>
+    <string name="c_input_macro_name">Vui lòng nhập tên macro</string>
+    <string name="c_joystick_association">Liên kết joystick</string>
+    <string name="c_joystick_radius">Bán kính joystick</string>
+    <string name="c_joystick_sensitivity">Độ nhạy Tay cầm</string>
+    <string name="c_joystick_sensitivity_lr">Độ nhạy Tay cầm (Trái-Phải)</string>
+    <string name="c_joystick_sensitivity_ud">Độ nhạy Tay cầm (Lên-Xuống)</string>
+    <string name="c_keep_vibration">Rung liên tục</string>
+    <string name="c_keep_vibration_tip">Nút được sử dụng để kích hoạt chức năng rung. Khi giữ nút được chỉ định, điều khiển sẽ rung liên tục. Rung sẽ dừng khi nhả nút.</string>
+    <string name="c_key_combination_editing">Chỉnh sửa phím tổ hợp</string>
+    <string name="c_key_mode">Chế độ phím</string>
+    <string name="c_key_property_setting">Thiết lập thuộc tính phím</string>
+    <string name="c_key_too_many">Quá nhiều phím loại này</string>
+    <string name="c_key_type">Loại phím</string>
+    <string name="c_left">Trái</string>
+    <string name="c_left_down">Dưới trái</string>
+    <string name="c_left_joystick">Joystick trái</string>
+    <string name="c_left_up">Trên trái</string>
+    <string name="c_lie">Nằm xuống</string>
+    <string name="c_lift_side">Nâng lên một bên</string>
+    <string name="c_load_cloud_failed">Tải cấu hình đám mây không thành công</string>
+    <string name="c_load_cloud_success">Tải cấu hình đám mây thành công</string>
+    <string name="c_local_conflict">Xung đột tên tệp cấu hình cục bộ</string>
+    <string name="c_local_conflict_cover">Cấu hình cùng tên đã tồn tại trong cấu hình cục bộ, tiếp tục tải xuống sẽ ghi đè lên cấu hình cục bộ hiện có, bạn có muốn tiếp tục tải xuống không?</string>
+    <string name="c_long_press">Nhấn giữ</string>
+    <string name="c_macro_action">Hành động macro</string>
+    <string name="c_macro_definition">Định nghĩa macro</string>
+    <string name="c_macro_desc">Giới thiệu macro</string>
+    <string name="c_macro_name_title">Tên macro (bắt buộc)</string>
+    <string name="c_main_weapon">Vũ khí chính</string>
+    <string name="c_main_weapon_tip">Phím chính dùng cho vũ khí chính trong trò chơi bắn súng</string>
+    <string name="c_mapping_mode">Chế độ ánh xạ phím</string>
+    <string name="c_mapping_mode_desc">Cần kích hoạt để sử dụng, dành cho điện thoại MTK</string>
+    <string name="c_mirror_key">Phím ngắm</string>
+    <string name="c_most_16">Chỉ hỗ trợ tối đa 16 hành động vĩ mô</string>
+    <string name="c_mouse_delay">Độ trễ phản hồi chuột</string>
+    <string name="c_mouse_sensitivity">Độ nhạy chuột</string>
+    <string name="c_mouse_sensitivity_setting">Đây là cài đặt nhanh độ nhạy chuột</string>
+    <string name="c_my_config">Cấu hình của tôi</string>
+    <string name="c_my_macro">Macro của tôi</string>
+    <string name="c_new_config">✚ Tạo cấu hình mới</string>
+    <string name="c_no_macro_action">Không có phím hành động vĩ mô</string>
+    <string name="c_nomatch_game">Thông tin cấu hình không khớp với trò chơi, vui lòng kiểm tra mã cấu hình đã nhập có chính xác hay không</string>
+    <string name="c_normal_button">Nút thông thường</string>
+    <string name="c_normal_click">Nhấp thông thường</string>
+    <string name="c_normal_slide">Trượt thông thường</string>
+    <string name="c_normal_slide_tip">Mô phỏng việc trượt trên màn hình, hướng trượt luôn từ nút điều khiển đến điểm cuối</string>
+    <string name="c_ns_mode">Chế độ NS</string>
+    <string name="c_ns_mode_desc">Hỗ trợ máy chơi game Nintendo Switch</string>
+    <string name="c_official_configuration">Cấu hình chính thức</string>
+    <string name="c_official_macro">Macro chính thức</string>
+    <string name="c_other_login">Tài khoản đã được đăng nhập trên một thiết bị khác, vui lòng xác nhận rằng đó là bạn hoặc đổi mật khẩu ngay lập tức!</string>
+    <string name="c_parallel_sliding">Trượt song song</string>
+    <string name="c_phone_info">Thông tin điện thoại</string>
+    <string name="c_please_select_config">Vui lòng chọn cấu hình</string>
+    <string name="c_pointer_binding_key">Phím gắn kết con trỏ</string>
+    <string name="c_pointer_sensitivity">Độ nhạy con trỏ chuột</string>
+    <string name="c_pointer_slide">Trượt con trỏ</string>
+    <string name="c_pointer_slide_tip">Di chuyển từ nút điều khiển đến điểm cuối, nhấn xuống lần nữa để di chuyển từ điểm cuối trở lại nút điều khiển</string>
+    <string name="c_pointer_speed">Chuyển đổi tốc độ liên tục của con trỏ</string>
+    <string name="c_pointer_style">Kiểu con trỏ</string>
+    <string name="c_position_mode">Chế độ di chuyển</string>
+    <string name="c_press_lift">Nhấn Nhả phím</string>
+    <string name="c_press_repeat">Lặp lại khi nhấn giữ</string>
+    <string name="c_press_trigger">Kích hoạt khi nhấn</string>
+    <string name="c_preview">Xem trước</string>
+    <string name="c_preview_record">Xem trước macro</string>
+    <string name="c_previous_intervals">Thời gian cách nhau so với hành động trước đó</string>
+    <string name="c_ps_mode">Chế độ PS</string>
+    <string name="c_ps_mode_desc">Dành cho thiết bị Apple có cổng Type C</string>
+    <string name="c_quick_settings">Cài đặt nhanh</string>
+    <string name="c_raise_trigger">Kích hoạt khi nhả phím</string>
+    <string name="c_re_record">Ghi lại</string>
+    <string name="c_record_macro">Ghi âm macro</string>
+    <string name="c_record_macro_edit_speed">Tốc độ</string>
+    <string name="c_record_macro_help">"Người chơi có thể ghi âm các hành động nhấn màn hình bằng ngón tay thông qua chức năng ghi âm, bộ hành động này được gọi là macro ghi âm và có thể được kích hoạt thông qua phím đặt trước, hỗ trợ điều chỉnh tốc độ 
+ 
+Kích hoạt khi nhấn: Kích hoạt macro ngay khi nhấn phím; 
+Kích hoạt khi nhả: Kích hoạt macro ngay khi nhả phím; 
+Nhấn và giữ để lặp lại: Lặp lại macro khi giữ phím, dừng lại khi nhả phím 
+ 
+Phím kết thúc macro: Khi macro đã được kích hoạt, nhấn phím kết thúc để dừng macro"</string>
+    <string name="c_record_macro_tip">Bằng cách ghi âm, ghi lại các hành động nhấn màn hình bằng ngón tay, bộ hành động này được gọi là macro ghi âm và có thể được kích hoạt thông qua phím đặt trước, hỗ trợ điều chỉnh tốc độ</string>
+    <string name="c_recording_not_started">"Nhấp để lưu khi không có sự thay đổi: Không có ghi âm mới, vui lòng nhấn 'Thoát'"</string>
+    <string name="c_relation_direction">Hướng liên quan</string>
+    <string name="c_relation_pointer">Liên kết con trỏ</string>
+    <string name="c_relation_vision">Liên kết tầm nhìn</string>
+    <string name="c_replace">Thay thế</string>
+    <string name="c_reset_shadow_key">Xóa phím bóng đen</string>
+    <string name="c_reset_shadow_key_tip">Xóa tất cả cấu hình phím bóng đen của trò chơi</string>
+    <string name="c_reverse">Đảo ngược</string>
+    <string name="c_rifle">Súng trường</string>
+    <string name="c_right">Phải</string>
+    <string name="c_right_Joystick">Joystick phải</string>
+    <string name="c_right_down">Dưới phải</string>
+    <string name="c_right_up">Trên phải</string>
+    <string name="c_rocker_effect_tip">Chạy nhanh sẽ làm tăng bán kính, đi bộ êm sẽ làm giảm bán kính</string>
+    <string name="c_rocker_key_tip">Ánh xạ cả 4 hướng lên, xuống, trái, phải của joystick thành 4 phím riêng biệt, mỗi phím có thể đặt thuộc tính riêng</string>
+    <string name="c_rocker_monopoly">Joystick độc quyền</string>
+    <string name="c_rocker_radius">Bán kính cần điều khiển</string>
+    <string name="c_rocker_radius_setting">Đây là cài đặt nhanh bán kính cần điều khiển ảo</string>
+    <string name="c_rocker_relation_help">"Sử dụng cho một số kỹ năng hướng dẫn trong trò chơi, hướng của phím sẽ theo hướng của nút điều khiển ảo. 
+ 
+Độc quyền: Chọn Độc quyền, khi kích hoạt hướng kỹ năng, nút điều khiển di chuyển của nhân vật không di chuyển theo, phù hợp cho nhân vật pháp sư đứng yên thực hiện kỹ năng. 
+Đảo ngược: Chọn Đảo ngược, hướng của phím nằm ngược với nút điều khiển."</string>
+    <string name="c_rocker_reverse">Đảo ngược joystick</string>
+    <string name="c_rocker_switch_tip">Loại bỏ tình trạng mắc kẹt khi lái/điều khiển/ra khỏi phương tiện</string>
+    <string name="c_rocker_tip">Mô phỏng nút điều khiển ảo trong trò chơi, dùng để điều khiển di chuyển của nhân vật, bán kính càng lớn, phạm vi nút điều khiển càng rộng</string>
+    <string name="c_rocker_vision_tip">Áp dụng cho trò chơi bắn súng, sau khi chọn, bạn có thể sử dụng nút điều khiển ảo để điều khiển góc nhìn, độ nhạy càng cao, chuyển động góc nhìn càng nhanh; Hãy đặt biểu tượng nút điều khiển ảo ở giữa màn hình trong khu vực điều khiển góc nhìn, hướng nhìn nghiêng sang phải.</string>
+    <string name="c_roller_radius">Bán kính cuộn</string>
+    <string name="c_save">Lưu</string>
+    <string name="c_save_as">Lưu thành</string>
+    <string name="c_save_configuration">Lưu cấu hình</string>
+    <string name="c_screenshot">Nút chụp màn hình</string>
+    <string name="c_screenshot_tip">Khi đặt là nút chụp màn hình, bạn có thể sử dụng nút này để chụp ảnh màn hình. Tính năng này không được hỗ trợ trên tất cả các model điện thoại.</string>
+    <string name="c_second">Giây</string>
+    <string name="c_secondary_weapon">Vũ khí phụ</string>
+    <string name="c_select_configuration">Chọn cấu hình</string>
+    <string name="c_sensitivity">Độ nhạy</string>
+    <string name="c_sensitivity_lr">Độ nhạy (Trái-Phải)</string>
+    <string name="c_sensitivity_ud">Độ nhạy (Lên-Xuống)</string>
+    <string name="c_shadow_key">Phím bóng đen</string>
+    <string name="c_share">Chia sẻ</string>
+    <string name="c_sharer">Người chia sẻ</string>
+    <string name="c_sharing_failed">Chia sẻ thất bại</string>
+    <string name="c_single_click">Nhấn</string>
+    <string name="c_skill_map_box">Hộp ánh xạ kỹ năng</string>
+    <string name="c_slide_back_forth">Trượt lên xuống</string>
+    <string name="c_slide_back_forth_tip">Mô phỏng việc trượt trên màn hình, khi nhấn xuống, di chuyển từ nút điều khiển đến điểm cuối, nhấn xuống lần nữa để di chuyển từ điểm cuối trở lại nút điều khiển</string>
+    <string name="c_slide_button">Trượt qua nút</string>
+    <string name="c_slide_key_limit">Hỗ trợ tối đa 8 phím trượt</string>
+    <string name="c_slide_mode">Chế độ trượt màn hình</string>
+    <string name="c_slide_tip_down">Mô phỏng việc vuốt màn hình xuống</string>
+    <string name="c_slide_tip_left">Mô phỏng việc vuốt màn hình sang trái</string>
+    <string name="c_slide_tip_left_down">Mô phỏng việc vuốt màn hình xuống trái</string>
+    <string name="c_slide_tip_left_up">Mô phỏng việc vuốt màn hình lên trái</string>
+    <string name="c_slide_tip_right">Mô phỏng việc vuốt màn hình sang phải</string>
+    <string name="c_slide_tip_right_down">Mô phỏng việc vuốt màn hình xuống phải</string>
+    <string name="c_slide_tip_right_up">Mô phỏng việc vuốt màn hình lên phải</string>
+    <string name="c_slide_tip_up">Mô phỏng việc vuốt màn hình lên</string>
+    <string name="c_sliding_direction">Hướng trượt</string>
+    <string name="c_sliding_distance">Khoảng cách trượt</string>
+    <string name="c_sliding_mode">Chế độ trượt</string>
+    <string name="c_speed">Tốc độ</string>
+    <string name="c_sprint">Chạy nhanh</string>
+    <string name="c_squat">Ngồi xổm</string>
+    <string name="c_stand">Đứng</string>
+    <string name="c_stand_squat_lie_settings">Cài đặt Đứng, Ngồi xổm, Nằm xuống</string>
+    <string name="c_stand_squat_lie_tip">Hãy đặt phím giống như trong trò chơi</string>
+    <string name="c_standard_mode">Chế độ Xbox</string>
+    <string name="c_standard_mode_desc">Dành cho tay cầm gốc, truyền phát, giả lập, hỗ trợ rung gốc</string>
+    <string name="c_start_recording">Nhấp vào màn hình để bắt đầu ghi âm</string>
+    <string name="c_stop_gun">Dừng khi nã</string>
+    <string name="c_stop_key">Phím dừng</string>
+    <string name="c_submachine_gun">Súng tiểu liên</string>
+    <string name="c_success">Thành công</string>
+    <string name="c_swipe_direction">Hướng vuốt màn hình</string>
+    <string name="c_swipe_mode">Chế độ vuốt màn hình</string>
+    <string name="c_swipe_radius">Bán kính vuốt màn hình</string>
+    <string name="c_swipe_screen_tip">Mô phỏng hành động vuốt màn hình bằng tay</string>
+    <string name="c_swipe_time">Thời gian trượt</string>
+    <string name="c_times">Lần</string>
+    <string name="c_tips">Mẹo</string>
+    <string name="c_toggle_key">Phím chuyển đổi</string>
+    <string name="c_toggle_vison_sensitivity">Độ nhạy góc nhìn sau khi chuyển đổi</string>
+    <string name="c_touch">Chạm</string>
+    <string name="c_transition_effect">Hiệu ứng chuyển đổi</string>
+    <string name="c_trigger_method">Phương pháp kích hoạt</string>
+    <string name="c_turn_trigger">Kích hoạt một cách tuần tự</string>
+    <string name="c_unmodified_recording">"Nhấp để lưu khi không có sự thay đổi: Không có ghi âm mới, vui lòng nhấn 'Thoát'"</string>
+    <string name="c_up">Lên</string>
+    <string name="c_up_vibration">Rung khi buông</string>
+    <string name="c_up_vibration_tip">Nút được sử dụng để kích hoạt chức năng rung. Điều khiển sẽ cung cấp phản hồi rung chỉ khi buông nút.</string>
+    <string name="c_upload">Tải lên</string>
+    <string name="c_upload_cover_same">Lưu ý: Tải lên một cấu hình giống nhau sẽ ghi đè lên cấu hình hiện có</string>
+    <string name="c_upload_local_config">Tải lên cấu hình từ máy</string>
+    <string name="c_vibration_key">Nút rung</string>
+    <string name="c_vibration_switch">Công tắc rung</string>
+    <string name="c_view_map">Xem bản đồ</string>
+    <string name="c_view_map_desc">Dành cho các trò chơi MOBA như Liên Minh Huyền Thoại, sau khi thiết lập, di chuyển nút điều khiển vào phía trên bên phải màn hình, giữ nút điều khiển và di chuyển joystick để xem bản đồ.</string>
+    <string name="c_view_mode">Chế độ xem</string>
+    <string name="c_virtual_joystick">Joystick ảo</string>
+    <string name="c_vision_radius">Bán kính góc nhìn</string>
+    <string name="c_vision_switch_tip">Loại bỏ tình trạng mắc kẹt khi lái/điều khiển/ra khỏi phương tiện/hứng đồ</string>
+    <string name="c_vison_sensitivity">Độ nhạy góc nhìn</string>
+    <string name="c_vison_sensitivity2">Độ nhạy góc nhìn sau khi sửa đổi</string>
+    <string name="c_walk_quietly">Đi bộ êm</string>
+    <string name="c_weapon_F1">Phím vũ khí + F1</string>
+    <string name="c_weapon_F2">Phím vũ khí + F2</string>
+    <string name="c_weapon_F3">Phím vũ khí + F3</string>
+    <string name="c_wheel_key">Nút bánh xe</string>
+    <string name="c_wired_mode">Chế độ chơi trực tiếp Android qua cáp</string>
+    <string name="c_wired_mode_desc">Sử dụng phần mềm ánh xạ phím để chơi các trò chơi gốc không hỗ trợ tay cầm</string>
+    <string name="cable_play_model">Chế độ có dây</string>
+    <string name="calibrate_result">Kết quả hiệu chuẩn</string>
+    <string name="can_open_bluetooth">Có cho phép bật Bluetooth thiết bị ngoại vi hay không</string>
+    <string name="cancel">Hủy</string>
+    <string name="cancellation_of_skills_model">Chế độ hủy kỹ năng</string>
+    <string name="cancellation_of_skills_model_function_introduce">Thường được sử dụng trong Vua Vinh Quang, đặt phím này vào vị trí hủy kỹ năng, trong lúc phép đang được thi triển, muốn đột ngột hủy bỏ, trước tiên nhấn phím hủy kỹ năng, sau đó thả phím kỹ năng, sẽ đạt được hiệu ứng hủy kỹ năng.</string>
+    <string name="cfg_clear_prompt">Sau khi xóa cấu hình, vui lòng đóng ứng dụng và khởi động lại để tải cấu hình</string>
+    <string name="cfg_page_common_param">Thiết lập nhanh</string>
+    <string name="cfg_page_key_add">Thêm</string>
+    <string name="cfg_page_key_delete">Xóa</string>
+    <string name="cfg_page_key_edit">Chỉnh sửa</string>
+    <string name="cfg_page_select">Chọn trang cấu hình</string>
+    <string name="cfg_page_select_advanced_mode">Chế độ nâng cao</string>
+    <string name="cfg_page_select_advanced_mode_tips">Hiện tại đang ở chế độ nâng cao, hỗ trợ thiết lập đầy đủ chức năng của phím</string>
+    <string name="cfg_page_select_fast_mode">Chế độ nhanh</string>
+    <string name="cfg_page_select_fast_mode_tips">Hiện tại đang ở chế độ nhanh, mô tả chế độ nhanh, mô tả chế độ nhanh, mô tả chế độ nhanh</string>
+    <string name="cfg_page_select_simple_mode">Chế độ đơn giản</string>
+    <string name="cfg_page_select_simple_mode_tips">Hiện tại đang ở chế độ đơn giản, hỗ trợ thiết lập thuộc tính phím dễ dàng và dễ hiểu, hiện tại mở ra các game: Free Fire/PUBG</string>
+    <string name="change_config">Điều chỉnh cấu hình</string>
+    <string name="change_nick">Thay đổi biệt danh</string>
+    <string name="change_pwd">Thay đổi mật khẩu</string>
+    <string name="character_position_attribute">Thuộc tính vị trí nhân vật</string>
+    <string name="check_newversion">Đã phát hiện ra phiên bản phần mềm mới:</string>
+    <string name="checkfloathint">Vui lòng cho phép quyền sử dụng cửa sổ nổi, ứng dụng mới có thể hoạt động bình thường.</string>
+    <string name="checkusagehint">Vui lòng cho phép quyền truy cập tình trạng hoạt động của ứng dụng, ứng dụng mới có thể hoạt động bình thường.</string>
+    <string name="chongfengqiang">Súng tiểu liên</string>
+    <string name="chongfengqiang_function_introduce">Súng tiểu liên: Phạm vi mức bóp cò là 0100, giá trị mức bóp cò càng cao thì hiệu ứng bóp cò càng mạnh, trong trò chơi nhấn 1 (vũ khí chính) + F1 hoặc 2 (vũ khí phụ) + F1 để kích hoạt hiệu ứng bóp cò súng tiểu liên.</string>
+    <string name="click_connect_bluetooth">Nhấp để kết nối Bluetooth</string>
+    <string name="click_to_view">Nhấp để xem>></string>
+    <string name="close">Đóng</string>
+    <string name="close_cancel">Đóng &amp; Hủy</string>
+    <string name="close_normal_button">Tắt hiệu ứng nút thông thường</string>
+    <string name="close_screening">Tắt chiếu màn hình</string>
+    <string name="combi_key_hint_a1">Phím 2 không được kích hoạt: chỉ phản hồi hai điểm ánh xạ A và A+B</string>
+    <string name="combi_key_hint_ab">Tất cả các phím đều được kích hoạt: A, B và A+B sẽ đồng thời phản hồi tại ba điểm ánh xạ</string>
+    <string name="combi_key_hint_ab1">Phím đơn không được kích hoạt: chỉ phản hồi một điểm ánh xạ của phím tổ hợp A+B</string>
+    <string name="combi_key_hint_b1">Phím 1 không được kích hoạt: chỉ phản hồi hai điểm ánh xạ B và A+B</string>
+    <string name="combi_key_hint_sub">Khi nhấn A và B cùng lúc để kích hoạt phím tổ hợp A+B</string>
+    <string name="combi_key_hint_title">Các phím tổ hợp hỗ trợ nhiều phương thức kích hoạt:</string>
+    <string name="combo_skill_1">Kỹ năng 1</string>
+    <string name="combo_skill_2">Kỹ năng 2</string>
+    <string name="combo_skill_3">Kỹ năng 3</string>
+    <string name="combo_skill_4">Kỹ năng 4</string>
+    <string name="combo_skill_attack">Tấn công thông thường A</string>
+    <string name="combo_skill_blink">Chớp nhoáng F</string>
+    <string name="commit_config_app_name">Gửi cấu hình Geek</string>
+    <string name="commit_config_user_app_name">Gửi cấu hình người dùng Geek</string>
+    <string name="commit_fail">Nộp không thành công</string>
+    <string name="commit_success">Nộp thành công</string>
+    <string name="commom_question">Câu hỏi thường gặp</string>
+    <string name="common_handle_answer_eight">"(1) Đầu tiên, bật một tay cầm bluetooth, kết nối bluetooth thông qua ứng dụng Trợ lý Chơi Game Squid và vào trò chơi, áp dụng cấu hình
+ (2) Bật bluetooth của tay cầm thứ hai, kết nối bluetooth thông qua ứng dụng Trợ lý Chơi Game Squid, Trợ lý Chơi Game Squid sẽ nhận dạng kết nối bluetooth của tay cầm thứ hai, vào trò chơi và áp dụng cấu hình
+ (3) Bây giờ hai tay cầm có thể sử dụng đồng thời"</string>
+    <string name="common_handle_answer_eleven">" (1) Xác nhận xem điện thoại có bật tính năng bong bóng hay không, nếu có, hãy tắt tính năng này trong cài đặt, sau đó cắm lại dây USB và thử kích hoạt lại. (2) Nếu bước thứ nhất không giải quyết được vấn đề, có thể do ứng dụng trợ lý trò chơi Mokyu đang chặn, hãy tắt ứng dụng Mokyu, cắm lại dây USB và thử kích hoạt lại. "</string>
+    <string name="common_handle_answer_five">"(1) Mở trang kiểm tra phím, nhấn phím, kiểm tra xem có điểm trắng hay không
+ (2) Do sự khác biệt về độ phân giải của điện thoại, các hành động vĩ mô dễ bị sai lệch, cần phải tinh chỉnh: Vào Trại huấn luyện trò chơi - nhấp vào cửa sổ nổi - [Chỉnh sửa cấu hình] - nhấp vào phím vào [Trang chỉnh sửa phím] - [Định nghĩa vĩ mô] - [Chỉnh sửa vĩ mô] - [Di chuyển vị trí biểu tượng] - xác nhận và lưu"</string>
+    <string name="common_handle_answer_four">"(1) Mức bóp nòng lên xuống chủ yếu được kiểm soát bởi【Thông số bóp nòng】trong cấu hình trò chơi và độ nhạy của camera khi bắn trong cài đặt trò chơi
+ (2) Hiện tại, tay cầm chỉ hỗ trợ đặt một thông số bóp nòng, do đó để thích ứng với các khẩu súng và ống nhòm khác nhau, cần điều chỉnh độ nhạy camera khi bắn trong cài đặt trò chơi
+ (3) Khi bắn, nếu họng súng bay lên thì tăng độ nhạy camera khi bắn, nếu bay xuống thì giảm độ nhạy camera khi bắn
+ (4) Khi bóp nòng mà bị rung sang trái phải, cần bật con quay hồi chuyển trong trò chơi để giải quyết vấn đề"</string>
+    <string name="common_handle_answer_nine">Chế độ điều khiển kép hỗ trợ cả phím bấm của tay cầm và màn hình cảm ứng, cả hai có thể hoạt động đồng thời mà không xung đột với nhau.</string>
+    <string name="common_handle_answer_one">"(1) Hủy ghép đôi Bluetooth
+ (2) Khởi động lại tay cầm
+ (3) Mở lại tìm kiếm và kết nối Bluetooth trên điện thoại"</string>
+    <string name="common_handle_answer_seven">"(1) Thêm ứng dụng Trợ lý Chơi Game Squid vào danh sách trắng
+ (2) Kiểm tra xem quyền cửa sổ nổi của Trợ lý Chơi Game Squid có được mở hay không
+ (3) Nếu đã mở nhưng vẫn xảy ra sự cố, hãy thử tắt quyền cửa sổ nổi sau đó bật lại, khởi động lại ứng dụng xem có khôi phục hay không, nếu không khôi phục được thì cần khởi động lại điện thoại (chủ yếu là điện thoại Oppo)
+ (4) Tắt tối ưu hóa pin trong nền"</string>
+    <string name="common_handle_answer_six">"(1) Trạng thái kích hoạt bình thường, kết nối cổng kích hoạt và điện thoại, điện thoại sẽ ở trạng thái sạc và điện thoại sẽ hiển thị cửa sổ gỡ lỗi USB
+ (2) Giữ đủ pin cho tay cầm
+ (3) Sử dụng cáp dữ liệu gốc của điện thoại
+ (4) Lắc nhẹ cổng kích hoạt tay cầm để tránh lỏng tiếp xúc
+ (5) Kiểm tra các tùy chọn cần mở để kích hoạt có bị tắt hay không
+ (6) Nếu tất cả các điều kiện trên đều đạt yêu cầu nhưng vẫn không phản hồi, hãy liên hệ với bộ phận chăm sóc khách hàng để được hỗ trợ"</string>
+    <string name="common_handle_answer_ten">Khi tay cầm ở chế độ nạp đạn, không nên sử dụng tay cầm để thực hiện thao tác ném mìn, thay vào đó hãy dùng tay trực tiếp để thực hiện thao tác ném mìn.</string>
+    <string name="common_handle_answer_three">"(1) Chỉnh sửa cấu hình, nhấp vào phím bắn (mặc định là A), kiểm tra xem thuộc tính phím có được chọn là phím bắn và thông số bóp nòng có được thiết lập
+ (2) Kéo biểu tượng phím bắn A để căn chỉnh với biểu tượng phím bắn trong trò chơi
+ (3) Nhấn nhanh 1s nút nguồn trên tay cầm để chuyển sang chế độ bóp nòng (đèn Bluetooth sáng liên tục)
+ (4) Trên Android: Chạm ngón tay vào nửa phải màn hình điện thoại, bắn, kiểm tra hiệu quả bóp nòng
+ (5) Ở chế độ đấm tay không cầm vũ khí, vuốt xuống, cho thấy chế độ bóp nòng đang hoạt động bình thường"</string>
+    <string name="common_handle_answer_two">"(1) Kết nối Bluetooth, thêm trò chơi và vào trò chơi
+ (2) Nhấp vào【Cửa sổ nổi】-【Điều chỉnh cấu hình】, sẽ vào trang chỉnh sửa cấu hình
+ (3) Thêm phím: Nhấn và giữ màn hình, xuất hiện dấu hỏi đỏ, nhấn phím trên tay cầm, biểu tượng phím tương ứng sẽ xuất hiện
+ (4) Nhấp vào biểu tượng phím vừa thêm, vào trang【Chỉnh sửa thuộc tính phím】
+ (5) Đặt thuộc tính phím là【Chế độ bóp nòng】, chọn phím bắn, điều chỉnh mức bóp nòng, có thể điều chỉnh theo nhu cầu
+ (6) Khuyến nghị sử dụng cấu hình chính thức, kéo thả vị trí biểu tượng"</string>
+    <string name="common_handle_question_eight">Làm thế nào để sử dụng đồng thời hai tay cầm?</string>
+    <string name="common_handle_question_eleven">Hiện thị thông báo do một ứng dụng nào đó che khuất giao diện yêu cầu quyền..., làm thế nào để giải quyết?</string>
+    <string name="common_handle_question_five">Cấu hình một chạm liên kết/mua hàng nhanh của Vua không có hiệu lực?</string>
+    <string name="common_handle_question_four">Điều khiển súng không ổn định, làm thế nào để giải quyết?</string>
+    <string name="common_handle_question_nine">Chế độ điều khiển kép có nghĩa là gì?</string>
+    <string name="common_handle_question_one">Không thể kết nối Bluetooth, làm thế nào?</string>
+    <string name="common_handle_question_seven">Cửa sổ phao và cấu hình bị biến mất, làm thế nào để giải quyết?</string>
+    <string name="common_handle_question_six">Không thể kích hoạt theo các bước kích hoạt, làm cách nào để giải quyết?</string>
+    <string name="common_handle_question_ten">Khi ném lựu đạn, góc nhìn bị hạ xuống, làm thế nào để giải quyết?</string>
+    <string name="common_handle_question_three">Không thể điều khiển súng, làm cách nào để giải quyết?</string>
+    <string name="common_handle_question_two">Làm thế nào để điều chỉnh cấu hình?</string>
+    <string name="common_problem">Vấn đề thường gặp</string>
+    <string name="complete">Hoàn tất</string>
+    <string name="config_does_not_exist">Cấu hình không tồn tại</string>
+    <string name="config_remote_gun">Súng</string>
+    <string name="config_remote_item_desc">Độ phân giải</string>
+    <string name="config_remote_key">Phím</string>
+    <string name="config_remote_macro">Macros</string>
+    <string name="configname_cannot_space">Tên cấu hình không được có khoảng trắng</string>
+    <string name="configname_isempty">Tên cấu hình không được để trống</string>
+    <string name="confirm">Xác nhận</string>
+    <string name="continuous_click">Nhấp liên tục</string>
+    <string name="continuous_click_function_introduce">Nhấn liên tục: Sau khi nhấn giữ nút, có thể tạo ra hiệu ứng nhấn liên tục nhanh chóng; ví dụ: Tốc độ bấm nhanh SKS, M16A4, Mini trong Free Fire. Lưu ý: Chơi ở tốc độ khung hình cao sẽ có hiệu quả tốt hơn, mặc định nhấn liên tục 33 lần, tốc độ nhấn nhanh hay chậm phụ thuộc vào khung hình của từng điện thoại, đây là hiện tượng bình thường.</string>
+    <string name="copied">Đã sao chép</string>
+    <string name="copy_info">Sao chép thông tin một chạm</string>
+    <string name="copy_success">Sao chép thành công</string>
+    <string name="copyright">Bản quyền thuộc về Shenzhen Zhi Wan Innovation Technology Co., Ltd.</string>
+    <string name="create_random">Tạo mã ngẫu nhiên</string>
+    <string name="current_version">Phiên bản phần mềm hiện tại:</string>
+    <string name="d_closeDebug">Tắt chế độ gỡ lỗi</string>
+    <string name="d_openDebug">Bật chế độ gỡ lỗi</string>
+    <string name="data_clear">Xóa</string>
+    <string name="data_read_failed">Đọc dữ liệu không thành công, vui lòng thử lại</string>
+    <string name="datareading">Đang tải dữ liệu...</string>
+    <string name="deferred_response">Phản hồi trễ</string>
+    <string name="define_hint">Nhấp vào + và - để thiết lập số lượng hành động macro, chọn phím sau đó nhấp vào Chỉnh sửa macro để thiết lập sự kiện.</string>
+    <string name="define_link_right_rocker_function_introduce">Cần điều khiển phải mặc định được sử dụng để liên kết và kiểm soát hướng thả kỹ năng hoặc quan sát tầm nhìn.</string>
+    <string name="delay_out_time">Thời gian trễ phản hồi</string>
+    <string name="delay_time">Thời gian trễ</string>
+    <string name="delete">Xóa</string>
+    <string name="delete_or_not">Có muốn xóa không?</string>
+    <string name="delete_success">Xóa thành công</string>
+    <string name="developer_guide_title">Nếu có các tùy chọn sau, vui lòng chọn tất cả</string>
+    <string name="developer_mode">Chế độ dành cho nhà phát triển</string>
+    <string name="device_back_in_connection">Thiết bị đang kết nối lại</string>
+    <string name="device_connect">Thiết bị đã kết nối</string>
+    <string name="device_disconnect">Thiết bị chưa kết nối</string>
+    <string name="device_info">Thông tin thiết bị</string>
+    <string name="device_info_permission">Quyền thông tin thiết bị</string>
+    <string name="device_info_permission_tip">Cho phép xem nội dung thông tin thiết bị</string>
+    <string name="device_mode_switch_failed">Chuyển đổi chế độ không thành công, vui lòng thử lại</string>
+    <string name="device_mode_switching">Đang chuyển đổi chế độ thiết bị...</string>
+    <string name="device_type_pad">Máy tính bảng</string>
+    <string name="device_type_phone">Điện thoại</string>
+    <string name="device_version_is_new">Phiên bản thiết bị đã mới nhất</string>
+    <string name="devices_activation">Trạng thái kích hoạt</string>
+    <string name="devices_firmware">Phiên bản phần mềm</string>
+    <string name="devices_info">Thông tin thiết bị</string>
+    <string name="devices_mode">Chế độ kết nối</string>
+    <string name="devices_model">Mẫu thiết bị</string>
+    <string name="devices_name">Tên thiết bị</string>
+    <string name="direct_play_mode">Chế độ chơi trực tiếp</string>
+    <string name="direct_play_mode_tip">Không cần kích hoạt, có thể chơi game ngay.</string>
+    <string name="direct_play_opened">Hỗ trợ trò chơi gốc chính thức</string>
+    <string name="down_sliding_screen_function_introduce">Vuốt xuống: Mô phỏng người dùng vuốt xuống màn hình.</string>
+    <string name="down_sliding_screen_mode">Chế độ trượt xuống</string>
+    <string name="downloadfailed">Tải tệp không thành công</string>
+    <string name="downloading_firmware">Đang tải firmware</string>
+    <string name="drop_key">Kết thúc phím:</string>
+    <string name="drop_key_function_introduce">Phím dừng vĩnh viễn: Sau khi bắt đầu vĩnh viễn, nhấn phím dừng vĩnh viễn sẽ ngắt kích hoạt tất cả các hành động vĩnh viễn tiếp theo. Trong game Vua Vinh Quang, khi chọn thả phím để kích hoạt chuỗi vĩnh viễn, giữ phím vĩnh viễn lần đầu tiên (kỹ năng) sẽ bước vào trạng thái nhắm. Nếu muốn hủy toàn bộ kích hoạt vĩnh viễn, cần phím dừng vĩnh viễn và hủy kỹ năng phải giống nhau (mặc định là A), nếu phím hủy kỹ năng là A, phím dừng vĩnh viễn là B, thì A chỉ có thể hủy hành động vĩnh viễn đầu tiên (kỹ năng), B chỉ có thể hủy kích hoạt vĩnh viễn tiếp theo, không thể hủy hành động vĩnh viễn đầu tiên.</string>
+    <string name="duration">Thời gian kéo dài</string>
+    <string name="dynamic_adjust_apply_success">Áp dụng/Lưu thành công</string>
+    <string name="dynamic_adjust_ratio">Tỷ lệ điều chỉnh</string>
+    <string name="dynamic_cancel_edit_tips">Bạn có chắc muốn hủy chỉnh sửa hiện tại?</string>
+    <string name="dynamic_cancel_reset_tips">Bạn có chắc muốn đặt lại về giá trị mặc định?</string>
+    <string name="dynamic_cost_time">Thời gian</string>
+    <string name="dynamic_enter_no_weapon_tips">Không nhận diện được vũ khí</string>
+    <string name="dynamic_range_reset_success">Đặt lại thành công</string>
+    <string name="edit_ai_param">Thông số nén súng</string>
+    <string name="edit_bluetoothname">Vui lòng nhập tên Bluetooth</string>
+    <string name="edit_configname">Chỉnh sửa tên cấu hình</string>
+    <string name="edit_key_properties">Chỉnh sửa thuộc tính phím</string>
+    <string name="edit_macro">Chỉnh sửa macro</string>
+    <string name="eightfold">Ngắm 8x</string>
+    <string name="enter_bluetooth_null">Tên Bluetooth không được để trống</string>
+    <string name="err_1">Tên người dùng hoặc mật khẩu không chính xác.</string>
+    <string name="err_2">Đăng xuất đã được thực hiện trước đó.</string>
+    <string name="err_3">Lỗi khi đăng xuất.</string>
+    <string name="et_bluetoothname_hint">Vui lòng nhập 4 đến 16 ký tự hoặc số</string>
+    <string name="exclusive_mode">Chế độ độc quyền</string>
+    <string name="exclusive_mode_function_introduce">Liên kết độc chiếm: Di chuyển cần điều khiển sử dụng kỹ năng, vị trí pháp sư sẽ không di chuyển mà đứng tại chỗ, phù hợp với kỹ năng tiên đoán của pháp sư.</string>
+    <string name="exit">Thoát</string>
+    <string name="explanation_of_preventing_visual_angle_failure">Giải thích về cách phòng ngừa lỗi góc nhìn:</string>
+    <string name="explanation_of_preventing_visual_angle_failure_five">5. Thời gian thiết lập lại: Mô phỏng thời gian tay người dùng rời khỏi màn hình, nếu vẫn bị tắc sau khi chọn phòng ngừa lỗi thì có thể tăng thời gian thiết lập lại một ít, không nên tăng quá nhiều.</string>
+    <string name="explanation_of_preventing_visual_angle_failure_four">4. Nhấn/nhả + thiết lập lại chuột + thiết lập lại WASD: Thường dùng cho trường hợp chuột và WASD đều bị lỗi như đi vào/ra xe.</string>
+    <string name="explanation_of_preventing_visual_angle_failure_one">1. Nhấn/nhả vô hiệu hóa cách phòng ngừa lỗi góc nhìn, cần kết hợp với thiết lập lại WASD/chuột.</string>
+    <string name="explanation_of_preventing_visual_angle_failure_six">6. Một số thiết bị phiên bản cũ không hỗ trợ chức năng phòng ngừa lỗi góc nhìn này, chỉ hỗ trợ phòng ngừa lỗi góc nhìn trong trò chơi FPS, mong chờ bản cập nhật thiết bị mới hơn.</string>
+    <string name="explanation_of_preventing_visual_angle_failure_three">3. Nhấn/nhả + thiết lập lại WASD: Thường dùng cho trường hợp WASD bị lỗi như nhảy dù.</string>
+    <string name="explanation_of_preventing_visual_angle_failure_two">2. Nhấn/nhả + thiết lập lại chuột: Thường dùng cho trường hợp chuột bị lỗi như phục sinh trong trò chơi, hủy bỏ việc ném lựu đạn, nhìn qua kính ngắm, nhặt vật phẩm, v.v.</string>
+    <string name="export_macro">Xuất vĩ lệnh</string>
+    <string name="export_macro_success">Xuất vĩ lệnh thành công</string>
+    <string name="external_cache_dir_not_exist">Lấy thư mục cache bên ngoài không thành công</string>
+    <string name="f1_hint">Phím tắt: phím vũ khí + F1</string>
+    <string name="f2_hint">Phím tắt: phím vũ khí + F2</string>
+    <string name="f3_hint">Phím tắt: phím vũ khí + F3</string>
+    <string name="fang_zhi_shi_jiao_qia_si">Chế độ ngăn chặn bị khóa góc nhìn</string>
+    <string name="fang_zhi_shi_jiao_qia_si_function_introduce">Chế độ khóa cố định góc nhìn, tức là khi lên/xuống xe, xúc thùng, ném lựu đạn hủy bỏ, xuất hiện vấn đề không thể di chuyển góc nhìn, thiết lập chế độ chống khóa góc nhìn, mặc định sẽ kích hoạt một lần nhấn lên màn hình và sau đó di chuyển góc nhìn, để tránh tình trạng góc nhìn bị khóa, sau khi thiết lập thành công, khi lên/xuống xe v.v. di chuyển chuột góc nhìn sẽ không bị khóa góc nhìn.</string>
+    <string name="feedback">Phản hồi</string>
+    <string name="fenghao_tip">Lời nhắc nhở thân thiện: Bật chức năng nhấp liên tục có thể dẫn đến quản lý của nhà điều hành trò chơi, vì vậy bạn nên tuân thủ nghiêm ngặt các chính sách khác nhau của trò chơi khi lựa chọn sử dụng.</string>
+    <string name="firearms">Nhận dạng súng</string>
+    <string name="firekey">Nút bắn</string>
+    <string name="firekey_function_introduce">Phím bắn: Di chuyển phím này đến vị trí phím bắn, lúc này biểu tượng phím sẽ chuyển sang màu đỏ, khi bắn trong trò chơi sẽ tự động kích hoạt hiệu ứng bóp cò, mức bóp cò sẽ thay đổi theo giá trị bạn điều chỉnh, phạm vi số lần nhấn liên tiếp là 033, giữ phím bắn không nhấn sẽ kích hoạt hiệu ứng nhấn liên tục ứng với số lần đã đặt.</string>
+    <string name="firmware_update">Cập nhật firmware</string>
+    <string name="firmware_upgrade">Nâng cấp phần mềm</string>
+    <string name="firmware_version">Phiên bản firmware</string>
+    <string name="firmware_version_code">Mã phiên bản phần mềm:</string>
+    <string name="first_ai_notice">1. Cần có quyền ghi màn hình để bật ép súng thông minh</string>
+    <string name="fitting_rect">Khung chọn phụ kiện</string>
+    <string name="float_permission_tips">Trợ lý game Mực cần quyền cửa sổ nổi, đọc tình trạng sử dụng ứng dụng và quyền hoạt động nền đầy đủ, bạn có muốn bật ngay không?</string>
+    <string name="float_request_tips">Trợ lý game Mực cần quyền cửa sổ nổi, bạn có muốn bật ngay không?</string>
+    <string name="float_usage_request_tips">Trợ lý game Mực cần quyền cửa sổ nổi và đọc tình trạng sử dụng ứng dụng, bạn có muốn bật ngay không?</string>
+    <string name="footer_retry">Thử lại</string>
+    <string name="forget_pwd">Quên mật khẩu?</string>
+    <string name="fourfold">Ngắm 4x</string>
+    <string name="function_introduction">Giới thiệu chức năng</string>
+    <string name="functon_tip_title">Mô tả chức năng</string>
+    <string name="fuwuqi">Nút vũ khí phụ</string>
+    <string name="fuwuqi_function_introduce">Phím vũ khí phụ: Di chuyển phím này đến phạm vi phím vũ khí chính 2 trong túi, lúc này biểu tượng phím sẽ chuyển sang màu đỏ, nhấn 2 + (F1 Súng tiểu liên, F2 Súng trường, F3 AKM) sẽ kích hoạt hiệu ứng bóp cò, mức bóp cò sẽ thay đổi theo giá trị bạn điều chỉnh.</string>
+    <string name="game_activity_settings">Xem thêm cài đặt >></string>
+    <string name="game_activity_settings_title">Cài đặt giao diện trò chơi</string>
+    <string name="game_sensitivity">Độ nhạy:</string>
+    <string name="game_sensitivity_prompt_30" formatted="false">Độ nhạy 30% yêu cầu đặt độ nhạy ngắm bắn của game ở Điểm đỏ, Holographic, 2X, 3X, 4X, 6X ở mức 30%</string>
+    <string name="game_sensitivity_prompt_m">Độ nhạy trung bình yêu cầu đặt độ nhạy toàn cầu mặc định của game ở chế độ Trung bình</string>
+    <string name="game_sensitivity_set">Độ nhạy trong game</string>
+    <string name="geekgamer_name">Tinh thần Geek</string>
+    <string name="geekgamer_name_debug">Tinh thần Geek - Phiên bản thử nghiệm</string>
+    <string name="geekgamer_name_global">Tinh thần Geek toàn cầu</string>
+    <string name="geekgamer_name_trial">Tinh thần Geek - Phiên bản thử nghiệm</string>
+    <string name="gesture_recognition">Nhận diện trạng thái:</string>
+    <string name="get_local_information">Lấy thông tin thiết bị</string>
+    <string name="get_mobile_info">Nhận thông tin điện thoại</string>
+    <string name="get_mobile_info_tip">Có cho phép Trợ lý trò chơi Mokyu xem thông tin thiết bị, thông tin điện thoại và thông tin quyền của máy không?</string>
+    <string name="get_sms">Nhận mã xác nhận</string>
+    <string name="grip">Tay cầm</string>
+    <string name="grip1">Tay cầm 1</string>
+    <string name="grip2">Tay cầm 2</string>
+    <string name="grip_bjswb">Nửa chiều dài</string>
+    <string name="grip_czwb">Thẳng đứng</string>
+    <string name="grip_mzwb">Ngón cái</string>
+    <string name="grip_qxwb">Nhẹ</string>
+    <string name="grip_zjqwb">Góc vuông trước</string>
+    <string name="guide">Không biết chơi? Nhấn đây</string>
+    <string name="hand_device">Thiết bị điều khiển tay</string>
+    <string name="harmony_system_ver">Phiên bản Harmony</string>
+    <string name="hide_ai_float_view">Ẩn cửa sổ nổi</string>
+    <string name="hide_ai_float_view_tips">Ẩn quả cầu nổi và cửa sổ chỉnh sửa thông minh, cần bật tùy chọn này khi cài đặt tính năng</string>
+    <string name="hide_config">Ẩn cấu hình</string>
+    <string name="hint_nick">Vui lòng nhập biệt danh</string>
+    <string name="hint_phone">Vui lòng nhập số điện thoại</string>
+    <string name="history_Version">Phiên bản lịch sử</string>
+    <string name="hit_count">Số lần nhấp mỗi lần</string>
+    <string name="hold_down_the_loop">Giữ vòng lặp</string>
+    <string name="hold_down_the_loop_function_introduce">Giữ vòng lặp: Giữ phím sẽ khiến vĩnh viễn lặp lại, thả phím sẽ dừng vĩnh viễn.</string>
+    <string name="hongdingyi">Macro</string>
+    <string name="hongdingyi_function_introduce">Macro là nhiều phím kết hợp thành một lệnh riêng để thực hiện một loạt các thao tác. Nghĩa là nhấn một phím sẽ thực hiện liên tiếp nhiều phím khác. Mỗi thao tác trong macro được gọi là một macro action, bạn có thể điều chỉng riêng từng macro action về bản đồ và thời gian, một macro tối đa 16 macro action.</string>
+    <string name="host_device">Thiết bị chủ</string>
+    <string name="huanzidan">Nút thay đạn</string>
+    <string name="huanzidan_function_introduce">Phím thay đạn: Di chuyển phím này đến vị trí phím thay đạn, lúc này biểu tượng phím sẽ chuyển sang màu đỏ, khi nhấn phím thay đạn trong trò chơi sẽ tạm dừng hiệu ứng bóp cò, tránh bóp cò khi không ngắm, nhấn tăng tốc khi đang lái xe, giữ để ném lựu đạn sẽ tự động kích hoạt hiệu ứng trượt màn hình xuống.</string>
+    <string name="huanzidanhint">Thay đạn tạm dừng kiểm soát recoil để tránh bắn không ngắm</string>
+    <string name="huawei_handle_answer_eight">"(1) Thêm ứng dụng [Trợ lý game Mực] vào danh sách trắng
+ (2) Kiểm tra xem quyền cửa sổ nổi của [Trợ lý game Mực] có được bật không
+ (3) Nếu đã bật mà vẫn xảy ra sự cố, thử tắt quyền cửa sổ nổi sau đó bật lại, khởi động lại ứng dụng xem có khôi phục không, nếu không thể khôi phục thì cần khởi động lại điện thoại
+ (4) Tắt tối ưu pin trong nền"</string>
+    <string name="huawei_handle_answer_eleven">"(1) Trước tiên bật một Bluetooth của tay cầm, kết nối Bluetooth thông qua ứng dụng Trợ lý trò chơi Molisa và vào trò chơi, cấu hình ứng dụng
+ (2) Bật Bluetooth của tay cầm thứ hai, kết nối Bluetooth thông qua ứng dụng Trợ lý trò chơi Molisa, ứng dụng Trợ lý trò chơi Molisa sẽ nhận dạng kết nối Bluetooth của tay cầm thứ hai, vào trò chơi và áp dụng cấu hình
+ (3) Bây giờ có thể sử dụng đồng thời cả hai tay cầm"</string>
+    <string name="huawei_handle_answer_five">"(1) Chỉnh sửa cấu hình, nhấn nút bắn, kiểm tra xem thuộc tính nút có được chọn là nút bắn không và thông số nén súng có được thiết lập không
+ (2) Kéo biểu tượng nút bắn A và biểu tượng nút bắn của game căn chỉnh với nhau
+ (3) Nhấn nhanh nút nguồn bộ điều khiển trong 1s để chuyển đổi, bộ điều khiển chuyển sang chế độ nén súng (đèn báo bluetooth sáng liên tục)
+ (4) Android: Chạm vào nửa bên phải của màn hình điện thoại, bắn, kiểm tra hiệu quả nén súng
+ (5) Trong chế độ chơi tay không, vuốt xuống, cho thấy chế độ nén súng hiện tại đang hoạt động bình thường"</string>
+    <string name="huawei_handle_answer_four">"(1) Kết nối Bluetooth, thêm game và vào game
+ (2) Nhấp vào【Cửa sổ nổi】-【Điều chỉnh cấu hình】, sẽ vào trang chỉnh sửa cấu hình
+ (3) Thêm phím: Nhấn giữ màn hình, xuất hiện dấu hỏi đỏ, nhấn phím tay cầm, biểu tượng phím tương ứng sẽ hiện ra
+ (4) Nhấp vào biểu tượng phím đã thêm, vào【Trang chỉnh sửa thuộc tính phím】
+ (5) Đặt thuộc tính phím thành【Chế độ nén súng】, chọn phím bắn, điều chỉnh độ nén súng, có thể điều chỉnh theo yêu cầu bằng cách nhấn liên tục.
+ (6) Khuyến nghị áp dụng cấu hình chính thức và di chuyển vị trí biểu tượng"</string>
+    <string name="huawei_handle_answer_nine">Tay cầm ở chế độ bấm súng, không khuyến khích sử dụng tay cầm để ném lôi, người dùng có thể dùng tay trực tiếp để thực hiện động tác ném lôi</string>
+    <string name="huawei_handle_answer_one">"(1) Các trò chơi được cài đặt chính thức hiện tại bao gồm: Liên Quân Mobile, Vua Tốc Chiến
+ (2) Khởi động lại ứng dụng hoặc cài đặt lại ứng dụng, xem liệu có được khôi phục hay không
+ (3) Kiểm tra tài khoản phân vùng trò chơi trên điện thoại Huawei: Cài đặt điện thoại - Người dùng và tài khoản - Nhiều người dùng - Chuyển sang tài khoản chính"</string>
+    <string name="huawei_handle_answer_seven">"(1) Mở trang kiểm tra nút, nhấn nút, kiểm tra xem có điểm trắng không
+ (2) Do sự khác biệt về độ phân giải của điện thoại, các thao tác macro dễ xảy ra sai lệch, cần tiến hành hiệu chỉnh nhỏ:
+ (3) Vào khu tập luyện của game - nhấn vào cửa sổ nổi - [Chỉnh sửa cấu hình] - nhấn vào nút vào [Trang chỉnh sửa nút] - [Định nghĩa macro] - [Chỉnh sửa macro] - [Di chuyển vị trí biểu tượng] - lưu xác nhận"</string>
+    <string name="huawei_handle_answer_six">"(1) Phạm vi nén súng lên xuống chủ yếu được kiểm soát bởi thông số [Thông số nén súng] trong cấu hình game và độ nhạy kính ngắm bắn trong cài đặt game
+ (2) Hiện tại bộ điều khiển chỉ hỗ trợ thiết lập một thông số nén súng, vì vậy để thích ứng với các khẩu súng và các lần phóng đạn khác nhau, bạn cần điều chỉnh độ nhạy kính ngắm bắn trong cài đặt game
+ (3) Khi bắn, nếu nòng súng trôi lên thì tăng độ nhạy kính ngắm bắn tương ứng, nếu trôi xuống thì giảm độ nhạy kính ngắm bắn
+ (4) Khi nén súng bị rung động sang trái phải, cần bật con quay hồi chuyển trong game để giải quyết vấn đề này
+"</string>
+    <string name="huawei_handle_answer_ten">Chế độ điều khiển kép có nghĩa là hỗ trợ cả nút bấm trên tay cầm và cảm ứng tay trên màn hình điện thoại, hai cách này có thể đồng thời sử dụng mà không gây xung đột</string>
+    <string name="huawei_handle_answer_three">"(1) Ở trạng thái kích hoạt bình thường, kết nối cổng kích hoạt và điện thoại, điện thoại sẽ ở trạng thái sạc và sẽ hiện cửa sổ Gỡ lỗi USB
+ (2) Duy trì pin tay cầm đầy đủ
+ (3) Sử dụng cáp dữ liệu gốc của điện thoại để kết nối
+ (4) Khi kích hoạt, hãy lắc nhẹ cổng kích hoạt của tay cầm để tránh trường hợp tiếp xúc kém do cổng bị lỏng
+ (5) Kiểm tra xem các tùy chọn cần mở để kích hoạt có bị tắt không
+ (6) Nếu đều đáp ứng các điều kiện trên nhưng vẫn không có phản hồi, hãy liên hệ với bộ phận chăm sóc khách hàng để được hỗ trợ"</string>
+    <string name="huawei_handle_answer_twelve">" (1) Xác nhận xem điện thoại có bật tính năng Quả bóng nổi không, nếu có, trước tiên hãy tắt tính năng này trong cài đặt, cắm lại dây USB và thử kích hoạt lại
+ (2) Nếu bước đầu tiên không giải quyết được vấn đề, có thể do ứng dụng Trợ lý trò chơi Molisa cản trở, hãy trước tiên tắt ứng dụng Trợ lý trò chơi Molisa, cắm lại dây USB và thử kích hoạt lại. "</string>
+    <string name="huawei_handle_answer_two">"(1) Hủy ghép nối Bluetooth
+ (2) Khởi động lại tay cầm
+ (3) Mở lại Bluetooth trên điện thoại và kết nối lại"</string>
+    <string name="huawei_handle_question_eight">Cửa sổ nổi và cấu hình bị mất, làm cách nào để giải quyết?</string>
+    <string name="huawei_handle_question_eleven">Làm thế nào để sử dụng đồng thời hai tay cầm?</string>
+    <string name="huawei_handle_question_five">Không thể nén súng, làm cách nào để giải quyết?</string>
+    <string name="huawei_handle_question_four">Làm thế nào để điều chỉnh cấu hình?</string>
+    <string name="huawei_handle_question_nine">Khi ném lựu đạn, góc nhìn hướng xuống, làm sao để giải quyết?</string>
+    <string name="huawei_handle_question_one">Trò chơi không có cấu hình chính thức, làm cách nào để giải quyết?</string>
+    <string name="huawei_handle_question_seven">Chức năng một chạm kết nối/mua hàng của Vua không có tác dụng?</string>
+    <string name="huawei_handle_question_six">Nén súng không ổn định, làm sao để giải quyết?</string>
+    <string name="huawei_handle_question_ten">Chế độ điều khiển kép có nghĩa là gì?</string>
+    <string name="huawei_handle_question_three">Không thể kích hoạt theo các bước, làm cách nào để giải quyết?</string>
+    <string name="huawei_handle_question_twelve">Hiện thị thông báo Do một ứng dụng nào đó đã chặn giao diện yêu cầu quyền..., làm sao để giải quyết?</string>
+    <string name="huawei_handle_question_two">Không thể kết nối Bluetooth, phải làm sao?</string>
+    <string name="identify_calibration"><u>Hiệu chỉnh khung nhận diện</u></string>
+    <string name="import_macro">Nhập macro</string>
+    <string name="inactivated">Chưa kích hoạt</string>
+    <string name="individual">cá nhân</string>
+    <string name="input_pwd">Vui lòng nhập mật khẩu</string>
+    <string name="input_sms">Vui lòng nhập mã xác nhận</string>
+    <string name="intelligent_press_gun">Áp lực súng thông minh</string>
+    <string name="jl_boot_device_reconnecting">Thiết bị Bluetooth đang kết nối lại</string>
+    <string name="jl_boot_device_scanning">Quét thiết bị Bluetooth</string>
+    <string name="jl_ota_stop">Cập nhật không thành công</string>
+    <string name="jump_developer_activity">Tùy chọn dành cho nhà phát triển</string>
+    <string name="just_charge_mode_allow_adb">"'Chỉ sạc' cho phép ADB"</string>
+    <string name="kaijing">Nút ngắm</string>
+    <string name="kaijing_1">Nút bật/tắt kiểm soát recoil tự động</string>
+    <string name="kaijing_function_introduce">Phím ngắm: Di chuyển phím này đến vị trí phím ngắm, lúc này biểu tượng phím sẽ chuyển sang màu đỏ, khi mở ngắm trong trò chơi sẽ tự động kích hoạt hiệu ứng bóp cò, mức bóp cò sẽ thay đổi theo giá trị bạn điều chỉnh.</string>
+    <string name="kaijinghint">Ngắm kích hoạt kiểm soát recoil tự động</string>
+    <string name="kaijinghint_1">Dùng nút này để bật/tắt kiểm soát recoil</string>
+    <string name="key_attr_edit_title">Thiết lập thuộc tính phím</string>
+    <string name="key_down_mode">Chế độ nhấn phím</string>
+    <string name="key_edit_common">Thiết lập nhanh</string>
+    <string name="key_edit_mouse_sensitivity">Độ nhạy chuột</string>
+    <string name="key_edit_wasd_radius">Bán kính WASD</string>
+    <string name="key_exception">Phím này hiện không hỗ trợ thêm</string>
+    <string name="key_map_cfg">Cấu hình phím</string>
+    <string name="key_map_cfg_reset">Xóa cấu hình phím</string>
+    <string name="key_up_mode">Chế độ nhả phím</string>
+    <string name="keycount_max">Không thể thêm phím này nữa</string>
+    <string name="km_device">Thiết bị bàn phím chuột</string>
+    <string name="l_and">và</string>
+    <string name="l_close_account">Đóng tài khoản</string>
+    <string name="l_close_account_info">"1. Việc đóng tài khoản là không thể khôi phục, sau khi đóng tài khoản thành công, bạn sẽ không thể đăng nhập, sử dụng tài khoản đó, cũng như không thể tìm lại hoặc xử lý bất kỳ nội dung, thông tin hoặc tài sản nào liên quan đến tài khoản đó, ngay cả khi đăng ký lại cũng sẽ là một tài khoản hoàn toàn mới; 
+2. Sau khi đóng tài khoản, MoYu Game Assistant sẽ xóa thông tin cá nhân của bạn hoặc xử lý ẩn danh, trừ trường hợp có quy định khác của pháp luật; 
+3. Trong vòng 14 ngày sau khi đăng ký đóng, bạn có thể khôi phục tài khoản bằng cách đăng nhập lại, tài khoản sẽ được xóa sau thời gian quá hạn. 
+4. Đăng ký đóng suy nghĩ lại"</string>
+    <string name="l_email">Email</string>
+    <string name="l_fail_edit">Thay đổi thất bại</string>
+    <string name="l_failed">Thất bại</string>
+    <string name="l_login_failed">Đăng nhập thất bại</string>
+    <string name="l_login_incorrect">Đăng nhập thất bại, sai tài khoản hoặc mật khẩu.</string>
+    <string name="l_login_lock">Tài khoản đã bị khóa, vui lòng thay đổi mật khẩu trước khi đăng nhập lại</string>
+    <string name="l_login_success">Đăng nhập thành công</string>
+    <string name="l_logout">Đăng xuất</string>
+    <string name="l_logout_tip">Bạn có chắc muốn đăng xuất không?</string>
+    <string name="l_modified_relogin">Thay đổi thành công, vui lòng đăng nhập lại</string>
+    <string name="l_no_user">Tài khoản không tồn tại</string>
+    <string name="l_notice_users">Thông báo cho người dùng:</string>
+    <string name="l_password_hit">Vui lòng nhập mật khẩu muốn thay đổi</string>
+    <string name="l_password_len_tip">Mật khẩu phải có ít nhất 8 ký tự</string>
+    <string name="l_privacy_policy">Chính sách bảo mật</string>
+    <string name="l_read_agreen">Tôi đã đọc và đồng ý</string>
+    <string name="l_registration_failed">Đăng ký thất bại</string>
+    <string name="l_registration_success">Đăng ký thành công</string>
+    <string name="l_risks_confirm">Đã hiểu rõ rủi ro, xác nhận</string>
+    <string name="l_successflu">Thành công</string>
+    <string name="l_successfully_modified">Thay đổi thành công</string>
+    <string name="l_user_agreement">Thỏa thuận dịch vụ</string>
+    <string name="l_user_exists">Người dùng đã tồn tại</string>
+    <string name="l_verification_code_failed">Nhận mã xác nhận thất bại</string>
+    <string name="l_verification_code_successfully">Nhận mã xác nhận thành công</string>
+    <string name="lastactiontime">Thời gian giữa các hành động</string>
+    <string name="left_down_sliding_screen_function_introduce">Vuốt xuống trái: Mô phỏng người dùng vuốt xuống trái màn hình.</string>
+    <string name="left_down_sliding_screen_mode">Chế độ trượt xuống trái</string>
+    <string name="left_handle">Thiết bị cầm tay - Trái ></string>
+    <string name="left_handle_hint">Có thể thêm phím L1/L2</string>
+    <string name="left_handle_title">Tay cầm trái</string>
+    <string name="left_right_sliding_screen_mode">Chế độ trượt màn hình trái phải</string>
+    <string name="left_rocker">Tay cầm trái</string>
+    <string name="left_sliding_screen_function_introduce">Vuốt sang trái: Mô phỏng người dùng vuốt sang trái màn hình.</string>
+    <string name="left_sliding_screen_mode">Chế độ trượt sang trái</string>
+    <string name="left_up_sliding_screen_function_introduce">Vuốt lên trái: Mô phỏng người dùng vuốt lên trái màn hình.</string>
+    <string name="left_up_sliding_screen_mode">Chế độ trượt lên trái</string>
+    <string name="lift_to_prevent_failure_of_visual_angle">Nhả để phòng ngừa lỗi góc nhìn</string>
+    <string name="lift_up_click">Nhấp khi nhả</string>
+    <string name="lift_up_click_function_introduce">Kích hoạt hiệu ứng nhấn khi nhả tay, thời gian nhấn giữ là 0 thì mặc định sẽ kích hoạt một lần nhấn khi nhả tay, thời gian nhấn giữ có giá trị khác sẽ kích hoạt hiệu ứng nhấn giữ trong thời gian đã thiết lập (thời gian nhấn giữ là 6, khi nhả tay sẽ kích hoạt hiệu ứng nhấn giữ 6 giây).</string>
+    <string name="link_fangxiangjian">Liên kết WASD</string>
+    <string name="link_left_rocker">Liên kết joystick trái</string>
+    <string name="link_mouse">Liên kết chuột</string>
+    <string name="link_mouse_point">Liên kết con trỏ chuột</string>
+    <string name="link_mouse_point_function_introduce">Khi nhấn nút này, có thể kích hoạt con trỏ chuột.</string>
+    <string name="link_mouse_sight">Liên kết góc nhìn chuột</string>
+    <string name="link_mouse_weight_function_introduce">Liên kết với góc nhìn chuột, khi nhấn phím này đồng thời, di chuyển chuột, phạm vi tác dụng của chuột sẽ lấy phím này làm tâm, thường được sử dụng cho mục tiêu nhỏ, khi nhấn giữ phím tương ứng với mục tiêu nhỏ và di chuyển chuột có thể quan sát xung quanh.</string>
+    <string name="link_person_location">Liên kết vị trí nhân vật</string>
+    <string name="link_right_rocker">Liên kết joystick phải</string>
+    <string name="link_rocker">Liên kết joystick</string>
+    <string name="link_shift">Liên kết phím tăng tốc</string>
+    <string name="link_shift_function_introduce">Phím liên kết tăng tốc, khi nhấn phím này sẽ kích hoạt một lần vuốt màn hình, khi thiết lập phạm vi WASD không đủ dài, khi nhấn phím liên kết tăng tốc sẽ kích hoạt một lần vuốt màn hình, có thể giúp Đặc nhiệm chạy nhanh hơn ngay lập tức.</string>
+    <string name="link_shift_silence_move">Liên kết di chuyển im lặng</string>
+    <string name="link_silence_move_introduce">Khi thiết lập phím là liên kết với chế độ di chuyển im lặng, khi nhấn phím sẽ giảm bán kính của vòng điều khiển, đạt được hiệu ứng di chuyển im lặng.</string>
+    <string name="link_to_usb_tip">Bước 2: Sử dụng cáp dữ liệu để kết nối điện thoại với thiết bị, khi cửa sổ phê duyệt USB xuất hiện, chọn Xác nhận, sau khi thành công, rút cáp ra là được;</string>
+    <string name="loading">Đang tải...</string>
+    <string name="loading_game">Vào</string>
+    <string name="location_deny_tips">Quét Bluetooth cần quyền định vị</string>
+    <string name="location_prompt">Vui lòng vào cài đặt hệ thống và bật quyền vị trí cho Tinh thần Geek, cảm ơn.</string>
+    <string name="location_request">Tinh thần Geek hỗ trợ tìm kiếm thiết bị Bluetooth nhanh chóng sau khi bị ngắt kết nối trong quá trình chơi game (cần quyền vị trí để tìm kiếm Bluetooth), ứng dụng này cần bật quyền vị trí để sử dụng bình thường, bạn có cho phép không?</string>
+    <string name="logcat">Nhật ký phiên bản</string>
+    <string name="login">Đăng nhập</string>
+    <string name="logout_fail">Đăng xuất thất bại.</string>
+    <string name="logout_success">Đăng xuất thành công.</string>
+    <string name="m__bilateral_handle">Tay cầm hai bên</string>
+    <string name="m_about">Về chúng tôi</string>
+    <string name="m_about_device">Về thiết bị</string>
+    <string name="m_accessories">Phụ kiện</string>
+    <string name="m_accessories_resources">Nguồn tài nguyên phụ kiện</string>
+    <string name="m_activate_mode">Chế độ nhận dạng hệ thống</string>
+    <string name="m_activated">Đã kích hoạt</string>
+    <string name="m_actived_desc1">Chế độ ánh xạ cần được kích hoạt trước khi khởi chạy trò chơi</string>
+    <string name="m_actived_desc2">Kích hoạt thêm tính năng</string>
+    <string name="m_actived_desc3">Chế độ đồng điều khiển tay cầm cần được kích hoạt trước khi khởi chạy trò chơi</string>
+    <string name="m_add_device">Thêm thiết bị</string>
+    <string name="m_add_game">Thêm trò chơi</string>
+    <string name="m_add_game_tip">Chọn trò chơi bạn muốn thêm, hiện tại không hỗ trợ trò chơi dọc</string>
+    <string name="m_add_success">Thêm thành công</string>
+    <string name="m_ai_mode_switch">Chế độ bắn tự động thông minh</string>
+    <string name="m_all_devices">Tất cả thiết bị</string>
+    <string name="m_app_uninstall">Ứng dụng đã bị gỡ cài đặt, không được thêm</string>
+    <string name="m_ble_dis_re">Bluetooth đã ngắt kết nối, vui lòng kết nối lại Bluetooth.</string>
+    <string name="m_ble_new_name">Sắp ngắt kết nối Bluetooth, vui lòng kết nối lại với tên mới</string>
+    <string name="m_ble_off">Bluetooth chưa được bật</string>
+    <string name="m_ble_on">Bluetooth đã được bật</string>
+    <string name="m_bluetooth_mapping_mode">Chế độ ánh xạ Bluetooth</string>
+    <string name="m_bluetooth_mapping_mode_tip">Cần kích hoạt để sử dụng, phù hợp cho điện thoại MTK</string>
+    <string name="m_cancel">Hủy</string>
+    <string name="m_close">Đóng</string>
+    <string name="m_close2">Đã đóng</string>
+    <string name="m_close_">Đóng</string>
+    <string name="m_collect_log">Thu thập nhật ký</string>
+    <string name="m_common_question">Câu hỏi thường gặp</string>
+    <string name="m_confirm">Xác nhận</string>
+    <string name="m_conn_failed">Kết nối thất bại</string>
+    <string name="m_conn_start">Vui lòng kết nối thiết bị trước khi khởi động trò chơi</string>
+    <string name="m_conn_toactive">Vui lòng kết nối thiết bị trước khi kích hoạt</string>
+    <string name="m_connecting">Đang kết nối thiết bị...</string>
+    <string name="m_current_mode">Chế độ hiện tại</string>
+    <string name="m_developer_required">Yêu cầu kích hoạt nhà phát triển</string>
+    <string name="m_device_info">Thông tin thiết bị</string>
+    <string name="m_device_manager">Quản lý thiết bị</string>
+    <string name="m_device_type">Kiểu thiết bị</string>
+    <string name="m_device_upgrade">Nâng cấp thiết bị</string>
+    <string name="m_directly_mode">Chế độ chơi trực tiếp qua Bluetooth</string>
+    <string name="m_directly_mode_tip">Kết nối Bluetooth và chơi ngay mà không cần kích hoạt</string>
+    <string name="m_download">Đã tải</string>
+    <string name="m_dual_control_mode">Chế độ hai điều khiển</string>
+    <string name="m_firearms">Vũ khí</string>
+    <string name="m_firearms_esources">Nguồn tài nguyên vũ khí</string>
+    <string name="m_firmware_version">Phiên bản firmware mới</string>
+    <string name="m_found_new_version">Phát hiện phiên bản mới</string>
+    <string name="m_free_mode">Chế độ không cần kích hoạt</string>
+    <string name="m_game_mode">Chế độ chơi game</string>
+    <string name="m_game_start">Bắt đầu</string>
+    <string name="m_goto">Đi đến</string>
+    <string name="m_gun_device_use">Dành riêng cho thiết bị giảm giật súng thông minh</string>
+    <string name="m_gun_paramters">Tham số giảm giật súng thông minh</string>
+    <string name="m_handle_not_support">Tay cầm chưa hỗ trợ</string>
+    <string name="m_historic_version">Phiên bản cũ</string>
+    <string name="m_inactive">Kích hoạt</string>
+    <string name="m_input_ble_name">Thay đổi tên Bluetooth</string>
+    <string name="m_input_ble_name_hit">Vui lòng nhập 4 đến 16 ký tự số hoặc chữ cái</string>
+    <string name="m_intelligent_firearm_identification">Nhận dạng thông minh việc sử dụng vũ khí</string>
+    <string name="m_international">Phiên bản quốc tế</string>
+    <string name="m_isupgrade_toota">Phát hiện có thiết bị đang ở trạng thái chờ nâng cấp. Để sử dụng bình thường, vui lòng nhấp vào thiết bị đang chờ nâng cấp để hoàn thành việc nâng cấp</string>
+    <string name="m_keep_flash">2. Xác nhận đèn chỉ báo đang nhấp nháy chờ kết nối</string>
+    <string name="m_keep_power_on">1. Vui lòng giữ thiết bị ở trạng thái bật</string>
+    <string name="m_keep_power_on_sub">Thiết bị bàn phím và chuột cần được kết nối nguồn điện, thiết bị tay cầm cần đảm bảo pin đầy</string>
+    <string name="m_km_device">Bàn phím và chuột</string>
+    <string name="m_left_hand_mode">Chế độ tay trái</string>
+    <string name="m_left_hand_mode_tip">Có thể thêm nút L1/L2</string>
+    <string name="m_local_information">Thông tin máy</string>
+    <string name="m_log">Nhật ký</string>
+    <string name="m_log_file">Tệp nhật ký</string>
+    <string name="m_login_toast1">Chưa đăng nhập, vui lòng đăng nhập</string>
+    <string name="m_mapping_need_enable">Vẫn cần kích hoạt khi sử dụng chế độ ánh xạ</string>
+    <string name="m_mirror">Gương chính xác</string>
+    <string name="m_mirror_res">Nguồn tài nguyên gương chính xác</string>
+    <string name="m_mirror_res_tip">Nhận dạng thông minh việc sử dụng gương chính xác</string>
+    <string name="m_mode_not_support">Chế độ hiện tại không hỗ trợ tính năng này</string>
+    <string name="m_mode_switching">Đang chuyển đổi chế độ...</string>
+    <string name="m_more_settings">Cài đặt khác</string>
+    <string name="m_my_config">Cấu hình của tôi</string>
+    <string name="m_my_game">Trò chơi của tôi</string>
+    <string name="m_national">Phiên bản quốc gia</string>
+    <string name="m_nav_device">Thiết bị</string>
+    <string name="m_nav_my">Của tôi</string>
+    <string name="m_new_noupgrade">Phiên bản đã là phiên bản mới nhất, không cần nâng cấp</string>
+    <string name="m_new_version">Phiên bản mới</string>
+    <string name="m_new_version_desc">Nội dung cập nhật</string>
+    <string name="m_newbie_guide">Hướng dẫn cho người mới</string>
+    <string name="m_no_add_game">Chưa thêm trò chơi</string>
+    <string name="m_no_found_device">Không tìm thấy thiết bị</string>
+    <string name="m_no_game">Không phát hiện trò chơi nào hiện tại, vui lòng thêm trò chơi từ trang chủ</string>
+    <string name="m_no_grant">Chưa cấp quyền cho tất cả các quyền</string>
+    <string name="m_no_login">Chưa đăng nhập, vui lòng đăng nhập lại!</string>
+    <string name="m_no_rename">Thiết bị hiện tại không hỗ trợ đổi tên</string>
+    <string name="m_no_tip">Không hiển thị lại</string>
+    <string name="m_no_trial_version">Không có phiên bản dùng thử</string>
+    <string name="m_nofound_title1">1. Đèn chỉ báo nhấp nháy, không tìm thấy</string>
+    <string name="m_nofound_title11">Không thể ghép nối Bluetooth, vui lòng thử hủy ghép nối trên Bluetooth hệ thống và hoàn tất kết nối</string>
+    <string name="m_nofound_title2">2. Đèn chỉ báo sáng nhưng điện thoại không kết nối</string>
+    <string name="m_nofound_title22">Vui lòng kiểm tra xem thiết bị đã được kết nối với điện thoại khác hay chưa</string>
+    <string name="m_nofound_title3">3. Đèn chỉ báo không sáng</string>
+    <string name="m_nofound_title33">Vui lòng kiểm tra xem thiết bị bàn phím và chuột có kết nối nguồn điện đúng cách, thiết bị tay cầm có đủ pin không</string>
+    <string name="m_nohistorical_version">Không có phiên bản cũ</string>
+    <string name="m_none">Không có</string>
+    <string name="m_not_download">Chưa tải</string>
+    <string name="m_notice">Thông báo</string>
+    <string name="m_ns_mode">Chế độ NS</string>
+    <string name="m_open">Mở</string>
+    <string name="m_open2">Đã mở</string>
+    <string name="m_open_gps">Vui lòng bật GPS</string>
+    <string name="m_ota_version_info">【Thông tin phiên bản】</string>
+    <string name="m_parameter_update_restart">Tham số giảm giật súng thông minh đã được cập nhật</string>
+    <string name="m_permission_request">Yêu cầu quyền của Người du lịch thông minh</string>
+    <string name="m_persion_failed">Lấy quyền thất bại</string>
+    <string name="m_perssion_denied">Bị từ chối cấp quyền vĩnh viễn, vui lòng cấp quyền thủ công</string>
+    <string name="m_please_activate">Vui lòng kích hoạt trước</string>
+    <string name="m_please_connect">Vui lòng kết nối thiết bị</string>
+    <string name="m_please_connect_device">Vui lòng kết nối thiết bị</string>
+    <string name="m_recognition_accessories">Nhận dạng thông minh việc sử dụng phụ kiện</string>
+    <string name="m_register_login">Đăng ký/Đăng nhập</string>
+    <string name="m_remove_nowork">Sau khi gỡ bỏ trò chơi này, cấu hình sẽ không thể sử dụng</string>
+    <string name="m_remove_ok">Xác nhận gỡ bỏ</string>
+    <string name="m_request_ble_permission">Để thêm thiết bị Bluetooth, chúng tôi cần yêu cầu quyền truy cập thông tin vị trí và thiết bị xung quanh của bạn</string>
+    <string name="m_request_permission_ins">Giải thích yêu cầu quyền</string>
+    <string name="m_res_manager">Quản lý tài nguyên</string>
+    <string name="m_rescan">Quét lại</string>
+    <string name="m_resolution">Độ phân giải:</string>
+    <string name="m_right_hand_mode">Chế độ tay phải</string>
+    <string name="m_right_hand_mode_tip">Có thể thêm nút R1/R2</string>
+    <string name="m_saved">Đã lưu</string>
+    <string name="m_scan_device">Tìm thiết bị</string>
+    <string name="m_scanning_device">Đang quét thiết bị Bluetooth...</string>
+    <string name="m_screen_record_mode">Chế độ nhận dạng màn hình ghi</string>
+    <string name="m_select_game">Vui lòng chọn trò chơi</string>
+    <string name="m_sight">Kính ngắm</string>
+    <string name="m_sight_res">Nguồn tài nguyên kính ngắm</string>
+    <string name="m_sight_res_tip">Nhận dạng thông minh việc sử dụng kính ngắm</string>
+    <string name="m_single_handle">Tay cầm một bên</string>
+    <string name="m_sleep_30">Tự động ngủ (30 phút)</string>
+    <string name="m_space_station">Trạm không gian trò chơi Mực</string>
+    <string name="m_standard_mode">Chế độ tay cầm tiêu chuẩn</string>
+    <string name="m_standard_mode_tip">Hỗ trợ Android, iOS, game gốc</string>
+    <string name="m_switch_android_mode">Vui lòng chuyển đổi chế độ thiết bị sang chế độ Android</string>
+    <string name="m_switch_device_mode">Chuyển đổi thiết bị chơi game</string>
+    <string name="m_switch_game_mode">Chuyển đổi chế độ chơi game</string>
+    <string name="m_switch_mode_tip">Hỗ trợ máy chơi Switch</string>
+    <string name="m_test">Kiểm tra</string>
+    <string name="m_tips">Mẹo nhỏ</string>
+    <string name="m_to_request">Đi yêu cầu</string>
+    <string name="m_to_turn_on">Đi bật</string>
+    <string name="m_to_upgrade">Nâng cấp</string>
+    <string name="m_trial_version">Phiên bản dùng thử</string>
+    <string name="m_trial_version_tip">Lưu ý: Đây là phiên bản dùng thử, người dùng có thể nâng cấp để trải nghiệm các tính năng mới nhất. Tuy nhiên, các tính năng có thể không ổn định. Hãy chờ đợi phiên bản chính thức. Sau khi nâng cấp phiên bản dùng thử, bạn có thể nâng cấp lại phiên bản cũ</string>
+    <string name="m_two_point_handle">Tay cầm hai điểm</string>
+    <string name="m_unpair">Hủy ghép đôi</string>
+    <string name="m_upgrad_tip">Mẹo nâng cấp</string>
+    <string name="m_upgrade">Đợi nâng cấp</string>
+    <string name="m_upgrade_immediately">Nâng cấp ngay</string>
+    <string name="m_upgrade_now">Cập nhật ngay</string>
+    <string name="m_upgrade_state">Phát hiện thiết bị đang trong trạng thái nâng cấp, vui lòng hoàn thành quá trình nâng cấp!</string>
+    <string name="m_upgrade_tip1">Quá trình nâng cấp đang diễn ra, vui lòng không thoát khỏi ứng dụng hoặc tắt thiết bị</string>
+    <string name="m_upgrade_tip2">Sẽ có thông báo khi nâng cấp thành công, hãy chờ đợi</string>
+    <string name="m_upgrading">Đang nâng cấp...</string>
+    <string name="m_version_info">Thông tin phiên bản:</string>
+    <string name="m_waiting">Đang tải...</string>
+    <string name="m_wired_mode">Chế độ có dây</string>
+    <string name="m_wired_mode_tip">Kết nối qua dây cáp USB và chơi ngay</string>
+    <string name="macro_action">Hành động macro:</string>
+    <string name="macro_introduction">Giới thiệu macro</string>
+    <string name="macro_invalid_key_tips">Phím không hợp lệ</string>
+    <string name="macro_no_select">Macro chưa được chọn</string>
+    <string name="macro_out_of_max_tips">Vượt quá giới hạn</string>
+    <string name="main_feedbackhint">Vui lòng nhập phản hồi của bạn, ít nhất 10 chữ, cảm ơn!</string>
+    <string name="main_feedbacksend">Gửi</string>
+    <string name="mapping_mode">Chế độ ánh xạ</string>
+    <string name="mapping_mode_tip">Cần bật chế độ ánh xạ để có thể khởi động và chơi game bình thường (nếu không thể chơi ở chế độ trực tiếp)</string>
+    <string name="mapping_opened">Đã mở chế độ ánh xạ</string>
+    <string name="mcuupdate">Đang nâng cấp MCU...</string>
+    <string name="miui_about_phone_open_developer">Trong mục &lt;span style=color:red>[Thông tin điện thoại] -> [Tất cả thông số] -> Nhấn 10 lần vào [Phiên bản MIUI]&lt;/span>, cho đến khi hệ thống hiện thông báo Bạn đã ở chế độ nhà phát triển</string>
+    <string name="moba">Tùy chỉnh MOBA</string>
+    <string name="moba_link_left_rocker_function_introduce">Cần điều khiển trái mặc định ánh vào các phím lên, xuống, trái, phải.</string>
+    <string name="moba_link_right_rocker_function_introduce">Cần điều khiển phải mặc định được sử dụng để liên kết và kiểm soát hướng thả kỹ năng hoặc quan sát tầm nhìn.</string>
+    <string name="mobile_battery_optimization">Hành vi chạy ngầm hoàn toàn</string>
+    <string name="mobile_brands">Thương hiệu điện thoại</string>
+    <string name="mobile_cpu">Bộ vi xử lý</string>
+    <string name="mobile_developer_option">Tùy chọn dành cho nhà phát triển</string>
+    <string name="mobile_display">Độ phân giải màn hình</string>
+    <string name="mobile_floatview_permission">Quyền đổi nhập trên màn hình</string>
+    <string name="mobile_info_permission">Quyền thông tin điện thoại</string>
+    <string name="mobile_info_permission_tip">Cho phép xem nội dung thông tin điện thoại</string>
+    <string name="mobile_local_information">Thông tin thiết bị</string>
+    <string name="mobile_model">Mẫu điện thoại</string>
+    <string name="mobile_network_point">Trạng thái cổng mạng</string>
+    <string name="mobile_repeat_activation">Có kích hoạt lại không</string>
+    <string name="mobile_system">Phiên bản hệ thống</string>
+    <string name="mobile_usage_stats">Quyền trạng thái chạy</string>
+    <string name="mobile_usb_debugging">Gỡ lỗi USB</string>
+    <string name="mobile_usb_debugging_secure">Gỡ lỗi USB (Chế độ an toàn)</string>
+    <string name="mode_is_active">Đã kích hoạt</string>
+    <string name="mode_is_active_to_play">Đã kích hoạt, có thể chơi game</string>
+    <string name="mode_is_not_active">Nhấp để kích hoạt</string>
+    <string name="more_setting">Cài đặt thêm</string>
+    <string name="mouse_left">Chuột trái</string>
+    <string name="mouse_middle">Chuột giữa</string>
+    <string name="mouse_middle_key_link_pointer">Liên kết con trỏ với phím giữa chuột</string>
+    <string name="mouse_mode">Chế độ chuột</string>
+    <string name="mouse_pointer_properties">Thuộc tính con trỏ chuột</string>
+    <string name="mouse_pointer_sensitivity">Độ nhạy con trỏ</string>
+    <string name="mouse_right">Chuột phải</string>
+    <string name="mouse_sensitivity">Độ nhạy cảm của góc nhìn</string>
+    <string name="mouse_sensitivity_switch_key">Phím chuyển đổi:</string>
+    <string name="mouse_side_down">Chuột bên dưới</string>
+    <string name="mouse_side_up">Chuột bên trên</string>
+    <string name="mouse_sight_sensitivity">Tốc độ xoay nhìn</string>
+    <string name="mouse_sight_speed">Tốc độ góc nhìn chuột</string>
+    <string name="mouse_switch_sensitivity_tips">Giữ phím chuyển đổi để thay đổi tốc độ xoay nhìn</string>
+    <string name="mouse_switching">Đang chuyển đổi chuột...</string>
+    <string name="moving_ratio">Tốc độ di chuyển của nhân vật</string>
+    <string name="mut_contorl_mode">Chế độ kiểm soát kép</string>
+    <string name="muzzle">Nòng súng</string>
+    <string name="muzzle1">Mõm súng 1</string>
+    <string name="muzzle2">Mõm súng 2</string>
+    <string name="muzzle_bcq">Bù đầu</string>
+    <string name="muzzle_xyan">Giảm ánh sáng</string>
+    <string name="muzzle_xyin">Giảm âm</string>
+    <string name="my_macro">Vĩ lệnh của tôi</string>
+    <string name="mygame">Trò chơi của tôi</string>
+    <string name="name_exit">Tên đã tồn tại.</string>
+    <string name="need_open_gps">Ứng dụng muốn mở GPS của bạn</string>
+    <string name="negativemouse">Chuột ảo</string>
+    <string name="network_err">Đã xảy ra lỗi mạng. Vui lòng thử lại sau.</string>
+    <string name="newbie_guide">Hướng dẫn cho người mới</string>
+    <string name="next_step">Bước tiếp theo</string>
+    <string name="nick">Biệt danh</string>
+    <string name="no_develop_tips">Vui lòng bật tùy chọn liên quan đến nhà phát triển trước</string>
+    <string name="no_firmware">Chưa có phiên bản mới</string>
+    <string name="no_key_edit_tips">Không có gì cần chỉnh, nhấn Hủy để thoát</string>
+    <string name="no_longer_prompt">Không nhắc lại</string>
+    <string name="no_macro_key_tips">Hiện tại không có phím macro</string>
+    <string name="no_quick_sight_rect_tips">Vui lòng khung chọn vị trí ngắm nhanh</string>
+    <string name="no_upgrade_required">Không cần cập nhật</string>
+    <string name="none">Không có</string>
+    <string name="normal_key_mode">Chế độ phím thông thường</string>
+    <string name="normalkey">Chế độ cơ bản</string>
+    <string name="normalkey_function_introduce">Chế độ phím thông thường: mô phỏng cách nhấn thủ công lên màn hình, phù hợp với hầu hết các nút cần nhấn.</string>
+    <string name="normalpress">Nhấn thông thường</string>
+    <string name="not_optimized">Chưa được tối ưu</string>
+    <string name="not_owned">Chưa có</string>
+    <string name="notification">Thông báo:</string>
+    <string name="now_update">Cập nhật ngay</string>
+    <string name="office_mode">Office Mode</string>
+    <string name="official_macro">Vĩ lệnh chính thức</string>
+    <string name="official_macro_config">Cấu hình macro chính thức</string>
+    <string name="only_mouse_button_association_is_supported">Chỉ hỗ trợ liên kết phím chuột</string>
+    <string name="open_active">Cần phải kích hoạt trước khi bắt đầu chơi game</string>
+    <string name="open_deceloper_hint">Cần bật quyền chế độ dành cho nhà phát triển để thực hiện các thao tác tiếp theo. Hãy bật tất cả các tùy chọn trong phần Tùy chọn dành cho nhà phát triển</string>
+    <string name="open_deceloper_pager">Bật chế độ dành cho nhà phát triển</string>
+    <string name="open_deceloper_tip">Mở hướng dẫn tùy chọn dành cho nhà phát triển >></string>
+    <string name="open_map">Xem bản đồ</string>
+    <string name="open_screening">Bật chiếu màn hình</string>
+    <string name="opened">Đã mở</string>
+    <string name="oppo_handle_answer_eight">"(1) Mở trang kiểm tra phím, nhấn phím, xem có điểm trắng không
+ (2) Do sự khác biệt về độ phân giải của điện thoại, các tác vụ macro dễ bị lệch, cần phải tinh chỉnh:
+ Vào huấn luyện trong trò chơi - nhấp vào cửa sổ nổi - [Chỉnh sửa cấu hình] - nhấp vào phím vào [Trang chỉnh sửa phím] - [Định nghĩa macro] - [Chỉnh sửa macro] - [Di chuyển vị trí biểu tượng] - lưu lại"</string>
+    <string name="oppo_handle_answer_eleven">"(1) Trước tiên bật một tay cầm Bluetooth, kết nối Bluetooth qua ứng dụng Tinh thần Geek và vào trò chơi, áp dụng cấu hình
+ (2) Bật Bluetooth của tay cầm thứ hai, kết nối Bluetooth qua ứng dụng Tinh thần Geek, Tinh thần Geek sẽ nhận dạng kết nối Bluetooth của tay cầm thứ hai, vào trò chơi và áp dụng cấu hình
+ (3) Bây giờ có thể sử dụng cùng lúc hai tay cầm"</string>
+    <string name="oppo_handle_answer_five">" (1) Kết nối Bluetooth, thêm game và vào chơi. (2) Nhấp vào Cửa sổ nổi - Điều chỉnh cấu hình, sẽ vào trang chỉnh sửa cấu hình. (3) Thêm nút bấm: Nhấn và giữ màn hình, sẽ hiện ra dấu hỏi đỏ, nhấn nút trên tay cầm, biểu tượng nút tương ứng sẽ hiện ra. (4) Nhấp vào biểu tượng nút vừa thêm, vào trang chỉnh sửa thuộc tính nút. (5) Thiết lập thuộc tính nút là Chế độ nén súng, chọn nút bắn, điều chỉnh mức nén súng, nhấn liên tục có thể điều chỉnh theo nhu cầu. (6) Khuyến nghị sử dụng cấu hình chính thức và kéo thả vị trí biểu tượng. "</string>
+    <string name="oppo_handle_answer_four">(1) Ở trạng thái kích hoạt bình thường, kết nối cổng kích hoạt với điện thoại, điện thoại sẽ ở trạng thái sạc và hiện ra cửa sổ USB Debugging. (2) Đảm bảo tay cầm đủ pin. (3) Sử dụng cáp dữ liệu gốc của điện thoại. (4) Lắc nhẹ cổng kích hoạt khi kích hoạt, tránh trường hợp cổng kích hoạt bị lỏng gây tiếp xúc kém. (5) Kiểm tra xem các tùy chọn cần bật cho kích hoạt có bị tắt không. (6) Nếu đã đáp ứng các điều kiện trên mà vẫn không phản hồi, cần liên hệ với bộ phận chăm sóc khách hàng để được hỗ trợ.</string>
+    <string name="oppo_handle_answer_nine">Khi tay cầm ở chế độ ấn súng, không khuyến khích sử dụng tay cầm để ném lựu đạn, người dùng có thể sử dụng tay trực tiếp để thực hiện thao tác ném lựu đạn</string>
+    <string name="oppo_handle_answer_one">Mở Không gian game trên điện thoại OPPO, nhấp vào dấu + ở góc phải trên, chuyển trò chơi ra khỏi không gian game.</string>
+    <string name="oppo_handle_answer_seven">" (1) Độ lắc súng lên xuống chủ yếu được kiểm soát bởi thông số tham số ấn súng trong cấu hình trò chơi và độ nhạy của tiêu cự khi bắn trong cài đặt trò chơi
+ (2) Hiện tại, tay cầm chỉ hỗ trợ thiết lập một tham số ấn súng, do đó để thích ứng với các loại súng và kính ngắm khác nhau, cần phải điều chỉnh độ nhạy của tiêu cự khi bắn trong cài đặt trò chơi
+ (3) Khi bắn, nếu nòng súng bị đẩy lên thì tăng độ nhạy của tiêu cự khi bắn, nếu bị đẩy xuống thì giảm độ nhạy của tiêu cự khi bắn
+ (4) Khi ấn súng, nếu bị lệch trái phải, cần bật chế độ con quay hồi chuyển trong trò chơi để giải quyết vấn đề "</string>
+    <string name="oppo_handle_answer_six">"(1) Chỉnh sửa cấu hình, nhấp vào phím bắn (mặc định là A), kiểm tra xem thuộc tính phím có được chọn là phím bắn không, tham số ấn súng có được thiết lập không
+ (2) Kéo biểu tượng phím bắn A và biểu tượng phím bắn của trò chơi cho đến khi chúng được căn chỉnh 
+ (3) Nhấn nút nguồn trên tay cầm trong 1 giây để chuyển, tay cầm chuyển sang chế độ ấn súng (đèn báo Bluetooth sáng liên tục)
+ (4) Android: Chạm vào nửa phải của màn hình điện thoại, bắn, kiểm tra hiệu ứng ấn súng
+ (5) Trong chế độ nhìn từ bên ngoài, vuốt xuống để xác nhận chế độ ấn súng hiện tại đang hoạt động bình thường"</string>
+    <string name="oppo_handle_answer_ten">Chế độ điều khiển kép có nghĩa là vừa hỗ trợ phím trên tay cầm vừa hỗ trợ chạm màn hình, hai thứ này có thể hoạt động đồng thời mà không xung đột với nhau</string>
+    <string name="oppo_handle_answer_three">(1) Hủy kết nối Bluetooth. (2) Khởi động lại tay cầm. (3) Mở lại Bluetooth trên điện thoại để tìm và kết nối.</string>
+    <string name="oppo_handle_answer_twelve">" (1) Xác nhận điện thoại có bật chức năng Bóng bảng điều khiển không, nếu có, trước tiên hãy tắt chức năng này trong cài đặt, cắm lại cáp USB và thử kích hoạt lại
+ (2) Nếu bước 1 không giải quyết được vấn đề, có thể do ứng dụng Tinh thần Geek đang che khuất, trước tiên hãy tắt ứng dụng Tinh thần Geek, cắm lại cáp USB và thử kích hoạt lại. "</string>
+    <string name="oppo_handle_answer_two">" (1) Thêm ứng dụng Trợ lý game Mực Đen vào danh sách trắng. (2) Kiểm tra xem quyền cửa sổ nổi của Trợ lý game Mực Đen có được bật hay không. (3) Nếu đã bật mà vẫn gặp sự cố, thử tắt quyền cửa sổ nổi rồi bật lại, khởi động lại ứng dụng xem có hoạt động trở lại hay không, nếu không thể khôi phục thì cần khởi động lại điện thoại (chủ yếu dành cho điện thoại OPPO). (4) Cài đặt điện thoại -> Pin -> Đóng băng ứng dụng -> Tắt chức năng đóng băng Trợ lý game Mực Đen. "</string>
+    <string name="oppo_handle_question_eight">Một chạm liên kết/một chạm mua hàng trong King of Glory không có tác dụng?</string>
+    <string name="oppo_handle_question_eleven">Làm thế nào để sử dụng đồng thời hai tay cầm?</string>
+    <string name="oppo_handle_question_five">Làm thế nào để điều chỉnh cấu hình?</string>
+    <string name="oppo_handle_question_four">Không thể kích hoạt theo các bước, làm thế nào để giải quyết?</string>
+    <string name="oppo_handle_question_nine">Khi ném lựu đạn, góc nhìn hướng xuống, làm thế nào để giải quyết?</string>
+    <string name="oppo_handle_question_one">Không thể chơi game, các phím bấm bị mất tác dụng, làm thế nào để giải quyết?</string>
+    <string name="oppo_handle_question_seven">Nén súng không ổn định, làm thế nào để giải quyết?</string>
+    <string name="oppo_handle_question_six">Không thể nén súng, làm thế nào để giải quyết?</string>
+    <string name="oppo_handle_question_ten">Chế độ điều khiển kép có nghĩa là gì?</string>
+    <string name="oppo_handle_question_three">Không thể kết nối Bluetooth, phải làm gì?</string>
+    <string name="oppo_handle_question_twelve">Hiện ra thông báo Do một ứng dụng nào đó che khuất giao diện yêu cầu quyền..., làm thế nào để giải quyết?</string>
+    <string name="oppo_handle_question_two">Cửa sổ nổi bị mất biến mất, phải làm gì?</string>
+    <string name="optimized">Đã được tối ưu</string>
+    <string name="option_guide">Các bước thực hiện:</string>
+    <string name="ota_note">Nhật ký cập nhật</string>
+    <string name="other_settings">Cài đặt khác</string>
+    <string name="page_close_key">  Đóng giao diện</string>
+    <string name="page_open_key">  Mở giao diện</string>
+    <string name="peijian_calibration">Cân chỉnh balo</string>
+    <string name="peijian_size_calibration">Cân chỉnh phụ kiện</string>
+    <string name="peijie_rect_reset_tips">Vui lòng xác nhận reset</string>
+    <string name="permission_allow">Cho phép</string>
+    <string name="permission_info">Thông tin quyền</string>
+    <string name="permission_infos">Thông tin quyền</string>
+    <string name="permission_infos_tip">Cho phép xem nội dung thông tin quyền</string>
+    <string name="permission_request">Yêu cầu quyền</string>
+    <string name="personalized_recommendation">Khuyến nghị cá nhân hóa</string>
+    <string name="personalized_recommendation_tip">Khi kích hoạt, thông tin về cách bạn sử dụng ứng dụng này sẽ được sử dụng để đề xuất nội dung cá nhân hóa, nhằm nâng cao trải nghiệm của bạn trong ứng dụng này.</string>
+    <string name="perspective_properties">Thuộc tính góc nhìn</string>
+    <string name="phone_info">Thông tin điện thoại</string>
+    <string name="pick_up_weapon_tips">Vui lòng nhặt vũ khí trước</string>
+    <string name="please_add_game">Vui lòng thêm ứng dụng này vào danh sách trò chơi</string>
+    <string name="please_check_get_app_running_permission">Vui lòng kiểm tra quyền cho phép ứng dụng chạy!</string>
+    <string name="please_connect_activator">Vui lòng cắm và rút dây USB một lần nữa</string>
+    <string name="please_connect_device">Vui lòng kết nối thiết bị</string>
+    <string name="please_connect_usb">Vui lòng kết nối USB</string>
+    <string name="please_create_random">Vui lòng tạo mã ngẫu nhiên</string>
+    <string name="please_input_configuration_name">Vui lòng nhập tên cấu hình</string>
+    <string name="please_open_developer_option">Vui lòng mở tùy chọn dành cho nhà phát triển</string>
+    <string name="please_reactivate">Vui lòng kích hoạt lại</string>
+    <string name="please_use_data_line_to_link_device">Vui lòng sử dụng cáp dữ liệu để kết nối thiết bị</string>
+    <string name="pls_input_passwd">Vui lòng nhập mã ghép đôi</string>
+    <string name="pls_input_port">Vui lòng nhập số cổng</string>
+    <string name="pls_select_activate_method">Vui lòng chọn phương thức kích hoạt</string>
+    <string name="pls_select_edit_key">Vui lòng chọn phím cần thao tác</string>
+    <string name="position_of_characters">Vị trí nhân vật</string>
+    <string name="pre_use_instructions">Cần thiết lập trước khi sử dụng:</string>
+    <string name="press_click">Nhấn nhấp</string>
+    <string name="press_click_function_introduce">Thời gian nhấn giữ, khi nhấn giữ sẽ kích hoạt hiệu ứng nhấn, thời gian nhấn giữ là 0 thì mặc định sẽ kích hoạt một lần nhấn, thời gian nhấn giữ có giá trị khác sẽ kích hoạt hiệu ứng nhấn giữ trong thời gian đã thiết lập (thời gian nhấn giữ là 6, khi nhấn giữ sẽ kích hoạt hiệu ứng nhấn giữ 6 giây).</string>
+    <string name="press_open_lift_close">Nhấn mở/Nhả đóng</string>
+    <string name="press_open_or_close">Nhấn mở/đóng</string>
+    <string name="press_to_prevent_visual_angle_failure">Nhấn để phòng ngừa lỗi góc nhìn</string>
+    <string name="press_trigger">Bấm kích hoạt</string>
+    <string name="press_trigger_function_introduce">Nhấn kích hoạt: Nhấn phím ngay lập tức kích hoạt vĩnh viễn.</string>
+    <string name="press_up_click">Nhấn rồi nhả nhấp</string>
+    <string name="press_up_click_function_introduce">Kích hoạt một lần nhấn khi nhấn xuống và một lần nhấn khi nhả tay, thời gian nhấn giữ là 0 thì mặc định sẽ kích hoạt một lần nhấn khi nhấn xuống và một lần nhấn khi nhả tay, thời gian nhấn giữ có giá trị khác sẽ kích hoạt hiệu ứng nhấn giữ trong thời gian đã thiết lập (thời gian nhấn giữ là 6, khi nhấn xuống sẽ kích hoạt hiệu ứng nhấn giữ 6 giây, khi nhả tay cũng sẽ kích hoạt hiệu ứng nhấn giữ 6 giây).</string>
+    <string name="presss_gun_force">Thông số ép súng</string>
+    <string name="prevent_view_failure_tips">1. Nhấn/nhả vô hiệu hóa cách phòng ngừa lỗi góc nhìn, cần kết hợp với thiết lập lại WASD/chuột 2. Nhấn/nhả + thiết lập lại chuột: Thường dùng cho trường hợp chuột bị lỗi như phục sinh trong trò chơi, hủy bỏ việc ném lựu đạn, nhìn qua kính ngắm, nhặt vật phẩm, v.v. 3. Nhấn/nhả + thiết lập lại WASD: Thường dùng cho trường hợp WASD bị lỗi như nhảy dù 4. Nhấn/nhả + thiết lập lại chuột + thiết lập lại WASD: Thường dùng cho trường hợp chuột và WASD đều bị lỗi như đi vào/ra xe 5. Thời gian thiết lập lại: Mô phỏng thời gian tay người dùng rời khỏi màn hình, nếu vẫn bị tắc sau khi chọn phòng ngừa lỗi thì có thể tăng thời gian thiết lập lại một ít, không nên tăng quá nhiều 6. Một số thiết bị phiên bản cũ không hỗ trợ chức năng phòng ngừa lỗi góc nhìn này, chỉ hỗ trợ phòng ngừa lỗi góc nhìn trong trò chơi FPS, mong chờ bản cập nhật thiết bị mới hơn</string>
+    <string name="privacy_agree">Đồng ý</string>
+    <string name="privacy_policy">Chính sách bảo mật</string>
+    <string name="privacy_policy_detail" formatted="false">" &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Chính sách bảo mật của Ink Game Assistant&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbspTinh thần Geek (sau đây gọi là APP) tôn trọng và bảo vệ quyền riêng tư cá nhân của tất cả người dùng sử dụng dịch vụ APP này. Để cung cấp cho bạn các dịch vụ chính xác và cá nhân hơn, Ứng dụng này sử dụng và tiết lộ thông tin cá nhân của bạn theo Chính sách Quyền riêng tư này. Ứng dụng này sẽ xử lý thông tin này với mức độ cần cù và nghĩa vụ thận trọng cao. Trừ khi được quy định khác trong Chính sách Quyền riêng tư này, chúng tôi sẽ không tiết lộ hoặc cung cấp thông tin này cho bên thứ ba mà không có sự cho phép trước của bạn. Nếu cần thiết, chúng tôi sẽ cập nhật chính sách bảo mật này kịp thời. Khi bạn đồng ý với Thỏa thuận sử dụng dịch vụ web APP này, bạn được coi là đã đồng ý với toàn bộ nội dung của Chính sách bảo mật này. Chính sách bảo mật này thuộc về một phần không thể tách rời của Thỏa thuận sử dụng dịch vụ web APP này, trước khi bạn sử dụng ứng dụng này, vui lòng đọc kỹ Chính sách bảo mật của Tinh thần Geek.&lt;br/>&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp; Bạn phải cho phép chúng tôi thu thập và sử dụng thông tin cá nhân của bạn&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Thông tin cá nhân là một loạt các thông tin được ghi lại bằng điện tử hoặc bằng cách khác có thể xác định danh tính của một thể nhân cụ thể hoặc phản ánh hoạt động của một thể nhân cụ thể, riêng lẻ hoặc kết hợp với các thông tin khác. br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Tinh thần Geek là một sản phẩm công cụ cho phép thực hiện các chức năng cơ bản và các tính năng bổ sung để cung cấp cho bạn các sản phẩm và dịch vụ của chúng tôi, bạn có thể chọn ủy quyền cho chúng tôi thu thập, lưu trữ và sử dụng các thông tin sau đây liên quan đến bạn. Nếu bạn từ chối cung cấp, bạn sẽ không thể sử dụng các tính năng bổ sung có liên quan hoặc không đạt được các tính năng mà chúng tôi đề xuất, nhưng sẽ không ảnh hưởng đến việc bạn sử dụng các tính năng cơ bản của chúng tôi một cách bình thường. Thông tin này chủ yếu bao gồm:&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (1) Sản phẩm của chúng tôi tích hợp AU+SDK. AU+SDK yêu cầu thu thập địa chỉ máy Mac của thiết bị của bạn, mã nhận dạng thiết bị duy nhất (IMEI/Android ID/IDFA/OPENUDID/GUID, thông tin thẻ SIM IMSI), thông tin nhật ký để cung cấp dịch vụ phân tích thống kê, Và cung cấp khả năng chống gian lận cơ bản bằng cách hiệu chỉnh độ chính xác của dữ liệu báo cáo thông qua vị trí địa lý. Vui lòng xem chính sách bảo mật của AU cụ thể. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (2) Thông tin danh sách cài đặt phần mềm cho thiết bị di động của bạn là cần thiết trong quá trình sử dụng các sản phẩm ứng dụng của chúng tôi. APP cần lấy thông tin danh sách cài đặt phần mềm cho thiết bị di động của bạn,
+Bạn có thể chọn liên kết với các trò chơi đã cài đặt sau khi bạn xác định cấu hình thiết bị Bluetooth của mình và đơn giản hóa quy trình hoạt động bằng cách hỗ trợ người dùng đồng thời khởi chạy trò chơi khi bạn áp dụng cấu hình tiếp theo. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (3) Ứng dụng ở chế độ nền để có được địa chỉ Mac của thiết bị của bạn, thông tin nhận dạng thiết bị duy nhất IMEI, thông tin nhà sản xuất, thông tin kiểu thiết bị. Là APP công cụ phụ trợ thiết bị Bluetooth, chúng tôi vẫn sẽ tương tác thông tin và cấu hình cần thiết với thiết bị Bluetooth trong trạng thái hậu trường,
+Quá trình này sẽ liên quan đến vấn đề tương thích với điện thoại di động, chúng tôi sẽ ghi lại điện thoại di động với các thiết bị di động có biểu hiện bất thường trên APP, và hoàn thiện khả năng tương thích sau này. br/>&lt;br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp; Cách chúng tôi sử dụng thông tin cá nhân của bạn&lt;br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、 Phục vụ bạn&lt;br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (1) sử dụng lưu trữ và sao lưu khi chúng tôi cung cấp dịch vụ, đảm bảo an ninh cho các sản phẩm và dịch vụ mà chúng tôi cung cấp cho bạn; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (2) thông qua phân tích dữ liệu thông tin để giúp chúng tôi thiết kế các dịch vụ mới và cải thiện các dịch vụ hiện có của chúng tôi; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (3) giúp chúng tôi hiểu rõ hơn về cách bạn sử dụng Dịch vụ của chúng tôi để đáp ứng nhu cầu cá nhân hóa của bạn, chẳng hạn như cài đặt ngôn ngữ, cài đặt vị trí, dịch vụ trợ giúp và hướng dẫn được cá nhân hóa hoặc phản hồi cho bạn và những người dùng khác sử dụng Dịch vụ của chúng tôi; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (4) Chứng nhận phần mềm hoặc quản lý nâng cấp phần mềm; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (5) lôi kéo bạn tham gia vào các cuộc điều tra về các sản phẩm và dịch vụ của chúng tôi; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (6) Các trường hợp khác mà bạn cho phép đồng ý cung cấp thông tin cá nhân.&lt; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、 Sau khi thu thập thông tin cá nhân của bạn, chúng tôi sẽ xử lý dữ liệu bằng các phương tiện kỹ thuật và thông tin được xử lý sẽ không nhận dạng được đối tượng. Vui lòng hiểu và đồng ý rằng chúng tôi có quyền sử dụng thông tin đã được xác định trong trường hợp này; Và với điều kiện tuân thủ luật pháp và quy định có liên quan, chúng tôi có quyền phân tích và sử dụng dữ liệu người dùng tổng thể, bao gồm cả thông tin cá nhân của bạn. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;3、 Sự đồng ý của bạn sẽ được yêu cầu trước khi chúng tôi sử dụng thông tin cho các mục đích khác không được nêu trong Chính sách này. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;4、 Bạn biết rằng chúng tôi không cần sự đồng ý của bạn để sử dụng thông tin cá nhân trong các trường hợp sau đây:&lt;br/>
+     &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (1) liên quan đến an ninh quốc gia, an ninh quốc phòng; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (2) liên quan đến an toàn công cộng, sức khỏe cộng đồng, lợi ích công cộng quan trọng; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (3) liên quan đến điều tra tội phạm, truy tố, xét xử và thi hành án; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (4) xuất phát từ việc bảo vệ các quyền và lợi ích hợp pháp quan trọng như tính mạng, tài sản của chủ thể thông tin cá nhân hoặc cá nhân khác nhưng rất khó được sự đồng ý của cá nhân đó; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (5) Thông tin cá nhân được thu thập là do chủ thể thông tin cá nhân tự công khai cho công chúng; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (6) Thu thập thông tin cá nhân của bạn từ thông tin được tiết lộ công khai hợp pháp, chẳng hạn như các kênh tin tức hợp pháp, công khai thông tin của chính phủ; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (7) cần thiết để ký hợp đồng theo yêu cầu của bạn; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (8) cần thiết để duy trì hoạt động an toàn và ổn định của sản phẩm và/hoặc dịch vụ được cung cấp, chẳng hạn như phát hiện, xử lý các lỗi của sản phẩm và/hoặc dịch vụ; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (9) cần thiết cho việc đưa tin hợp pháp; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (10) Việc xử lý thông tin cá nhân có trong kết quả của một tổ chức nghiên cứu học thuật khi cần thiết để tiến hành thống kê hoặc nghiên cứu học thuật dựa trên lợi ích công cộng và khi cung cấp cho bên ngoài kết quả nghiên cứu học thuật hoặc mô tả; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (11) Các trường hợp khác theo quy định của pháp luật và quy định.&lt; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp; Cách chúng tôi chia sẻ, chuyển nhượng và tiết lộ công khai thông tin cá nhân của bạn&lt;br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、 Chia sẻ&lt;br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Chúng tôi sẽ không chia sẻ thông tin cá nhân của bạn với bất kỳ công ty, tổ chức và cá nhân nào khác ngoài Ink Gaming Assistant, ngoại trừ:
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (1) Chia sẻ với sự đồng ý rõ ràng: Sau khi nhận được sự đồng ý rõ ràng của bạn, chúng tôi chia sẻ thông tin cá nhân của bạn với các bên khác. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (2) Chúng tôi có thể chia sẻ thông tin cá nhân của bạn với bên ngoài theo quy định của pháp luật hoặc theo yêu cầu bắt buộc của các cơ quan chính phủ có thẩm quyền. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (3) Chia sẻ với các chi nhánh của chúng tôi: Thông tin cá nhân của bạn có thể được chia sẻ với các chi nhánh của chúng tôi. Chúng tôi sẽ chỉ chia sẻ thông tin cá nhân cần thiết và phải tuân theo những gì được nêu trong Chính sách bảo mật của người dùng.
+Các chi nhánh sẽ yêu cầu sự đồng ý của bạn một lần nữa để thay đổi mục đích xử lý thông tin cá nhân. Các chi nhánh của chúng tôi bao gồm bất kỳ công ty, tổ chức nào hiện đang hoặc sẽ được kiểm soát, kiểm soát hoặc dưới sự kiểm soát chung của Ink Gaming Assistant và những người thừa kế hợp pháp của các công ty hoặc tổ chức nêu trên.
+Trong đó kiểm soát có nghĩa là sở hữu, trực tiếp hoặc gián tiếp, khả năng ảnh hưởng đến việc quản lý công ty được đề cập, cho dù thông qua quyền sở hữu, cổ phần có quyền biểu quyết, hợp đồng hoặc các phương tiện khác được Tòa án nhân dân xác định. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (4) Chia sẻ với các đối tác được ủy quyền: Một số dịch vụ của chúng tôi sẽ được cung cấp bởi các đối tác được ủy quyền chỉ để thực hiện các mục đích được nêu trong Chính sách này. Chúng tôi có thể chia sẻ một số thông tin cá nhân của bạn với các đối tác với sự đồng ý rõ ràng của bạn,
+Để cung cấp dịch vụ khách hàng và trải nghiệm người dùng tốt hơn. Ví dụ: khi bạn mua hàng hóa hoặc đặt hàng kinh doanh thông qua khách hàng của chúng tôi, chúng tôi phải chia sẻ thông tin cá nhân của bạn với nhà cung cấp dịch vụ hậu cần để sắp xếp giao hàng hoặc sắp xếp cho đối tác cung cấp dịch vụ.
+Chúng tôi sẽ chỉ chia sẻ thông tin cá nhân của bạn cho các mục đích hợp pháp, chính đáng, cần thiết, cụ thể và rõ ràng và sẽ chỉ chia sẻ thông tin cá nhân cần thiết để cung cấp dịch vụ. Các đối tác của chúng tôi không có quyền sử dụng thông tin cá nhân được chia sẻ cho bất kỳ mục đích nào khác. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、 Chuyển nhượng&lt;br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Chúng tôi sẽ không chuyển thông tin cá nhân của bạn cho bất kỳ công ty, tổ chức và cá nhân nào ngoại trừ:
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (1) Chuyển giao với sự đồng ý rõ ràng: Sau khi nhận được sự đồng ý rõ ràng của bạn, chúng tôi sẽ chuyển giao thông tin cá nhân của bạn cho các bên khác; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (2) Khi liên quan đến sáp nhập, mua lại hoặc thanh lý phá sản, nếu liên quan đến việc chuyển giao thông tin cá nhân, chúng tôi sẽ tiếp tục bị ràng buộc bởi Chính sách bảo mật người dùng này khi yêu cầu các công ty, tổ chức mới nắm giữ thông tin cá nhân của bạn, nếu không chúng tôi sẽ yêu cầu công ty, tổ chức đó yêu cầu sự đồng ý ủy quyền của bạn một lần nữa. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;3、 Tiết lộ công khai&lt;br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Chúng tôi sẽ chỉ tiết lộ công khai thông tin cá nhân của bạn khi:
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (1) Sau khi nhận được sự đồng ý rõ ràng của bạn; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (2) Tiết lộ dựa trên luật pháp: Chúng tôi có thể tiết lộ thông tin cá nhân của bạn một cách công khai khi có yêu cầu bắt buộc của pháp luật, thủ tục pháp lý, kiện tụng hoặc cơ quan chính phủ có thẩm quyền. br/>
+        &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp; Cách chúng tôi bảo vệ thông tin cá nhân của bạn&lt;br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、 Chúng tôi sẽ thiết lập một hệ thống bảo đảm an ninh thông tin và thực hiện các biện pháp kỹ thuật và các biện pháp cần thiết khác để bảo vệ thông tin cá nhân của bạn, tuân thủ nghiêm ngặt các luật và quy định có liên quan của địa phương. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、 Chúng tôi sẽ chỉ lưu giữ thông tin cá nhân của bạn trong khoảng thời gian cần thiết để đạt được các mục đích được mô tả trong Chính sách chi phí, trừ khi cần gia hạn thời gian lưu giữ hoặc được pháp luật cho phép. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;3、 Vui lòng hiểu rằng môi trường Internet không an toàn 100% và chúng tôi sẽ cố gắng hết sức để đảm bảo hoặc đảm bảo tính bảo mật của bất kỳ thông tin nào bạn gửi cho chúng tôi, nhưng do những hạn chế về kỹ thuật và các phương tiện độc hại khác nhau có thể tồn tại,
+Ngay cả khi cố gắng hết sức để tăng cường các biện pháp an ninh, cũng không thể luôn đảm bảo an toàn 100% thông tin. Sau khi xảy ra sự kiện an ninh thông tin cá nhân, chúng tôi sẽ kịp thời thông báo cho bạn theo yêu cầu của pháp luật và pháp quy: tình hình cơ bản và ảnh hưởng có thể xảy ra sự kiện an ninh,
+Các biện pháp xử lý mà chúng tôi đã thực hiện hoặc sẽ thực hiện, các khuyến nghị mà bạn có thể tự bảo vệ và giảm thiểu rủi ro, biện pháp khắc phục cho bạn, v.v. Chúng tôi sẽ kịp thời thông báo tình hình liên quan đến sự kiện bằng các phương thức như email, thư từ, điện thoại, thông báo đẩy, v. v., khi khó có thể thông báo từng chủ thể thông tin cá nhân,
+Chúng tôi sẽ đưa ra thông báo một cách hợp lý và hiệu quả. Bên cạnh đó, chúng tôi còn sẽ chủ động báo cáo tình hình xử lý sự kiện an ninh thông tin cá nhân theo yêu cầu của cơ quan giám sát và quản lý. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp; Quyền của bạn&lt;br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、 Bạn có thể yêu cầu chúng tôi xóa thông tin cá nhân trong các trường hợp sau:&lt;br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (1) nếu việc xử lý thông tin cá nhân của chúng tôi vi phạm pháp luật và quy định; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (2) nếu chúng tôi thu thập và sử dụng thông tin cá nhân của bạn mà không có sự đồng ý của bạn; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (3) nếu việc xử lý thông tin cá nhân của chúng tôi vi phạm thỏa thuận với bạn; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (4) Nếu bạn không còn sử dụng sản phẩm hoặc dịch vụ của chúng tôi hoặc bạn đã đăng xuất khỏi tài khoản của mình; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; (5) Nếu chúng tôi không còn cung cấp sản phẩm hoặc dịch vụ cho bạn.&lt; br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Khi bạn xóa thông tin khỏi Dịch vụ của chúng tôi, chúng tôi có thể không xóa thông tin tương ứng khỏi hệ thống sao lưu ngay lập tức, nhưng sẽ xóa thông tin đó khi cập nhật bản sao lưu. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、 Sau khi bạn đăng xuất khỏi tài khoản của mình, chúng tôi sẽ ngừng cung cấp sản phẩm hoặc dịch vụ cho bạn và theo yêu cầu của bạn, chúng tôi sẽ xóa thông tin cá nhân của bạn, trừ khi được luật pháp và quy định quy định khác. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp; 6. Chính sách này được cập nhật như thế nào?
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Chính sách bảo mật người dùng của chúng tôi có thể thay đổi. br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Chúng tôi sẽ không cắt giảm các quyền của bạn theo Chính sách bảo mật của người dùng mà không có sự đồng ý rõ ràng của bạn. Chúng tôi sẽ công bố bất kỳ thay đổi nào đối với chính sách này dưới dạng thông báo. Trong trường hợp đó, nếu bạn tiếp tục sử dụng dịch vụ của chúng tôi, bạn đồng ý chấp nhận các ràng buộc của Chính sách bảo mật sửa đổi. br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp; Quyền hạn ứng dụng&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、 android.permission.ACCESS_NETWORK_STATE&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Mô tả quyền: Xem trạng thái mạng&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Mô tả sử dụng APP cần kết nối mạng, phán đoán hiện nay có ở trong môi trường mạng hay không &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、 android.permission.ACCESS_WIFI_STATE&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Mô tả quyền: Kiểm tra trạng thái WLAN&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Mô tả sử dụng APP cần trạng thái mạng chất lượng cao, phán đoán tín hiệu mạng hiện nay &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;3、 android.permission.READ_PHONE_STATE&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Mô tả quyền: Đọc trạng thái điện thoại và danh tính&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Mô tả sự tồn tại: đọc trạng thái điện thoại di động của người dùng để xếp hàng trọng lượng&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;4、 android.permission.INTERNET&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Mô tả quyền truy cập mạng&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Mô tả sự hiện diện: Tải xuống, tải lên dữ liệu cấu hình thiết bị và thu thập dữ liệu liên quan&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;5、 android.permission.WRITE_EXTERNAL_STORAGE&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Mô tả quyền: Sửa đổi/xóa nội dung trong thẻ SD&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Ghi chú tồn tại: Yêu cầu quyền này khi tải xuống, cập nhật dữ liệu cấu hình thiết bị Tinh thần Geek&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;6、 android.permission.BLUETOOTH&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Mô tả quyền: Bluetooth tìm kiếm, kết nối, giao tiếp&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Mô tả sự tồn tại: Sử dụng&lt;br/>để sửa đổi dữ liệu cấu hình thiết bị và nâng cấp firmware thiết bị &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;7、 android.permission.MANAGE_EXTERNAL_STORAGE&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Mô tả quyền: Phù hợp với Android 11, sửa đổi/xóa nội dung trong thẻ SD&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Mô tả sự tồn tại: thích hợp với Android 11, khi tải xuống, cập nhật dữ liệu cấu hình thiết bị thích hợp với APP này cần phải yêu cầu quyền này&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;8、 android.permission.QUERY_ALL_PACKAGES&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Quyền Mô tả: Nhận thông tin danh sách cài đặt phần mềm cho thiết bị di động của bạn&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Mô tả sự tồn tại: Ứng dụng này cần phải có được thông tin danh sách cài đặt phần mềm của thiết bị di động của bạn, sau khi bạn xác định cấu hình thiết bị Bluetooth có thể chọn liên kết với trò chơi đã cài đặt, lần sau khi cấu hình ứng dụng có thể đồng thời hỗ trợ người dùng khởi động trò chơi, đơn giản hóa quy trình hoạt động&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;9、 android.permission.ACCESS_FINE_LOCATION&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Mô tả quyền hạn: Quyền định vị chính xác&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Hướng dẫn tồn tại: Cần có quyền định vị khi quét Bluetooth&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;10、 android.permission.ACCESS_COARSE_LOCATION&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Mô tả quyền: Rough location permission&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Hướng dẫn tồn tại: Cần có quyền định vị khi quét Bluetooth&lt;br/>&lt;br/>&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Thỏa thuận người dùng&lt;br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Thỏa thuận này là hợp đồng được ký kết giữa bạn và chủ sở hữu bản quyền của Tinh thần Geek (sau đây gọi là Ứng dụng này), có hiệu lực pháp lý của hợp đồng, xin vui lòng đọc kỹ. br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Nội dung của Thỏa thuận này bao gồm nội dung chính của Thỏa thuận và tất cả các quy tắc đã được công bố hoặc có thể được công bố trong tương lai bởi Ứng dụng này. Tất cả các quy tắc là một phần không thể tách rời của Thỏa thuận này và có hiệu lực pháp lý tương đương với nội dung của Thỏa thuận. Nếu bạn có bất kỳ câu hỏi nào về thỏa thuận, bạn nên tham khảo ý kiến của công ty liên kết với APP này. Miễn là bạn sử dụng Dịch vụ Ứng dụng này, Thỏa thuận này sẽ ràng buộc bạn, tại thời điểm đó bạn không nên tuyên bố Thỏa thuận này vô hiệu hoặc yêu cầu hủy bỏ Thỏa thuận này với lý do không đọc nội dung của Thỏa thuận này hoặc không nhận được câu trả lời của Ứng dụng cho câu hỏi của bạn. Bạn xác nhận: Các điều khoản của Thỏa thuận này là một hợp đồng giải quyết các quyền và nghĩa vụ của các bên và luôn có hiệu lực, có quy định bắt buộc khác của pháp luật hoặc có thỏa thuận cụ thể khác giữa các bên, theo đó. Bạn cam kết chấp nhận và tuân thủ các thỏa thuận của Thỏa thuận này. Nếu bạn không đồng ý với các thỏa thuận trong Thỏa thuận này, bạn nên ngừng sử dụng Dịch vụ Ứng dụng này ngay lập tức. Ứng dụng này có quyền xây dựng, sửa đổi Thỏa thuận này và/hoặc các quy tắc khác theo yêu cầu và được công bố trên nền tảng Ứng dụng này mà không cần thông báo riêng cho người dùng. Thỏa thuận và quy tắc thay đổi có hiệu lực ngay khi được công bố trên APP. Nếu bạn không đồng ý với các thay đổi, bạn nên ngừng sử dụng Dịch vụ Ứng dụng này ngay lập tức. Bằng cách tiếp tục sử dụng các dịch vụ của nền tảng ứng dụng này, bạn chấp nhận các thỏa thuận và quy tắc sửa đổi. br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Tất cả các tài liệu và biểu đồ đăng trên mặt bằng APP này chỉ để tham khảo sử dụng. Người dùng đồng ý rõ ràng rằng các rủi ro liên quan đến việc sử dụng các dịch vụ web của Nền tảng Ứng dụng này sẽ hoàn toàn do chính họ chịu; Tất cả các hậu quả phát sinh từ việc sử dụng dịch vụ APP này cũng là trách nhiệm của chính nó và nền tảng APP này không chịu trách nhiệm cho người dùng. br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; III. Ứng dụng này tuyệt đối không tiết lộ bất kỳ thông tin nào của bạn cho bất kỳ bên thứ ba nào mà không có sự đồng ý của bạn. br/> &amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Khi cơ quan tư pháp của chính phủ yêu cầu nền tảng APP này tiết lộ dữ liệu cá nhân theo quy trình pháp lý, chúng tôi sẽ cung cấp dữ liệu cá nhân theo yêu cầu của cơ quan thực thi pháp luật hoặc vì mục đích an toàn công cộng. Bất kỳ tiết lộ nào trong trường hợp này, nền tảng APP này sẽ được miễn trách nhiệm. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; V. Bất kỳ rò rỉ, mất mát, bị đánh cắp hoặc vi phạm dữ liệu cá nhân nào do bất khả kháng ảnh hưởng đến hoạt động bình thường của mạng như hack, vi rút máy tính xâm nhập hoặc khởi phát, đóng cửa tạm thời do kiểm soát của chính phủ, v.v., Nền tảng Ứng dụng này sẽ được miễn trách nhiệm. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; VI. Nền tảng Ứng dụng này được miễn trách nhiệm do rò rỉ thông tin cá nhân từ các trang web khác được liên kết với Nền tảng Ứng dụng này và bất kỳ tranh chấp pháp lý và hậu quả nào phát sinh từ đó. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Nếu mặt bằng APP này cần tạm ngừng dịch vụ do bảo trì hoặc nâng cấp hệ thống, sẽ thông báo trước. Trong trường hợp đình chỉ dịch vụ do lỗi phần cứng hoặc bất khả kháng khác trên đường dây và ngoài tầm kiểm soát của trang web này, tất cả những bất tiện và tổn thất gây ra trong quá trình đình chỉ dịch vụ sẽ không chịu trách nhiệm về nền tảng ứng dụng này. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Tám, người sử dụng nền tảng APP này vi phạm pháp luật địa phương vì vi phạm các quy định của tuyên bố này, tất cả các hậu quả tự chịu trách nhiệm, nền tảng APP này không chịu trách nhiệm. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Bất cứ ai sử dụng tài liệu nền tảng APP này trực tiếp và gián tiếp dưới bất kỳ hình thức nào đều được coi là tự nguyện chấp nhận ràng buộc của Tuyên bố nền tảng APP này. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; X. Các vấn đề không được đề cập trong Tuyên bố này có thể được tìm thấy trong các luật và quy định quốc gia có liên quan của quốc gia đó, và khi Tuyên bố này mâu thuẫn với các luật và quy định của quốc gia đó, luật và quy định của quốc gia đó sẽ được ưu tiên. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Nền tảng APP này không đảm bảo dịch vụ mạng nhất định có thể đáp ứng yêu cầu của người dùng, cũng không đảm bảo dịch vụ mạng sẽ không bị gián đoạn, tính kịp thời, an toàn và chính xác của dịch vụ mạng cũng không đảm bảo. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Nền tảng ứng dụng này không đảm bảo tính chính xác và đầy đủ của các liên kết bên ngoài được thiết lập để tạo điều kiện thuận lợi cho người dùng, đồng thời, nền tảng ứng dụng này không chịu trách nhiệm về nội dung trên bất kỳ trang web hoặc nền tảng nào mà các liên kết bên ngoài đó trỏ đến mà không thực sự được kiểm soát bởi nền tảng ứng dụng này. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; 13. Đối với sự gián đoạn dịch vụ mạng hoặc các khiếm khuyết khác do bất khả kháng hoặc nguyên nhân không thể kiểm soát được của nền tảng ứng dụng này, nền tảng ứng dụng này không chịu trách nhiệm, nhưng sẽ cố gắng hết sức để giảm tổn thất và ảnh hưởng đến người dùng do đó. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; XIV. Bản quyền, hình ảnh của tất cả các trang của nền tảng APP này được sở hữu bởi nền tảng APP này và không được sử dụng cho bất kỳ trang web nào khác ngoài nền tảng APP này mà không được phép. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; XV. Tuyên bố của nền tảng APP này và quyền sửa đổi, quyền cập nhật và quyền giải thích cuối cùng thuộc sở hữu của nền tảng APP này. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Công ty TNHH Khoa học và Công nghệ Sáng tạo Thâm Quyến Zhiplay có quyền giải thích cuối cùng về các điều khoản và nội dung trên. br/>&lt;br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Cách liên hệ với chúng tôi&lt;br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Nếu bạn có bất kỳ nhu cầu báo cáo khiếu nại nào liên quan đến việc xử lý thông tin cá nhân của chúng tôi, bạn có thể gửi qua email ( jimmyli0621@163.com ) Liên hệ với chúng tôi và chúng tôi sẽ trả lời yêu cầu của bạn 5 ngày làm việc sau khi xác minh danh tính của bạn và cố gắng giải quyết nó tốt nhất có thể. br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Điện thoại: 13927470783&lt;br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Tên công ty: Thâm Quyến Zhiplay Innovation Technology Co., Ltd.&lt;br/>
+&amp;nbsp;&amp; nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Địa chỉ công ty: Tòa nhà F, Khu công nghiệp văn hóa khoa học kỹ thuật Hoa Sáng Đạt, đường Hải Hối, đường Tân An, quận Bảo An, thành phố Thâm Quyến, Quảng Đông408&lt;br/>
+
+    "</string>
+    <string name="privacy_protection">Hướng dẫn bảo vệ quyền riêng tư của Tinh thần Geek</string>
+    <string name="privacy_reject">Không đồng ý</string>
+    <string name="privacy_review">Xem thỏa thuận</string>
+    <string name="privacy_tips">" &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Để bảo vệ quyền riêng tư và an toàn thông tin cá nhân của quý vị tốt hơn, theo quy định pháp luật và tiêu chuẩn quốc gia, chúng tôi đã xây dựng &lt;a href=http://fmns.zikway.com/policy/moyu/agreement.php>Thỏa thuận Sử dụng Trợ giúp Trò chơi Mực&lt;/a> và &lt;a href=http://fmns.zikway.com/policy/moyu/privacypolicy.php>Chính sách Bảo mật Người dùng Trợ giúp Trò chơi Mực&lt;/a>, vui lòng đọc kỹ và hiểu rõ trước khi sử dụng.&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Trợ giúp Trò chơi Mực tích hợp SDK của Umeng+, SDK của Umeng+ cần thu thập địa chỉ MAC của thiết bị của quý vị và mã nhận dạng thiết bị duy nhất để cung cấp dịch vụ phân tích thống kê, vui lòng xem kỹ &lt;a href=https://www.umeng.com/page/policy>Chính sách Bảo mật của Umeng&lt;/a>.&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Khi sử dụng Trợ giúp Trò chơi Mực này, chúng tôi cần quý vị cấp quyền sau:&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Quyền lưu trữ: Dùng để lưu trữ dữ liệu ứng dụng.&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Quyền rung động: Dùng để nhận biết thông báo.&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Quyền mạng: Dùng để tải/tải lên thông tin cấu hình liên quan.&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Quyền vị trí: Dùng để tìm kiếm Bluetooth trong ứng dụng.&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Quyền cửa sổ nổi: Dùng để hiển thị cấu hình liên quan trong trò chơi.&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Quyền trạng thái ứng dụng: Dùng để lấy trò chơi đã cài đặt và trạng thái chạy.&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Nếu không có sự đồng ý của quý vị, chúng tôi sẽ không thu thập, chia sẻ hoặc cung cấp thông tin của quý vị cho bên thứ ba. Nếu quý vị đồng ý với chính sách bảo mật trên, vui lòng nhấp vào Đồng ý và bắt đầu sử dụng các sản phẩm và dịch vụ của chúng tôi. "</string>
+    <string name="privacy_tips1">Nếu bạn không đồng ý với chính sách quyền riêng tư này, rất tiếc chúng tôi sẽ không thể cung cấp dịch vụ cho bạn, vui lòng xác nhận lại</string>
+    <string name="privacy_title">Điều khoản người dùng &amp; Chính sách bảo mật</string>
+    <string name="privacy_title1">Bạn cần phải đồng ý với chính sách quyền riêng tư này để tiếp tục sử dụng</string>
+    <string name="prompt_got">Đã hiểu</string>
+    <string name="properties">Thuộc tính</string>
+    <string name="q1">Không thể chơi trò chơi, phím bấm không phản hồi?</string>
+    <string name="q2">Làm thế nào để thiết lập nén súng?</string>
+    <string name="q3">Làm thế nào để hiển thị/ẩn con trỏ chuột?</string>
+    <string name="q4">Bàn phím và chuột hoạt động ngược?</string>
+    <string name="q5">Không thể lái xe</string>
+    <string name="q6">Khi không ngắm, bắn súng, góc nhìn sẽ tự động hạ thấp</string>
+    <string name="q7">Phím mặc định của Liên Quân Mobile</string>
+    <string name="q8">Khi lái xe hơi hơi sang phải, làm thế nào để khắc phục?</string>
+    <string name="quick_casting_skills">Phép thuật phát nhanh</string>
+    <string name="quick_click_mode">Chế độ nhấp nhanh</string>
+    <string name="quick_sight_rect_tips">Ngắm nhanh</string>
+    <string name="quicksight_size_calibration">Cân chỉnh ngắm</string>
+    <string name="radius">Bán kính</string>
+    <string name="range_of_skills">Phạm vi kỹ năng</string>
+    <string name="reach_edge_lift">Nhả khi chạm cạnh</string>
+    <string name="reactivation_notice">&lt;span style=color:red>Lưu ý: Khi khởi động lại điện thoại hoặc tắt gỡ lỗi USB, cần phải kích hoạt lại&lt;/span></string>
+    <string name="read_agree">Vui lòng đọc và đồng ý với Thỏa thuận người dùng và Chính sách bảo mật</string>
+    <string name="reboot_app_or_bluetooth">Đã xảy ra lỗi không xác định, vui lòng khởi động lại ứng dụng hoặc bật/tắt Bluetooth rồi thử lại</string>
+    <string name="recommend_manage">Quản lý đề xuất</string>
+    <string name="record_log">Đang ghi nhật ký</string>
+    <string name="recording_screen">Đang ghi hình màn hình</string>
+    <string name="red_dot">Điểm đỏ/Holographic</string>
+    <string name="refuse">Từ chối</string>
+    <string name="register">Đăng ký</string>
+    <string name="release_trigger">Nhả kích hoạt</string>
+    <string name="release_trigger_function_introduce">Thả kích hoạt: Thả phím ngay lập tức kích hoạt vĩnh viễn.</string>
+    <string name="reset_defalut_params">Khôi phục mặc định</string>
+    <string name="reset_mouse">Thiết lập lại chuột</string>
+    <string name="reset_time">Thiết lập lại thời gian</string>
+    <string name="reset_wasd">Thiết lập lại WASD</string>
+    <string name="restartGame">Vui lòng vào lại trò chơi</string>
+    <string name="restart_app">Dừng và khởi động lại ứng dụng</string>
+    <string name="restart_app_tips">Vui lòng khởi động lại ứng dụng và thử lại</string>
+    <string name="restartup_tips">Đã hoàn tất cài đặt, vui lòng thoát và khởi động lại ứng dụng</string>
+    <string name="retry">Thử lại</string>
+    <string name="reverse_mode">Chế độ đảo ngược</string>
+    <string name="reverse_mode_function_introduce">Liên kết ngược: Chọn sau, hướng kỹ năng sẽ ngược với hướng cần điều khiển, ví dụ như kỹ năng thứ hai của Hàn Tín, có thể khiến hướng tiến của Hàn Tín nhất quán với hướng di chuyển của cần điều khiển.</string>
+    <string name="right_down_sliding_screen_function_introduce">Vuốt xuống phải: Mô phỏng người dùng vuốt xuống phải màn hình.</string>
+    <string name="right_down_sliding_screen_mode">Chế độ trượt xuống phải</string>
+    <string name="right_handle">Thiết bị cầm tay - Phải ></string>
+    <string name="right_handle_hint">Có thể thêm phím R1/R2</string>
+    <string name="right_handle_title">Tay cầm phải</string>
+    <string name="right_rocker">Tay cầm phải</string>
+    <string name="right_sliding_screen_function_introduce">Vuốt sang phải: Mô phỏng người dùng vuốt sang phải màn hình.</string>
+    <string name="right_sliding_screen_mode">Chế độ trượt sang phải</string>
+    <string name="right_up_sliding_screen_function_introduce">Vuốt lên phải: Mô phỏng người dùng vuốt lên phải màn hình.</string>
+    <string name="right_up_sliding_screen_mode">Chế độ trượt lên phải</string>
+    <string name="rockerpropertiessetting">Thiết lập thuộc tính tay cầm</string>
+    <string name="rollerkey">Nút lăn bánh</string>
+    <string name="rollerproperties">Thuộc tính lăn bánh</string>
+    <string name="rollerpropertiessetting">Thiết lập thuộc tính lăn bánh</string>
+    <string name="routine_casting_skills">Pháp thuật thông thường</string>
+    <string name="running">Đã bật</string>
+    <string name="samsung_about_phone_open_developer">&lt;span style=color:red>Nhấn vào Thông tin phần mềm, sau đó nhấn 10 lần vào Số bản dựng&lt;/span>, cho đến khi hệ thống hiện thông báo Bạn đang ở chế độ nhà phát triển</string>
+    <string name="save">Lưu</string>
+    <string name="save_apply">Áp dụng &amp; Lưu</string>
+    <string name="save_failed">Lưu không thành công</string>
+    <string name="save_success">Lưu thành công</string>
+    <string name="sc_30_">30%</string>
+    <string name="sc_30_sensitivity">Độ nhạy 30%</string>
+    <string name="sc_Identification_box">Hộp nhận dạng</string>
+    <string name="sc_accessories_frame_selection">Lựa chọn khung phụ kiện</string>
+    <string name="sc_adjust_size">Điều chỉnh kích thước</string>
+    <string name="sc_ai_backpack_off">Đóng túi sau</string>
+    <string name="sc_ai_backpack_on">Mở túi sau</string>
+    <string name="sc_ai_bcq">Bù đắp</string>
+    <string name="sc_ai_bjswb">Nửa bộ</string>
+    <string name="sc_ai_czwb">Đứng thẳng</string>
+    <string name="sc_ai_db">Lưỡi</string>
+    <string name="sc_ai_gxue">Ergo</string>
+    <string name="sc_ai_jd">Gươm</string>
+    <string name="sc_ai_jguang">Tia</string>
+    <string name="sc_ai_lie">Nằm</string>
+    <string name="sc_ai_lprobe">Đầu dò trái</string>
+    <string name="sc_ai_mzwb">Ngón cái</string>
+    <string name="sc_ai_none">Không</string>
+    <string name="sc_ai_qguan">Nòng</string>
+    <string name="sc_ai_qt">Cần gạt</string>
+    <string name="sc_ai_qxwb">Nhẹ</string>
+    <string name="sc_ai_reload">Nạp đạn</string>
+    <string name="sc_ai_rprobe">Đầu dò phải</string>
+    <string name="sc_ai_scope">Kính nhìn</string>
+    <string name="sc_ai_scope_off">Tắt kính</string>
+    <string name="sc_ai_scope_on">Bật kính</string>
+    <string name="sc_ai_squat">Ngồi xổm</string>
+    <string name="sc_ai_ssq">Nén</string>
+    <string name="sc_ai_stand">Đứng</string>
+    <string name="sc_ai_touch_box">Vùng nhấn cảm ứng</string>
+    <string name="sc_ai_touch_title">"Chú thích vùng nhấn cảm ứng: 
+Mặc định là nửa phía bên phải màn hình, khi nhấn nút bắn trên bàn điều khiển, việc chạm vào vùng này sẽ tạo ra hành động nhấn cảm ứng. Vui lòng điều chỉnh vùng này dựa trên thói quen sử dụng của bạn."</string>
+    <string name="sc_ai_tsb">Bảng má</string>
+    <string name="sc_ai_xyang">Giảm lửa</string>
+    <string name="sc_ai_xying">Giảm âm</string>
+    <string name="sc_ai_yz">Vịt</string>
+    <string name="sc_ai_zdd">Đai</string>
+    <string name="sc_ai_zjqwb">Góc vuông phía trước</string>
+    <string name="sc_ai_zsqt">Chiến thuật</string>
+    <string name="sc_ai_ztui">Phanh</string>
+    <string name="sc_ai_zx">Nặng</string>
+    <string name="sc_apply">Áp dụng</string>
+    <string name="sc_backpack_selection">Lựa chọn ba lô</string>
+    <string name="sc_cancel">Hủy bỏ</string>
+    <string name="sc_continuous_click">Nhấp liên tục</string>
+    <string name="sc_example">Ví dụ</string>
+    <string name="sc_fire_sensitivity">Độ nhạy bắn</string>
+    <string name="sc_fire_sensitivity_tip">"Đề nghị người dùng sử dụng độ nhạy [Toàn cầu - Trung bình],
+Bạn có thể thay đổi sau này trong ứng dụng - [Cài đặt khác]"</string>
+    <string name="sc_gun_identification">Nhận dạng súng</string>
+    <string name="sc_gun_parameters">Tham số súng</string>
+    <string name="sc_m_">Trung bình</string>
+    <string name="sc_m_sensitivity">Độ nhạy toàn cầu - Trung bình</string>
+    <string name="sc_magnification_frame_selection">Lựa chọn khung phóng đại</string>
+    <string name="sc_matters_needing_attention">Lưu ý khi chọn</string>
+    <string name="sc_medium">Trung bình</string>
+    <string name="sc_mirror_recognition">Nhận dạng gương</string>
+    <string name="sc_pad">Máy tính bảng</string>
+    <string name="sc_parameter_selection">Lựa chọn tham số</string>
+    <string name="sc_phone">Điện thoại</string>
+    <string name="sc_position_adjustment">Điều chỉnh vị trí</string>
+    <string name="sc_probe_mirror_recognition">Nhận dạng gương khi dùng xạm</string>
+    <string name="sc_recognition_speed">Tốc độ nhận dạng</string>
+    <string name="sc_reset">Đặt lại</string>
+    <string name="sc_reset_gun_parameter">Bạn có muốn đặt lại tham số nén súng của súng hiện tại?</string>
+    <string name="sc_reset_gun_parameter_tip">Sau khi đặt lại, tất cả các giá trị nén súng của súng hiện tại sẽ được khôi phục về mặc định, không ảnh hưởng đến các tham số súng khác.</string>
+    <string name="sc_reset_identification_box">Đặt lại khung nhận dạng</string>
+    <string name="sc_reset_identification_box_tip">Đặt lại trạng thái khung nhận dạng hiện tại, khôi phục về trạng thái mặc định</string>
+    <string name="sc_sure">Đồng ý</string>
+    <string name="sc_terminal_type">Loại thiết bị cuối</string>
+    <string name="sc_terminal_type_tip">"Các loại thiết bị cuối khác nhau sẽ có giá trị nén súng khác nhau,
+Bạn có thể thay đổi sau này trong ứng dụng - [Cài đặt khác]"</string>
+    <string name="sc_tip_dialog_content">"1. Vui lòng kéo hộp nhận dạng đến biểu tượng trò chơi tương ứng, không để hộp nhận dạng chồng lấn lên nhau. 
+2. Vui lòng khôi phục kích thước và độ trong suốt của biểu tượng trò chơi tương ứng về 100% và đảm bảo không bị che khuất bởi các biểu tượng khác."</string>
+    <string name="sc_touch_down_area">Tùy chỉnh vùng nhấn cảm ứng</string>
+    <string name="sc_vibration">Rung</string>
+    <string name="scan_device_update">Cập nhật thiết bị quét</string>
+    <string name="scan_success">Quét thiết bị thành công, vui lòng chờ</string>
+    <string name="screen_projection_size_title">Cài đặt độ phân giải chiếu màn hình</string>
+    <string name="screen_set">Thiết lập màn hình</string>
+    <string name="screen_set_flip">Cài đặt xoay màn hình</string>
+    <string name="screen_set_flip_prompt">Một số thiết bị sử dụng bộ chuyển đổi bàn phím-chuột có hướng màn hình không đúng, có thể chọn chế độ xoay màn hình</string>
+    <string name="screen_size_manual_input">Nhập thủ công</string>
+    <string name="screenresolution">Độ phân giải màn hình</string>
+    <string name="sdouble">Ngắm 2x</string>
+    <string name="second_ai_notice">" 2. Khi chế độ ổn định súng được bật, trò chơi sẽ tự động nhận diện súng tự động và súng phun. Lần đầu tiên nhận diện thành công sẽ tự động hiệu chỉnh mức ổn định súng, sau khi nhặt phụ kiện, người dùng cần chọn phụ kiện và nhấp vào Áp dụng để thay đổi mức ổn định súng. "</string>
+    <string name="select_config">Chọn cấu hình</string>
+    <string name="select_config_title">Chọn cấu hình</string>
+    <string name="select_handle">Chọn thiết bị cầm tay</string>
+    <string name="select_mode">Chọn chế độ</string>
+    <string name="sensitivity">Độ nhạy</string>
+    <string name="set_android_mt_mode">Thiết lập chế độ chơi trực tiếp trên Android</string>
+    <string name="setting">Cài đặt</string>
+    <string name="setting_up_screen">Cài đặt chiếu màn hình</string>
+    <string name="show_config">Hiển thị cấu hình</string>
+    <string name="shubiaoshijiao">Góc nhìn chuột</string>
+    <string name="sight">Ngắm</string>
+    <string name="sight1">Ngắm 1</string>
+    <string name="sight2">Ngắm 2</string>
+    <string name="sight_off">Chưa ngắm</string>
+    <string name="sight_sensitivity">Độ nhạy góc nhìn</string>
+    <string name="sight_turn_on">Ngắm</string>
+    <string name="sights_off">Tắt ống ngắm</string>
+    <string name="simple_edit_common_support_tips">Vui lòng thiết lập tại Thông số chung</string>
+    <string name="simple_edit_no_support_tips">Chế độ hiện tại không hỗ trợ chỉnh sửa nút này</string>
+    <string name="simple_key_edit_common">Nút bấm chung</string>
+    <string name="simple_key_edit_common_tips">Tương đương với việc chạm vào màn hình bằng ngón tay, sử dụng cho hầu hết các nút bấm cần nhấn, hỗ trợ chức năng nhấn giữ</string>
+    <string name="simple_key_edit_direction_tips">Áp dụng cho các trò chơi như DNF, nhấn một phím trong khi nhấn một phím hướng để nhanh chóng phóng ra các kỹ năng cụ thể</string>
+    <string name="simple_key_edit_eye_visual">Tầm quan sát mắt nhỏ</string>
+    <string name="simple_key_edit_eye_visual_tips">Phù hợp để xem tầm nhìn trong trò chơi sinh tồn, giữ nút bấm đồng thời di chuyển chuột có thể thực hiện quét xung quanh</string>
+    <string name="simple_key_edit_mouse_pointer">Nút bật/tắt con trỏ chuột</string>
+    <string name="simple_key_edit_mouse_pointer_tips">Sau khi nhấn nút sẽ hiện con trỏ chuột, nhấn lại sẽ ẩn con trỏ chuột, con trỏ có thể dùng để chạm vào màn hình</string>
+    <string name="simple_key_edit_on_off_car">Nút bấm lên/xuống xe</string>
+    <string name="simple_key_edit_on_off_car_tips">Phù hợp với nút lên/xuống xe trong trò chơi sinh tồn, có thể nhanh chóng khôi phục hiệu ứng chuột và bánh lái</string>
+    <string name="simple_key_edit_page_click">Nút chuyển giao diện</string>
+    <string name="simple_key_edit_page_click_tips">Đặt hai nút bấm giống nhau, một đặt là Mở giao diện, một đặt là Đóng giao diện, đặt tại vị trí mở và đóng giao diện tương ứng, có thể dùng để mở/đóng các giao diện như xem bản đồ, xem thành tích, v.v.</string>
+    <string name="simple_key_edit_single_click">Nút bấm nhấn một lần</string>
+    <string name="simple_key_edit_single_click_tips">"Tốc độ phản hồi khi bấm màn hình nhanh hơn so với nút bấm thông thường, nhưng không hỗ trợ chức năng nhấn giữ;
+ Phù hợp với các nút bấm không cần nhấn giữ và dễ ảnh hưởng đến góc nhìn, ví dụ như nhặt vật phẩm trong trò chơi sinh tồn"</string>
+    <string name="simple_key_edit_smart_click">Nút bấm liên tục</string>
+    <string name="simple_key_edit_smart_click_tips">Tương đương với việc liên tục chạm vào màn hình bằng ngón tay</string>
+    <string name="simple_key_edit_smart_visual_angle">Chống tự động kẹt góc nhìn</string>
+    <string name="simple_key_edit_smart_visual_angle_tips">Phù hợp để khôi phục hầu hết các tình huống bị kẹt góc nhìn trong trò chơi sinh tồn, ví dụ như chuyển xe, nhảy dù, hủy ném lựu đạn, cũng có thể sử dụng làm nút để nhanh chóng khôi phục</string>
+    <string name="simple_key_edit_stop_ai_weapon">Nút tạm dừng bắn súng</string>
+    <string name="simple_key_edit_stop_ai_weapon_tips">Phù hợp để sử dụng khi tạm dừng nén súng trong trò chơi sinh tồn</string>
+    <string name="single_side_handle">Thiết bị điều khiển một bên</string>
+    <string name="sixfold">Ngắm 6x</string>
+    <string name="slidingscreen">Trượt màn hình</string>
+    <string name="slidingscreenmode">Chế độ trượt màn hình</string>
+    <string name="smart_click_speed">Tốc độ bấm liên tục</string>
+    <string name="space">Dấu cách</string>
+    <string name="spaces_are_not_allowed_for_naming">Tên không được chứa khoảng trắng</string>
+    <string name="speed_1">Chậm</string>
+    <string name="speed_2">Bình thường</string>
+    <string name="speed_3">Được đề xuất</string>
+    <string name="speed_4">Nhanh</string>
+    <string name="speed_5">Rất nhanh</string>
+    <string name="start_developer_activity">Khởi chạy trang tùy chọn nhà phát triển</string>
+    <string name="start_developer_activity_title">Bước 1: Nếu trang tùy chọn nhà phát triển có các tùy chọn sau, vui lòng chọn tất cả.</string>
+    <string name="start_wireless_activate">Kích hoạt</string>
+    <string name="step">Bước</string>
+    <string name="str_device_connect">Thiết bị kết nối hiện tại:</string>
+    <string name="straight_click_switch">Công tắc nhấn liên tục</string>
+    <string name="straight_click_switch_tips">Tính năng này dùng để bật/tắt chức năng nhấn liên tục khi sử dụng các loại vũ khí như M16A4/Mini14/QBU/SKS/SLR/Mk14/Mk47</string>
+    <string name="suitable_huawei_phone_headset">Tương thích với điện thoại Huawei khi chiếu màn hình, vui lòng cắm/rút tai nghe!</string>
+    <string name="sure">Chắc chắn</string>
+    <string name="switch_android_title">"Thiết bị hiện tại đang ở chế độ iOS,
+ cần chuyển về chế độ Android!"</string>
+    <string name="switch_mode">Chuyển chế độ</string>
+    <string name="switch_mouse">Chuyển đổi chuột</string>
+    <string name="switch_mouse_title">Chuyển đổi chế độ chuột!</string>
+    <string name="system_mouse">Chuột hệ thống</string>
+    <string name="systemmouse">Chuột hệ thống</string>
+    <string name="test">Kiểm tra phím</string>
+    <string name="theactiontime">Thời gian thực hiện hành động hiện tại</string>
+    <string name="threefold">Ngắm 3x</string>
+    <string name="time">Thời gian</string>
+    <string name="timeout">Hết thời gian kết nối</string>
+    <string name="times_mirror_rect">Khung chọn ống ngắm</string>
+    <string name="to_open">Đến mở</string>
+    <string name="to_up">Lên trên cùng</string>
+    <string name="toast_1">Không cần cập nhật vì phiên bản giống nhau</string>
+    <string name="toast_2">Bluetooth đã ngắt kết nối, vui lòng kết nối lại Bluetooth.</string>
+    <string name="today_show">Không hiển thị trong ngày</string>
+    <string name="trail_tip">Lời nhắc nhở thân thiện: Phiên bản hiện tại là bản dùng thử, người dùng có thể nâng cấp lên trải nghiệm các tính năng mới nhất, các tính năng này có thể không ổn định, vui lòng chờ đợi phiên bản chính thức~ Sau khi nâng cấp lên bản dùng thử, hãy nhấp vào [Xem phiên bản lịch sử] để có thể quay lại phiên bản cũ.</string>
+    <string name="trial_version">Phiên bản thử nghiệm</string>
+    <string name="turn_off">Chưa bật</string>
+    <string name="turn_on">Đã bật</string>
+    <string name="tv_cancel_skill_desc">"Đặt nút điều khiển vào phía trên bên phải màn hình để hủy kỹ năng; 
+Lưu ý: Để hủy bỏ việc sử dụng kỹ năng, hãy nhấn nút hủy kỹ năng trước khi thả nút kỹ năng."</string>
+    <string name="tv_screen_size_setting_prompt">Để chiếu màn hình phù hợp với các độ phân giải khác nhau, nếu sau khi chiếu màn hình mà phím không chính xác, có thể chọn hoặc nhập thủ công độ phân giải của màn hình</string>
+    <string name="tv_vison_sensitivity_tip2">Nhấn nút chuyển đổi liên kết để chuyển đổi độ nhạy của joystick, thường được sử dụng để nhắm nhỏ khi bắn</string>
+    <string name="two_point_handle">Thiết bị điều khiển hai điểm</string>
+    <string name="unknown">Không xác định</string>
+    <string name="unopened">Chưa bật</string>
+    <string name="unpair_bluetooth">Vui lòng huỷ ghép nối Bluetooth</string>
+    <string name="unsupport_ota_update">Không hỗ trợ cập nhật firmware</string>
+    <string name="up_down_sliding_screen_mode">Chế độ trượt màn hình lên xuống</string>
+    <string name="up_sliding_screen_function_introduce">Vuốt lên: Mô phỏng người dùng vuốt lên màn hình.</string>
+    <string name="up_sliding_screen_mode">Chế độ trượt lên</string>
+    <string name="update_version">Phiên bản cập nhật</string>
+    <string name="update_waring">Trong quá trình nâng cấp, vui lòng không thoát khỏi ứng dụng và không tắt thiết bị</string>
+    <string name="updating">Đang nâng cấp...</string>
+    <string name="upgrade">Nâng cấp</string>
+    <string name="upgrade_file">Đang nâng cấp tệp</string>
+    <string name="upgrade_success">Nâng cấp thành công</string>
+    <string name="upgrade_title">Đang nâng cấp</string>
+    <string name="usage_request_tips">Trợ lý game Mực cần quyền đọc tình trạng sử dụng ứng dụng, bạn có muốn bật ngay không?</string>
+    <string name="usb_connected">USB đã kết nối</string>
+    <string name="usb_debug_mode">Chế độ gỡ lỗi USB</string>
+    <string name="usb_debugging_is_open">USB debugging đã mở</string>
+    <string name="usb_device">Thiết bị USB</string>
+    <string name="usb_disconnect">USB đã ngắt kết nối</string>
+    <string name="usb_line_mode">chế độ có dây USB</string>
+    <string name="usb_security_mode">Gỡ lỗi USB (Chế độ an toàn)</string>
+    <string name="usb_simulation_click">Mô phỏng nhấp chuột USB</string>
+    <string name="used_to_control_skill_direction">Dùng để kiểm soát hướng kỹ năng</string>
+    <string name="user_agreement">Điều khoản người dùng</string>
+    <string name="user_confirm_tips">Vui lòng tự xác nhận</string>
+    <string name="user_info">Thông tin cá nhân</string>
+    <string name="user_register">Đăng ký người dùng mới</string>
+    <string name="using">Đang sử dụng</string>
+    <string name="using_the_wizard">Sử dụng trình hướng dẫn</string>
+    <string name="verification_file">Đang kiểm tra tệp</string>
+    <string name="version_code">Mã phiên bản</string>
+    <string name="version_info">[Thông tin phiên bản]</string>
+    <string name="versionupdate">Cập nhật phiên bản</string>
+    <string name="view_historyVersion">Xem các phiên bản trước</string>
+    <string name="virtual_mouse">Chuột ảo</string>
+    <string name="vivo_about_phone_open_developer">&lt;span style=color:red>Nhấn 10 lần vào Số phiên bản phần mềm&lt;/span>, cho đến khi hệ thống hiện thông báo Bạn đang ở chế độ nhà phát triển</string>
+    <string name="vivo_handle_answer_eight">"(1) Mở trang kiểm tra phím, bấm phím kiểm tra xem có điểm trắng không.
+ (2) Do sự khác biệt về độ phân giải của điện thoại, macro có thể dễ bị lệch, cần phải điều chỉnh nhỏ: n Vào khu vực tập luyện của trò chơi - nhấp vào cửa sổ nổi - [Chỉnh sửa cấu hình] - nhấp vào phím để vào [Trang chỉnh sửa phím] - [Macro] - [Chỉnh sửa macro] - [Di chuyển vị trí biểu tượng] - Lưu lại."</string>
+    <string name="vivo_handle_answer_eleven">"(1) Trước tiên, bật một bộ điều khiển Bluetooth, kết nối Bluetooth thông qua ứng dụng Mole Game Assistant và vào trò chơi, áp dụng cấu hình.
+ (2) Bật Bluetooth của bộ điều khiển thứ hai, kết nối Bluetooth thông qua ứng dụng Mole Game Assistant, Mole Game Assistant sẽ nhận ra kết nối Bluetooth của bộ điều khiển thứ hai, vào trò chơi và áp dụng cấu hình.
+ (3) Bây giờ bạn có thể sử dụng cả hai bộ điều khiển."</string>
+    <string name="vivo_handle_answer_five">"(1) Kết nối Bluetooth, thêm trò chơi và vào trò chơi
+ (2) Nhấp vào Cửa sổ Nổi - Điều chỉnh Cấu hình để vào trang chỉnh sửa cấu hình
+ (3) Thêm phím: nhấn và giữ màn hình, sẽ xuất hiện dấu hỏi đỏ, nhấn phím trên tay cầm, sẽ hiện biểu tượng phím tương ứng
+ (4) Nhấp vào biểu tượng phím vừa thêm để vào Trang chỉnh sửa Thuộc tính phím
+ (5) Đặt thuộc tính phím là Chế độ Bóp nòng, chọn phím bắn, điều chỉnh độ bóp nòng, có thể điều chỉnh liên tục theo nhu cầu
+ (6) Khuyến nghị sử dụng cấu hình chính thức của nhà phát triển và di chuyển vị trí biểu tượng"</string>
+    <string name="vivo_handle_answer_four">"(1) Ở trạng thái kích hoạt bình thường, kết nối cổng kích hoạt với điện thoại, điện thoại sẽ sạc và hiện cửa sổ USB Gỡ lỗi
+ (2) Đảm bảo pin tay cầm đủ năng lượng
+ (3) Sử dụng cáp dữ liệu gốc của điện thoại
+ (4) Nhấc nhẹ cổng kích hoạt để đảm bảo kết nối tốt
+ (5) Kiểm tra các tùy chọn cần bật để kích hoạt có được bật hay không
+ (6) Nếu các điều kiện trên đều đạt yêu cầu nhưng vẫn không phản hồi, hãy liên hệ với bộ phận chăm sóc khách hàng để được hỗ trợ"</string>
+    <string name="vivo_handle_answer_nine">Khi bộ điều khiển ở chế độ chống Recoil, không nên sử dụng nó để ném lựu đạn, người dùng có thể dùng tay trực tiếp để thực hiện động tác ném lựu đạn.</string>
+    <string name="vivo_handle_answer_one">"(1) Thêm Tinh thần Geek vào danh sách trắng
+ (2) Mở i Quản lý - Quản lý quyền - Ứng dụng - Bật tất cả các quyền của Tinh thần Geek
+ (3) Cài đặt - Pin - Cho phép Tinh thần Geek hoạt động ở chế độ pin cao
+ (4) Mở Cài đặt, tìm Hộp trò chơi và tắt chế độ Thể thao điện tử
+ (5) Hoặc Di chuyển trò chơi ra khỏi Hộp trò chơi: mở ứng dụng Hộp trò chơi, nhấn Thêm, bỏ chọn trò chơi"</string>
+    <string name="vivo_handle_answer_seven">"(1) Vibration mức trên xuống chủ yếu được kiểm soát bởi thông số [Chống Recoil] trong cài đặt trò chơi và độ nhạy với khẩu súng khi bắn trong cài đặt trò chơi.
+ (2) Hiện tại, bộ điều khiển chỉ hỗ trợ cài đặt một thông số chống Recoil, vì vậy để thích ứng với các khẩu súng và ống ngắm khác nhau, bạn cần điều chỉnh độ nhạy với khẩu súng khi bắn trong cài đặt trò chơi.
+ (3) Khi bắn, nếu nòng súng bay lên, hãy tăng độ nhạy với khẩu súng khi bắn, nếu bay xuống, hãy giảm độ nhạy với khẩu súng khi bắn.
+ (4) Khi chống Recoil, nếu bị chệch sang trái phải, hãy bật con quay hồi chuyển trong trò chơi để giải quyết vấn đề."</string>
+    <string name="vivo_handle_answer_six">"(1) Chỉnh sửa cấu hình, nhấp vào phím bắn, kiểm tra xem thuộc tính phím có được chọn là phím bắn và tham số bóp nòng có được cài đặt không
+ (2) Kéo biểu tượng phím bắn A vào vị trí khớp với biểu tượng phím bắn trong game
+ (3) Nhấn nhanh phím nguồn trên tay cầm trong 1 giây để chuyển sang chế độ bóp nòng (đèn Bluetooth sáng liên tục)
+ (4) Android: chạm vào nửa phải màn hình, bắn, kiểm tra hiệu quả bóp nòng
+ (5) Xem chế độ bóp nòng hoạt động bình thường khi vuốt xuống chế độ chế độ đấm tay không"</string>
+    <string name="vivo_handle_answer_ten">Chế độ điều khiển kép có nghĩa là hỗ trợ cả nút bấm trên bộ điều khiển và màn hình cảm ứng, hai thứ này có thể tồn tại cùng nhau mà không gây xung đột.</string>
+    <string name="vivo_handle_answer_three">"(1) Hủy kết nối Bluetooth
+ (2) Khởi động lại tay cầm
+ (3) Bật Bluetooth trên điện thoại và kết nối lại"</string>
+    <string name="vivo_handle_answer_twelve">" (1) Xác nhận xem điện thoại có bật tính năng Bóng bổng không, nếu có, trước tiên hãy tắt tính năng này trong cài đặt, cắm lại cáp USB và thử kích hoạt lại.
+ (2) Nếu bước đầu tiên không giải quyết được vấn đề, có thể do ứng dụng Mole Game Assistant che lấp, trước tiên hãy tắt ứng dụng Mole Game Assistant, cắm lại cáp USB và thử kích hoạt lại. "</string>
+    <string name="vivo_handle_answer_two">Kiểm tra tùy chọn Tạo bấm điểm ảo USB hoặc Cài đặt bảo mật trong Tùy chọn dành cho nhà phát triển, nếu có thì cần bật</string>
+    <string name="vivo_handle_question_eight">Cấu hình một chạm liên kết/mua hàng nhanh của Vua không có hiệu lực?</string>
+    <string name="vivo_handle_question_eleven">Làm thế nào để sử dụng đồng thời hai tay cầm?</string>
+    <string name="vivo_handle_question_five">Làm thế nào để điều chỉnh cấu hình?</string>
+    <string name="vivo_handle_question_four">Không thể kích hoạt theo các bước kích hoạt, làm cách nào để giải quyết?</string>
+    <string name="vivo_handle_question_nine">Khi ném lựu đạn, góc nhìn bị hạ xuống, làm thế nào để giải quyết?</string>
+    <string name="vivo_handle_question_one">Khi vào game, cửa sổ trợ lý trò chơi của Mực biến mất, làm thế nào để giải quyết?</string>
+    <string name="vivo_handle_question_seven">Điều khiển súng không ổn định, làm thế nào để giải quyết?</string>
+    <string name="vivo_handle_question_six">Không thể điều khiển súng, làm cách nào để giải quyết?</string>
+    <string name="vivo_handle_question_ten">Chế độ điều khiển kép có nghĩa là gì?</string>
+    <string name="vivo_handle_question_three">Không thể kết nối Bluetooth, làm thế nào?</string>
+    <string name="vivo_handle_question_twelve">Hiện thị thông báo do một ứng dụng nào đó che khuất giao diện yêu cầu quyền..., làm thế nào để giải quyết?</string>
+    <string name="vivo_handle_question_two">Khi vào game bị treo, không thể nhấn vào màn hình?</string>
+    <string name="wait_moment">Bạn nhấp quá nhanh, vui lòng chờ một chút</string>
+    <string name="watch_logcat">Xem nhật ký phiên bản>></string>
+    <string name="watch_map">Xem bản đồ</string>
+    <string name="wave_keylink_pointer">Liên kết con trỏ với phím sóng</string>
+    <string name="weapon_size_calibration">Cân chỉnh vũ khí</string>
+    <string name="whether_to_repeat_the_prompt_or_not">Có cần nhắc lại hay không</string>
+    <string name="wifi_active">Kích hoạt mạng</string>
+    <string name="wifi_connect_adb">Gỡ lỗi không dây</string>
+    <string name="wire_activate_passwd">Mã ghép đôi:</string>
+    <string name="wire_active">Kích hoạt có dây</string>
+    <string name="wire_pair_port">Số cổng:</string>
+    <string name="wired_office">Wired Office</string>
+    <string name="wireless_active">Kích hoạt không dây</string>
+    <string name="wireless_active_success">" Kích hoạt thành công:&lt;br/> 1. Vui lòng kiểm tra &lt;span style=color:green>【Gỡ lỗi không dây】-【Địa chỉ IP và cổng】&lt;/span> xem 5 chữ số sau dấu : có giống với ô nhập không, nếu không giống thì vui lòng nhập thủ công&lt;br/> 2. Lưu ý: Cổng ở đây là cổng của phần 【Gỡ lỗi không dây】, không phải là cổng khi ghép đôi "</string>
+    <string name="wireless_active_tips">"Quy trình thao tác:
+ 1. Vào phần【Gỡ lỗi không dây】
+ 2. Nhấp vào【Sử dụng mã ghép đôi để ghép đôi thiết bị】
+ 3. Nhập mã ghép đôi WLAN 6 chữ số vào ô nhập"</string>
+    <string name="wireless_active_tips1">" Quy trình thao tác:&lt;br/> 1. Vào phần【Gỡ lỗi không dây】&lt;br/> 2. Nhấp vào【Sử dụng mã ghép đôi để ghép đôi thiết bị】&lt;br/> 3. Nhập mã ghép đôi WLAN 6 chữ số vào ô nhập&lt;br/> &lt;span style=color:green>4. Nếu không nhận được số cổng, vui lòng nhập thủ công địa chỉ IP và 5 chữ số sau dấu :&lt;/span> "</string>
+    <string name="wireless_office">Wireless Office</string>
+    <string name="write_pemission_denied">Vui lòng mở giao diện quản lý ứng dụng và cấp quyền đọc/ghi</string>
+    <string name="xiaomi_handle_answer_eight">"(1) Phạm vi nén súng lên xuống chủ yếu được kiểm soát bởi tham số 【Nén súng】 trong cài đặt trò chơi và độ nhạy của ống ngắm trong cài đặt trò chơi
+ (2) Hiện tại, tay cầm chỉ hỗ trợ thiết lập một tham số nén súng, vì vậy để điều chỉnh phù hợp với các loại súng và kính ngắm khác nhau, bạn cần điều chỉnh độ nhạy của ống ngắm trong cài đặt trò chơi
+ (3) Khi bắn, nếu nòng súng bay lên thì tăng độ nhạy của ống ngắm, nếu nòng súng bay xuống thì giảm độ nhạy của ống ngắm
+ (4) Nếu nén súng bị rung sang trái phải, cần bật la bàn hồi chuyển trong trò chơi để khắc phục vấn đề."</string>
+    <string name="xiaomi_handle_answer_eleven">Khi tay cầm ở chế độ nén súng, không khuyến khích sử dụng tay cầm để thực hiện thao tác ném lựu đạn, người dùng có thể sử dụng tay trực tiếp để hoàn thành thao tác ném lựu đạn</string>
+    <string name="xiaomi_handle_answer_five">"(1) Trạng thái kích hoạt bình thường, kết nối cổng kích hoạt và điện thoại, điện thoại sẽ ở trạng thái sạc và điện thoại sẽ hiện cửa sổ USB Debugging
+ (2) Tay cầm có điện áp đầy đủ
+ (3) Sử dụng cáp dữ liệu gốc của điện thoại để kết nối
+ (4) Hãy lắc nhẹ cổng kích hoạt để tránh tiếp xúc kém do cổng kích hoạt lỏng
+ (5) Kiểm tra xem các tùy chọn cần được bật để kích hoạt có bị tắt không
+ (6) Nếu tất cả các điều kiện trên đều được đáp ứng nhưng vẫn không có phản hồi, hãy liên hệ với bộ phận hỗ trợ khách hàng để được trợ giúp"</string>
+    <string name="xiaomi_handle_answer_four">"(1) Huỷ ghép nối Bluetooth
+ (2) Khởi động lại tay cầm
+ (3) Mở Bluetooth trên điện thoại và kết nối lại"</string>
+    <string name="xiaomi_handle_answer_fourteen">" (1) Xác nhận xem điện thoại có bật tính năng Bóng bổ trợ không, nếu có, trước tiên hãy tắt tính năng này trong cài đặt, cắm lại cáp USB và thử kích hoạt lại.
+ (2) Nếu bước đầu tiên không giải quyết được vấn đề, có thể do ứng dụng Trợ lý game Mực Biển gây ra, hãy đóng ứng dụng Trợ lý game Mực Biển, cắm lại cáp USB và thử kích hoạt lại. "</string>
+    <string name="xiaomi_handle_answer_nine">"(1) Mở trang kiểm tra nút bấm, nhấn các nút để xem có dấu trắng không
+ (2) Do sự khác biệt về độ phân giải của điện thoại, các tác vụ macro dễ xảy ra sai lệch, cần tinh chỉnh:
+ Vào khu tập luyện của trò chơi - Nhấp vào cửa sổ nổi - 【Chỉnh sửa cấu hình】 - Nhấn vào nút để vào 【Trang chỉnh sửa nút】 - 【Macro】 - 【Chỉnh sửa macro】 - 【Di chuyển vị trí biểu tượng】 - Lưu lại"</string>
+    <string name="xiaomi_handle_answer_one">"(1) Đăng nhập tài khoản Mi
+ (2) Bật tùy chọn Chế độ nhà phát triển - Gỡ lỗi USB (Cài đặt bảo mật)"</string>
+    <string name="xiaomi_handle_answer_seven">"(1) Chỉnh sửa cấu hình, nhấp vào phím bắn, kiểm tra xem thuộc tính phím có được chọn là phím bắn và các thông số bắn liên tục có được đặt không
+ (2) Kéo biểu tượng phím bắn A và biểu tượng phím bắn trong game để căn chỉnh
+ (3) Nhấn nút nguồn trên tay cầm trong 1s để chuyển, tay cầm chuyển sang chế độ bắn liên tục (đèn Bluetooth sáng liên tục)
+ (4) Android: Chạm ngón tay vào nửa phải màn hình điện thoại, bắn, kiểm tra hiệu quả bắn liên tục
+ (5) Trong chế độ nhìn chung dùng tay không, vuốt xuống, cho thấy chế độ bắn liên tục hiện tại đang hoạt động bình thường
+ (6) Nếu khi bắn bị gián đoạn do có xung đột giữa tác dụng của phím và thao tác cảm ứng, hãy kiểm tra xem đã đăng nhập【Tài khoản Mi】, 【USB (Cài đặt bảo mật)】 có được bật không
+ (7) Nếu vẫn không khắc phục được sau khi kiểm tra bước 6, vui lòng phản hồi mẫu điện thoại cho bộ phận chăm sóc khách hàng"</string>
+    <string name="xiaomi_handle_answer_six">"(1) Kết nối Bluetooth, thêm game và vào game
+ (2) Nhấp vào【Cửa sổ nổi】-【Điều chỉnh cấu hình】, sẽ vào trang chỉnh sửa cấu hình
+ (3) Thêm phím: Nhấn và giữ màn hình, xuất hiện dấu hỏi đỏ, nhấn phím trên tay cầm, biểu tượng phím tương ứng sẽ xuất hiện
+ (4) Nhấp vào biểu tượng đã thêm, vào【Trang chỉnh sửa thuộc tính phím】
+ (5) Đặt thuộc tính phím là【Chế độ bắn liên tục】, chọn phím bắn, điều chỉnh mức bắn liên tục, có thể điều chỉnh lại theo nhu cầu.
+ (6) Khuyến nghị sử dụng cấu hình chính thức của ứng dụng và kéo-thả vị trí biểu tượng"</string>
+    <string name="xiaomi_handle_answer_ten">"(1) Thêm ứng dụng 【Trợ lý game Mực Biển】 vào danh sách trắng
+ (2) Kiểm tra quyền cửa sổ nổi của 【Trợ lý game Mực Biển】 có được bật không
+ (3) Nếu đã bật mà vẫn bị lỗi, thử tắt quyền cửa sổ nổi rồi bật lại, khởi động lại ứng dụng xem có khôi phục không, nếu không khôi phục được thì phải khởi động lại điện thoại (chủ yếu là điện thoại Oppo)
+ (4) Thiết lập không giới hạn tiết kiệm pin"</string>
+    <string name="xiaomi_handle_answer_thirteen">"(1) Trước tiên, hãy bật một tay cầm bluetooth, kết nối bluetooth thông qua ứng dụng Trợ lý game Mực Biển và vào trò chơi, cài đặt ứng dụng
+ (2) Bật bluetooth của tay cầm thứ hai, kết nối bluetooth thông qua ứng dụng Trợ lý game Mực Biển, ứng dụng Trợ lý game Mực Biển sẽ nhận dạng kết nối bluetooth của tay cầm thứ hai, vào trò chơi và cài đặt ứng dụng
+ (3) Bây giờ bạn có thể sử dụng cùng lúc hai tay cầm."</string>
+    <string name="xiaomi_handle_answer_three">"(1) Cấu hình chính thức hiện tại tương thích với các trò chơi: Pubg, Liên Quân Mobile
+ (2) Cài đặt lại ứng dụng, xem có khôi phục được không
+ (3) Chuyển đổi phân thân game của điện thoại Xiaomi: Cài đặt điện thoại - Tính năng đặc trưng - Phân thân điện thoại - Cài đặt khác - Chuyển đổi phân thân"</string>
+    <string name="xiaomi_handle_answer_twelve">Chế độ điều khiển kép có nghĩa là vừa hỗ trợ các nút bấm trên tay cầm vừa hỗ trợ cả chạm màn hình, hai thao tác này có thể cùng tồn tại mà không xung đột với nhau</string>
+    <string name="xiaomi_handle_answer_two">"(1) Cài đặt tùy chọn pin: Nhấn ngắn vào [Trợ lý trò chơi Molisa] - Thông tin ứng dụng - Chính sách tiết kiệm pin - Không giới hạn
+ (2) Thêm [Trợ lý trò chơi Molisa] vào danh sách ứng dụng trắng"</string>
+    <string name="xiaomi_handle_question_eight">Nén súng không ổn định, phải làm gì?</string>
+    <string name="xiaomi_handle_question_eleven">Khi ném lựu đạn, góc nhìn hướng xuống, phải làm gì?</string>
+    <string name="xiaomi_handle_question_five">Không thể kích hoạt theo các bước, làm thế nào để giải quyết?</string>
+    <string name="xiaomi_handle_question_four">Không thể kết nối Bluetooth, phải làm gì?</string>
+    <string name="xiaomi_handle_question_fourteen">Hiện ra thông báo Do một ứng dụng nào đó che khuất giao diện yêu cầu quyền..., làm thế nào để giải quyết?</string>
+    <string name="xiaomi_handle_question_nine">Một chạm liên kết/một chạm mua hàng trong King of Glory không có tác dụng?</string>
+    <string name="xiaomi_handle_question_one">Không thể chơi game, các phím bấm bị mất tác dụng, làm thế nào để giải quyết?</string>
+    <string name="xiaomi_handle_question_seven">Không thể nén súng, phải làm gì?</string>
+    <string name="xiaomi_handle_question_six">Làm thế nào để điều chỉnh cấu hình?</string>
+    <string name="xiaomi_handle_question_ten">Cửa sổ nổi và cấu hình bị mất biến mất, phải làm gì?</string>
+    <string name="xiaomi_handle_question_thirteen">Làm thế nào để sử dụng đồng thời hai tay cầm?</string>
+    <string name="xiaomi_handle_question_three">Trò chơi không có cấu hình chính thức, làm thế nào để giải quyết?</string>
+    <string name="xiaomi_handle_question_twelve">Chế độ điều khiển kép có nghĩa là gì?</string>
+    <string name="xiaomi_handle_question_two">Trong quá trình chơi game, bị rơi khỏi trạng thái kích hoạt, làm thế nào để giải quyết?</string>
+    <string name="xinshouzhiyin">Hướng dẫn cho người mới bắt đầu</string>
+    <string name="yaqiang">Tham số nén súng</string>
+    <string name="yaqiang_ak">AK</string>
+    <string name="yaqiang_down">Nằm sấp</string>
+    <string name="yaqiang_f1_hint">Phím vũ khí + F1</string>
+    <string name="yaqiang_f2_hint">Phím vũ khí + F2</string>
+    <string name="yaqiang_f3_hint">Phím vũ khí + F3</string>
+    <string name="yaqiang_function_introduce">Tham số nén súng: Phạm vi nén súng là 0 ~ 100, số liệu nén súng càng cao thì hiệu quả nén súng càng mạnh.</string>
+    <string name="yaqiang_middle">Blọi xuống</string>
+    <string name="yaqiang_new_introduction">Giới thiệu chức năng nhận dạng đứng-blọi-nằm sấp nén súng:</string>
+    <string name="yaqiang_new_introduction_step_one">"1. Cài đặt phím tư thế: Ba tư thế mặc định là 'Đứng phím cách', 'Blọi phím C', 'Nằm sấp phím Z', người dùng cũng có thể tự tùy chỉnh theo cấu hình của mình, nhấp vào 'Xóa' để xuất hiện dấu hỏi, sau đó nhấn phím trên bàn phím để thêm lại;"</string>
+    <string name="yaqiang_new_introduction_step_three">3. Sau khi kích hoạt chức năng nén súng bằng cách nhấn 1/2 + F1/F2/F3, nhấn phím đứng, blọi, nằm sấp sẽ nhận dạng được các thông số nén súng tương ứng, đạt được hiệu quả nén súng khác nhau.</string>
+    <string name="yaqiang_new_introduction_step_two">2. Đứng, blọi, nằm sấp tương ứng với các thông số nén súng khác nhau, người dùng có thể điều chỉnh 9 thông số nén súng này theo tình huống thực tế;</string>
+    <string name="yaqiang_new_introduction_title">Nén súng có thể tự động nhận dạng tư thế bắn đứng, blọi, nằm sấp, và sử dụng các thông số nén súng tương ứng với từng tư thế</string>
+    <string name="yaqiang_params_title">Cài đặt tham số nén súng</string>
+    <string name="yaqiang_rifle">Súng trường</string>
+    <string name="yaqiang_submachine_gun">Súng tiểu liên</string>
+    <string name="yaqiang_up">Đứng</string>
+    <string name="yaqiangfudu">Mức độ kiểm soát recoil</string>
+    <string name="yaqiangmodel">Chế độ kiểm soát recoil</string>
+    <string name="zhuwuqi">Nút vũ khí chính</string>
+    <string name="zhuwuqi_function_introduce">Phím vũ khí chính: Di chuyển phím này đến phạm vi phím vũ khí chính 1 trong túi, lúc này biểu tượng phím sẽ chuyển sang màu đỏ, nhấn 1 + (F1 Súng tiểu liên, F2 Súng trường, F3 AKM) sẽ kích hoạt hiệu ứng bóp cò, mức bóp cò sẽ thay đổi theo giá trị bạn điều chỉnh.</string>
+</resources>

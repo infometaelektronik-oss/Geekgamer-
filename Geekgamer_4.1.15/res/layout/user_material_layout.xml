@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/pressgun_force_bg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textColor="#feffff" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:text="User material manager" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+            <CheckBox android:textColor="#feffff" android:layout_gravity="center_vertical" android:id="@id/cb_user_material_weapon_0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:text="主武器" android:drawablePadding="@dimen/check_box_icon_padding" android:drawableStart="@drawable/my_checkbox" android:layout_marginStart="20.0dp" style="@style/simple_checkbox" />
+            <CheckBox android:textColor="#feffff" android:layout_gravity="center_vertical" android:id="@id/cb_user_material_weapon_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:text="副武器" android:drawablePadding="@dimen/check_box_icon_padding" android:drawableStart="@drawable/my_checkbox" android:layout_marginStart="20.0dp" style="@style/simple_checkbox" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="32.0dp" android:layout_marginStart="6.0dp">
+            <TextView android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Weapon name: " />
+            <EditText android:enabled="true" android:textSize="12.0sp" android:textColor="@android:color/background_light" android:textColorHint="@color/light_dark" android:gravity="center" android:id="@id/et_user_material_weapon" android:background="@drawable/edit_drawable" android:layout_width="wrap_content" android:layout_height="match_parent" android:hint="input weapon name" android:singleLine="true" />
+        </LinearLayout>
+        <RelativeLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="300.0dp" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                <TextView android:textSize="@dimen/ai_view_text_size" android:textColor="#feffff" android:gravity="center" android:id="@id/tv_user_material_close" android:background="@drawable/pressgun_bt_bg" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/close" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" />
+                <TextView android:textSize="@dimen/ai_view_text_size" android:textColor="#feffff" android:gravity="center" android:id="@id/tv_user_material_apply" android:background="@drawable/pressgun_bt_bg" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/apply" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" android:layout_marginStart="40.0dp" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

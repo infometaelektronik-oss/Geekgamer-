@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/view_key_map_edit_0" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_km_menu_root" android:tag="ll_km_menu_root" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:id="@id/ll_menu" android:background="@drawable/k_bg_keymap_menu" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="250.0dp" android:layout_height="55.0dp">
+            <TextView android:textSize="12.0dp" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/c_cancel" android:drawableTop="@drawable/k_ic_cancel" />
+            <TextView android:textSize="12.0dp" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_arg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:text="@string/c_argument" android:drawableTop="@drawable/k_ic_arg" />
+            <TextView android:textSize="12.0dp" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_save_as" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:text="@string/c_save_as" android:drawableTop="@drawable/k_ic_save_as" />
+            <TextView android:textSize="12.0dp" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_save" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:text="@string/c_save" android:drawableTop="@drawable/k_ic_save" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_lib" android:background="@drawable/k_bg_keymap_lib" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_key" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" app:spanCount="6" />
+            <LinearLayout android:gravity="center_horizontal" android:id="@id/ll_page" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/iv_pre" android:padding="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/k_ic_pre" />
+                <TextView android:textSize="10.0dp" android:textColor="#ffffff" android:id="@id/tv_page" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:layout_marginTop="2.0dp" android:layout_marginRight="40.0dp" android:text="1/1" />
+                <ImageView android:id="@id/iv_next" android:padding="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/k_ic_next" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_show_lib" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:src="@drawable/k_ic_km_up" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/ll_km_menu_del" android:background="@drawable/k_bg_keymap_del" android:visibility="gone" android:layout_width="80.0dp" android:layout_height="55.0dp">
+        <TextView android:textSize="12.0dp" android:textColor="#ffffff" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" android:text="@string/c_delete" android:drawableTop="@drawable/k_ic_del" />
+    </LinearLayout>
+</FrameLayout>

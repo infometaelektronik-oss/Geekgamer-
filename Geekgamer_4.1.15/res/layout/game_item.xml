@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@android:color/transparent" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp">
+        <ImageView android:id="@id/game_icon" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_centerVertical="true" />
+        <TextView android:textSize="16.0sp" android:textColor="@android:color/background_light" android:id="@id/tv_gamename" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="13.0dp" android:layout_toEndOf="@id/game_icon" />
+        <Button android:enabled="true" android:textSize="11.0sp" android:textColor="@android:color/background_light" android:id="@id/bt_game_item" android:background="@drawable/normal_loading_game_item_bg" android:focusable="true" android:clickable="true" android:layout_width="60.0dp" android:layout_height="36.0dp" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</RelativeLayout>

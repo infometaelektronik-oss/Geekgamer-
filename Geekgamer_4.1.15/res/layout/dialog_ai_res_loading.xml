@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:tag="layout/dialog_ai_res_loading_0" android:background="@drawable/bg_dialog" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_logo" android:layout_width="70.0dp" android:layout_height="70.0dp" android:layout_marginLeft="50.0dp" android:layout_marginTop="23.0dp" android:layout_marginRight="50.0dp" android:src="@mipmap/ic_device_default" />
+    <TextView android:textSize="12.0sp" android:textColor="#ff101010" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/m_mode_switching" />
+    <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginTop="20.0dp" android:layout_marginBottom="20.0dp" android:indeterminate="true" app:indicatorColor="@color/color_zhu" app:indicatorSize="30.0dp" />
+</LinearLayout>

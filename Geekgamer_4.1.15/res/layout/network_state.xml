@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:textColor="@android:color/background_dark" android:id="@id/retryButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/footer_retry" style="@style/Widget.AppCompat.Button.Colored" />
+    <ProgressBar android:id="@id/progress" android:layout_width="match_parent" android:layout_height="wrap_content" style="?android:progressBarStyle" />
+    <TextView android:textColor="@android:color/background_dark" android:id="@id/errorMsg" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

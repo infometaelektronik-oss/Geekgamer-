@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="ring" android:thicknessRatio="2.0" android:useLevel="false" android:innerRadius="0.0dp">
+            <solid android:color="#4dd6ff" />
+            <size android:height="18.0dp" android:width="18.0dp" />
+        </shape>
+    </item>
+</selector>

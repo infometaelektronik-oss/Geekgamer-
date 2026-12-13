@@ -1,0 +1,1901 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="AK47">AK47</string>
+    <string name="AK47_function_introduce">AKM:壓槍幅度範圍為0~100，壓槍幅度數值越高，壓槍效果越強，遊戲中按1（主武器）+F3或者2（副武器）+F3開啟AKM槍壓槍效果。</string>
+    <string name="Check_type">檢測版本</string>
+    <string name="Config_File_No_Exists">配置文件不存在</string>
+    <string name="Config_activing">配置寫入中…</string>
+    <string name="Config_no_selected">配置沒選中</string>
+    <string name="Config_point_too_many">配置點過多</string>
+    <string name="Config_write_exception">寫入配置異常</string>
+    <string name="Config_write_fail">寫入配置失敗,原因可能配置點過多或者藍牙沒連接</string>
+    <string name="Config_write_over">寫入配置成功</string>
+    <string name="Configid_was_Morethan">用戶配置數量用完</string>
+    <string name="Configname_is_exit">配置文件名已經存在</string>
+    <string name="Equipment_name">設備名稱</string>
+    <string name="Equipment_type">設備型號</string>
+    <string name="FPS">FPS</string>
+    <string name="Foreground_service_waring">遊戲中請勿關閉此服務</string>
+    <string name="It_is">當前為</string>
+    <string name="JL_OTA_CHECK">OTA校驗中</string>
+    <string name="JL_OTA_UPDATING">OTA升級中</string>
+    <string name="LG_about_phone_open_developer">&lt;span style=color:red>點擊軟件信息,連續點擊內部版本號10次&lt;/span>，直至系統彈出提示“您已經是開發人員!”</string>
+    <string name="Left_mouse_button_casting">鼠標左鍵施法</string>
+    <string name="MCU_update">是否升級新MCU</string>
+    <string name="MCU_update_failed">MCU升級失敗</string>
+    <string name="My_Config">我的配置</string>
+    <string name="OTA_update">檢測到新固件，是否升級</string>
+    <string name="OTA_update_failed">OTA升級失敗</string>
+    <string name="Official_Config">官方配置</string>
+    <string name="Official_Config_cannot_commit">官方配置不允許提交</string>
+    <string name="Open_the_game_please">請打開遊戲</string>
+    <string name="Perspective_mode">視角模式</string>
+    <string name="Save_as_configuration">將配置另存為</string>
+    <string name="Save_configuration">保存配置</string>
+    <string name="Screen_Projection_Setting">投屏設置</string>
+    <string name="Toped">已經置頂</string>
+    <string name="UsbModeNotSupport">有線模式，不支持該操作</string>
+    <string name="VerListNoDowned">版本列表未下載，請確保設備網絡正常</string>
+    <string name="WASD_properties">WASD屬性</string>
+    <string name="a_8s_reboot">請長按8秒重置設備後再試!</string>
+    <string name="a_activation_recognition">系統識別</string>
+    <string name="a_allow_background">允許完全後台行為</string>
+    <string name="a_allow_background_tip">不限制該應用在後台的運行，但會導致耗電量增加。</string>
+    <string name="a_application_information">應用信息</string>
+    <string name="a_ble_disconnect">藍牙斷開</string>
+    <string name="a_click_add">請按下按鍵添加</string>
+    <string name="a_click_up_desc">"模擬人手點擊屏幕，抬起按鍵瞬間點擊一次，不支持長按；
+一般與‘單次點擊’搭配使用，用於設置兩個相同按鍵，不會相互衝突。"</string>
+    <string name="a_clicks_desc">模擬人手連續點擊屏幕</string>
+    <string name="a_connecting">連接中...</string>
+    <string name="a_down_desc">按下按鍵觸發一系列動作的功能，一個宏最多支持16個子動作</string>
+    <string name="a_download">下載中</string>
+    <string name="a_download_failure">下載失敗</string>
+    <string name="a_download_success">下載完成</string>
+    <string name="a_downup_desc">鬆開按鍵觸發一系列動作的功能，一個宏最多支持16個子動作</string>
+    <string name="a_fire_desc">用於吃雞類游戲的開火鍵，支持設置連點</string>
+    <string name="a_floating_window">懸浮窗權限</string>
+    <string name="a_floating_window_tip">此權限允許應用在其他應用上層顯示，可能會影響其他應用的顯示</string>
+    <string name="a_getotafile_failure">獲取固件失敗</string>
+    <string name="a_import_record">導入錄製宏</string>
+    <string name="a_keyimport_macro">鍵導入宏</string>
+    <string name="a_location_information">位置信息</string>
+    <string name="a_location_information_tip">用於提供基於地理位置的功能或服務</string>
+    <string name="a_long_click_desc">模擬人手點擊屏幕，支持按鍵長按</string>
+    <string name="a_look_over">查看</string>
+    <string name="a_moment_tips">請稍候</string>
+    <string name="a_name">名稱</string>
+    <string name="a_noinput_combo">未輸入連招,請點擊取消</string>
+    <string name="a_noota_file">無升級固件</string>
+    <string name="a_norecord_macro">無錄製宏</string>
+    <string name="a_permission_request">權限請求</string>
+    <string name="a_permission_request_subtitle">墨魚游戲助手需要使用以下權限，請開啟</string>
+    <string name="a_presson_desc">按住按鍵循環觸發一系列動作的功能，一個宏最多支持16個子動作</string>
+    <string name="a_quick_view_app">快速查看應用詳細信息</string>
+    <string name="a_rechoose_config">請重新選擇配置</string>
+    <string name="a_record_time">錄製時間</string>
+    <string name="a_screen_recognition">錄屏識別</string>
+    <string name="a_sight_desc">用於吃雞類游戲的開鏡鍵，按下可以開啟壓槍</string>
+    <string name="a_start_upgrade">開始升級</string>
+    <string name="a_stop_gun_desc">用於暫停壓槍效果，適用於吃雞類換子彈鍵，切雷鍵等</string>
+    <string name="a_the_model_no_activate">錄屏模式無需激活</string>
+    <string name="a_to_turn_on">去開啟</string>
+    <string name="a_turn_desc">依次按下按鍵觸發一系列動作的功能，一個宏最多支持16個子動作</string>
+    <string name="a_turned_on">已開啟</string>
+    <string name="a_upgrade_cancel">升級取消</string>
+    <string name="a_upgrade_cancel_retry">固件升級取消,請重試!</string>
+    <string name="a_upgrade_failed">升級失敗</string>
+    <string name="a_upgrade_failed_connect">固件升級失敗,請連接藍牙後重試!</string>
+    <string name="a_upgrade_failed_retry">固件升級失敗,請重試!</string>
+    <string name="a_upgrade_success">升級成功!</string>
+    <string name="a_upgrade_success_reboot">固件升級成功,請重啟設備使用.</string>
+    <string name="a_upgrading">升級中...</string>
+    <string name="a_usage_access">使用情況訪問權限</string>
+    <string name="a_usage_access_tip">此權限允許應用跟踪其他應用使用行為和使用頻率，以及運營商、語言設置及其他詳細信息</string>
+    <string name="abc_action_bar_home_description">瀏覽首頁</string>
+    <string name="abc_action_bar_up_description">向上瀏覽</string>
+    <string name="abc_action_menu_overflow_description">更多選項</string>
+    <string name="abc_action_mode_done">完成</string>
+    <string name="abc_activity_chooser_view_see_all">查看全部</string>
+    <string name="abc_activitychooserview_choose_application">選擇應用程式</string>
+    <string name="abc_capital_off">關閉</string>
+    <string name="abc_capital_on">開啟</string>
+    <string name="abc_menu_alt_shortcut_label">Alt +</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl +</string>
+    <string name="abc_menu_delete_shortcut_label">Delete 鍵</string>
+    <string name="abc_menu_enter_shortcut_label">Enter 鍵</string>
+    <string name="abc_menu_function_shortcut_label">Fn +</string>
+    <string name="abc_menu_meta_shortcut_label">Meta +</string>
+    <string name="abc_menu_shift_shortcut_label">Shift +</string>
+    <string name="abc_menu_space_shortcut_label">空格鍵</string>
+    <string name="abc_menu_sym_shortcut_label">Sym +</string>
+    <string name="abc_prepend_shortcut_label">Menu +</string>
+    <string name="abc_search_hint">搜尋…</string>
+    <string name="abc_searchview_description_clear">清除查詢</string>
+    <string name="abc_searchview_description_query">搜尋查詢</string>
+    <string name="abc_searchview_description_search">搜尋</string>
+    <string name="abc_searchview_description_submit">提交查詢</string>
+    <string name="abc_searchview_description_voice">語音搜尋</string>
+    <string name="abc_shareactionprovider_share_with">分享對象</string>
+    <string name="abc_shareactionprovider_share_with_application">與「%s」分享</string>
+    <string name="abc_toolbar_collapse_description">收合</string>
+    <string name="about">關於</string>
+    <string name="about_phone_open_developer">&lt;span style=color:red>請到系統設置找到版本號,連續點擊版本號10次&lt;/span>，直至系統彈出提示“您現在已處於開發者模式”</string>
+    <string name="aboutgeekgamer">關於智遊精靈</string>
+    <string name="accessories_bar">配件欄</string>
+    <string name="activate_method_tips">"1、有線激活需要使用數據線連接激活端口和手機激活；
+ 2、無線激活是安卓11及以上系統專用激活方式，通過輸入配對碼進行激活，需要連接WiFi熱點。"</string>
+    <string name="activate_port">激活端口:</string>
+    <string name="activate_port_tips">"本功能只針對選擇無線激活的用戶，在激活完成後還提示未激活，請手動輸入端口號
+ 提示：端口號在系統設置的【開發者選項】-【無線調試】頁面的【IP地址和端口】項下方“:”後面的5位數字"</string>
+    <string name="activate_process">激活流程</string>
+    <string name="activate_step_five">5、如果沒彈出激活成功,請拔插數據線</string>
+    <string name="activate_step_four">4、等待6秒,App會彈窗提示\"激活成功\"</string>
+    <string name="activate_step_one">1、建議使用原裝數據線連接激活端口</string>
+    <string name="activate_step_one_ah">1、將數據線與轉接頭、和手柄如圖連接（保證手柄電量充足）</string>
+    <string name="activate_step_one_aobing">1、按住手柄&lt;span style=color:red>BACK&lt;/span>鍵,並連接手柄電源線,手柄進入&lt;span style=color:red>激活模式&lt;/span>(若當前已連接電源線,需要拔出電源線,再按住&lt;span style=color:red>BACK&lt;/span>鍵後連接手柄電源線)</string>
+    <string name="activate_step_one_th15">1、將激活線與電源、手機和手柄如圖連接：&lt;br /> - a.激活線的USB頭連接電源&lt;br /> - b.激活線的micro/Type-c頭接入手柄&lt;br /> - c.激活線的micro/Type-c頭接入手機</string>
+    <string name="activate_step_three">3、當手機彈出\"允許USB調試\"提示,選中一律允許這台計算機進行調試,點擊確定</string>
+    <string name="activate_step_two">2、當手機彈出USB連接方式時,選擇&lt;span style=color:red>傳輸文件&lt;/span></string>
+    <string name="activate_step_two_huawei">2、當手機彈出USB連接方式時,選擇&lt;span style=color:red>僅充電&lt;/span></string>
+    <string name="activate_wz_mapping_mode_step_five">5、等待6–10秒，App會彈窗提示激活成功”（如果沒彈出激活成功，請拔插數據線）</string>
+    <string name="activate_wz_mapping_mode_step_four">4、當手機彈出“允許USB調試”提示，勾選“一律允許這台計算機進行調試”，點擊確定</string>
+    <string name="activate_wz_mapping_mode_step_one">1、按下鍵盤Ctrl+F3，王座進入映射模式後連接藍牙，在首頁【點擊激活】進入激活嚮導（若已是映射模式，請直接從第二步開始）</string>
+    <string name="activate_wz_mapping_mode_step_three">3、當手機彈出USB連接方式時，選擇&lt;span style=color:red>傳輸文件&lt;/span></string>
+    <string name="activate_wz_mapping_mode_step_three_hw">3、當手機彈出USB連接方式時，選擇&lt;span style=color:red>僅充電&lt;/span></string>
+    <string name="activate_wz_mapping_mode_step_two">2、通過原裝數據線連接手機和激活端口，如圖：</string>
+    <string name="activate_wz_step_four">4、等待6–10秒，App會彈窗提示“激活成功”（如果沒彈出激活成功，請拔插數據線）</string>
+    <string name="activate_wz_step_one">1、通過原裝數據線連接鍵鼠口和手機，如圖：</string>
+    <string name="activate_wz_step_three">3、當手機彈出“允許USB調試”提示，勾選“一律允許這台計算機進行調試”，點擊確定</string>
+    <string name="activate_wz_step_two">2、當手機彈出USB連接方式時，選擇&lt;span style=color:red>傳輸文件&lt;/span></string>
+    <string name="activate_wz_step_two_hw">2、當手機彈出USB連接方式時，選擇&lt;span style=color:red>僅充電&lt;/span></string>
+    <string name="activated">已激活</string>
+    <string name="activated_tip">注:重啟手機後需要重新激活</string>
+    <string name="activation_pager">激活頁面</string>
+    <string name="activator_failed">激活失敗</string>
+    <string name="activator_successed">激活成功</string>
+    <string name="active">應用</string>
+    <string name="active_config">應用配置</string>
+    <string name="activing">激活中…</string>
+    <string name="ad_game_download_tips">"    遠征2暫未安裝，是否現在下載安裝？ 
+    注：建議在Wifi環境下下載！"</string>
+    <string name="ad_game_download_title">遠征2下載</string>
+    <string name="ad_jump">跳過</string>
+    <string name="adaptive_projection">適配紅魔/一加/黑鯊投屏按鍵無效</string>
+    <string name="add">添加</string>
+    <string name="add_as">添加為</string>
+    <string name="add_config">添加配置</string>
+    <string name="add_key_tips">請按下按鍵進行添加</string>
+    <string name="add_wasd">添加為WASD</string>
+    <string name="added">已添加</string>
+    <string name="addgame">添加遊戲</string>
+    <string name="ai_click">連點</string>
+    <string name="ai_click_adjust_tips">請開啟連點功能後進行調節</string>
+    <string name="ai_click_title">連點</string>
+    <string name="ai_notice">智能壓槍須知</string>
+    <string name="ai_peijian_switch_tips">關閉【配件識別】將不再識別槍械配件信息！包括槍口、握把、槍托配備信息</string>
+    <string name="ai_probe_sight">探頭開鏡識別</string>
+    <string name="ai_probe_sight_tips">需要在遊戲設置中開啟【探頭自動開鏡】</string>
+    <string name="ai_probe_sight_tips_title">探頭開鏡識別說明</string>
+    <string name="ai_quick_sight">準鏡識別</string>
+    <string name="ai_sight_switch_tips">關閉【倍鏡識別】將不再識別槍械倍鏡信息！</string>
+    <string name="ai_sights_vibration">倍鏡識別震動</string>
+    <string name="ai_touch_area">觸摸下壓區</string>
+    <string name="ai_touch_rect_ad_tips">"觸摸下壓區域說明：
+ 默認為右半屏，手柄按鍵開火時，手指在區域內觸屏能夠產生下壓的動作。請根據操作習慣調整該區域。"</string>
+    <string name="ai_weapon_param">參數選擇</string>
+    <string name="ai_weapon_param_1">壓槍參數1</string>
+    <string name="ai_weapon_param_2">壓槍參數2</string>
+    <string name="ai_weapon_param_3">壓槍參數3</string>
+    <string name="ai_weapon_param_tip_1">按武器鍵+F1</string>
+    <string name="ai_weapon_param_tip_2">按武器鍵+F2</string>
+    <string name="ai_weapon_param_tip_3">按武器鍵+F3</string>
+    <string name="aigun_active_prompt_content">    智能壓槍功能需要先激活，檢測到未激活，是否前往激活？</string>
+    <string name="aigun_active_title">智能壓槍激活</string>
+    <string name="aigun_go_active">去激活</string>
+    <string name="aigun_gun_left_probe">左探頭</string>
+    <string name="aigun_gun_no_bullet">未裝彈</string>
+    <string name="aigun_gun_rect1">槍械1</string>
+    <string name="aigun_gun_rect2">槍械2</string>
+    <string name="aigun_gun_rect_size">識別框大小</string>
+    <string name="aigun_gun_right_probe">右探頭</string>
+    <string name="aigun_identify_prompt">"請完成以下設置：
+ 1、請分別拖動識別框至對應的遊戲圖標，識別框請勿重疊
+ 2、請恢復對應遊戲圖標大小及透明度為100%，並確保不被其它圖標遮擋"</string>
+    <string name="aigun_identify_size_scale_prompt">"圖標大小校準：
+ 1、此步驟前請先完成武器、配件框選操作
+ 2、請拾取武器放置主武器位置（建議M416）
+ 3、請為主武器配備任意握把
+ 4、配件大小校準前需要打開背包
+ 5、校準完成後退出即可"</string>
+    <string name="aigun_no_modify">無修改</string>
+    <string name="aigun_nolooger_prompt">不再提示</string>
+    <string name="aigun_peijian_identify_switch">配件識別</string>
+    <string name="aigun_prompt_content" formatted="false">" 1. 遊戲全局靈敏度默認設置為［中］或［30%］靈敏度
+ 2. 恢復遊戲默認鍵位：遊戲設置->操作設置->選擇第三種模式->自定義佈局->重置鍵位（槍械框、蹲趴鍵透明度、大小務必為默認100%）
+ 3. 支持配件識別：打開背包關閉後快速識別槍械配件
+ 4. 壓槍幅度不准情況下可按下“~鍵+W增大/S減小”進行參數修改
+ 5. ~鍵+F1可開啟智能壓槍/顯示/隱藏參數框
+ 6. ~鍵+F2打開智能編輯框，~鍵+F3顯示/隱藏懸浮頁面
+ 7. 建議在開始遊戲後開啟智能壓槍功能
+ 8. 若遊戲過程中出現識別異常，請在懸浮窗中關閉後重開智能壓槍功能 "</string>
+    <string name="aigun_prompt_title">智能壓槍設置提示</string>
+    <string name="aigun_range_reset0">重置壓槍參數</string>
+    <string name="aigun_range_reset1">重置</string>
+    <string name="aigun_range_reset_prompt">重置後智能壓槍參數將全部恢復默認，請謹慎點擊</string>
+    <string name="aigun_sensitivity_30">30%</string>
+    <string name="aigun_sensitivity_m">中</string>
+    <string name="aigun_sight_ad_down">63下</string>
+    <string name="aigun_sight_ad_up">63上</string>
+    <string name="aigun_sight_identify_switch">倍鏡識別</string>
+    <string name="aigun_sight_opt_invalid">倍鏡識別開啟，操作無效</string>
+    <string name="aigun_sights_ad_tips">"1. 請先打開背包，進入背包校準，先將右側“子彈”物品框對準遊戲物品框；
+ 2. 選擇下面需要框選校準的內容，框1對准上方槍械配件，框2對準下方槍械配件，並保存。框選請參考下圖："</string>
+    <string name="aigun_sights_ad_warning">注：背包識別正常用戶請點“取消”直接退出該頁面</string>
+    <string name="aigun_size_calibration"><u>大小校準</u></string>
+    <string name="aigun_touch_adjust"><u>觸摸下壓區域自定義</u></string>
+    <string name="allow">允許</string>
+    <string name="allow_floatview_on_setting">"允許在“設置”上重疊顯示
+ Allow screen overlays on Settings"</string>
+    <string name="already_owned">已擁有</string>
+    <string name="android_s_ai_weapon_tip">Android12適配中…</string>
+    <string name="answer1">"1.直玩模式不支持MTK的手機處理器 ,確認手機處理器型號不是MTK
+ 2.打開APP檢測藍牙連接正常
+ 3.查看 新手指引—>遊戲界面設置, 根據 嚮導設置遊戲
+ 4.屏幕是否翻轉
+ 5.確認遊戲界面和映射圖標是否對齊,如果沒對齊，需準確調整按鍵位置。"</string>
+    <string name="answer2">"若更換武器或者調整壓槍參數，需要重新再次激活壓槍效果。 
+ 1+F1:主武器+打開壓槍（衝鋒槍壓槍）
+ 1+F2:主武器+打開壓槍（步槍壓槍）
+ 1+F3:主武器+打開壓槍（AK壓槍）
+ 1+ESC:主武器+關閉壓槍
+ 2+F1:副武器+打開壓槍（衝鋒槍壓槍）
+ 2+F2:副武器+打開壓槍（步槍壓槍）
+ 2+F3:副武器+打開壓槍（AK壓槍）
+ 2+ESC:副武器+關閉壓槍"</string>
+    <string name="answer3">點擊鼠標中鍵可呼出鼠標，同樣操作可取消指針（呼出指針後，鍵盤會失效，取消可恢復）</string>
+    <string name="answer4">按下ctrl+X即可</string>
+    <string name="answer5">將游戲內設置“載具模式”為第二種</string>
+    <string name="answer6">不開鏡開槍，點擊R鍵可取消壓槍效果，開鏡自動恢復壓槍效果</string>
+    <string name="answer8">"由於遊戲適配問題，部分機型開車與不開車時的輪盤位置不一致，導致開車時右偏現象，解決辦法如下：
+ 1、進入遊戲後，在訓練場駕駛車輛，編輯智遊精靈配置，挪動WASD鍵位置於開車輪盤相同
+ 2、打開遊戲設置—自定義佈局—將輪盤位置往左微調到與映射的WASD鍵一致即可。"</string>
+    <string name="app_can_update">應用可更新</string>
+    <string name="app_deleted">應用已經刪除</string>
+    <string name="app_downloading">應用下載中…</string>
+    <string name="app_exit">退出應用</string>
+    <string name="app_name">智遊精靈</string>
+    <string name="app_name_beta">墨魚嚐鮮版</string>
+    <string name="app_name_debug">墨魚游戲助手⋅測試版</string>
+    <string name="app_name_global">墨魚游戲助手全球</string>
+    <string name="app_name_screen">墨魚</string>
+    <string name="app_name_trial">墨魚游戲助手體驗</string>
+    <string name="app_update">檢測到新版本</string>
+    <string name="app_updated">應用已最新</string>
+    <string name="app_version">App版本</string>
+    <string name="apply">應用</string>
+    <string name="apply_success">應用成功</string>
+    <string name="appversionname">應用版本</string>
+    <string name="are_you_sure_exit_app">你確定退出應用嗎?</string>
+    <string name="auto_shoot_mode">自動連發模式</string>
+    <string name="auto_shoot_mode_hint">自動連發模式，不支持鼠標關聯 ！ ！</string>
+    <string name="back_pack_set">"1.請先打開背包;
+2.將右側子彈物品框對準遊戲物品框；
+3.打開需要框選的內容（倍鏡/配件），參考
+示例圖將標識為1和2的識別框分別對準上下
+武器的倍鏡/配件框，並保存。"</string>
+    <string name="back_to_app">返回應用</string>
+    <string name="banner_jump">跳過</string>
+    <string name="banner_not_tip">不再提示</string>
+    <string name="banner_open_game">打開遊戲</string>
+    <string name="banner_step_four">靈敏度設置</string>
+    <string name="banner_step_one">遊戲操作設置</string>
+    <string name="banner_step_three">載具設置</string>
+    <string name="banner_step_two">佈局重置設置</string>
+    <string name="banner_test">測試</string>
+    <string name="bind_email">郵箱綁定</string>
+    <string name="bind_phone">手機綁定</string>
+    <string name="blackshark_about_phone_open_developer">&lt;span style=color:red>[我的設備]->[全部參數]->連續點擊[JOYUI版本]10次&lt;/span>，直至系統彈出提示“您現在已處於開發者模式”</string>
+    <string name="bluetooth_cab_mode_tip">需要用數據線連上手機才可以暢玩</string>
+    <string name="bluetooth_mt_mode">藍牙有線模式</string>
+    <string name="bluetooth_rebond">藍牙重綁定</string>
+    <string name="boot_device_connect_timeout">連接超時,請到設備信息界麵點掃描設備升級</string>
+    <string name="boot_scan_timeout">掃描升級設備超時</string>
+    <string name="bottomsheet_action_expand_halfway">展開一半</string>
+    <string name="box_set">"1.請分別拖動識別框至對應的遊戲圖標，識別
+框請勿重疊
+2.請恢復對應遊戲圖標大小及透明度為
+100%，並確保不被其他圖標遮擋"</string>
+    <string name="buqiang">步槍</string>
+    <string name="buqiang_function_introduce">步槍:壓槍幅度範圍為0~100，壓槍幅度數值越高，壓槍效果越強，遊戲中按1（主武器1）+F2或者2（副武器）+F2開啟步槍壓槍效果。</string>
+    <string name="butt1">槍托1</string>
+    <string name="butt2">槍托2</string>
+    <string name="butt_qt">槍托</string>
+    <string name="butt_tsb">托腮板</string>
+    <string name="butt_zsqt">戰術</string>
+    <string name="buttstock">槍托</string>
+    <string name="c_WASD_radius">WASD半徑</string>
+    <string name="c_activation_methods">呼出方式</string>
+    <string name="c_add">添加</string>
+    <string name="c_ai_switch">壓槍開關</string>
+    <string name="c_ai_switch_tip">可用于開關壓槍功能，關閉狀態無壓槍效果</string>
+    <string name="c_all">全選</string>
+    <string name="c_alpha_too_low">按鍵透明度低於10%，可能影響使用。請調高透明度。</string>
+    <string name="c_android_mode">HID模式</string>
+    <string name="c_android_mode_desc">適用于原生手柄，模擬器，兼容性好</string>
+    <string name="c_apply">應用</string>
+    <string name="c_apply_save">應用&amp;保存</string>
+    <string name="c_argument">參數</string>
+    <string name="c_arrow_key">方向鍵</string>
+    <string name="c_auto_press_gun">自動壓槍</string>
+    <string name="c_basic_macro">基礎宏</string>
+    <string name="c_bind_keys">綁定按鍵：</string>
+    <string name="c_binding_rocker">關聯搖杆</string>
+    <string name="c_binding_rocker_desc">用于王者等MOBA類遊戲的指向性技能，設置按鍵關聯搖杆後，按住按鍵同時移動搖杆，可以控制技能釋放的方向；支持關聯左搖杆或右搖杆</string>
+    <string name="c_binding_rocker_desc1">用于王者等MOBA類遊戲的指向性技能</string>
+    <string name="c_cancel">取消</string>
+    <string name="c_cancel_skill">取消技能</string>
+    <string name="c_cannot_add">此按鍵不能再添加</string>
+    <string name="c_cannot_same">綁定按鍵不支持相同按鍵</string>
+    <string name="c_cannot_same_bind">不能和指針綁定鍵相同</string>
+    <string name="c_cannot_same_btn">不支持相同按鍵</string>
+    <string name="c_cannot_same_stop">終止鍵不支持相同按鍵</string>
+    <string name="c_center_radius">歸中半徑</string>
+    <string name="c_click_button">點擊按鍵</string>
+    <string name="c_click_desc">模擬人手點擊屏幕</string>
+    <string name="c_clicks_speed">連點速度</string>
+    <string name="c_clicks_switch_tip">用于開啓或關閉按鍵的連點功能，可以是普通連點按鍵或開火鍵的連點效果，關閉狀態爲普通點擊</string>
+    <string name="c_clicks_tip">按住按鍵後相當于手指連續點擊屏幕</string>
+    <string name="c_clicks_vibration">跟隨連點</string>
+    <string name="c_clicks_vibration_tip">用于觸發震動功能的按鍵，手柄的震動反饋會隨著按鍵的連續點擊速度而變化</string>
+    <string name="c_close">關閉</string>
+    <string name="c_combo">連招</string>
+    <string name="c_combo_input_help">"組合鍵支持多種觸發方式：
+同時按下A、B觸發組合鍵A+B時
+按鍵均觸發：A、B、A+B三個映射點會同時響應。
+單按鍵不觸發：只響應A+B一個組合鍵映射點。
+按鍵2不觸發：只響應A、A+B組合鍵兩個映射點。
+按鍵1不觸發：只響應B、A+B組合鍵兩個映射點(可參考基礎宏功能說明)"</string>
+    <string name="c_combo_use_desc">技能映射框可以幫助您後續快速且精准的添加或導入宏定義配置，請按住並拖動技能框與對應遊戲圖標對齊。</string>
+    <string name="c_config_cloud">雲端配置</string>
+    <string name="c_config_gun_warn">注意：智能壓槍參數暫不支持多套，導入會直接覆蓋原參數</string>
+    <string name="c_config_import">導入</string>
+    <string name="c_config_local">本地配置</string>
+    <string name="c_config_share">配置分享</string>
+    <string name="c_configuration_information">配置信息</string>
+    <string name="c_configuration_instructions">配置說明</string>
+    <string name="c_confirm">確定</string>
+    <string name="c_continuous_key">連點按鍵</string>
+    <string name="c_continuous_switch">連點開關</string>
+    <string name="c_copy">複制</string>
+    <string name="c_create">新建</string>
+    <string name="c_current_duration">當前動作持續時間</string>
+    <string name="c_cycles">循環次數</string>
+    <string name="c_default_config">默認配置</string>
+    <string name="c_default_stand_squat">默認站蹲趴鍵</string>
+    <string name="c_delay_response">延遲響應</string>
+    <string name="c_delay_seconds">延遲秒數</string>
+    <string name="c_delay_time">延時響應</string>
+    <string name="c_delete">刪除</string>
+    <string name="c_delete_config">確定刪除該配置嗎？</string>
+    <string name="c_delete_config_tip">刪除該配置後將無法使用該配置</string>
+    <string name="c_direct_mode">藍牙安卓直玩模式</string>
+    <string name="c_direct_mode_desc">通過app按鍵映射,給原生不支持手柄的遊戲使用</string>
+    <string name="c_direction_key">方向鍵</string>
+    <string name="c_dock_click_tip">模擬人手點擊屏幕，支持按鍵長按</string>
+    <string name="c_dock_lift_click">擡起點擊</string>
+    <string name="c_dock_macro_desc">按下按鍵觸發壹系列動作的功能，壹個宏最多支持16個子動作</string>
+    <string name="c_dock_press">持續長按</string>
+    <string name="c_dock_quick_clicks">快速連點</string>
+    <string name="c_dock_rocker_tip">用控制人物走位，需要與遊戲輪盤對齊</string>
+    <string name="c_dock_roller_tip">通過鼠標上下滾動，達到上下滑動的效果</string>
+    <string name="c_dock_single_click">單次點擊</string>
+    <string name="c_dock_vision_tip">用于吃雞類遊戲控制人物視角</string>
+    <string name="c_down">向下</string>
+    <string name="c_down_up_desc">按下和抬起按鍵瞬間各點擊一次屏幕，適用於頁面的開關，戰績查看等</string>
+    <string name="c_down_vibration">按下震動</string>
+    <string name="c_down_vibration_tip">用于觸發震動功能的按鍵，不論是長按或者短按按鍵，手柄都只會進行壹次震動反饋</string>
+    <string name="c_download">下載</string>
+    <string name="c_download_cloud">下載雲端配置</string>
+    <string name="c_download_cover_same">注意下載相同配置會覆蓋</string>
+    <string name="c_download_gun_refresh">參數已更新,請重開智能壓槍</string>
+    <string name="c_edit">編輯</string>
+    <string name="c_edit_macro">編輯宏</string>
+    <string name="c_end">終</string>
+    <string name="c_exclusive">獨占</string>
+    <string name="c_exe_speed_sub">調整執行速度的倍速</string>
+    <string name="c_exe_times_sub">循環執行時可以隨時終止</string>
+    <string name="c_execution_delay">執行延遲</string>
+    <string name="c_execution_delay_sub">按下按鍵後延遲釋放宏</string>
+    <string name="c_execution_speed">執行速度</string>
+    <string name="c_execution_times">執行次數</string>
+    <string name="c_exit">退出</string>
+    <string name="c_export">導出</string>
+    <string name="c_export_macro">導出宏</string>
+    <string name="c_fail">失敗</string>
+    <string name="c_fire_key">開火鍵</string>
+    <string name="c_fire_tip">用于射擊類遊戲開火鍵，壓槍幅度數值越大，壓槍效果越強，支持設置連點</string>
+    <string name="c_fps_subweapon_desc">用於吃雞類游戲副武器鍵</string>
+    <string name="c_frequency">次</string>
+    <string name="c_function_description">功能說明</string>
+    <string name="c_game">遊戲</string>
+    <string name="c_genera_macro_help">"按下壹個按鍵，完成壹系列操作的功能，支持調整每個子動作的按鍵屬性和時間設置，壹個宏最多支持16個子動作 
+按下觸發：按下按鍵瞬間觸發宏； 
+擡起觸發：擡起按鍵瞬間觸發宏； 
+按住循環：按住按鍵循環宏動作，松開按鍵停止宏動作 
+宏終止鍵：啓動宏後，按下終止鍵可中斷宏動作 
+ 
+連招：通過技能映射框對齊遊戲技能圖標，用文本輸入技能順序輸出壹套連招宏，宏按鍵位置會自動與技能框對齊"</string>
+    <string name="c_genera_macro_tip">按下壹個按鍵，完成壹系列動作的功能，壹個宏最多支持16個子動作</string>
+    <string name="c_general_button_tip">相當于手指點擊屏幕，適用于大部分需要點擊的按鍵，支持長按效果</string>
+    <string name="c_general_click_tip">"相當于用手指點擊屏幕
+間隔時間和持續時間設置請根據實際遊戲效果進行調節，不是時間越短越好"</string>
+    <string name="c_gun_parameters">壓槍參數</string>
+    <string name="c_gun_parameters_onlyone">不支持同時下載多個壓槍參數，請檢查智能壓槍參數選項</string>
+    <string name="c_gun_parameters_tip">此處爲普通壓槍的參數編輯，支持設置三套參數，每套支持站蹲趴三個參數</string>
+    <string name="c_gun_range">壓槍幅度</string>
+    <string name="c_gun_switch_tip">用于開啓或關閉開火鍵的壓槍功能，需要與開火鍵壹起使用</string>
+    <string name="c_gyro_gun">體感壓槍</string>
+    <string name="c_gyro_gun_tip">長按按鍵根據已設定好的壓槍力度進行壓槍，晃動手柄可控制視野方向</string>
+    <string name="c_gyro_help">"適用于遊戲中開火時搖動手柄，使用手柄陀螺儀進行壓槍操作 
+體感壓槍 : 長按按鍵根據已設定好的壓槍力度進行壓槍，晃動手柄可控制視野方向 
+體感視角 : 長按按鍵開啓體感，晃動手柄可控制遊戲視角，松開按鍵關閉體感 
+體感常開 : 設置完按下該按鍵，此時體感處于壹直開啓狀態，再次按下可關閉體感常開"</string>
+    <string name="c_gyro_model">體感模式</string>
+    <string name="c_gyro_on">體感常開</string>
+    <string name="c_gyro_on_tip">設置完按下該按鍵，此時體感處于壹直開啓狀態，再次按下可關閉體感常開</string>
+    <string name="c_gyro_sensitivity">體感靈敏度</string>
+    <string name="c_gyro_sensitivity_lr">體感左右靈敏度</string>
+    <string name="c_gyro_sensitivity_ud">體感上下靈敏度</string>
+    <string name="c_gyro_set">體感設置</string>
+    <string name="c_gyro_visual">體感視角</string>
+    <string name="c_gyro_visual_tip">長按按鍵開啓體感，晃動手柄可控制遊戲視角，松開按鍵關閉體感</string>
+    <string name="c_hasgun_savecover">"獲取的配置中包含【智能壓槍參數】信息，
+保存後將覆蓋原有的參數，確定保存嗎？"</string>
+    <string name="c_hold_trigger">按住觸發</string>
+    <string name="c_id_masking">ID遮擋</string>
+    <string name="c_import">導入</string>
+    <string name="c_import_by_box">根據技能映射框導入（推薦）</string>
+    <string name="c_import_code_err">未檢測到導入的配置信息，請檢查配置碼是否輸入正確</string>
+    <string name="c_import_default">默認導入</string>
+    <string name="c_import_method">選擇導入方式</string>
+    <string name="c_in_turn">依次觸發</string>
+    <string name="c_input_code">輸入配置碼</string>
+    <string name="c_input_code_here">在此處輸入配置碼</string>
+    <string name="c_input_combo">請輸入宏連招：</string>
+    <string name="c_input_macro_desc">請輸入宏介紹</string>
+    <string name="c_input_macro_name">請輸入宏名稱</string>
+    <string name="c_joystick_association">搖杆關聯</string>
+    <string name="c_joystick_radius">搖杆半徑</string>
+    <string name="c_joystick_sensitivity">搖杆靈敏度</string>
+    <string name="c_joystick_sensitivity_lr">搖杆左右靈敏度</string>
+    <string name="c_joystick_sensitivity_ud">搖杆上下靈敏度</string>
+    <string name="c_keep_vibration">持續震動</string>
+    <string name="c_keep_vibration_tip">用于觸發震動功能的按鍵，長按設定的按鍵時，手柄將持續震動；松開按鍵後 手柄停止震動</string>
+    <string name="c_key_combination_editing">組合鍵編輯</string>
+    <string name="c_key_mode">按鍵模式</string>
+    <string name="c_key_property_setting">按鍵屬性設置</string>
+    <string name="c_key_too_many">該類型按鍵過多</string>
+    <string name="c_key_type">按鍵類型</string>
+    <string name="c_left">向左</string>
+    <string name="c_left_down">左下</string>
+    <string name="c_left_joystick">左搖杆</string>
+    <string name="c_left_up">左上</string>
+    <string name="c_lie">伏地</string>
+    <string name="c_lift_side">到邊擡起</string>
+    <string name="c_load_cloud_failed">加載雲配置失敗</string>
+    <string name="c_load_cloud_success">加載雲配置成功</string>
+    <string name="c_local_conflict">本地配置文件名沖突</string>
+    <string name="c_local_conflict_cover">本地配置中已存在相同配置名稱，繼續下載將覆蓋原本地配置，是否繼續下載？</string>
+    <string name="c_long_press">長按</string>
+    <string name="c_macro_action">宏動作</string>
+    <string name="c_macro_definition">宏定義</string>
+    <string name="c_macro_desc">宏介紹</string>
+    <string name="c_macro_name_title">宏名稱（必填）</string>
+    <string name="c_main_weapon">主武器</string>
+    <string name="c_main_weapon_tip">用于吃雞類遊戲主武器鍵</string>
+    <string name="c_mapping_mode">映射模式</string>
+    <string name="c_mapping_mode_desc">需要激活才可使用，適用于MTK手機</string>
+    <string name="c_mirror_key">開鏡鍵</string>
+    <string name="c_most_16">最多支持16個宏動作</string>
+    <string name="c_mouse_delay">滑鼠延遲反應</string>
+    <string name="c_mouse_sensitivity">鼠標靈敏度</string>
+    <string name="c_mouse_sensitivity_setting">此處爲鼠標靈敏度快捷設置</string>
+    <string name="c_my_config">我的配置</string>
+    <string name="c_my_macro">我的宏</string>
+    <string name="c_new_config">✚ 新建配置</string>
+    <string name="c_no_macro_action">無宏動作按鍵</string>
+    <string name="c_nomatch_game">配置信息和遊戲不匹配，請檢查配置碼是否輸入正確</string>
+    <string name="c_normal_button">普通按鍵</string>
+    <string name="c_normal_click">普通點擊</string>
+    <string name="c_normal_slide">普通滑動</string>
+    <string name="c_normal_slide_tip">模擬滑動屏幕，滑動方向始終從按鍵本體滑向終點</string>
+    <string name="c_ns_mode">NS模式</string>
+    <string name="c_ns_mode_desc">支持Switch主機</string>
+    <string name="c_official_configuration">官方配置</string>
+    <string name="c_official_macro">官方宏</string>
+    <string name="c_other_login">賬號已在其它設備登錄，請確認是本人操作或者盡快修改密碼！</string>
+    <string name="c_parallel_sliding">平行滑動</string>
+    <string name="c_phone_info">手機信息</string>
+    <string name="c_please_select_config">請選擇配置</string>
+    <string name="c_pointer_binding_key">指針綁定鍵</string>
+    <string name="c_pointer_sensitivity">鼠標指針靈敏度</string>
+    <string name="c_pointer_slide">指針滑動</string>
+    <string name="c_pointer_slide_tip">從按鍵滑向終點，再次按下從終點滑回按鍵</string>
+    <string name="c_pointer_speed">切換指針連點速度</string>
+    <string name="c_pointer_style">指針樣式</string>
+    <string name="c_position_mode">走位模式</string>
+    <string name="c_press_lift">按下擡起</string>
+    <string name="c_press_repeat">按住循環</string>
+    <string name="c_press_trigger">按下觸發</string>
+    <string name="c_preview">預覽</string>
+    <string name="c_preview_record">預覽宏</string>
+    <string name="c_previous_intervals">與上壹個動作間隔時間</string>
+    <string name="c_ps_mode">PS模式</string>
+    <string name="c_ps_mode_desc">適用與Type c的蘋果設備</string>
+    <string name="c_quick_settings">快捷設置</string>
+    <string name="c_raise_trigger">擡起觸發</string>
+    <string name="c_re_record">重錄</string>
+    <string name="c_record_macro">錄制宏</string>
+    <string name="c_record_macro_edit_speed">速度倍數</string>
+    <string name="c_record_macro_help">"玩家可通過錄制功能，錄制手指點擊屏幕的動作，這套動作即爲錄制宏，可通過預設的按鍵觸發，支持變速 
+ 
+按下觸發：按下按鍵瞬間觸發宏； 
+擡起觸發：擡起按鍵瞬間觸發宏； 
+按住循環：按住按鍵循環宏動作，松開按鍵停止宏動作 
+ 
+宏終止鍵：啓動宏後，按下終止鍵可中斷宏動作"</string>
+    <string name="c_record_macro_tip">通過錄制功能，錄制手指點擊屏幕的動作，這套動作即爲錄制宏，可通過預設的按鍵觸發，支持變速</string>
+    <string name="c_recording_not_started">未修改的情況點擊保存：未有新錄制，請點擊‘退出’</string>
+    <string name="c_relation_direction">關聯方向</string>
+    <string name="c_relation_pointer">關聯指針</string>
+    <string name="c_relation_vision">關聯視角</string>
+    <string name="c_replace">替換</string>
+    <string name="c_reset_shadow_key">清除影子按鍵</string>
+    <string name="c_reset_shadow_key_tip">清除所有遊戲影子按鍵配置</string>
+    <string name="c_reverse">反向</string>
+    <string name="c_rifle">步槍</string>
+    <string name="c_right">向右</string>
+    <string name="c_right_Joystick">右搖杆</string>
+    <string name="c_right_down">右下</string>
+    <string name="c_right_up">右上</string>
+    <string name="c_rocker_effect_tip">疾跑可增大半徑，靜走可減小半徑</string>
+    <string name="c_rocker_key_tip">將搖杆上下左右分別映射爲4個獨立按鍵，每個按鍵均可單獨設置按鍵屬性</string>
+    <string name="c_rocker_monopoly">搖杆獨占</string>
+    <string name="c_rocker_radius">搖杆半徑</string>
+    <string name="c_rocker_radius_setting">此處爲虛擬搖杆半徑快捷設置</string>
+    <string name="c_rocker_relation_help">"使用于遊戲壹些指向性的技能，按鍵的方向會跟隨搖杆的方向。 
+ 
+獨占：勾選獨占，觸發技能方向時，控制人物走位的搖杆不會跟隨移動，適用于法師類英雄站在原地施法。 
+反向：勾選反向，按鍵方向于搖杆相反。"</string>
+    <string name="c_rocker_reverse">搖杆反向</string>
+    <string name="c_rocker_switch_tip">消除駕駛/乘坐/下車時的卡搖杆</string>
+    <string name="c_rocker_tip">模擬遊戲虛擬搖杆，用于控制人物走位，半徑越大，搖杆範圍越大</string>
+    <string name="c_rocker_vision_tip">適用于射擊類遊戲，選擇後可用搖杆控制視角，靈敏度越高，視角移動越快； 搖杆圖標建議放在屏幕中心偏右視角控制區域。</string>
+    <string name="c_roller_radius">滾輪半徑</string>
+    <string name="c_save">保存</string>
+    <string name="c_save_as">另存</string>
+    <string name="c_save_configuration">保存配置</string>
+    <string name="c_screenshot">截圖鍵</string>
+    <string name="c_screenshot_tip">設置爲截圖鍵後，按鍵可用于屏幕截圖，此功能非全部機型支持。</string>
+    <string name="c_second">秒</string>
+    <string name="c_secondary_weapon">副武器</string>
+    <string name="c_select_configuration">選擇配置</string>
+    <string name="c_sensitivity">靈敏度</string>
+    <string name="c_sensitivity_lr">左右靈敏度</string>
+    <string name="c_sensitivity_ud">上下靈敏度</string>
+    <string name="c_shadow_key">影子按鍵</string>
+    <string name="c_share">分享</string>
+    <string name="c_sharer">分享者</string>
+    <string name="c_sharing_failed">分享失敗</string>
+    <string name="c_single_click">按下</string>
+    <string name="c_skill_map_box">技能映射框</string>
+    <string name="c_slide_back_forth">來回滑動</string>
+    <string name="c_slide_back_forth_tip">模擬滑動屏幕，按下從按鍵滑向終點，再次按下從終點滑回按鍵</string>
+    <string name="c_slide_button">滑動按鍵</string>
+    <string name="c_slide_key_limit">最多支持8個滑動按鍵</string>
+    <string name="c_slide_mode">滑屏模式</string>
+    <string name="c_slide_tip_down">模擬人手向下滑動屏幕</string>
+    <string name="c_slide_tip_left">模擬人手向左滑動屏幕</string>
+    <string name="c_slide_tip_left_down">模擬人手向左下滑動屏幕</string>
+    <string name="c_slide_tip_left_up">模擬人手向左上滑動屏幕</string>
+    <string name="c_slide_tip_right">模擬人手向右滑動屏幕</string>
+    <string name="c_slide_tip_right_down">模擬人手向右下滑動屏幕</string>
+    <string name="c_slide_tip_right_up">模擬人手向右上滑動屏幕</string>
+    <string name="c_slide_tip_up">模擬人手向上滑動屏幕</string>
+    <string name="c_sliding_direction">滑動方向</string>
+    <string name="c_sliding_distance">滑動距離</string>
+    <string name="c_sliding_mode">滑動方式</string>
+    <string name="c_speed">速度倍速</string>
+    <string name="c_sprint">疾跑</string>
+    <string name="c_squat">下蹲</string>
+    <string name="c_stand">站立</string>
+    <string name="c_stand_squat_lie_settings">站蹲趴設置</string>
+    <string name="c_stand_squat_lie_tip">按鍵設置請與遊戲中使用的按鍵保持壹致</string>
+    <string name="c_standard_mode">Xbox模式</string>
+    <string name="c_standard_mode_desc">適用于原生手柄,串流,模擬器,支持原生震動</string>
+    <string name="c_start_recording">點擊屏幕開始錄制</string>
+    <string name="c_stop_gun">暫停壓槍</string>
+    <string name="c_stop_key">終止鍵</string>
+    <string name="c_submachine_gun">沖鋒槍</string>
+    <string name="c_success">成功</string>
+    <string name="c_swipe_direction">劃屏方向</string>
+    <string name="c_swipe_mode">劃屏模式</string>
+    <string name="c_swipe_radius">劃屏半徑</string>
+    <string name="c_swipe_screen_tip">模擬人手劃動屏幕</string>
+    <string name="c_swipe_time">滑動時間</string>
+    <string name="c_times">倍</string>
+    <string name="c_tips">提示</string>
+    <string name="c_toggle_key">切換鍵</string>
+    <string name="c_toggle_vison_sensitivity">切換後視角靈敏度</string>
+    <string name="c_touch">觸控</string>
+    <string name="c_transition_effect">切換效果</string>
+    <string name="c_trigger_method">觸發方式</string>
+    <string name="c_turn_trigger">依次觸發</string>
+    <string name="c_unmodified_recording">未修改的情況點擊保存：未有新錄制，請點擊‘退出’</string>
+    <string name="c_up">向上</string>
+    <string name="c_up_vibration">擡起震動</string>
+    <string name="c_up_vibration_tip">用于觸發震動功能的按鍵，手柄只有在松開按鍵時才會觸發震動反饋</string>
+    <string name="c_upload">上傳</string>
+    <string name="c_upload_cover_same">注意上傳相同配置會覆蓋</string>
+    <string name="c_upload_local_config">上傳本地配置</string>
+    <string name="c_vibration_key">震動按鍵</string>
+    <string name="c_vibration_switch">震動開關</string>
+    <string name="c_view_map">查看地圖</string>
+    <string name="c_view_map_desc">適用于王者等MOBA類遊戲查看地圖，設置後將按鍵拖到屏幕右上方，按住按鍵的同時移動搖杆查看地圖。</string>
+    <string name="c_view_mode">視角模式</string>
+    <string name="c_virtual_joystick">虛擬搖杆</string>
+    <string name="c_vision_radius">視角半徑</string>
+    <string name="c_vision_switch_tip">消除駕駛/乘坐/下車/投擲時的卡視角</string>
+    <string name="c_vison_sensitivity">視角靈敏度</string>
+    <string name="c_vison_sensitivity2">修改後視角靈敏度</string>
+    <string name="c_walk_quietly">靜走</string>
+    <string name="c_weapon_F1">按武器鍵+F1</string>
+    <string name="c_weapon_F2">按武器鍵+F2</string>
+    <string name="c_weapon_F3">按武器鍵+F3</string>
+    <string name="c_wheel_key">滾輪鍵</string>
+    <string name="c_wired_mode">有線安卓直玩模式</string>
+    <string name="c_wired_mode_desc">通過app按鍵映射,給原生不支持手柄的遊戲使用</string>
+    <string name="cable_play_model">有線模式</string>
+    <string name="calibrate_result">校準結果</string>
+    <string name="can_open_bluetooth">是否允許打開外設藍牙</string>
+    <string name="cancel">取消</string>
+    <string name="cancellation_of_skills_model">取消技能模式</string>
+    <string name="cancellation_of_skills_model_function_introduce">一般用於王者榮耀中，將該鍵設置到取消技能位置，施法途中突然想取消施法時，先按下取消技能鍵，再鬆開技能鍵，達到取消技能效果。</string>
+    <string name="cfg_clear_prompt">清除配置後將關閉應用，請重啟應用加載配置</string>
+    <string name="cfg_page_common_param">快捷設置</string>
+    <string name="cfg_page_key_add">添加</string>
+    <string name="cfg_page_key_delete">刪除</string>
+    <string name="cfg_page_key_edit">編輯</string>
+    <string name="cfg_page_select">配置頁面選擇</string>
+    <string name="cfg_page_select_advanced_mode">高級模式</string>
+    <string name="cfg_page_select_advanced_mode_tips">當前為【高級模式】，支持按鍵的全功能屬性設置</string>
+    <string name="cfg_page_select_fast_mode">極速模式</string>
+    <string name="cfg_page_select_fast_mode_tips">當前為極速模式描述，當前為極速模式描述，當前為極速模式描述</string>
+    <string name="cfg_page_select_simple_mode">簡易模式</string>
+    <string name="cfg_page_select_simple_mode_tips">當前為【極簡模式】，支持便捷易懂的按鍵屬性設置，目前開放的遊戲：和平精英/PUBG</string>
+    <string name="change_config">調整配置</string>
+    <string name="change_nick">修改暱稱</string>
+    <string name="change_pwd">修改密碼</string>
+    <string name="character_counter_content_description">已輸入 %1$d 個字元 (上限為 %2$d 個字元)</string>
+    <string name="character_counter_overflowed_content_description">超過字元限制 (共 %1$d 字元，上限 %2$d 字元)</string>
+    <string name="character_position_attribute">人物位置屬性</string>
+    <string name="check_newversion">檢測到固件新版本：</string>
+    <string name="checkfloathint">請允許獲取懸浮窗權限，應用才能正常運行。</string>
+    <string name="checkusagehint">請允許獲取系統應用運行狀態權限，應用才能正常運行。</string>
+    <string name="chongfengqiang">衝鋒槍</string>
+    <string name="chongfengqiang_function_introduce">衝鋒槍:壓槍幅度範圍為0~100，壓槍幅度數值越高，壓槍效果越強，遊戲中按1（主武器）+F1或者2（副武器）+F1開啟衝鋒槍壓槍效果。</string>
+    <string name="clear_text_end_icon_content_description">清除文字</string>
+    <string name="click_connect_bluetooth">點擊連接藍牙</string>
+    <string name="click_to_view">點擊查看>></string>
+    <string name="close">關閉</string>
+    <string name="close_cancel">關閉&amp;取消</string>
+    <string name="close_normal_button">關閉普通按鍵效果</string>
+    <string name="close_screening">關閉投屏</string>
+    <string name="combi_key_hint_a1">按鍵2不觸發：只響應A和A+B兩個映射點</string>
+    <string name="combi_key_hint_ab">按鍵均觸發：A、B 和 A+B 三個映射點會同時響應</string>
+    <string name="combi_key_hint_ab1">單按鍵不觸發：只響應A+B一個組合鍵映射點</string>
+    <string name="combi_key_hint_b1">按鍵1不觸發：只響應B和A+B兩個映射點</string>
+    <string name="combi_key_hint_sub">同時按下A和B以觸發組合鍵A+B時</string>
+    <string name="combi_key_hint_title">組合鍵支持多種觸發方式：</string>
+    <string name="combo_skill_1">技能1</string>
+    <string name="combo_skill_2">技能2</string>
+    <string name="combo_skill_3">技能3</string>
+    <string name="combo_skill_4">技能4</string>
+    <string name="combo_skill_attack">普攻A</string>
+    <string name="combo_skill_blink">閃現F</string>
+    <string name="commit_config_app_name">智遊提交配置</string>
+    <string name="commit_config_user_app_name">智遊用戶提交配置</string>
+    <string name="commit_fail">提交失敗</string>
+    <string name="commit_success">提交成功</string>
+    <string name="commom_question">常見問題</string>
+    <string name="common_handle_answer_eight">"（1）先打開一個手柄藍牙，通過智遊精靈app連接藍牙並進入遊戲，應用配置
+ （2）打開第二個手柄藍牙，通過智遊精靈app連接藍牙，智遊精靈會識別第二個手柄的藍牙連接，進入遊戲並應用配置
+ （3）兩個手柄可同時使用了"</string>
+    <string name="common_handle_answer_eleven">"（1）確認手機是否開啟了“懸浮球”功能，若有，先在設置中關閉該功能，重新插入USB線，再次嘗試激活
+ （2）第一個步驟無法解決問題，則可能是智遊精靈APP遮擋引起，先關閉智遊精靈APP，重新插入USB線，再次嘗試激活"</string>
+    <string name="common_handle_answer_five">"（1）打開按鍵測試頁，按下按鍵，查看是否有白點
+ （2）由於手機分辨率差異，宏動作容易存在偏差問題，需要進行微調:
+進入遊戲訓練營—點擊懸浮窗—【編輯配置】—點擊按鍵進入【按鍵編輯頁面】—【宏定義】—【編輯宏】—【挪動圖標位置】—確定保存"</string>
+    <string name="common_handle_answer_four">"（1）上下壓槍幅度主要由遊戲配置裡的【壓槍參數】和遊戲設置中開火鏡頭靈敏度進行控制
+ （2）目前手柄僅支持設置一個壓槍參數，因此適配不同的槍和倍鏡，需要到遊戲設置調節開火鏡頭靈敏度
+ （3）開火時槍口往上飄就增大對應倍鏡開火鏡頭靈敏度，往下飄就減小開火鏡頭靈敏度
+ （4）壓槍時左右抖，需要開啟遊戲陀螺儀，通過陀螺儀去解決問題"</string>
+    <string name="common_handle_answer_nine">雙控模式即支持手柄按鍵和手觸屏同時作用於手機屏幕上，兩者之間可以共存，不會互相衝突</string>
+    <string name="common_handle_answer_one">"（1）取消配對藍牙
+ （2）重啟手柄
+ （3）重新打開手機藍牙搜索連接"</string>
+    <string name="common_handle_answer_seven">"（1）將【智遊精靈】應用加入白名單
+ （2）檢查【智遊精靈】懸浮窗權限是否打開
+ （3）若打開的情況下出現異常，嘗試將懸浮窗權限關閉後重新打開，重啟app看是否恢復，不能恢復需要重啟手機（主要為oppo手機)
+ （4）關閉後台電池優化"</string>
+    <string name="common_handle_answer_six">"（1）正常激活狀態，連接激活端口和手機，手機會處於充電狀態，且手機會彈出USB調試窗口
+ （2）手柄電量保持充足
+ （3）使用手機原裝數據線連接
+ （4）激活時晃動一下手柄激活口，以防激活端口鬆動導致接觸不良
+ （5）檢查激活需要打開的選項是否被關閉
+ （6）若以上條件均達到要求，仍無反應，聯繫客服解決"</string>
+    <string name="common_handle_answer_ten">手柄處於壓槍模式下，不建議使用手柄進行丟雷動作，用戶可用手直接操作，完成丟雷的動作</string>
+    <string name="common_handle_answer_three">"（1）編輯配置，點擊開火鍵（默認為A），查看按鍵屬性是否選擇開火鍵，壓槍參數是否設置
+ （2）拖動開火鍵圖標A與遊戲開火鍵圖標對齊
+ （3）短按手柄開機鍵1s切換，手柄切換到壓槍模式（藍牙指示燈常亮
+ （4）安卓：手指觸摸手機右半邊屏，開火，查看壓槍效果
+ （5）空手打拳視角下滑，說明當前壓槍模式正常"</string>
+    <string name="common_handle_answer_two">"（1）連接藍牙，添加遊戲並進入遊戲
+ （2）點擊【懸浮窗】-【調整配置】，會進入編輯配置頁面
+ （3）添加按鍵：長按屏幕，出現紅色問號，按下手柄按鍵，會出來對應的按鍵圖標
+ （4）點擊添加的圖標，進入到【按鍵屬性編輯頁面】
+ （5）設置按鍵屬性為【壓槍模式】，選擇開火鍵，調節壓槍幅度，連點可根據需要調節
+ （6）建議應用官方配置拖動圖標位置"</string>
+    <string name="common_handle_question_eight">怎么同时使用两个手柄？</string>
+    <string name="common_handle_question_eleven">提示“由于某个应用遮挡了权限请求界面…”，怎么解决？</string>
+    <string name="common_handle_question_five">王者的一键连招/一键购买配置没有效果？</string>
+    <string name="common_handle_question_four">压枪不稳，怎么解决?</string>
+    <string name="common_handle_question_nine">双控模式是什么意思？</string>
+    <string name="common_handle_question_one">蓝牙无法连接怎么办？</string>
+    <string name="common_handle_question_seven">悬浮窗和配置异常消失，怎么解决？</string>
+    <string name="common_handle_question_six">按照激活步骤无法激活，如何解决？</string>
+    <string name="common_handle_question_ten">丢雷的时候视角向下，怎么解决？</string>
+    <string name="common_handle_question_three">无法压枪，怎么解决？</string>
+    <string name="common_handle_question_two">怎么调整配置?</string>
+    <string name="common_problem">常見問題</string>
+    <string name="complete">完成</string>
+    <string name="config_does_not_exist">配置不存在</string>
+    <string name="config_remote_gun">槍械</string>
+    <string name="config_remote_item_desc">解析度</string>
+    <string name="config_remote_key">按鍵</string>
+    <string name="config_remote_macro">巨集</string>
+    <string name="configname_cannot_space">配置名不允許有空格</string>
+    <string name="configname_isempty">配置名不能為空</string>
+    <string name="confirm">確定</string>
+    <string name="continuous_click">連續點擊</string>
+    <string name="continuous_click_function_introduce">連續點擊:按住按鍵後可實現連續快速點擊的效果；例：和平精英里SKS射手步槍的速點，M16A4，Mini連發等。注:遊戲開高幀率效果更好,默認次數連續點擊33次,點擊速度的快慢不同手機不同的幀率會有差異,屬於正常現象。</string>
+    <string name="copied">已拷貝</string>
+    <string name="copy_info">一鍵複製信息</string>
+    <string name="copy_success">複製成功</string>
+    <string name="copyright">深圳市智玩創新科技有限公司版權所有</string>
+    <string name="create_random">生成隨機碼</string>
+    <string name="current_version">當前固件版本：</string>
+    <string name="d_closeDebug">關閉調試模式</string>
+    <string name="d_openDebug">打開調試模式</string>
+    <string name="data_clear">清除</string>
+    <string name="data_read_failed">數據讀取失敗，請重試</string>
+    <string name="datareading">數據加載中…</string>
+    <string name="deferred_response">延時響應</string>
+    <string name="define_hint">點擊“+”和“-”設置宏動作數量，選中按鍵後，點擊編輯宏設置事件。 ，點擊編輯宏設置事件</string>
+    <string name="define_link_right_rocker_function_introduce">右搖桿默認用於關聯指向性技能控制技能的釋放方向或者查看視野。</string>
+    <string name="delay_out_time">延時響應時間</string>
+    <string name="delay_time">延時時間</string>
+    <string name="delete">刪除</string>
+    <string name="delete_or_not">是否刪除?</string>
+    <string name="delete_success">刪除成功</string>
+    <string name="developer_guide_title">若有以下選項，請全部勾選</string>
+    <string name="developer_mode">開發者模式</string>
+    <string name="device_back_in_connection">設備回連中</string>
+    <string name="device_connect">設備已連接</string>
+    <string name="device_disconnect">設備未連接</string>
+    <string name="device_info">設備信息</string>
+    <string name="device_info_permission">設備信息權限</string>
+    <string name="device_info_permission_tip">允許查看設備信息內容</string>
+    <string name="device_mode_switch_failed">模式切換失敗，請重試</string>
+    <string name="device_mode_switching">設備模式切換中......</string>
+    <string name="device_type_pad">平板</string>
+    <string name="device_type_phone">手機</string>
+    <string name="device_version_is_new">設備版本已最新</string>
+    <string name="devices_activation">激活狀態</string>
+    <string name="devices_firmware">固件版本</string>
+    <string name="devices_info">設備信息</string>
+    <string name="devices_mode">連接模式</string>
+    <string name="devices_model">設備型號</string>
+    <string name="devices_name">設備名稱</string>
+    <string name="direct_play_mode">直玩模式</string>
+    <string name="direct_play_mode_tip">無需激活即可暢玩遊戲。</string>
+    <string name="direct_play_opened">支持官方原生態遊戲</string>
+    <string name="down_sliding_screen_function_introduce">向下劃屏：模擬人手往下劃動屏幕。</string>
+    <string name="down_sliding_screen_mode">向下劃屏模式</string>
+    <string name="downloadfailed">下載文件失敗</string>
+    <string name="downloading_firmware">下載固件中</string>
+    <string name="drop_key">終止鍵:</string>
+    <string name="drop_key_function_introduce">宏終止鍵:宏開始後，按下宏終止鍵，將中斷之後所有的宏動作的觸發。在王者榮耀中，當選擇鬆開按鍵觸發宏連招的時候，按住宏按鍵時第一個宏動作（技能）進入瞄準狀態，如果想取消整個宏的觸發，需要宏終止鍵和取消技能一致，（默認為A),若取消技能鍵為A，宏終止鍵為B,則A只能取消第一個瞄準的宏動作（技能），B只能取消後面宏動作的觸發，不能取消第一個宏動作的觸發。</string>
+    <string name="duration">持續時間</string>
+    <string name="dynamic_adjust_apply_success">應用/保存成功</string>
+    <string name="dynamic_adjust_ratio">調整比例</string>
+    <string name="dynamic_cancel_edit_tips">確定取消當前編輯嗎？</string>
+    <string name="dynamic_cancel_reset_tips">確定重置到默認值嗎？</string>
+    <string name="dynamic_cost_time">耗時</string>
+    <string name="dynamic_enter_no_weapon_tips">未識別槍械</string>
+    <string name="dynamic_range_reset_success">重置成功</string>
+    <string name="edit_ai_param">壓槍參數</string>
+    <string name="edit_bluetoothname">請輸入藍牙名稱</string>
+    <string name="edit_configname">編輯配置名</string>
+    <string name="edit_key_properties">編輯按鍵屬性</string>
+    <string name="edit_macro">編輯宏</string>
+    <string name="eightfold">8倍鏡</string>
+    <string name="enter_bluetooth_null">輸入藍牙名不能為空</string>
+    <string name="err_1">賬號或密碼錯誤</string>
+    <string name="err_2">重複註銷</string>
+    <string name="err_3">註銷失敗</string>
+    <string name="error_icon_content_description">錯誤</string>
+    <string name="et_bluetoothname_hint">請輸入4至16位數字或字母</string>
+    <string name="exclusive_mode">獨占模式</string>
+    <string name="exclusive_mode_function_introduce">獨占關聯：移動搖桿施法英雄不會跟著移動，而是站在原地，比較適合法師的預瞄性技能。</string>
+    <string name="exit">退出</string>
+    <string name="explanation_of_preventing_visual_angle_failure">防視角失靈說明:</string>
+    <string name="explanation_of_preventing_visual_angle_failure_five">5、重置時間:即模擬人手離開屏幕的時間,如果勾選防失靈選項後還會出卡死可以適量增大重置時間,不建議修改太大.</string>
+    <string name="explanation_of_preventing_visual_angle_failure_four">4、按下/抬起+重置鼠標+重置WASD:一般用於鼠標、WASD都失靈的情況:如上下車.</string>
+    <string name="explanation_of_preventing_visual_angle_failure_one">1、按下/抬起防視角失靈單選無效,需要結合重置WASD/鼠標使用.</string>
+    <string name="explanation_of_preventing_visual_angle_failure_six">6、部分舊版本設備不支持此處的防視角失靈,僅支持FPS中的防視角失靈,敬請期待設備版本更新~</string>
+    <string name="explanation_of_preventing_visual_angle_failure_three">3、按下/抬起+重置WASD:一般用於WASD失靈情況:如跳傘.</string>
+    <string name="explanation_of_preventing_visual_angle_failure_two">2、按下/抬起+重置鼠標:一般用於鼠標失靈情況：如競技復活、取消擲雷、開鏡、物品拾取等卡視角.</string>
+    <string name="export_macro">導出宏</string>
+    <string name="export_macro_success">導出宏成功</string>
+    <string name="exposed_dropdown_menu_content_description">顯示下拉式選單</string>
+    <string name="external_cache_dir_not_exist">獲取外部緩存文件夾失敗</string>
+    <string name="f1_hint">快捷鍵:武器鍵 + F1</string>
+    <string name="f2_hint">快捷鍵:武器鍵 + F2</string>
+    <string name="f3_hint">快捷鍵:武器鍵 + F3</string>
+    <string name="fang_zhi_shi_jiao_qia_si">防止視角卡死模式</string>
+    <string name="fang_zhi_shi_jiao_qia_si_function_introduce">視角卡死模式，即上下車，舔包，丟手雷取消時，出現移動視角無法移動問題，設置成防視角卡死模式，默認觸發一次點擊屏幕再移動視角，防止視角卡死，設置成功後，上下車等移動鼠標視角不會出現視角卡死情況。</string>
+    <string name="feedback">反饋</string>
+    <string name="fenghao_tip">溫馨提示:開啟連點功能可能會導致遊戲方管制,建議嚴格根據不同遊戲政策選擇使用。</string>
+    <string name="firearms">槍械識別</string>
+    <string name="firekey">開火鍵</string>
+    <string name="firekey_function_introduce">開火鍵:將該鍵移動到開火鍵的位置，此時該鍵圖標變紅，遊戲中開火後自動觸發壓槍效果，壓槍幅度跟隨自己所調整的數值變化而變化，連續點擊次數範圍為0~33，長按開火鍵不動時觸發設置次數相對應的連點效果。</string>
+    <string name="firmware_update">固件更新</string>
+    <string name="firmware_upgrade">固件升級</string>
+    <string name="firmware_version">固件版本</string>
+    <string name="firmware_version_code">固件版本號：</string>
+    <string name="first_ai_notice">1.需要錄屏權限才能開啟智能壓槍</string>
+    <string name="fitting_rect">配件框選</string>
+    <string name="float_permission_tips">    智遊精靈需要懸浮窗、讀取應用使用情況和完全後台行為權限，是否現在去開啟？</string>
+    <string name="float_request_tips">    智遊精靈需要懸浮窗權限，是否現在去開啟？</string>
+    <string name="float_usage_request_tips">    智遊精靈需要懸浮窗和讀取應用使用情況權限，是否現在去開啟？</string>
+    <string name="footer_retry">重試</string>
+    <string name="forget_pwd">忘記密碼？</string>
+    <string name="fourfold">4倍鏡</string>
+    <string name="function_introduction">功能介紹</string>
+    <string name="functon_tip_title">功能說明</string>
+    <string name="fuwuqi">副武器鍵</string>
+    <string name="fuwuqi_function_introduce">副武器鍵:將該鍵移動到背包主武器2鍵的範圍，此時該鍵圖標變紅，按下2+（F1衝鋒槍，F2步槍，F3AK）觸發壓槍效果，壓槍幅度跟隨自己所調整的數值變化而變化。</string>
+    <string name="game_activity_settings">查看更多設置 >></string>
+    <string name="game_activity_settings_title">遊戲界面設置</string>
+    <string name="game_sensitivity">靈敏度:</string>
+    <string name="game_sensitivity_prompt_30" formatted="false">30%靈敏度需要將游戲開火鏡頭靈敏度中“紅點、全息、2倍、3倍、4倍、6倍”設置參數為30%</string>
+    <string name="game_sensitivity_prompt_m">中靈敏度需要設置遊戲默認全局靈敏度為【中】</string>
+    <string name="game_sensitivity_set">遊戲靈敏度</string>
+    <string name="geekgamer_name">智遊精靈</string>
+    <string name="geekgamer_name_debug">智遊精靈内测</string>
+    <string name="geekgamer_name_global">智遊精靈全球</string>
+    <string name="geekgamer_name_trial">智遊精靈畅玩</string>
+    <string name="gesture_recognition">狀態識別:</string>
+    <string name="get_local_information">本機信息獲取</string>
+    <string name="get_mobile_info">本機信息獲取</string>
+    <string name="get_mobile_info_tip">是否允許“智遊精靈”查看本機的設備信息、本機信息、權限信息</string>
+    <string name="get_sms">獲取驗證碼</string>
+    <string name="grip">握把</string>
+    <string name="grip1">握把1</string>
+    <string name="grip2">握把2</string>
+    <string name="grip_bjswb">半截式</string>
+    <string name="grip_czwb">垂直</string>
+    <string name="grip_mzwb">拇指</string>
+    <string name="grip_qxwb">輕型</string>
+    <string name="grip_zjqwb">直角前</string>
+    <string name="guide">不會玩?點這裡</string>
+    <string name="hand_device">手柄設備</string>
+    <string name="harmony_system_ver">鴻蒙版本</string>
+    <string name="hide_ai_float_view">隱藏懸浮窗</string>
+    <string name="hide_ai_float_view_tips">隱藏懸浮球和智能編輯窗，設置功能時需開啟此選項</string>
+    <string name="hide_config">隱藏配置</string>
+    <string name="hint_nick">請輸入暱稱</string>
+    <string name="hint_phone">請輸入手機號</string>
+    <string name="history_Version">歷史版本</string>
+    <string name="hit_count">每次點擊次數</string>
+    <string name="hold_down_the_loop">按下循環</string>
+    <string name="hold_down_the_loop_function_introduce">按下循環:按住按鍵使宏循環進行，鬆開按鍵宏停止。</string>
+    <string name="hongdingyi">宏定義</string>
+    <string name="hongdingyi_function_introduce">宏是指多個按鍵組合在一起，作為一個單獨指令完成一系列操作。即按下一個按鍵，實現多個按鍵連續按下的效果。宏中每一次的按鍵操作為宏動作，可以分別調整每個宏動作的映射屬性和宏時間，一個宏最多支持16個宏動作。</string>
+    <string name="host_device">主機設備</string>
+    <string name="huanzidan">換子彈鍵</string>
+    <string name="huanzidan_function_introduce">換子彈鍵:將該鍵移動到換子彈鍵的位置，此時該鍵圖標變紅，遊戲中按下換子彈鍵自動暫停壓槍效果，防止不開鏡壓槍，開車按加速，長按丟雷時等自動觸發屏幕下滑效果。</string>
+    <string name="huanzidanhint">換彈自動暫停壓槍，防止不開鏡壓槍</string>
+    <string name="huawei_handle_answer_eight">"（1）將【智遊精靈】應用加入白名單
+ （2）檢查【智遊精靈】懸浮窗權限是否打開
+ （3）若打開的情況下出現異常，嘗試將懸浮窗權限關閉後重新打開，重啟app看是否恢復，不能恢復需要重啟手機
+ （4）關閉後台電池優化"</string>
+    <string name="huawei_handle_answer_eleven">"（1）先打開一個手柄藍牙，通過智遊精靈app連接藍牙並進入遊戲，應用配置
+ （2）打開第二個手柄藍牙，通過智遊精靈app連接藍牙，智遊精靈會識別第二個手柄的藍牙連接，進入遊戲並應用配置
+ （3）兩個手柄可同時使用了"</string>
+    <string name="huawei_handle_answer_five">"（1）編輯配置，點擊開火鍵，查看按鍵屬性是否選擇開火鍵，壓槍參數是否設置
+ （2）拖動開火鍵圖標A與遊戲開火鍵圖標對齊
+ （3）短按手柄開機鍵1s切換，手柄切換到壓槍模式（藍牙指示燈常亮）
+ （4）安卓：手指觸摸手機右半邊屏，開火，查看壓槍效果
+ （5）空手打拳視角下滑，說明當前壓槍模式正常"</string>
+    <string name="huawei_handle_answer_four">"（1）連接藍牙，添加遊戲並進入遊戲
+ （2）點擊【懸浮窗】-【調整配置】，會進入編輯配置頁面
+ （3）添加按鍵：長按屏幕，出現紅色問號，按下手柄按鍵，會出來對應的按鍵圖標
+ （4）點擊添加的圖標，進入到【按鍵屬性編輯頁面】
+ （5）設置按鍵屬性為【壓槍模式】，選擇開火鍵，調節壓槍幅度，連點可根據需要調節。 
+ （6）建議應用官方配置拖動圖標位置"</string>
+    <string name="huawei_handle_answer_nine">手柄處於壓槍模式下，不建議使用手柄進行丟雷動作，用戶可用手直接操作，完成丟雷的動作</string>
+    <string name="huawei_handle_answer_one">"（1）官方配置目前適配的遊戲包括：和平精英、王者榮耀
+ （2）重啟APP或重裝APP，看是否恢復 
+ （3）檢查華為手機遊戲分身：手機設置—用戶和賬戶—多用戶—切換主賬戶"</string>
+    <string name="huawei_handle_answer_seven">"（1）打開按鍵測試頁，按下按鍵，查看是否有白點
+ （2）由於手機分辨率差異，宏動作容易存在偏差問題，需要進行微調:
+ （3）進入遊戲訓練營—點擊懸浮窗—【編輯配置】—點擊按鍵進入【按鍵編輯頁面】—【宏定義】—【編輯宏】—【挪動圖標位置】—確定保存"</string>
+    <string name="huawei_handle_answer_six">"（1）上下壓槍幅度主要由遊戲配置裡的【壓槍參數】和遊戲設置中開火鏡頭靈敏度進行控制
+ （2）目前手柄僅支持設置一個壓槍參數，因此適配不同的槍和倍鏡，需要到遊戲設置調節開火鏡頭靈敏度
+ （3）開火時槍口往上飄就增大對應倍鏡開火鏡頭靈敏度，往下飄就減小開火鏡頭靈敏度
+ （4）壓槍時左右抖，需要開啟遊戲陀螺儀，通過陀螺儀去解決問題
+"</string>
+    <string name="huawei_handle_answer_ten">雙控模式即支持手柄按鍵和手觸屏同時作用於手機屏幕上，兩者之間可以共存，不會互相衝突</string>
+    <string name="huawei_handle_answer_three">"（1）正常激活狀態，連接激活端口和手機，手機會處於充電狀態，且手機會彈出USB調試窗口
+ （2）手柄電量保持充足
+ （3）使用手機原裝數據線連接
+ （4）激活時晃動一下手柄激活口，以防激活端口鬆動導致接觸不良
+ （5）檢查激活需要打開的選項是否被關閉
+ （6）若以上條件均達到要求，仍無反應，聯繫客服解決"</string>
+    <string name="huawei_handle_answer_twelve">"（1）確認手機是否開啟了“懸浮球”功能，若有，先在設置中關閉該功能，重新插入USB線，再次嘗試激活
+ （2）第一個步驟無法解決問題，則可能是智遊精靈APP遮擋引起，先關閉智遊精靈APP，重新插入USB線，再次嘗試激活。"</string>
+    <string name="huawei_handle_answer_two">"（1）取消配對藍牙
+ （2）重啟手柄
+ （3）重新打開手機藍牙搜索連接"</string>
+    <string name="huawei_handle_question_eight">懸浮窗和配置異常消失，怎麼解決？</string>
+    <string name="huawei_handle_question_eleven">怎麼同時使用兩個手柄？</string>
+    <string name="huawei_handle_question_five">無法壓槍，怎麼解決？</string>
+    <string name="huawei_handle_question_four">怎麼調整配置?</string>
+    <string name="huawei_handle_question_nine">丟雷的時候視角向下，怎麼解決？</string>
+    <string name="huawei_handle_question_one">遊戲無官方配置，怎麼解決？</string>
+    <string name="huawei_handle_question_seven">王者的一鍵連招/一鍵購買配置沒有效果？</string>
+    <string name="huawei_handle_question_six">壓槍不穩，怎麼解決?</string>
+    <string name="huawei_handle_question_ten">雙控模式是什麼意思？</string>
+    <string name="huawei_handle_question_three">按照激活步驟無法激活，如何解決？</string>
+    <string name="huawei_handle_question_twelve">提示“由於某個應用遮擋了權限請求界面…”，怎麼解決？</string>
+    <string name="huawei_handle_question_two">藍牙無法連接怎麼辦？</string>
+    <string name="icon_content_description">對話方塊圖示</string>
+    <string name="identify_calibration"><u>識別框選</u></string>
+    <string name="import_macro">導入宏</string>
+    <string name="inactivated">未激活</string>
+    <string name="individual">個</string>
+    <string name="input_pwd">請輸入密碼</string>
+    <string name="input_sms">請輸入驗證碼</string>
+    <string name="intelligent_press_gun">智能壓槍</string>
+    <string name="item_view_role_description">分頁標籤</string>
+    <string name="jl_boot_device_reconnecting">藍牙設備回連中</string>
+    <string name="jl_boot_device_scanning">掃描藍牙設備中</string>
+    <string name="jl_ota_stop">升級失敗</string>
+    <string name="jump_developer_activity">開發者選項</string>
+    <string name="just_charge_mode_allow_adb">"'僅充電'模式允許ADB"</string>
+    <string name="kaijing">開鏡鍵</string>
+    <string name="kaijing_1">自動開關壓槍鍵</string>
+    <string name="kaijing_function_introduce">開鏡鍵:將該鍵移動到開鏡鍵的位置，此時該鍵圖標變紅，遊戲中開鏡後自動觸發壓槍效果，壓槍幅度跟隨自己所調整的數值變化而變化。</string>
+    <string name="kaijinghint">開鏡自動激活壓搶</string>
+    <string name="kaijinghint_1">通過該鍵開啟/關閉壓槍</string>
+    <string name="key_attr_edit_title">鍵屬性設置</string>
+    <string name="key_down_mode">按下模式</string>
+    <string name="key_edit_common">快捷設置</string>
+    <string name="key_edit_mouse_sensitivity">鼠標靈敏度</string>
+    <string name="key_edit_wasd_radius">WASD半徑</string>
+    <string name="key_exception">此鍵暫不支持添加</string>
+    <string name="key_map_cfg">鍵位配置</string>
+    <string name="key_map_cfg_reset">清除鍵位配置</string>
+    <string name="key_up_mode">抬起模式</string>
+    <string name="keycount_max">此鍵不能再添加</string>
+    <string name="km_device">鍵鼠設備</string>
+    <string name="l_and">和</string>
+    <string name="l_close_account">註銷賬戶</string>
+    <string name="l_close_account_info">"1.註銷賬號為不可恢復操作，賬號一旦註銷成功，您將無法登錄、使用該賬號，也無法找回或者處置該賬號中及賬號相關的任何內容、信息或資產，即便重新註冊也是一個全新的賬號; 
+2.註銷完成後，墨魚游戲助手將依法刪除您的個人信息或對其進行匿名化處理，法律法規另有規定的除外; 
+3.申請註銷14天內，您可通過再次登錄進行賬戶恢復，逾期賬戶將被清除。 
+4.申請註銷 再想想"</string>
+    <string name="l_email">郵箱</string>
+    <string name="l_fail_edit">修改失敗</string>
+    <string name="l_failed">失敗</string>
+    <string name="l_login_failed">登錄失敗</string>
+    <string name="l_login_incorrect">登錄失敗,賬號或密碼錯誤.</string>
+    <string name="l_login_lock">賬號已鎖定,請修改密碼後重新登錄</string>
+    <string name="l_login_success">登錄成功</string>
+    <string name="l_logout">退出登錄</string>
+    <string name="l_logout_tip">退出當前登錄？</string>
+    <string name="l_modified_relogin">修改成功，請重新登錄</string>
+    <string name="l_no_user">賬號不存在</string>
+    <string name="l_notice_users">用戶須知：</string>
+    <string name="l_password_hit">請輸入要修改的密碼</string>
+    <string name="l_password_len_tip">密碼設置不少於8位數</string>
+    <string name="l_privacy_policy">《隱私政策》</string>
+    <string name="l_read_agreen">我已閱讀並同意</string>
+    <string name="l_registration_failed">註冊失敗</string>
+    <string name="l_registration_success">註冊成功</string>
+    <string name="l_risks_confirm">已了解風險，確認</string>
+    <string name="l_successflu">成功</string>
+    <string name="l_successfully_modified">修改成功</string>
+    <string name="l_user_agreement">《服務協議》</string>
+    <string name="l_user_exists">用戶已存在</string>
+    <string name="l_verification_code_failed">驗證碼獲取失敗</string>
+    <string name="l_verification_code_successfully">驗證碼獲取成功</string>
+    <string name="lastactiontime">與上一動作間隔時間</string>
+    <string name="left_down_sliding_screen_function_introduce">向左下劃屏：模擬人手往左下劃動屏幕。</string>
+    <string name="left_down_sliding_screen_mode">左下劃屏模式</string>
+    <string name="left_handle">手柄設備-左 ></string>
+    <string name="left_handle_hint">可添加 L1/L2 按鍵</string>
+    <string name="left_handle_title">左手手柄</string>
+    <string name="left_right_sliding_screen_mode">左右劃屏模式</string>
+    <string name="left_rocker">左搖桿</string>
+    <string name="left_sliding_screen_function_introduce">向左劃屏：模擬人手往左劃動屏幕。</string>
+    <string name="left_sliding_screen_mode">向左劃屏模式</string>
+    <string name="left_up_sliding_screen_function_introduce">向左上劃屏：模擬人手往左上劃動屏幕。</string>
+    <string name="left_up_sliding_screen_mode">左上劃屏模式</string>
+    <string name="lift_to_prevent_failure_of_visual_angle">抬起防視角失靈</string>
+    <string name="lift_up_click">抬起點擊</string>
+    <string name="lift_up_click_function_introduce">抬起時觸發點擊效果，持續時間為0時，默認觸發一次抬起點擊效果，持續時間為其他數值時，抬起後，此鍵的點擊效果持續為所設置的時間（持續時間為6，抬起時觸發6秒的長按效果）。</string>
+    <string name="link_fangxiangjian">關聯WASD</string>
+    <string name="link_left_rocker">關聯左搖桿</string>
+    <string name="link_mouse">關聯鼠標</string>
+    <string name="link_mouse_point">關聯鼠標指針</string>
+    <string name="link_mouse_point_function_introduce">按下此鍵，可以調出鼠標。</string>
+    <string name="link_mouse_sight">關聯鼠標視角</string>
+    <string name="link_mouse_weight_function_introduce">關聯鼠標視角，按下該鍵的同時，移動鼠標，此時鼠標的作用範圍會以該鍵為中心，一般作用於小眼睛，按住小眼睛對應的按鍵移動鼠標，可以達到觀察四周的效果。</string>
+    <string name="link_person_location">關聯人物位置</string>
+    <string name="link_right_rocker">關聯右搖桿</string>
+    <string name="link_rocker">關聯搖桿</string>
+    <string name="link_shift">關聯疾跑鍵</string>
+    <string name="link_shift_function_introduce">疾跑鍵關聯指按下該鍵時，會觸發一段劃屏，當WASD屬性設置的半徑不夠長時，按下疾跑鍵關聯觸發一段劃屏，可以直接讓特種兵疾跑起來。</string>
+    <string name="link_shift_silence_move">關聯靜走</string>
+    <string name="link_silence_move_introduce">按鍵設置為關聯靜走時，按下按鍵會縮短輪盤操作半徑，達到靜走效果。</string>
+    <string name="link_to_usb_tip">步驟二:使用數據線將手機與設備接口連接, 當USB調試授權彈出時，選擇“確定”,成功後撥出數據線即可；</string>
+    <string name="loading">載入中...</string>
+    <string name="loading_game">進入</string>
+    <string name="location_deny_tips">掃描藍牙需要定位權限</string>
+    <string name="location_prompt">請到系統設置里為智遊精靈打開定位權限，謝謝。</string>
+    <string name="location_request">智遊精靈為支持遊戲過程中藍牙異常斷連後快速搜索設備（藍牙搜索需要位置權限）並自動連接，本應用需開啟定位權限才能正常使用，是否允許？</string>
+    <string name="logcat">版本日誌</string>
+    <string name="login">登錄</string>
+    <string name="logout_fail">註銷失敗</string>
+    <string name="logout_success">註銷成功</string>
+    <string name="m__bilateral_handle">雙邊手柄</string>
+    <string name="m_about">關於</string>
+    <string name="m_about_device">關於設備</string>
+    <string name="m_accessories">配件</string>
+    <string name="m_accessories_resources">配件資源</string>
+    <string name="m_activate_mode">系統識別模式</string>
+    <string name="m_activated">已激活</string>
+    <string name="m_actived_desc1">映射模式需要激活後才可啟動遊戲</string>
+    <string name="m_actived_desc2">激活更多功能</string>
+    <string name="m_actived_desc3">手柄雙控需要激活後才可啟動遊戲</string>
+    <string name="m_add_device">添加設備</string>
+    <string name="m_add_game">添加遊戲</string>
+    <string name="m_add_game_tip">選擇你要添加的遊戲，暫不支持豎屏遊戲</string>
+    <string name="m_add_success">添加成功</string>
+    <string name="m_ai_mode_switch">智能壓槍模式切換</string>
+    <string name="m_all_devices">全設備</string>
+    <string name="m_app_uninstall">應用已卸載，未添加</string>
+    <string name="m_ble_dis_re">藍牙已斷開,請重新連接藍牙.</string>
+    <string name="m_ble_new_name">即將斷開藍牙，請重新連接新名稱</string>
+    <string name="m_ble_off">藍牙未打開</string>
+    <string name="m_ble_on">藍牙已打開</string>
+    <string name="m_bluetooth_mapping_mode">藍牙映射模式</string>
+    <string name="m_bluetooth_mapping_mode_tip">需要激活才可使用，適用於MTK手機</string>
+    <string name="m_cancel">取消</string>
+    <string name="m_close">關閉</string>
+    <string name="m_close2">已關閉</string>
+    <string name="m_close_">關 閉</string>
+    <string name="m_collect_log">收集日誌</string>
+    <string name="m_common_question">常見問題</string>
+    <string name="m_confirm">確定</string>
+    <string name="m_conn_failed">連接失敗</string>
+    <string name="m_conn_start">請連接設備後啟動遊戲</string>
+    <string name="m_conn_toactive">請連接設備後去激活</string>
+    <string name="m_connecting">設備連接中…</string>
+    <string name="m_current_mode">當前模式</string>
+    <string name="m_developer_required">需啟動開發者激活</string>
+    <string name="m_device_info">設備信息</string>
+    <string name="m_device_manager">設備管理</string>
+    <string name="m_device_type">設備型號</string>
+    <string name="m_device_upgrade">設備升級</string>
+    <string name="m_directly_mode">藍牙直玩模式</string>
+    <string name="m_directly_mode_tip">連接藍牙無需激活即可暢玩</string>
+    <string name="m_download">已下載</string>
+    <string name="m_dual_control_mode">雙控模式</string>
+    <string name="m_firearms">槍械</string>
+    <string name="m_firearms_esources">槍械資源</string>
+    <string name="m_firmware_version">新固件版本</string>
+    <string name="m_found_new_version">發現新版本</string>
+    <string name="m_free_mode">免激活模式</string>
+    <string name="m_game_mode">遊戲模式</string>
+    <string name="m_game_start">開始</string>
+    <string name="m_goto">前往</string>
+    <string name="m_gun_device_use">智能壓槍設備專用</string>
+    <string name="m_gun_paramters">智能壓槍參數</string>
+    <string name="m_handle_not_support">手柄暫未支持</string>
+    <string name="m_historic_version">歷史版本</string>
+    <string name="m_inactive">去激活</string>
+    <string name="m_input_ble_name">修改藍牙名稱</string>
+    <string name="m_input_ble_name_hit">請輸入4至16位數字或字母</string>
+    <string name="m_intelligent_firearm_identification">智能識別槍械使用</string>
+    <string name="m_international">國際服</string>
+    <string name="m_isupgrade_toota">檢測到當前有設備處於待升級狀態，為了能夠正常使用，請點擊待升級的設備完成升級</string>
+    <string name="m_keep_flash">2. 確認指示燈處於閃爍待連接狀態</string>
+    <string name="m_keep_power_on">1. 請保持設備處於開機狀態</string>
+    <string name="m_keep_power_on_sub">鍵鼠設備需連接電源，手柄設備需要保證電量充足</string>
+    <string name="m_km_device">鍵鼠設備</string>
+    <string name="m_left_hand_mode">左手模式</string>
+    <string name="m_left_hand_mode_tip">可添加L1/L2鍵</string>
+    <string name="m_local_information">本機信息</string>
+    <string name="m_log">日誌</string>
+    <string name="m_log_file">日誌文件</string>
+    <string name="m_login_toast1">未登錄，請登錄</string>
+    <string name="m_mapping_need_enable">使用映射模式仍需激活</string>
+    <string name="m_mirror">準鏡</string>
+    <string name="m_mirror_res">準鏡資源</string>
+    <string name="m_mirror_res_tip">智能識別準鏡使用</string>
+    <string name="m_mode_not_support">當前模式不支持此功能</string>
+    <string name="m_mode_switching">模式切換中...</string>
+    <string name="m_more_settings">更多設置</string>
+    <string name="m_my_config">我的配置</string>
+    <string name="m_my_game">我的遊戲</string>
+    <string name="m_national">國服</string>
+    <string name="m_nav_device">設備</string>
+    <string name="m_nav_my">我的</string>
+    <string name="m_new_noupgrade">版本已最新，無需升級</string>
+    <string name="m_new_version">新版本</string>
+    <string name="m_new_version_desc">更新內容</string>
+    <string name="m_newbie_guide">新手指引</string>
+    <string name="m_no_add_game">未添加遊戲</string>
+    <string name="m_no_found_device">未發現設備</string>
+    <string name="m_no_game">當前未檢測到遊戲，請到首頁添加遊戲</string>
+    <string name="m_no_grant">未授權所有權限</string>
+    <string name="m_no_login">未登錄,請重新登錄！</string>
+    <string name="m_no_rename">當前設備不支持重命名</string>
+    <string name="m_no_tip">不再提示</string>
+    <string name="m_no_trial_version">暫無體驗版本</string>
+    <string name="m_nofound_title1">1. 指示燈閃爍，掃描不到</string>
+    <string name="m_nofound_title11">藍牙配對失敗，請嘗試在系統藍牙取消配對後並完成連接</string>
+    <string name="m_nofound_title2">2. 指示燈常亮但手機未連接</string>
+    <string name="m_nofound_title22">請檢查設備是否被其他手機連接</string>
+    <string name="m_nofound_title3">3. 指示燈不亮</string>
+    <string name="m_nofound_title33">鍵鼠設備請檢查電源線連接是否正常，手柄檢查電量是否充足</string>
+    <string name="m_nohistorical_version">暫無歷史版本</string>
+    <string name="m_none">無</string>
+    <string name="m_not_download">未下載</string>
+    <string name="m_notice">通知</string>
+    <string name="m_ns_mode">NS模式</string>
+    <string name="m_open">打開</string>
+    <string name="m_open2">已打開</string>
+    <string name="m_open_gps">請打開GPS</string>
+    <string name="m_ota_version_info">【版本信息】</string>
+    <string name="m_parameter_update_restart">智能壓槍參數已更新</string>
+    <string name="m_permission_request">智遊精靈權限請求</string>
+    <string name="m_persion_failed">獲取權限失敗</string>
+    <string name="m_perssion_denied">被永久拒絕授權，請手動授予權限</string>
+    <string name="m_please_activate">請先激活</string>
+    <string name="m_please_connect">請連接設備</string>
+    <string name="m_please_connect_device">請連接設備</string>
+    <string name="m_recognition_accessories">智能識別配件使用</string>
+    <string name="m_register_login">註冊/登錄</string>
+    <string name="m_remove_nowork">移除該遊戲後將無法使用配置</string>
+    <string name="m_remove_ok">確定移除</string>
+    <string name="m_request_ble_permission">為了添加藍牙設備，我們需要申請您設備的位置資訊和附近的設備許可權</string>
+    <string name="m_request_permission_ins">權限申請說明</string>
+    <string name="m_res_manager">資源管理</string>
+    <string name="m_rescan">重新掃描</string>
+    <string name="m_resolution">分辨率:</string>
+    <string name="m_right_hand_mode">右手模式</string>
+    <string name="m_right_hand_mode_tip">可添加R1/R2鍵</string>
+    <string name="m_saved">已保存</string>
+    <string name="m_scan_device">發現設備</string>
+    <string name="m_scanning_device">正在掃描藍牙設備…</string>
+    <string name="m_screen_record_mode">錄屏識別模式</string>
+    <string name="m_select_game">請選擇遊戲</string>
+    <string name="m_sight">倍鏡</string>
+    <string name="m_sight_res">倍鏡資源</string>
+    <string name="m_sight_res_tip">智能識別倍鏡使用</string>
+    <string name="m_single_handle">單邊手柄</string>
+    <string name="m_space_station">墨魚游戲空間站</string>
+    <string name="m_standard_mode">標準手柄模式</string>
+    <string name="m_standard_mode_tip">支持安卓、IOS、原生遊戲</string>
+    <string name="m_switch_android_mode">請切換設備模式為安卓模式</string>
+    <string name="m_switch_device_mode">遊戲設備切換</string>
+    <string name="m_switch_game_mode">遊戲模式切換</string>
+    <string name="m_switch_mode_tip">支持Switch主機</string>
+    <string name="m_test">測試</string>
+    <string name="m_tips">溫馨提示</string>
+    <string name="m_to_request">去申請</string>
+    <string name="m_to_turn_on">去開啟</string>
+    <string name="m_to_upgrade">升級</string>
+    <string name="m_trial_version">體驗版</string>
+    <string name="m_trial_version_tip">溫馨提示：當前為體驗版本，用戶可升級體驗最新功能，功能可能存在不穩定情況，敬請期待正式版本～升級體驗版後，可升級回曆史版本</string>
+    <string name="m_two_point_handle">兩點手柄</string>
+    <string name="m_unpair">取消配對</string>
+    <string name="m_upgrad_tip">升級提示</string>
+    <string name="m_upgrade">待升級</string>
+    <string name="m_upgrade_immediately">立即升級</string>
+    <string name="m_upgrade_now">立即更新</string>
+    <string name="m_upgrade_state">檢測到設備處於升級狀態，請完成升級！</string>
+    <string name="m_upgrade_tip1">升級過程，請勿退出app或關閉設備</string>
+    <string name="m_upgrade_tip2">升級成功會有提示，請耐心等待</string>
+    <string name="m_upgrading">升級中…</string>
+    <string name="m_version_info">版本信息：</string>
+    <string name="m_waiting">加載中...</string>
+    <string name="m_wired_mode">有線模式</string>
+    <string name="m_wired_mode_tip">USB數據線即插即玩</string>
+    <string name="macro_action">宏動作:</string>
+    <string name="macro_introduction">宏簡介</string>
+    <string name="macro_invalid_key_tips">無效按鍵</string>
+    <string name="macro_no_select">宏沒被選中</string>
+    <string name="macro_out_of_max_tips">超出限制</string>
+    <string name="main_feedbackhint">請輸入您的反饋，最少10個文字，謝謝!</string>
+    <string name="main_feedbacksend">發送</string>
+    <string name="mapping_mode">映射模式</string>
+    <string name="mapping_mode_tip">需開啟映射後,即可正常啟動遊戲暢玩(在直玩模式下無法正常使用的情況下,建議選擇映射)</string>
+    <string name="mapping_opened">已開啟映射模式</string>
+    <string name="material_clock_toggle_content_description">選取上午或下午</string>
+    <string name="material_hour_selection">請選取時段</string>
+    <string name="material_hour_suffix">%1$s 點</string>
+    <string name="material_minute_selection">選取分鐘數</string>
+    <string name="material_minute_suffix">%1$s 分</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">切換至時鐘模式來輸入時間。</string>
+    <string name="material_timepicker_hour">小時</string>
+    <string name="material_timepicker_minute">分鐘</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">選取時間</string>
+    <string name="material_timepicker_text_input_mode_description">切換至文字輸入模式來輸入時間。</string>
+    <string name="mcuupdate">MCU升級中……</string>
+    <string name="miui_about_phone_open_developer">&lt;span style=color:red>[我的設備]->[全部參數]->連續點擊[MIUI版本]10次&lt;/span>，直至系統彈出提示“您現在已處於開發者模式”</string>
+    <string name="moba">MOBA定制</string>
+    <string name="moba_link_left_rocker_function_introduce">左搖桿默認映射到按鍵上下左右。</string>
+    <string name="moba_link_right_rocker_function_introduce">右搖桿默認用於關聯指向性技能控制技能的釋放方向或者查看視野。</string>
+    <string name="mobile_battery_optimization">完全後台行為</string>
+    <string name="mobile_brands">手機品牌</string>
+    <string name="mobile_cpu">處理器</string>
+    <string name="mobile_developer_option">開發者選項</string>
+    <string name="mobile_display">屏幕分辨率</string>
+    <string name="mobile_floatview_permission">懸浮窗權限</string>
+    <string name="mobile_info_permission">本機信息權限</string>
+    <string name="mobile_info_permission_tip">允許查看本機信息內容</string>
+    <string name="mobile_local_information">本機信息</string>
+    <string name="mobile_model">手機型號</string>
+    <string name="mobile_network_point">網絡端口狀態</string>
+    <string name="mobile_repeat_activation">是否重複激活</string>
+    <string name="mobile_system">系統版本</string>
+    <string name="mobile_usage_stats">運行狀態權限</string>
+    <string name="mobile_usb_debugging">USB調試</string>
+    <string name="mobile_usb_debugging_secure">USB調試(安全模式)</string>
+    <string name="mode_is_active">已激活</string>
+    <string name="mode_is_active_to_play">已激活可以玩遊戲</string>
+    <string name="mode_is_not_active">點擊激活</string>
+    <string name="more_setting">更多設置</string>
+    <string name="mouse_left">鼠標左</string>
+    <string name="mouse_middle">鼠標中</string>
+    <string name="mouse_middle_key_link_pointer">鼠標中鍵關聯指針</string>
+    <string name="mouse_mode">鼠標模式</string>
+    <string name="mouse_pointer_properties">鼠標指針屬性</string>
+    <string name="mouse_pointer_sensitivity">指針靈敏度</string>
+    <string name="mouse_right">鼠標右</string>
+    <string name="mouse_sensitivity">視角靈敏度</string>
+    <string name="mouse_sensitivity_switch_key">切換鍵：</string>
+    <string name="mouse_side_down">鼠標側下</string>
+    <string name="mouse_side_up">鼠標側上</string>
+    <string name="mouse_sight_sensitivity">切換視角速度</string>
+    <string name="mouse_sight_speed">鼠標視角速度</string>
+    <string name="mouse_switch_sensitivity_tips">按住切換鍵可切換視角速度</string>
+    <string name="mouse_switching">鼠標切換中......</string>
+    <string name="moving_ratio">人物移動速度</string>
+    <string name="mtrl_badge_numberless_content_description">新通知</string>
+    <string name="mtrl_chip_close_icon_content_description">移除 %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">超過 %1$d 則新通知</string>
+    <string name="mtrl_picker_a11y_next_month">變更至下個月</string>
+    <string name="mtrl_picker_a11y_prev_month">變更至上個月</string>
+    <string name="mtrl_picker_announce_current_selection">目前選取：%1$s</string>
+    <string name="mtrl_picker_confirm">@android:string/ok</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">選取日期</string>
+    <string name="mtrl_picker_date_header_unselected">所選日期</string>
+    <string name="mtrl_picker_day_of_week_column_header">星期幾資料欄：%1$s</string>
+    <string name="mtrl_picker_invalid_format">格式無效。</string>
+    <string name="mtrl_picker_invalid_format_example">範例：%1$s</string>
+    <string name="mtrl_picker_invalid_format_use">使用：%1$s</string>
+    <string name="mtrl_picker_invalid_range">日期範圍無效。</string>
+    <string name="mtrl_picker_navigate_to_year_description">前往 %1$s 年</string>
+    <string name="mtrl_picker_out_of_range">超出日期範圍：%1$s</string>
+    <string name="mtrl_picker_range_header_only_end_selected">開始日期 – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – 結束日期</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">選取範圍</string>
+    <string name="mtrl_picker_range_header_unselected">開始日期 - 結束日期</string>
+    <string name="mtrl_picker_save">儲存</string>
+    <string name="mtrl_picker_text_input_date_hint">日期</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">結束日期</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">開始日期</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">y</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">切換至日曆輸入模式</string>
+    <string name="mtrl_picker_toggle_to_day_selection">輕觸即可切換為選取星期幾</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">切換至文字輸入模式</string>
+    <string name="mtrl_picker_toggle_to_year_selection">輕觸即可切換為選取年份</string>
+    <string name="mut_contorl_mode">雙控模式</string>
+    <string name="muzzle">槍口</string>
+    <string name="muzzle1">槍口1</string>
+    <string name="muzzle2">槍口2</string>
+    <string name="muzzle_bcq">補償</string>
+    <string name="muzzle_xyan">消焰</string>
+    <string name="muzzle_xyin">消音</string>
+    <string name="my_macro">我的宏</string>
+    <string name="mygame">我的遊戲</string>
+    <string name="name_exit">名稱已存在</string>
+    <string name="nav_app_bar_navigate_up_description">向上瀏覽</string>
+    <string name="nav_app_bar_open_drawer_description">開啟導覽匣</string>
+    <string name="need_open_gps">APP想打開你的GPS</string>
+    <string name="negativemouse">虛擬鼠標</string>
+    <string name="network_err">網路錯誤，請稍後重試</string>
+    <string name="newbie_guide">新手指引</string>
+    <string name="next_step">下一步</string>
+    <string name="nick">暱稱</string>
+    <string name="no_develop_tips">請先開啟開發者相關選項</string>
+    <string name="no_firmware">暫無新版本</string>
+    <string name="no_key_edit_tips">無調整，退出請點“取消”</string>
+    <string name="no_longer_prompt">不再提示</string>
+    <string name="no_macro_key_tips">當前無宏按鍵</string>
+    <string name="no_quick_sight_rect_tips">請框選準鏡位置</string>
+    <string name="no_upgrade_required">無需升級</string>
+    <string name="none">無</string>
+    <string name="normal_key_mode">普通按鍵模式</string>
+    <string name="normalkey">基礎模式</string>
+    <string name="normalkey_function_introduce">普通按鍵模式:模擬人手點擊屏幕，適用於大部份需要點擊的按鍵。</string>
+    <string name="normalpress">普通點擊</string>
+    <string name="not_optimized">未優化</string>
+    <string name="not_owned">未擁有</string>
+    <string name="notification">通知:</string>
+    <string name="now_update">立即升級</string>
+    <string name="office_mode">办公模式</string>
+    <string name="official_macro">官方宏</string>
+    <string name="official_macro_config">官方宏定義</string>
+    <string name="only_mouse_button_association_is_supported">僅支持鼠標按鍵關聯</string>
+    <string name="open_active">需激活後才能啟動遊戲</string>
+    <string name="open_deceloper_hint">需開啟開發者模式權限，才能進行下一步操作。開發者選項頁有如下選項的話請都打開</string>
+    <string name="open_deceloper_pager">開啟開發者模式</string>
+    <string name="open_deceloper_tip">打開開發者選項教程>></string>
+    <string name="open_map">查看地圖</string>
+    <string name="open_screening">開啟投屏</string>
+    <string name="opened">已開啟</string>
+    <string name="oppo_handle_answer_eight">"（1）打開按鍵測試頁，按下按鍵，查看是否有白點
+ （2）由於手機分辨率差異，宏動作容易存在偏差問題，需要進行微調:
+ 進入遊戲訓練營—點擊懸浮窗—【編輯配置】—點擊按鍵進入【按鍵編輯頁面】—【宏定義】—【編輯宏】—【挪動圖標位置】—確定保存"</string>
+    <string name="oppo_handle_answer_eleven">"（1）先打開一個手柄藍牙，通過智遊精靈app連接藍牙並進入遊戲，應用配置
+ （2）打開第二個手柄藍牙，通過智遊精靈app連接藍牙，智遊精靈會識別第二個手柄的藍牙連接，進入遊戲並應用配置
+ （3）兩個手柄可同時使用了"</string>
+    <string name="oppo_handle_answer_five">"（1）連接藍牙，添加遊戲並進入遊戲
+ （2）點擊【懸浮窗】-【調整配置】，會進入編輯配置頁面
+ （3）添加按鍵：長按屏幕，出現紅色問號，按下手柄按鍵，會出來對應的按鍵圖標
+ （4）點擊添加的圖標，進入到【按鍵屬性編輯頁面】
+ （5）設置按鍵屬性為【壓槍模式】，選擇開火鍵，調節壓槍幅度，連點可根據需要調節。 
+ （6）建議應用官方配置拖動圖標位置"</string>
+    <string name="oppo_handle_answer_four">"（1）正常激活狀態，連接激活端口和手機，手機會處於充電狀態，且手機會彈出USB調試窗口
+ （2）手柄電量保持充足
+ （3）使用手機原裝數據線連接
+ （4）激活時晃動一下手柄激活口，以防激活端口鬆動導致接觸不良
+ （5）檢查激活需要打開的選項是否被關閉
+ （6）若以上條件均達到要求，仍無反應，聯繫客服解決"</string>
+    <string name="oppo_handle_answer_nine">手柄處於壓槍模式下，不建議使用手柄進行丟雷動作，用戶可用手直接操作，完成丟雷的動作</string>
+    <string name="oppo_handle_answer_one">打開oppo手機【遊戲空間】，點擊右上角【+】符號，將游戲移出遊戲空間</string>
+    <string name="oppo_handle_answer_seven">"（1）上下壓槍幅度主要由遊戲配置裡的【壓槍參數】和遊戲設置中開火鏡頭靈敏度進行控制
+ （2）目前手柄僅支持設置一個壓槍參數，因此適配不同的槍和倍鏡，需要到遊戲設置調節開火鏡頭靈敏度
+ （3）開火時槍口往上飄就增大對應倍鏡開火鏡頭靈敏度，往下飄就減小開火鏡頭靈敏度
+ （4）壓槍時左右抖，需要開啟遊戲陀螺儀，通過陀螺儀去解決問題"</string>
+    <string name="oppo_handle_answer_six">"（1）編輯配置，點擊開火鍵（默認為A），查看按鍵屬性是否選擇開火鍵，壓槍參數是否設置
+ （2）拖動開火鍵圖標A與遊戲開火鍵圖標對齊
+ （3）短按手柄開機鍵1s切換，手柄切換到壓槍模式（藍牙指示燈常亮）
+ （4）安卓：手指觸摸手機右半邊屏，開火，查看壓槍效果
+ （5）空手打拳視角下滑，說明當前壓槍模式正常"</string>
+    <string name="oppo_handle_answer_ten">雙控模式即支持手柄按鍵和手觸屏同時作用於手機屏幕上，兩者之間可以共存，不會互相衝突</string>
+    <string name="oppo_handle_answer_three">"（1）取消配對藍牙
+ （2）重啟手柄
+ （3）重新打開手機藍牙搜索連"</string>
+    <string name="oppo_handle_answer_twelve">"（1）確認手機是否開啟了“懸浮球”功能，若有，先在設置中關閉該功能，重新插入USB線，再次嘗試激活
+ （2）第一個步驟無法解決問題，則可能是智遊精靈APP遮擋引起，先關閉智遊精靈APP，重新插入USB線，再次嘗試激活。"</string>
+    <string name="oppo_handle_answer_two">"（1）將【智遊精靈】應用加入白名單
+ （2）檢查【智遊精靈】懸浮窗權限是否打開
+ （3）若打開的情況下出現異常，嘗試將懸浮窗權限關閉後重新打開，重啟app看是否恢復，不能恢復需要重啟手機（主要為oppo手機）
+ （4）手機設置->電池->應用速凍->關閉【智遊精靈】速凍"</string>
+    <string name="optimized">已優化</string>
+    <string name="option_guide">操作步驟：</string>
+    <string name="ota_note">更新日誌</string>
+    <string name="other_settings">其他設置</string>
+    <string name="page_close_key">  界面-關閉</string>
+    <string name="page_open_key">  界面-開啟</string>
+    <string name="password_toggle_content_description">顯示密碼</string>
+    <string name="peijian_calibration"><u>背包校準</u></string>
+    <string name="peijian_size_calibration"><u>配件校準</u></string>
+    <string name="peijie_rect_reset_tips">請確認是否重置</string>
+    <string name="permission_allow">允許</string>
+    <string name="permission_info">權限信息</string>
+    <string name="permission_infos">權限信息</string>
+    <string name="permission_infos_tip">允許查看權限信息內容</string>
+    <string name="permission_request">權限請求</string>
+    <string name="personalized_recommendation">個性化推薦</string>
+    <string name="personalized_recommendation_tip">開啟後，您在本應用內的使用信息將用於個性化內容的推薦，以提升您在本應用的體驗</string>
+    <string name="perspective_properties">視角屬性</string>
+    <string name="phone_info">手機信息</string>
+    <string name="pick_up_weapon_tips">請先拾取武器</string>
+    <string name="please_add_game">請將此應用添加進遊戲列表</string>
+    <string name="please_check_get_app_running_permission">查看應用運行權限未打開!</string>
+    <string name="please_connect_activator">再來一次拔插數據線</string>
+    <string name="please_connect_device">請連接設備</string>
+    <string name="please_connect_usb">請連接usb</string>
+    <string name="please_create_random">請創建隨機碼</string>
+    <string name="please_input_configuration_name">請輸入配置名</string>
+    <string name="please_open_developer_option">請打開開發者選項</string>
+    <string name="please_reactivate">請重新激活</string>
+    <string name="please_use_data_line_to_link_device">請用數據線連接上設備</string>
+    <string name="pls_input_passwd">請輸入配對碼</string>
+    <string name="pls_input_port">請輸入端口號</string>
+    <string name="pls_select_activate_method">請選擇激活方式</string>
+    <string name="pls_select_edit_key">請選擇要操作的按鍵</string>
+    <string name="position_of_characters">人物位置</string>
+    <string name="pre_use_instructions">使用前需設置:</string>
+    <string name="press_click">按下點擊</string>
+    <string name="press_click_function_introduce">持續時間，按下時觸發點擊效果，持續時間為0時，默認觸發一次按下點擊效果，持續時間為其他數值時，按下後，此鍵的點擊效果持續為所設置的時間（持續時間為6，按下時觸發6秒的長按效果）。</string>
+    <string name="press_open_lift_close">按下打開/抬起關閉</string>
+    <string name="press_open_or_close">按下開啟/關閉</string>
+    <string name="press_to_prevent_visual_angle_failure">按下防視角失靈</string>
+    <string name="press_trigger">按下觸發</string>
+    <string name="press_trigger_function_introduce">按下觸發:按下按鍵的瞬間，觸發宏。</string>
+    <string name="press_up_click">按下抬起點擊</string>
+    <string name="press_up_click_function_introduce">按下時觸發一次點擊效果，抬起時也觸發一次點擊效果，持續時間為0時，默認按下抬起各觸發一次點擊效果，持續時間為其他數值時，按下後，此鍵的點擊效果持續為所設置的時間（持續時間為6，按下時觸發6秒的長按效果，抬起時也觸發6秒長按效果）。</string>
+    <string name="presss_gun_force">壓槍參數</string>
+    <string name="prevent_view_failure_tips">"1、按下/抬起防視角失靈單選無效,需要結合重置WASD/鼠標使用
+2、按下/抬起+重置鼠標:一般用於鼠標失靈情況：如競技復活、取消擲雷、開鏡、物品拾取等卡視角
+3、按下/抬起+重置WASD:一般用於WASD失靈情況:如跳傘
+4、按下/抬起+重置鼠標+重置WASD:一般用於鼠標、WASD都失靈的情況:如上下車
+5、重置時間:即模擬人手離開屏幕的時間,如果勾選防失靈選項後還會出卡死可以適量增大重置時間,不建議修改太大
+6、部分舊版本設備不支持此處的防視角失靈,僅支持FPS中的防視角失靈,敬請期待設備版本更新~"</string>
+    <string name="privacy_agree">同意</string>
+    <string name="privacy_policy">隱私政策</string>
+    <string name="privacy_policy_detail">" &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;智遊精靈隱私政策&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;智遊精靈(下稱本APP)尊重並保護所有使用本APP服務用戶的個人隱私權。為了給您提供更準確、更有個性化的服務，本APP會按照本隱私權政策的規定使用和披露您的個人信息。 本APP將以高度的勤勉、審慎義務對待這些信息。除本隱私權政策另有規定外，在未徵得您事先許可的情況下，我們不會將這些信息對外披露或向第三方提供。如有需要，我們會及時更新本隱私權政策。 您在同意本APP網絡服務使用協議之時，即視為您已經同意本隱私權政策全部內容。本隱私權政策屬於本APP網絡服務使用協議不可分割的一部分，在您使用本APP前，請仔細閱讀《智遊精靈隱私政策》。 &lt;br/>&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;一、您須授權我們收集和使用您個人信息的情形&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;個人信息是指以電子或者其他方式記錄的能夠單獨或者與其他信息結合識別特定自然人身份或者反映特定自然人活動情況的各種信息。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;智遊精靈是一款工具類產品，為實現向您提供我們產品及服務的基本功能及附加功能，您可選擇授權我們收集、儲存和使用下列與您有關的信息。 如您拒絕提供，您將無法正常使用相關附加功能或無法達到我們擬達到的功能效果，但並不會影響您正常使用我們的基本功能。這些信息主要包括：&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（1） 我們的產品集成友盟+SDK。友盟+SDK需要收集您的設備Mac地址、唯一設備識別碼（IMEI/android ID/IDFA/OPENUDID/GUID、SIM 卡 IMSI 信息）、日誌信息以提供統計分析服務， 並通過地理位置校準報表數據準確性，提供基礎反作弊能力。具體請查看友盟隱私權政策。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（2） 在使用我們應用產品的過程中需要獲取您手機設備的軟件安裝列表信息。 APP需要獲取您手機設備的軟件安裝列表信息， 在您定義藍牙設備配置後可以選擇關聯到已安裝遊戲，下次應用配置時可同時輔助用戶啟動遊戲，簡化操作流程。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（3） 應用在後台狀態下獲取您的設備Mac地址、唯一設備識別碼IMEI信息、廠商信息、設備型號信息。做為藍牙設備輔助工具APP，我們在後台狀態下仍會與已匹配藍牙設備做必要的信息及配置交互， 此過程會涉及到手機兼容適配問題，我們會對APP表現異常的手機設備進行手機記錄，並在後期進行完善兼容。 &lt;br/>&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;二、我們如何使用您的個人信息&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、為您提供服務&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（1）在我們提供服務時，存檔和備份用途，確保我們向您提供的產品和服務的安全性；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（2）通過信息數據分析，幫助我們設計新服務，改善我們現有服務；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（3）使我們更加了解您如何使用我們的服務，從而針對性地滿足您的個性化需求，例如語言設定、位置設定、個性化的幫助服務和指示，或對您和其他使用我們服務的用戶作出其他方面的回應；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（4）軟件認證或管理軟件升級；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（5）讓您參與有關我們產品和服務的調查；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（6）其他您授權同意提供個人信息的情況。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、在收集您的個人信息後，我們將通過技術手段對數據進行去標識化處理，去標識化處理的信息將無法識別主體。請您了解並同意，在此情況下我們有權使用已經去標識化的信息；並在符合相關法律法規的前提下，我們有權對包括您的個人信息在內的用戶數據進行整體化分析和利用。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;3、當我們要將信息用於本政策未載明的其它用途時，會事先徵求您的同意。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;4、您充分知曉，以下情形中我們使用個人信息無需徵得您的授權同意：&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（1）與國家安全、國防安全有關的；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（2）與公共安全、公共衛生、重大公共利益有關的；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（3）與犯罪偵查、起訴、審判和判決執行等有關的；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（4）出於維護個人信息主體或其他個人的生命、財產等重大合法權益但又很難得到本人同意的；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（5）所收集的個人信息是個人信息主體自行向社會公眾公開的；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（6）從合法公開披露的信息中收集的您的個人信息的，如合法的新聞報導、政府信息公開等渠道；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（7）根據您的要求籤訂合同所必需的；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（8）用於維護所提供的產品與/或服務的安全穩定運行所必需的，例如發現、處置產品與/或服務的故障；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（9）為合法的新聞報導所必需的；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（10）學術研究機構基於公共利益開展統計或學術研究所必要，且對外提供學術研究或描述的結果時，對結果中所包含的個人信息進行去標識化處理的；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（11）法律法規規定的其他情形。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;三、我們如何共享、轉讓、公開披露您的個人信息&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、共享&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;我們不會與智遊精靈以外的任何公司、組織和個人分享您的個人信息，但以下情況除外：&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（1）在獲取明確同意的情況下共享：獲得您的明確同意後，我們會與其他方共享您的個人信息。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（2）我們可能會根據法律法規規定，或按政府主管部門的強制性要求，對外共享您的個人信息。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（3）與我們的關聯公司共享：您的個人信息可能會與我們的關聯公司共享。我們只會共享必要的個人信息，且受用戶隱私政策中所聲明目的的約束。 關聯公司如要改變個人信息的處理目的，將再次徵求您的授權同意。我們的關聯公司包括智遊精靈現在或將來控制、受控製或與其處於共同控制下的任何公司、機構以及上述公司或機構的合法繼承人。 其中“控制”是指直接或間接地擁有影響所提及公司管理的能力，無論是通過所有權、有投票權的股份、合同或其他被人民法院認定的方式。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（4）與授權合作夥伴共享：僅為實現本政策中聲明的目的，我們的某些服務將由授權合作夥伴提供。在獲得您明確同意的情況下，我們可能會與合作夥伴共享您的某些個人信息， 以提供更好的客戶服務和用戶體驗。例如，在您通過我們的客戶端購買商品或訂購業務時，我們必須與物流服務提供商共享您的個人信息才能安排送貨，或者安排合作夥伴提供服務。 我們僅會出於合法、正當、必要、特定、明確的目的共享您的個人信息，並且只會共享提供服務所必要的個人信息。我們的合作夥伴無權將共享的個人信息用於任何其他用途。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、轉讓&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;我們不會將您的個人信息轉讓給任何公司、組織和個人，但以下情況除外：&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（1）在獲取明確同意的情況下轉讓：獲得您的明確同意後，我們會向其他方轉讓您的個人信息；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（2）在涉及合併、收購或破產清算時，如涉及到個人信息轉讓，我們會在要求新的持有您個人信息的公司、組織繼續受此用戶隱私政策的約束，否則我們將要求該公司、組織重新向您徵求授權同意。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;3、公開披露&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;我們僅會在以下情況下，公開披露您的個人信息：&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（1）獲得您明確同意後；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（2）基於法律的披露：在法律、法律程序、訴訟或政府主管部門強制性要求的情況下，我們可能會公開披露您的個人信息。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;四、我們如何保護您的個人信息&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、我們會嚴格按照當地相關法律法規，建立信息安全保障制度，採取技術措施和其他必要措施保護您的個人信息安全。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、我們只會在達成本政策所述目的所需的期限內保留您的個人信息，除非需要延長保留期或受到法律的允許。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;3、請您理解：互聯網環境並非百分之百安全，我們將盡力確保或擔保您發送給我們的任何信息的安全性，但由於技術的限制及可能存在的各種惡意手段， 即便竭盡所能加強安全措施，也不可能始終保證信息百分之百安全。在不幸發生個人信息安全事件後，我們將按照法律法規的要求，及時向您告知：安全事件的基本情況和可能的影響、 我們已採取或將要採取的處置措施、您可自主防範和降低風險的建議、對您的補救措施等。我們將及時將事件相關情況以郵件、信函、電話、推送通知等方式告知您，難以逐一告知個人信息主體時， 我們會採取合理、有效的方式發佈公告。同時，我們還將按照監管部門要求，主動上報個人信息安全事件的處置情況。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;五、您的權利&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、在以下情形中，您可以向我們提出刪除個人信息的請求：&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（1）如果我們處理個人信息的行為違反法律法規；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（2）如果我們收集、使用您的個人信息，卻未徵得您的同意；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（3）如果我們處理個人信息的行為違反了與您的約定；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（4）如果您不再使用我們的產品或服務，或您註銷了賬號；&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;（5）如果我們不再為您提供產品或服務。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;當您從我們的服務中刪除信息後，我們可能不會立即備份系統中刪除相應的信息，但會在備份更新時刪除這些信息。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、您註銷賬戶之後，我們將停止為您提供產品或服務，並依據您的要求，刪除您的個人信息，法律法規另有規定的除外。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;六、本政策如何更新&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;我們的用戶隱私政策可能變更。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;未經您明確同意，我們不會削減您按照用戶隱私政策所應享有的權利。我們會以通告的形式發布對本政策所做的任何變更。 在該種情況下，若您繼續使用我們的服務，即表示您同意接受修訂後的隱私政策約束。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;七、應用權限&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;1、android.permission.ACCESS_NETWORK_STATE&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;權限描述：查看網絡狀態&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在說明：APP使用需要聯網，判斷當前是否處於網絡環境&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;2、android.permission.ACCESS_WIFI_STATE&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;權限描述：查看 WLAN 狀態&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在說明：APP使用需要優質的網絡狀態，判斷當前網絡信號&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;3、android.permission.READ_PHONE_STATE&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;權限描述：讀取手機狀態和身份&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在說明：會讀取用戶手機狀態進行排重&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;4、android.permission.INTERNET&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;權限描述：訪問網絡&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在說明：下載、上傳設備配置數據及相關數據收集&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;5、android.permission.WRITE_EXTERNAL_STORAGE&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;權限描述：修改/刪除SD卡中的內容&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在說明：下載、更新智遊精靈設備配置數據時需要請求該權限&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;6、android.permission.BLUETOOTH&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;權限描述：藍牙搜索、連接、通訊&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在說明：修改設備配置數據和設備固件升級時用到&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;7、android.permission.MANAGE_EXTERNAL_STORAGE&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;權限描述：適配Android11，修改/刪除SD卡中的內容&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在說明：適配Android11，下載、更新本APP適配的設備配置數據時需要請求該權限&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;8、android.permission.QUERY_ALL_PACKAGES&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;權限描述：獲取您手機設備的軟件安裝列表信息&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在說明：本APP需要獲取您手機設備的軟件安裝列表信息，在您定義藍牙設備配置後可以選擇關聯到已安裝遊戲，下次應用配置時可同時輔助用戶啟動遊戲，簡化操作流程&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;9、android.permission.ACCESS_FINE_LOCATION&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;權限描述：精確定位權限&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在說明：藍牙掃描時需要定位權限&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;10、android.permission.ACCESS_COARSE_LOCATION&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;權限描述：粗略定位權限&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存在說明：藍牙掃描時需要定位權限&lt;br/>&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;用戶協議&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;本協議為您與“智遊精靈”(下稱本APP)版權所有者之間所訂立的契約，具有合同的法律效力，請您仔細閱讀。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;一、本協議內容包括協議正文及所有本APP已經發布的或將來可能發布的各類規則。所有規則為本協議不可分割的組成部分，與協議正文具有同等法律效力。如您對協議有任何疑問，應向本APP所屬公司諮詢。只要您使用本APP服務，則本協議即對您產生約束，屆時您不應以未閱讀本協議的內容或者未獲得本APP對您問詢的解答等理由，主張本協議無效，或要求撤銷本協議。您確認：本協議條款是處理雙方權利義務的契約，始終有效，法律另有強制性規定或雙方另有特別約定的，依其規定。您承諾接受並遵守本協議的約定。如果您不同意本協議的約定，您應立即停止使用本APP服務。本APP有權根據需要不定期地制訂、修改本協議及/或各類規則，並在本APP平台公示，不再另行單獨通知用戶。變更後的協議和規則一經在APP公佈，立即生效。如您不同意相關變更，應當立即停止使用本APP服務。您繼續使用本APP平台服務的，即表明您接受修訂後的協議和規則。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;二、本APP平台所刊載的所有資料及圖表僅供參考使用。用戶明確同意其使用本APP平台網絡服務所存在的風險將完全由其自己承擔；因其使用本APP服務而產生的一切後果也由其自己承擔，本 APP平台對用戶不承擔任何責任。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;三、本APP在未經您同意的情況下，絕對不會將您的任何資料以任何方式洩露給任何第三方。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;四、當政府司法機關依照法定程序要求本APP平台披露個人資料時，我們將根據執法單位之要求或為公共安全之目的提供個人資料。在此情況下之任何披露，本APP平台均得免責。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;五、任何由於黑客攻擊、計算機病毒侵入或發作、因政府管製而造成的暫時性關閉等影響網絡正常經營的不可抗力而造成的個人資料洩露、丟失、被盜用或被竄改等，本APP平台均得免責。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;六、由於與本APP平台鏈接的其它網站所造成之個人資料洩露及由此而導致的任何法律爭議和後果，本APP平台均得免責。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;七、本APP平台如因係統維護或升級而需暫停服務時，將事先公告。若因線路及非本網站控制範圍外的硬件故障或其它不可抗力而導致暫停服務，於暫停服務期間造成的一切不便與損失，本APP平台不負任何責任。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;八、本APP平台使用者因為違反本聲明的規定而觸犯當地法律的，一切後果自己負責，本APP平台不承擔任何責任。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;九、凡以任何方式直接、間接使用本APP平台資料者，視為自願接受本APP平台聲明的約束。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;十、本聲明未涉及的問題參見國家有關法律法規，當本聲明與當地所屬國家法律法規衝突時，以當地國家法律法規為準。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;十一、本APP平台不擔保網絡服務一定能滿足用戶的要求，也不擔保網絡服務不會中斷，對網絡服務的及時性、安全性、準確性也都不作擔保。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;十二、本APP平台不保證為向用戶提供便利而設置的外部鏈接的準確性和完整性，同時，對於該等外部鏈接指向的不由本APP平台實際控制的任何網頁或平台上的內容，本APP平台不承擔任何責任。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;十三、對於因不可抗力或本APP平台不能控制的原因造成的網絡服務中斷或其它缺陷，本APP平台不承擔任何責任，但將盡力減少因此而給用戶造成的損失和影響。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;十四、本APP平台所有頁面的版式、圖片版權均為本 APP 平台所有，未經授權，不得用於除本APP平台之外的任何站點。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;十五、本APP平台之聲明以及其修改權、更新權及最終解釋權均屬本APP平台所有。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;十六、深圳市智玩創新科技有限公司對以上各項條款和內容擁有最終解釋權。 &lt;br/>&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;如何联系我們&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;如果您對於我們的個人信息處理行為存在任何投訴舉報需求，您可以通過郵箱（jimmyli0621@163.com）與我們聯繫，我們將在驗證您身份後5個工作日答复您的請求，並儘力解決。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;聯繫電話：13927470783&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;公司名稱：深圳市智玩創新科技有限公司&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;公司地址：廣東深圳市寶安區新安街道海匯路華創達文化科技產業園F棟408&lt;br/> "</string>
+    <string name="privacy_protection">《智遊精靈隱私保護指引》</string>
+    <string name="privacy_reject">不同意</string>
+    <string name="privacy_review">查看協議</string>
+    <string name="privacy_tips">" &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;我們為了更好的保護您的隱私和個人信息安全，根據國家相關法律規定和標準制定了&lt;a href=http://fmns.zikway.com/policy/agreement-geekgamer.php>《智遊精靈用戶協議》&lt;/a>和&lt;a href=http://fmns.zikway.com/policy/moyu/privacypolicy.php>《智遊精靈用戶隱私政策》&lt;/a>，請您在使用前仔細閱讀並了解。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;智遊精靈集成了友盟+SDK，友盟+SDK需要收集您的設備Mac地址、唯一設備識別碼以提供統計分析服務，具體請閱讀&lt;a href=https://www.umeng.com/page/policy>《友盟隱私政策》&lt;/a>。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;在您使用本智遊精靈時，我們還需要您授權以下權限：&lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;存儲權限：用於應用數據保存。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;震動權限：用於識別提示。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;網絡權限：用於下載/上傳相關配置信息。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;位置權限：用於應用內藍牙搜索。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;懸浮窗權限：用於遊戲中顯示配置相關。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;應用狀態權限：用於獲取已安裝遊戲及運行狀態。 &lt;br/> &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;未經您同意，我們不會從第三方處獲取、共享或向其提供您的信息。若您同意上述隱私保護政策，請點擊”同意”並開始使用我們的產品和服務。 "</string>
+    <string name="privacy_tips1">如您不同意本隱私權限政策，很遺憾我們將無法為您提供服務，請您再次確認</string>
+    <string name="privacy_title">用戶協議&amp;隱私政策</string>
+    <string name="privacy_title1">您需要同意本隱私政策才能繼續使用</string>
+    <string name="prompt_got">知道了</string>
+    <string name="properties">屬性</string>
+    <string name="q1">不能玩遊戲,按鍵失效 ?</string>
+    <string name="q2">如何設置壓槍 ?</string>
+    <string name="q3">如何呼出/隱藏鼠標指針 ?</string>
+    <string name="q4">鍵盤和鼠標操作反了?</string>
+    <string name="q5">無法開車</string>
+    <string name="q6">不開鏡開槍,視角會自動往下壓</string>
+    <string name="q7">“和平精英”官方默認按鍵說明</string>
+    <string name="q8">開車時稍微偏右,如何解決？</string>
+    <string name="quick_casting_skills">快捷施法</string>
+    <string name="quick_click_mode">快速點擊模式</string>
+    <string name="quick_sight_rect_tips">準鏡</string>
+    <string name="quicksight_size_calibration"><u>準鏡校準</u></string>
+    <string name="radius">半徑</string>
+    <string name="range_of_skills">技能範圍</string>
+    <string name="reach_edge_lift">到邊抬起</string>
+    <string name="reactivation_notice">&lt;span style=color:red>注：重啟手機或關閉USB調試的情況下需要重新激活&lt;/span></string>
+    <string name="read_agree">請先閱讀並同意《用戶協議》和隱私政策</string>
+    <string name="reboot_app_or_bluetooth">發生未知錯誤，請重啟app或開關藍牙後重試</string>
+    <string name="recommend_manage">推薦管理</string>
+    <string name="record_log">正在記錄日誌</string>
+    <string name="recording_screen">錄屏中</string>
+    <string name="red_dot">全息/紅點</string>
+    <string name="refuse">拒絕</string>
+    <string name="register">註冊</string>
+    <string name="release_trigger">鬆開觸發</string>
+    <string name="release_trigger_function_introduce">鬆開觸發:鬆開按鍵的瞬間，觸發宏。</string>
+    <string name="reset_defalut_params">恢復默認</string>
+    <string name="reset_mouse">重置鼠標</string>
+    <string name="reset_time">重置時間</string>
+    <string name="reset_wasd">重置wasd</string>
+    <string name="restartGame">請重新進入遊戲</string>
+    <string name="restart_app">應用管理停止應用，再打開</string>
+    <string name="restart_app_tips">請重啟應用再試</string>
+    <string name="restartup_tips">已完成設置，請強制退出應用再進入</string>
+    <string name="retry">重試</string>
+    <string name="reverse_mode">反向模式</string>
+    <string name="reverse_mode_function_introduce">反向關聯：選擇後技能方向與搖桿方向相反，比如韓信的二技能，可以使韓信的前進方向與關聯搖桿的移動方向一致。</string>
+    <string name="right_down_sliding_screen_function_introduce">向右下劃屏：模擬人手往右下劃動屏幕。</string>
+    <string name="right_down_sliding_screen_mode">右下劃屏模式</string>
+    <string name="right_handle">手柄設備-右 ></string>
+    <string name="right_handle_hint">可添加 R1/R2 按鍵</string>
+    <string name="right_handle_title">右手手柄</string>
+    <string name="right_rocker">右搖桿</string>
+    <string name="right_sliding_screen_function_introduce">向右劃屏：模擬人手往右劃動屏幕。</string>
+    <string name="right_sliding_screen_mode">向右劃屏模式</string>
+    <string name="right_up_sliding_screen_function_introduce">向右上劃屏：模擬人手往右上劃動屏幕。</string>
+    <string name="right_up_sliding_screen_mode">右上劃屏模式</string>
+    <string name="rockerpropertiessetting">搖桿屬性設置</string>
+    <string name="rollerkey">滾輪鍵</string>
+    <string name="rollerproperties">滾輪屬性</string>
+    <string name="rollerpropertiessetting">滾輪屬性設置</string>
+    <string name="routine_casting_skills">常規施法</string>
+    <string name="running">已開啟</string>
+    <string name="samsung_about_phone_open_developer">&lt;span style=color:red>點擊軟件信息,連續點擊編譯編號10次&lt;/span>，直至系統彈出提示“您現在已處於開發者模式”</string>
+    <string name="save">保存</string>
+    <string name="save_apply">應用&amp;保存</string>
+    <string name="save_failed">保存失敗</string>
+    <string name="save_success">保存成功</string>
+    <string name="sc_30_">30%</string>
+    <string name="sc_30_sensitivity">30%靈敏度</string>
+    <string name="sc_Identification_box">識別框選</string>
+    <string name="sc_accessories_frame_selection">配件框選</string>
+    <string name="sc_adjust_size">調節大小</string>
+    <string name="sc_ai_backpack_off">關背包</string>
+    <string name="sc_ai_backpack_on">開背包</string>
+    <string name="sc_ai_bcq">補償</string>
+    <string name="sc_ai_bjswb">半截式</string>
+    <string name="sc_ai_czwb">垂直</string>
+    <string name="sc_ai_db">擋板</string>
+    <string name="sc_ai_gxue">工學</string>
+    <string name="sc_ai_jd">箭袋</string>
+    <string name="sc_ai_jguang">雷射</string>
+    <string name="sc_ai_lie">趴</string>
+    <string name="sc_ai_lprobe">左探頭</string>
+    <string name="sc_ai_mzwb">拇指</string>
+    <string name="sc_ai_none">無</string>
+    <string name="sc_ai_qguan">槍管</string>
+    <string name="sc_ai_qt">槍托</string>
+    <string name="sc_ai_qxwb">輕型</string>
+    <string name="sc_ai_reload">換彈</string>
+    <string name="sc_ai_rprobe">右探頭</string>
+    <string name="sc_ai_scope">倍鏡</string>
+    <string name="sc_ai_scope_off">關鏡</string>
+    <string name="sc_ai_scope_on">開鏡</string>
+    <string name="sc_ai_squat">蹲</string>
+    <string name="sc_ai_ssq">收束器</string>
+    <string name="sc_ai_stand">站</string>
+    <string name="sc_ai_touch_box">觸摸下壓區域</string>
+    <string name="sc_ai_touch_title">"觸摸下壓區域說明：
+預設為右半螢幕，手柄按鍵開火時，手指在該區域內觸碰螢幕會產生下壓動作。請根據操作習慣調整該區域。"</string>
+    <string name="sc_ai_tsb">托腮板</string>
+    <string name="sc_ai_xyang">消焰</string>
+    <string name="sc_ai_xying">消音</string>
+    <string name="sc_ai_yz">鴨嘴</string>
+    <string name="sc_ai_zdd">子彈袋</string>
+    <string name="sc_ai_zjqwb">直角前</string>
+    <string name="sc_ai_zsqt">戰術</string>
+    <string name="sc_ai_ztui">制退器</string>
+    <string name="sc_ai_zx">重型</string>
+    <string name="sc_apply">應用</string>
+    <string name="sc_backpack_selection">背包框選</string>
+    <string name="sc_cancel">取消</string>
+    <string name="sc_continuous_click">連點</string>
+    <string name="sc_example">示例</string>
+    <string name="sc_fire_sensitivity">開火靈敏度</string>
+    <string name="sc_fire_sensitivity_tip">"建議用戶使用【全局 - 中】靈敏度，
+後續可在APP - 【其他設置】中進行修改"</string>
+    <string name="sc_gun_identification">槍械識別</string>
+    <string name="sc_gun_parameters">壓槍參數</string>
+    <string name="sc_m_">中</string>
+    <string name="sc_m_sensitivity">全局-中靈敏度</string>
+    <string name="sc_magnification_frame_selection">倍鏡框選</string>
+    <string name="sc_matters_needing_attention">框選注意事項</string>
+    <string name="sc_medium">中</string>
+    <string name="sc_mirror_recognition">準鏡識別</string>
+    <string name="sc_pad">平板</string>
+    <string name="sc_parameter_selection">參數選擇</string>
+    <string name="sc_phone">手機</string>
+    <string name="sc_position_adjustment">位置調節</string>
+    <string name="sc_probe_mirror_recognition">探頭開鏡識別</string>
+    <string name="sc_recognition_speed">識別速度</string>
+    <string name="sc_reset">重置</string>
+    <string name="sc_reset_gun_parameter">是否重置當前槍的壓槍參數？</string>
+    <string name="sc_reset_gun_parameter_tip">重置後當前槍的所有壓槍值將恢復預設，不會影響其他槍械參數。</string>
+    <string name="sc_reset_identification_box">重置識別框</string>
+    <string name="sc_reset_identification_box_tip">重置當前框選狀態，恢復預設狀態</string>
+    <string name="sc_sure">確定</string>
+    <string name="sc_terminal_type">終端類型</string>
+    <string name="sc_terminal_type_tip">"不同的終端類型，壓槍值會不同，
+後續可在App-【其他設置】中進行修改"</string>
+    <string name="sc_tip_dialog_content">"1.請分別拖動識別框至對應的遊戲圖標，
+ 識別框請勿重疊 
+2. 請恢復對應遊戲圖標大小及透明度為100%，
+ 並確保不被其他圖標遮擋"</string>
+    <string name="sc_touch_down_area">觸摸下壓區域自定義</string>
+    <string name="sc_vibration">震動</string>
+    <string name="scan_device_update">掃描設備升級</string>
+    <string name="scan_success">掃描設備成功,請稍等</string>
+    <string name="screen_projection_size_title">投屏分辨率設置</string>
+    <string name="screen_set">屏幕設置</string>
+    <string name="screen_set_flip">設置屏幕翻轉</string>
+    <string name="screen_set_flip_prompt">部分設備使用鍵鼠轉換器時屏幕位置方向不對，可選擇屏幕翻轉模式</string>
+    <string name="screen_size_manual_input">手動輸入</string>
+    <string name="screenresolution">屏幕分辨率</string>
+    <string name="sdouble">2倍鏡</string>
+    <string name="search_menu_title">搜尋</string>
+    <string name="second_ai_notice">2.智能壓槍開啟後,遊戲過程識別自動步槍和衝鋒槍,首次識別成功會自動修改壓槍幅度,撿取配件後，需要用戶選擇配件,點擊應用才能修改壓槍幅度.</string>
+    <string name="select_config">選擇配置</string>
+    <string name="select_config_title">選擇配置</string>
+    <string name="select_handle">選擇手柄</string>
+    <string name="select_mode">選擇模式</string>
+    <string name="sensitivity">靈敏度</string>
+    <string name="set_android_mt_mode">設置安卓直玩模式</string>
+    <string name="setting">設置</string>
+    <string name="setting_up_screen">投屏設置</string>
+    <string name="show_config">顯示配置</string>
+    <string name="shubiaoshijiao">鼠標視角</string>
+    <string name="sight">開鏡</string>
+    <string name="sight1">瞄具1</string>
+    <string name="sight2">瞄具2</string>
+    <string name="sight_off">未開鏡</string>
+    <string name="sight_sensitivity">視角靈敏度</string>
+    <string name="sight_turn_on">開鏡</string>
+    <string name="sights_off">關鏡</string>
+    <string name="simple_edit_common_support_tips">請到“通用參數”中設置</string>
+    <string name="simple_edit_no_support_tips">當前模式不支持編輯該按鍵</string>
+    <string name="simple_key_edit_common">普通按鍵</string>
+    <string name="simple_key_edit_common_tips">相當於手指點擊屏幕，使用於大部分需要點擊的按鍵，支持長按效果</string>
+    <string name="simple_key_edit_direction_tips">適用于DNF類遊戲，按下按鍵的同時按下方向鍵，可達到快速釋放指定 技能的效果</string>
+    <string name="simple_key_edit_eye_visual">小眼睛視野</string>
+    <string name="simple_key_edit_eye_visual_tips">適用於吃雞類游戲查看視野，按下按鍵的同時，滑動鼠標可達到勘查四周的效果</string>
+    <string name="simple_key_edit_mouse_pointer">指針開關</string>
+    <string name="simple_key_edit_mouse_pointer_tips">按下按鍵後可以呼出鼠標指針，再次按下可以關閉鼠標指針，指針可用於點擊屏幕</string>
+    <string name="simple_key_edit_on_off_car">上下車按鍵</string>
+    <string name="simple_key_edit_on_off_car_tips">適用於吃雞類游戲上車和下車按鍵，可快速回复鼠標和輪盤效果</string>
+    <string name="simple_key_edit_page_click">界面開關</string>
+    <string name="simple_key_edit_page_click_tips">設置兩個相同的按鍵，一個設置為“界面-開啟”，一個設置為“界面-關閉”，分別放置在頁面開啟和關閉的位置，即可用於頁面的開關，如查看地圖，查看戰績等。</string>
+    <string name="simple_key_edit_single_click">單擊按鍵</string>
+    <string name="simple_key_edit_single_click_tips">"點擊屏幕響應的速度比普通按鍵快，但不支持長按；
+ 適用於不需要長按且容易影響視角的按鍵，例如槍戰類游戲的物資拾取"</string>
+    <string name="simple_key_edit_smart_click">連擊按鍵</string>
+    <string name="simple_key_edit_smart_click_tips">相當於手指連續點擊屏幕</string>
+    <string name="simple_key_edit_smart_visual_angle">防視角卡死</string>
+    <string name="simple_key_edit_smart_visual_angle_tips">適用於恢復吃雞類游戲中大部分視角卡死的情況，例如換乘、跳傘、取消擲雷等，也可作為一個快速恢復的按鍵</string>
+    <string name="simple_key_edit_stop_ai_weapon">暫停壓槍鍵</string>
+    <string name="simple_key_edit_stop_ai_weapon_tips">適用於吃雞類游戲暫停壓槍時使用</string>
+    <string name="single_side_handle">單邊手柄</string>
+    <string name="sixfold">6倍鏡</string>
+    <string name="slidingscreen">劃屏</string>
+    <string name="slidingscreenmode">劃屏模式</string>
+    <string name="smart_click_speed">連點速度</string>
+    <string name="space">空格</string>
+    <string name="spaces_are_not_allowed_for_naming">命名不允許有空格</string>
+    <string name="speed_1">較慢</string>
+    <string name="speed_2">一般</string>
+    <string name="speed_3">推薦</string>
+    <string name="speed_4">較快</string>
+    <string name="speed_5">極速</string>
+    <string name="start_developer_activity">啟動開發者選項頁面</string>
+    <string name="start_developer_activity_title">步驟一:如果開發者選項頁面有以下選項，請全部勾選。</string>
+    <string name="start_wireless_activate">激活</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="step">步長</string>
+    <string name="str_device_connect">當前連接設備:</string>
+    <string name="straight_click_switch">連點開關</string>
+    <string name="straight_click_switch_tips">該功能用於使用M16A4/Mini14/QBU/SKS/SLR/Mk14/Mk47等武器開火時打開/關閉自動連點</string>
+    <string name="suitable_huawei_phone_headset">適配華為手機投屏時耳機輸出,開關後請拔插耳機!</string>
+    <string name="sure">確認</string>
+    <string name="switch_android_title">"當前設備模式為iOS模式,
+需切回安卓模式 !"</string>
+    <string name="switch_mode">切換模式</string>
+    <string name="switch_mouse">鼠標切換</string>
+    <string name="switch_mouse_title">切換鼠標模式!</string>
+    <string name="system_mouse">系統鼠標</string>
+    <string name="systemmouse">系統鼠標</string>
+    <string name="test">按鍵測試</string>
+    <string name="theactiontime">當前動作持續時間</string>
+    <string name="threefold">3倍鏡</string>
+    <string name="time">時間</string>
+    <string name="timeout">連線逾時</string>
+    <string name="times_mirror_rect">倍鏡框選</string>
+    <string name="to_open">去開啟</string>
+    <string name="to_up">置頂</string>
+    <string name="toast_1">相同版本無需升級</string>
+    <string name="toast_2">藍牙已斷開，請重新連接藍牙。</string>
+    <string name="today_show">當天不顯示</string>
+    <string name="trail_tip">溫馨提示： 當前版本為體驗版，用戶可升級體驗最新功能，功能可能會不穩定，敬請期待正式版本~ 升級體驗版後，點擊【查看歷史版本】可升級回原來的版本</string>
+    <string name="trial_version">體驗版</string>
+    <string name="turn_off">未開啟</string>
+    <string name="turn_on">已開啟</string>
+    <string name="tv_cancel_skill_desc">"將設置的按鍵放至屏幕右上方取消技能對應的位置，即可用于取消技能； 
+注意：需要取消施法時，先按下取消技能鍵再松開技能鍵。"</string>
+    <string name="tv_screen_size_setting_prompt">用於投屏適配不同分辨率，若投屏後鍵位不准，可選擇或手動輸入顯示器分辨率</string>
+    <string name="tv_vison_sensitivity_tip2">按下關聯的切換鍵可切換搖杆靈敏度，壹般用于開鏡微瞄</string>
+    <string name="two_point_handle">兩點手柄</string>
+    <string name="unknown">未知</string>
+    <string name="unopened">未開啟</string>
+    <string name="unpair_bluetooth">請取消配對藍牙</string>
+    <string name="unsupport_ota_update">不支持固件更新</string>
+    <string name="up_down_sliding_screen_mode">上下劃屏模式</string>
+    <string name="up_sliding_screen_function_introduce">向上劃屏：模擬人手往上劃動屏幕。</string>
+    <string name="up_sliding_screen_mode">向上劃屏模式</string>
+    <string name="update_version">更新版本</string>
+    <string name="update_waring">升級過程中,請勿退出APP和關閉設備</string>
+    <string name="updating">正在升級…</string>
+    <string name="upgrade">升級</string>
+    <string name="upgrade_file">升級文件中</string>
+    <string name="upgrade_success">升級成功</string>
+    <string name="upgrade_title">升級中</string>
+    <string name="usage_request_tips">    智遊精靈需要讀取應用使用情況權限，是否現在去開啟？</string>
+    <string name="usb_connected">usb已連接</string>
+    <string name="usb_debug_mode">USB調試模式</string>
+    <string name="usb_debugging_is_open">USB調試已打開</string>
+    <string name="usb_device">USB設備</string>
+    <string name="usb_disconnect">usb已斷開</string>
+    <string name="usb_line_mode">usb有線模式</string>
+    <string name="usb_security_mode">USB調試(安全模式)</string>
+    <string name="usb_simulation_click">USB模擬點擊</string>
+    <string name="used_to_control_skill_direction">用於控制技能方向</string>
+    <string name="user_agreement">用戶協議</string>
+    <string name="user_confirm_tips">請自行確認</string>
+    <string name="user_info">個人信息</string>
+    <string name="user_register">新用戶註冊</string>
+    <string name="using">使用中</string>
+    <string name="using_the_wizard">使用嚮導</string>
+    <string name="verification_file">校驗文件中</string>
+    <string name="version_code">版本號</string>
+    <string name="version_info">[版本信息]</string>
+    <string name="versionupdate">版本更新</string>
+    <string name="view_historyVersion">查看歷史版本</string>
+    <string name="virtual_mouse">虛擬鼠標</string>
+    <string name="vivo_about_phone_open_developer">&lt;span style=color:red>連續點擊軟件版本號10次&lt;/span>，直至系統彈出提示“您現在已處於開發者模式”</string>
+    <string name="vivo_handle_answer_eight">"（1）打開按鍵測試頁，按下按鍵，查看是否有白點
+ （2）由於手機分辨率差異，宏動作容易存在偏差問題，需要進行微調:
+進入遊戲訓練營—點擊懸浮窗—【編輯配置】—點擊按鍵進入【按鍵編輯頁面】—【宏定義】—【編輯宏】—【挪動圖標位置】—確定保存"</string>
+    <string name="vivo_handle_answer_eleven">"（1）先打開一個手柄藍牙，通過智遊精靈app連接藍牙並進入遊戲，應用配置
+ （2）打開第二個手柄藍牙，通過智遊精靈app連接藍牙，智遊精靈會識別第二個手柄的藍牙連接，進入遊戲並應用配置
+ （3）兩個手柄可同時使用了"</string>
+    <string name="vivo_handle_answer_five">"（1）連接藍牙，添加遊戲並進入遊戲
+ （2）點擊【懸浮窗】-【調整配置】，會進入編輯配置頁面
+ （3）添加按鍵：長按屏幕，出現紅色問號，按下手柄按鍵，會出來對應的按鍵圖標
+ （4）點擊添加的圖標，進入到【按鍵屬性編輯頁面】
+ （5）設置按鍵屬性為【壓槍模式】，選擇開火鍵，調節壓槍幅度，連點可根據需要調節。 
+ （6）建議應用官方配置拖動圖標位置"</string>
+    <string name="vivo_handle_answer_four">"（1）正常激活狀態，連接激活端口和手機，手機會處於充電狀態，且手機會彈出USB調試窗口
+ （2）手柄電量保持充足
+ （3）使用手機原裝數據線連接
+ （4）激活時晃動一下手柄激活口，以防激活端口鬆動導致接觸不良
+ （5）檢查激活需要打開的選項是否被關閉
+ （6）若以上條件均達到要求，仍無反應，聯繫客服解決"</string>
+    <string name="vivo_handle_answer_nine">手柄處於壓槍模式下，不建議使用手柄進行丟雷動作，用戶可用手直接操作，完成丟雷的動作</string>
+    <string name="vivo_handle_answer_one">"（1）將【智遊精靈】加入白名單
+ （2）打開i管家——權限管理——應用——【智遊精靈】權限全部開啟
+ （3）設置——電池——後台高耗電——允許【智遊精靈】後台高耗電
+ （4）打開設置，找到遊戲魔盒——關閉電競模式
+ （5）或將游戲移出遊戲魔盒：打開遊戲魔盒應用，按添加，取消遊戲的勾選即可"</string>
+    <string name="vivo_handle_answer_seven">"（1）上下壓槍幅度主要由遊戲配置裡的【壓槍參數】和遊戲設置中開火鏡頭靈敏度進行控制
+ （2）目前手柄僅支持設置一個壓槍參數，因此適配不同的槍和倍鏡，需要到遊戲設置調節開火鏡頭靈敏度
+ （3）開火時槍口往上飄就增大對應倍鏡開火鏡頭靈敏度，往下飄就減小開火鏡頭靈敏度
+ （4）壓槍時左右抖，需要開啟遊戲陀螺儀，通過陀螺儀去解決問題"</string>
+    <string name="vivo_handle_answer_six">"（1）編輯配置，點擊開火鍵，查看按鍵屬性是否選擇開火鍵，壓槍參數是否設置
+ （2）拖動開火鍵圖標A與遊戲開火鍵圖標對齊
+ （3）短按手柄開機鍵1s切換，手柄切換到壓槍模式（藍牙指示燈常亮）
+ （4）安卓：手指觸摸手機右半邊屏，開火，查看壓槍效果
+ （5）空手打拳視角下滑，說明當前壓槍模式正常"</string>
+    <string name="vivo_handle_answer_ten">雙控模式即支持手柄按鍵和手觸屏同時作用於手機屏幕上，兩者之間可以共存，不會互相衝突</string>
+    <string name="vivo_handle_answer_three">"（1）取消配對藍牙
+ （2）重啟手柄
+ （3）重新打開手機藍牙搜索連接"</string>
+    <string name="vivo_handle_answer_twelve">"（1）確認手機是否開啟了“懸浮球”功能，若有，先在設置中關閉該功能，重新插入USB線，再次嘗試激活
+ （2）第一個步驟無法解決問題，則可能是智遊精靈APP遮擋引起，先關閉智遊精靈APP，重新插入USB線，再次嘗試激活。"</string>
+    <string name="vivo_handle_answer_two">檢查開發者選項中是否有【USB模擬點擊】或安全設置的選項，若有，需要開啟</string>
+    <string name="wait_moment">點擊太快，稍等一下</string>
+    <string name="watch_logcat">查看版本日誌>></string>
+    <string name="watch_map">查看地圖</string>
+    <string name="wave_keylink_pointer">波浪鍵關聯指針</string>
+    <string name="weapon_size_calibration"><u>武器校準</u></string>
+    <string name="whether_to_repeat_the_prompt_or_not">是否重複提醒</string>
+    <string name="wifi_active">網絡激活</string>
+    <string name="wifi_connect_adb">無線調試</string>
+    <string name="wire_activate_passwd">配對碼:</string>
+    <string name="wire_active">有線激活</string>
+    <string name="wire_pair_port">端口號:</string>
+    <string name="wired_office">有線辦公</string>
+    <string name="wireless_active">無線激活</string>
+    <string name="wireless_active_success">" 激活成功:&lt;br/> 1、請查看&lt;span style=color:green>【無線調試】-【IP地址和端口】&lt;/span>項下方“:”後面的5位數字跟輸入框顯示的是否一致，不一致的話請手動輸入&lt;br/> 2、注意：此處查看的端口號是&lt;span style=color:green>【無線調試】&lt;/span>頁的端口號，不是配對時的端口號 "</string>
+    <string name="wireless_active_tips">"操作步驟:
+ 1、進入【無線調試】
+ 2、點擊【使用配對碼配對設備】
+ 3、在輸入框輸入六位WLAN配對碼"</string>
+    <string name="wireless_active_tips1">" 操作步驟:&lt;br/> 1、進入【無線調試】&lt;br/> 2、點擊【使用配對碼配對設備】&lt;br/> 3、在輸入框輸入六位WLAN配對碼&lt;br/> &lt;span style=color:green>4、未獲取到端口號的話，請手動輸入IP地址“:”後面的5位數字端口號&lt;/span> "</string>
+    <string name="wireless_office">無線辦公</string>
+    <string name="write_pemission_denied">請打開應用管理界面授予讀寫權限</string>
+    <string name="xiaomi_handle_answer_eight">"（1）上下壓槍幅度主要由遊戲配置裡的【壓槍參數】和遊戲設置中開火鏡頭靈敏度進行控制
+ （2）目前手柄僅支持設置一個壓槍參數，因此適配不同的槍和倍鏡，需要到遊戲設置調節開火鏡頭靈敏度
+ （3）開火時槍口往上飄就增大對應倍鏡開火鏡頭靈敏度，往下飄就減小開火鏡頭靈敏度
+ （4）壓槍時左右抖，需要開啟遊戲陀螺儀，通過陀螺儀去解決問題"</string>
+    <string name="xiaomi_handle_answer_eleven">手柄處於壓槍模式下，不建議使用手柄進行丟雷動作，用戶可用手直接操作，完成丟雷的動作</string>
+    <string name="xiaomi_handle_answer_five">"（1）正常激活狀態，連接激活端口和手機，手機會處於充電狀態，且手機會彈出USB調試窗口
+ （2）手柄電量保持充足
+ （3）使用手機原裝數據線連接
+ （4）激活時晃動一下手柄激活口，防激活端口鬆動導致接觸不良
+ （5）檢查激活需要打開的選項是否被關閉
+ （6）若以上條件均達到要求，仍無反應，聯繫客服解決"</string>
+    <string name="xiaomi_handle_answer_four">"（1）取消配對藍牙
+ （2）重啟手柄
+ （3）重新打開手機藍牙搜索連接"</string>
+    <string name="xiaomi_handle_answer_fourteen">"（1）確認手機是否開啟了“懸浮球”功能，若有，先在設置中關閉該功能，重新插入USB線，再次嘗試激活
+ （2）第一個步驟無法解決問題，則可能是智遊精靈APP遮擋引起，先關閉智遊精靈APP，重新插入USB線，再次嘗試激活。"</string>
+    <string name="xiaomi_handle_answer_nine">"（1）打開按鍵測試頁，按下按鍵，查看是否有白點
+ （2）由於手機分辨率差異，宏動作容易存在偏差問題，需要進行微調:
+進入遊戲訓練營—點擊懸浮窗—【編輯配置】—點擊按鍵進入【按鍵編輯頁面】—【宏定義】—【編輯宏】—【挪動圖標位置】—確定保存"</string>
+    <string name="xiaomi_handle_answer_one">"（1）登錄小米賬號
+ （2）打開開發者選項—USB調試（安全設置）"</string>
+    <string name="xiaomi_handle_answer_seven">"（1）編輯配置，點擊開火鍵，查看按鍵屬性是否選擇開火鍵，壓槍參數是否設置
+ （2）拖動開火鍵圖標A與遊戲開火鍵圖標對齊
+ （3）短按手柄開機鍵1s切換，手柄切換到壓槍模式（藍牙指示燈常亮）
+ （4）安卓：手指觸摸手機右半邊屏，開火，查看壓槍效果
+ （5）空手打拳視角下滑，說明當前壓槍模式正常
+ （6）若開火時觸屏開火被中斷，說明按鍵作用與手觸屏作用衝突，檢查是否已登錄【小米賬號】，【USB（安全設置）】是否打開
+ （7）排查第六步依舊無法恢復，請將手機型號反饋客服"</string>
+    <string name="xiaomi_handle_answer_six">"（1）連接藍牙，添加遊戲並進入遊戲
+ （2）點擊【懸浮窗】-【調整配置】，會進入編輯配置頁面
+ （3）添加按鍵：長按屏幕，出現紅色問號，按下手柄按鍵，會出來對應的按鍵圖標
+ （4）點擊添加的圖標，進入到【按鍵屬性編輯頁面】
+ （5）設置按鍵屬性為【壓槍模式】，選擇開火鍵，調節壓槍幅度，連點可根據需要調節。 
+ （6）建議應用官方配置拖動圖標位置"</string>
+    <string name="xiaomi_handle_answer_ten">"（1）將【智遊精靈】應用加入白名單
+ （2）檢查【智遊精靈】懸浮窗權限是否打開
+ （3）若打開的情況下出現異常，嘗試將懸浮窗權限關閉後重新打開，重啟app看是否恢復，不能恢復需要重啟手機（主要為oppo手機）
+ （4）設置省電無限制"</string>
+    <string name="xiaomi_handle_answer_thirteen">"（1）先打開一個手柄藍牙，通過智遊精靈app連接藍牙並進入遊戲，應用配置
+ （2）打開第二個手柄藍牙，通過智遊精靈app連接藍牙，智遊精靈會識別第二個手柄的藍牙連接，進入遊戲並應用配置
+ （3）兩個手柄可同時使用了"</string>
+    <string name="xiaomi_handle_answer_three">"（1）官方配置目前適配的遊戲包括：和平精英、王者榮耀
+ （2）重裝APP，看是否恢復
+ （3）切換小米手機遊戲分身：手機設置—特色功能—手機分身—其他設置—切換分身"</string>
+    <string name="xiaomi_handle_answer_twelve">雙控模式即支持手柄按鍵和手觸屏同時作用於手機屏幕上，兩者之間可以共存，不會互相衝突</string>
+    <string name="xiaomi_handle_answer_two">"（1）設置電池選項：短按桌面【智遊精靈】—應用信息—省電策略—無限制
+ （2）將【智遊精靈】加入白名單"</string>
+    <string name="xiaomi_handle_question_eight">壓槍不穩怎麼辦?</string>
+    <string name="xiaomi_handle_question_eleven">丟雷的時候視角向下怎麼辦？</string>
+    <string name="xiaomi_handle_question_five">按照激活步驟無法激活，如何解決？</string>
+    <string name="xiaomi_handle_question_four">藍牙無法連接怎麼辦？</string>
+    <string name="xiaomi_handle_question_fourteen">提示“由於某個應用遮擋了權限請求界面…”，怎麼解決？</string>
+    <string name="xiaomi_handle_question_nine">王者的一鍵連招/一鍵購買配置沒有效果？</string>
+    <string name="xiaomi_handle_question_one">不能玩遊戲按鍵失效，怎麼解決？</string>
+    <string name="xiaomi_handle_question_seven">無法壓槍怎麼辦？</string>
+    <string name="xiaomi_handle_question_six">怎麼調整配置?</string>
+    <string name="xiaomi_handle_question_ten">懸浮窗和配置異常消失怎麼辦？</string>
+    <string name="xiaomi_handle_question_thirteen">怎麼同時使用兩個手柄？</string>
+    <string name="xiaomi_handle_question_three">遊戲無官方配置，怎麼解決？</string>
+    <string name="xiaomi_handle_question_twelve">雙控模式是什麼意思？</string>
+    <string name="xiaomi_handle_question_two">遊戲過程中掉激活，怎麼解決？</string>
+    <string name="xinshouzhiyin">新手指引</string>
+    <string name="yaqiang">壓槍參數</string>
+    <string name="yaqiang_ak">AK</string>
+    <string name="yaqiang_down">伏地</string>
+    <string name="yaqiang_f1_hint">武器鍵+F1</string>
+    <string name="yaqiang_f2_hint">武器鍵+F2</string>
+    <string name="yaqiang_f3_hint">武器鍵+F3</string>
+    <string name="yaqiang_function_introduce">壓槍參數:壓槍幅度範圍為0~100，壓槍幅度數值越高，壓槍效果越強。</string>
+    <string name="yaqiang_middle">下蹲</string>
+    <string name="yaqiang_new_introduction">識別站蹲趴壓槍功能介紹：</string>
+    <string name="yaqiang_new_introduction_step_one">1、站蹲趴按鍵設置：三種姿勢默認按鍵為‘站立空格鍵’，‘下蹲C鍵’，‘伏地Z鍵’，用戶也可根據自己的配置進行自定義，點擊【刪除】，出現問號，按下鍵盤按鍵可重新添加；</string>
+    <string name="yaqiang_new_introduction_step_three">3、按下1/2+F1/F2/F3激活壓槍功能後，按下站立，蹲下，伏地按鍵，可以實現站立、下蹲、伏地狀態下識別不同的壓槍參數，達到不同壓槍效果</string>
+    <string name="yaqiang_new_introduction_step_two">2、站立、下蹲、伏地分別對應不同的壓槍參數, 用戶可跟根據實際情況調整這9個壓槍參數；</string>
+    <string name="yaqiang_new_introduction_title">壓槍可實現自動識別站立、下蹲、伏地開槍姿態,根據不同姿態選用對應的壓槍參數</string>
+    <string name="yaqiang_params_title">壓槍參數設置</string>
+    <string name="yaqiang_rifle">步槍</string>
+    <string name="yaqiang_submachine_gun">衝鋒槍</string>
+    <string name="yaqiang_up">站立</string>
+    <string name="yaqiangfudu">壓槍幅度</string>
+    <string name="yaqiangmodel">壓槍模式</string>
+    <string name="zhuwuqi">主武器鍵</string>
+    <string name="zhuwuqi_function_introduce">主武器鍵:將該鍵移動到背包主武器1鍵的範圍，此時該鍵圖標變紅，按下1+（F1衝鋒槍，F2步槍，F3AK）觸發壓槍效果，壓槍幅度跟隨自己所調整的數值變化而變化。</string>
+</resources>

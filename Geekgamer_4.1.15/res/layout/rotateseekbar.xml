@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_bg" android:background="@mipmap/ota_seekbar_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <TextView android:textSize="13.0sp" android:textColor="#c620de" android:id="@id/tv_update" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="100.0dp" android:text="@string/mcuupdate" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/iv_rotate" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginTop="15.0dp" android:src="@mipmap/ic_rotate" android:layout_below="@id/tv_update" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="12.0sp" android:textColor="#752cdc" android:gravity="center" android:id="@id/tv_waring" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="14.0dp" android:text="@string/update_waring" android:layout_alignLeft="@id/rl_bg" android:layout_alignRight="@id/rl_bg" android:layout_alignBottom="@id/rl_bg" android:layout_centerHorizontal="true" />
+</RelativeLayout>

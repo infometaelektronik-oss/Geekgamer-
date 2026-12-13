@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="18.0sp" android:textColor="#1a1a1a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/open_deceloper_pager" android:layout_marginStart="16.0dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="16.0dp" android:text="@string/open_deceloper_hint" />
+        <RelativeLayout android:layout_gravity="center_horizontal" android:background="@mipmap/developer_mode" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textColor="#1a1a1a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/developer_mode" android:layout_centerVertical="true" android:layout_marginStart="25.0dp" />
+            <TextView android:textColor="@android:color/holo_red_light" android:id="@id/tv_developer_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/unopened" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" android:layout_toStartOf="@id/iv_developer_status" />
+            <ImageView android:id="@id/iv_developer_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_red_close" android:layout_centerVertical="true" android:layout_marginEnd="25.0dp" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_gravity="center_horizontal" android:background="@mipmap/developer_mode" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textColor="#1a1a1a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/usb_debug_mode" android:layout_centerVertical="true" android:layout_marginStart="25.0dp" />
+            <TextView android:textColor="@android:color/holo_red_light" android:id="@id/tv_debug_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:text="@string/unopened" android:layout_toLeftOf="@id/iv_debug_status" android:layout_centerVertical="true" />
+            <ImageView android:id="@id/iv_debug_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_red_close" android:layout_centerVertical="true" android:layout_marginEnd="25.0dp" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/rl_security" android:background="@mipmap/developer_mode" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textColor="#1a1a1a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/usb_security_mode" android:layout_centerVertical="true" android:layout_marginStart="25.0dp" />
+            <TextView android:textColor="@android:color/holo_red_light" android:id="@id/tv_security_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/unopened" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" android:layout_toStartOf="@id/iv_security_status" />
+            <ImageView android:id="@id/iv_security_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_red_close" android:layout_centerVertical="true" android:layout_marginEnd="25.0dp" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_develop_wireless_tips" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:background="@mipmap/developer_mode" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="#1a1a1a" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/wifi_connect_adb" android:layout_weight="3.0" android:layout_marginStart="25.0dp" />
+                <TextView android:textColor="@android:color/holo_red_light" android:gravity="end" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/user_confirm_tips" android:layout_weight="2.0" android:layout_marginEnd="24.0dp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:background="@mipmap/developer_mode" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@android:color/holo_red_light" android:paddingTop="24.0dp" android:paddingBottom="24.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/allow_floatview_on_setting" android:layout_weight="3.0" android:layout_marginStart="25.0dp" />
+                <TextView android:textColor="@android:color/holo_red_light" android:gravity="end" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/user_confirm_tips" android:layout_weight="2.0" android:layout_marginEnd="24.0dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="18.0sp" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_to_develop_option" android:background="@drawable/btn_confirm" android:layout_width="200.0dp" android:layout_height="40.0dp" android:layout_marginBottom="16.0dp" android:text="@string/jump_developer_activity" android:layout_above="@id/tv_to_next" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="18.0sp" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_to_next" android:background="@drawable/btn_confirm" android:layout_width="200.0dp" android:layout_height="40.0dp" android:layout_marginTop="8.0dp" android:layout_marginBottom="60.0dp" android:text="@string/next_step" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

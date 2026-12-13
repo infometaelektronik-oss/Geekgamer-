@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_float_view_menu" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_float_bg_first" />
+        <LinearLayout android:orientation="vertical" android:id="@id/rl_change_config" android:background="#cc000000" android:layout_width="67.0dp" android:layout_height="64.0dp">
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:src="@mipmap/ic_shezhi" />
+            <TextView android:textSize="11.0sp" android:textColor="@android:color/background_light" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/change_config" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/rl_select_config" android:background="#cc000000" android:layout_width="67.0dp" android:layout_height="64.0dp">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_xuanze" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:src="@mipmap/ic_xuanze" />
+            <TextView android:textSize="11.0sp" android:textColor="@android:color/background_light" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/select_config" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/rl_test_view" android:background="#cc000000" android:layout_width="67.0dp" android:layout_height="64.0dp">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_test_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:src="@mipmap/test_icon" />
+            <TextView android:textSize="11.0sp" android:textColor="@android:color/background_light" android:layout_gravity="center_horizontal" android:id="@id/tv_test_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/test" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/rl_intelligent_press_gun" android:background="#cc000000" android:visibility="gone" android:layout_width="67.0dp" android:layout_height="64.0dp">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_robot" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:src="@mipmap/robot" />
+            <TextView android:textSize="11.0sp" android:textColor="@android:color/background_light" android:layout_gravity="center_horizontal" android:id="@id/tv_recording_screen" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/intelligent_press_gun" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/rl_show_config" android:background="#cc000000" android:layout_width="67.0dp" android:layout_height="64.0dp">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_show_config" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:src="@mipmap/ic_xianshi" />
+            <TextView android:textSize="11.0sp" android:textColor="@android:color/background_light" android:layout_gravity="center_horizontal" android:id="@id/tv_show_config" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hide_config" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/rl_show_id" android:background="#cc000000" android:layout_width="67.0dp" android:layout_height="64.0dp">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_show_id" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:src="@mipmap/ic_id_off" />
+            <TextView android:textSize="11.0sp" android:textColor="@android:color/background_light" android:layout_gravity="center_horizontal" android:id="@id/tv_show_id" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/c_id_masking" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/rl_exit_app" android:background="@drawable/bg_menu_back_home" android:layout_width="67.0dp" android:layout_height="64.0dp">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_exit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:src="@mipmap/back_to_app" />
+            <TextView android:textSize="11.0sp" android:textColor="@android:color/background_light" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/back_to_app" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/iv_float_menu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_float_dismiss_gray" />
+</RelativeLayout>

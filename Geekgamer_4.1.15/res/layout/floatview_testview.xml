@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/test_bg" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.padtool.geekgamer.widget.MultiPointView android:id="@id/multi_point_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <RelativeLayout android:id="@id/rl_close" android:background="@color/test_close_bg" android:layout_width="42.0dp" android:layout_height="42.0dp" android:layout_marginTop="16.0dp" android:layout_centerHorizontal="true">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <ImageView android:id="@id/iv_close" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@mipmap/ic_close" />
+            <TextView android:textSize="7.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/close" android:layout_below="@id/iv_close" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

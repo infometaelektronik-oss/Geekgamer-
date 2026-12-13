@@ -1,0 +1,14 @@
+.class synthetic Lcom/tianmu/c/m/s$a;
+.super Ljava/lang/Object;
+.source "WxOpenApiManager.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tianmu/c/m/s;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1008
+    name = null
+.end annotation

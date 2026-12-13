@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <RelativeLayout android:background="@drawable/bg_activing" android:layout_width="150.0dp" android:layout_height="150.0dp">
+            <ProgressBar android:id="@id/pb" android:layout_width="60.0dp" android:layout_height="60.0dp" android:layout_marginTop="30.0dp" android:indeterminateDrawable="@drawable/progressbar" android:indeterminateDuration="1000" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="16.0sp" android:textColor="#ff4444" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/Config_activing" android:layout_below="@id/pb" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/edit_keyboard_add_key_tips_shape" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="right" android:id="@id/iv_add_key_tips_close" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_close" />
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_add_key_tips_press" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/key_press_logo" android:layout_marginStart="52.0dp" android:layout_marginEnd="52.0dp" />
+    <TextView android:textSize="@dimen/cfg_floatview_textSize" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:id="@id/tv_add_key_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:layout_marginBottom="18.0dp" android:text="@string/add_key_tips" />
+</LinearLayout>

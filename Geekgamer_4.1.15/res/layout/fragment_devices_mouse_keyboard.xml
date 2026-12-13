@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/rl_1" android:layout_width="match_parent" android:layout_height="60.0dp">
+                <ImageView android:id="@id/q1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_q1" android:layout_centerVertical="true" />
+                <TextView android:textSize="15.0sp" android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="@string/q1" android:layout_toRightOf="@id/q1" android:layout_centerVertical="true" />
+                <com.padtool.geekgamer.widget.MyShowView android:id="@id/show1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <TextView android:textSize="13.0sp" android:textColor="#666666" android:id="@id/tv_answer1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:text="@string/answer1" />
+            <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="10.0dp" android:layout_alignParentBottom="true" />
+            <RelativeLayout android:id="@id/rl_2" android:layout_width="match_parent" android:layout_height="60.0dp">
+                <ImageView android:id="@id/q2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_q2" android:layout_centerVertical="true" />
+                <TextView android:textSize="15.0sp" android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="@string/q2" android:layout_toRightOf="@id/q2" android:layout_centerVertical="true" />
+                <com.padtool.geekgamer.widget.MyShowView android:id="@id/show2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <TextView android:textSize="13.0sp" android:textColor="#666666" android:id="@id/tv_answer2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:text="@string/answer2" />
+            <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="10.0dp" android:layout_alignParentBottom="true" />
+            <RelativeLayout android:id="@id/rl_3" android:layout_width="match_parent" android:layout_height="60.0dp">
+                <ImageView android:id="@id/q3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_q3" android:layout_centerVertical="true" />
+                <TextView android:textSize="15.0sp" android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="@string/q3" android:layout_toRightOf="@id/q3" android:layout_centerVertical="true" />
+                <com.padtool.geekgamer.widget.MyShowView android:id="@id/show3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <TextView android:textSize="13.0sp" android:textColor="#666666" android:id="@id/tv_answer3" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:text="@string/answer3" />
+            <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="10.0dp" android:layout_alignParentBottom="true" />
+            <RelativeLayout android:id="@id/rl_4" android:layout_width="match_parent" android:layout_height="60.0dp">
+                <ImageView android:id="@id/q4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_q4" android:layout_centerVertical="true" />
+                <TextView android:textSize="15.0sp" android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="@string/q4" android:layout_toRightOf="@id/q4" android:layout_centerVertical="true" />
+                <com.padtool.geekgamer.widget.MyShowView android:id="@id/show4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <TextView android:textSize="13.0sp" android:textColor="#666666" android:id="@id/tv_answer4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:text="@string/answer4" />
+            <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="10.0dp" android:layout_alignParentBottom="true" />
+            <RelativeLayout android:id="@id/rl_5" android:layout_width="match_parent" android:layout_height="60.0dp">
+                <ImageView android:id="@id/q5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_q5" android:layout_centerVertical="true" />
+                <TextView android:textSize="15.0sp" android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="@string/q5" android:layout_toRightOf="@id/q5" android:layout_centerVertical="true" />
+                <com.padtool.geekgamer.widget.MyShowView android:id="@id/show5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <TextView android:textSize="13.0sp" android:textColor="#666666" android:id="@id/tv_answer5" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:text="@string/answer5" />
+            <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="10.0dp" android:layout_alignParentBottom="true" />
+            <RelativeLayout android:id="@id/rl_6" android:layout_width="match_parent" android:layout_height="60.0dp">
+                <ImageView android:id="@id/q6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_q6" android:layout_centerVertical="true" />
+                <TextView android:textSize="15.0sp" android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="@string/q6" android:layout_toRightOf="@id/q6" android:layout_centerVertical="true" />
+                <com.padtool.geekgamer.widget.MyShowView android:id="@id/show6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <TextView android:textSize="13.0sp" android:textColor="#666666" android:id="@id/tv_answer6" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:text="@string/answer6" />
+            <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="10.0dp" android:layout_alignParentBottom="true" />
+            <RelativeLayout android:id="@id/rl_7" android:layout_width="match_parent" android:layout_height="60.0dp">
+                <ImageView android:id="@id/q7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_q7" android:layout_centerVertical="true" />
+                <TextView android:textSize="15.0sp" android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="@string/q7" android:layout_toRightOf="@id/q7" android:layout_centerVertical="true" />
+                <com.padtool.geekgamer.widget.MyShowView android:id="@id/show7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <ImageView android:id="@id/iv_answer7" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@mipmap/ic_q7_img" android:scaleType="fitCenter" />
+            <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="10.0dp" android:layout_alignParentBottom="true" />
+            <RelativeLayout android:id="@id/rl_8" android:layout_width="match_parent" android:layout_height="60.0dp">
+                <ImageView android:id="@id/q8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_q8" android:layout_centerVertical="true" />
+                <TextView android:textSize="15.0sp" android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="@string/q8" android:layout_toRightOf="@id/q8" android:layout_centerVertical="true" />
+                <com.padtool.geekgamer.widget.MyShowView android:id="@id/show8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <TextView android:textSize="13.0sp" android:textColor="#666666" android:id="@id/tv_answer8" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:text="@string/answer8" />
+            <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="10.0dp" android:layout_alignParentBottom="true" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

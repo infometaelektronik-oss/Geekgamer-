@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ffffff" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/titlebar" />
+    <com.padtool.geekgamer.widget.SlowScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:paddingLeft="10.0dp" android:paddingTop="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:id="@id/iv_xinshou_first" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:src="@mipmap/xinshou_first_en" android:scaleType="fitXY" />
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#c620de" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/game_activity_settings" android:onClick="MoreSetting" />
+            <ImageView android:id="@id/iv_xinshou_second" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="10.0dp" android:src="@mipmap/xinshou_second_en" android:scaleType="fitXY" />
+        </LinearLayout>
+    </com.padtool.geekgamer.widget.SlowScrollView>
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0sp" android:textColor="#1a1a1a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/pls_select_activate_method" android:layout_marginStart="16.0dp" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="18.0dp" android:layout_marginRight="16.0dp" android:text="@string/activate_method_tips" android:lineSpacingMultiplier="1.2" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/rl_wire_activation_method" android:background="@drawable/btn_cancel" android:layout_width="200.0dp" android:layout_height="40.0dp" android:layout_marginBottom="16.0dp" android:layout_above="@id/rl_wireless_activation_method" android:layout_centerHorizontal="true">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <ImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/usb_insert_logo" />
+                <TextView android:textSize="18.0sp" android:textColor="@color/color_zhu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/wire_active" android:layout_marginStart="6.0dp" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/rl_wireless_activation_method" android:background="@drawable/btn_confirm" android:layout_width="200.0dp" android:layout_height="40.0dp" android:layout_marginBottom="60.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <ImageView android:layout_gravity="center_vertical" android:paddingTop="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/activation_wireless_logo" />
+                <TextView android:textSize="18.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/wireless_active" android:layout_marginStart="6.0dp" />
+            </LinearLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</LinearLayout>

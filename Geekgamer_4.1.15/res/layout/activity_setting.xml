@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/start_act_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/titlebar" />
+    <RelativeLayout android:id="@id/setting_assessory_info" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/device_info" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" />
+        <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@mipmap/ic_jump" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true" />
+        <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/setting_mobile_info" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mobile_local_information" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" />
+        <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@mipmap/ic_jump" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true" />
+        <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_start_other_setting_activity" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/other_settings" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" />
+        <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@mipmap/ic_jump" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true" />
+        <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_xinshouzhiyin" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/using_the_wizard" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" />
+        <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@mipmap/ic_jump" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true" />
+        <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_common_question" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/common_problem" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" />
+        <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@mipmap/ic_jump" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true" />
+        <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_privacy_policy" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/privacy_policy" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" />
+        <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@mipmap/ic_jump" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true" />
+        <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_user_agreement" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_agreement" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" />
+        <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@mipmap/ic_jump" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true" />
+        <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_start_about_activity" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/about" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" />
+        <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@mipmap/ic_jump" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true" />
+        <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_start_feedback_activity" android:visibility="gone" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/feedback" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" />
+        <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@mipmap/ic_jump" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true" />
+        <View android:background="#cccccc" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</LinearLayout>

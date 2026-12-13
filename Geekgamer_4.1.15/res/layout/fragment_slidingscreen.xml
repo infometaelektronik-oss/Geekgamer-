@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.padtool.geekgamer.widget.SlowScrollView android:background="@color/float_content_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/fragment_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="30.0dp">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:id="@id/rl_u" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="18.0dp">
+                    <ImageView android:id="@id/iv_u" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_shixin" />
+                    <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dp" android:text="@string/up_sliding_screen_mode" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="50.0dp" android:text="@string/step" />
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="50.0dp" android:text="@string/time" android:layout_toRightOf="@id/u_step" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/u_step" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="65.0dp" app:seekbarstyle="seekbar_light" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/u_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="65.0dp" android:layout_toRightOf="@id/u_step" app:seekbarstyle="seekbar_light" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:id="@id/rl_d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="18.0dp">
+                    <ImageView android:id="@id/iv_d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_kongxin" />
+                    <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dp" android:text="@string/down_sliding_screen_mode" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="50.0dp" android:text="@string/step" />
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="50.0dp" android:text="@string/time" android:layout_toRightOf="@id/d_step" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/d_step" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="65.0dp" app:seekbarstyle="seekbar_dark" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/d_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="65.0dp" android:layout_toRightOf="@id/d_step" app:seekbarstyle="seekbar_dark" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:id="@id/rl_l" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="18.0dp">
+                    <ImageView android:id="@id/iv_l" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_kongxin" />
+                    <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dp" android:text="@string/left_sliding_screen_mode" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="50.0dp" android:text="@string/step" />
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="50.0dp" android:text="@string/time" android:layout_toRightOf="@id/l_step" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/l_step" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="65.0dp" app:seekbarstyle="seekbar_dark" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/l_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="65.0dp" android:layout_toRightOf="@id/l_step" app:seekbarstyle="seekbar_dark" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:id="@id/rl_r" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="18.0dp">
+                    <ImageView android:id="@id/iv_r" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_kongxin" />
+                    <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dp" android:text="@string/right_sliding_screen_mode" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="50.0dp" android:text="@string/step" />
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="50.0dp" android:text="@string/time" android:layout_toRightOf="@id/r_step" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/r_step" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="65.0dp" app:seekbarstyle="seekbar_dark" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/r_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="65.0dp" android:layout_toRightOf="@id/r_step" app:seekbarstyle="seekbar_dark" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:id="@id/rl_lu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="18.0dp">
+                    <ImageView android:id="@id/iv_lu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_kongxin" />
+                    <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dp" android:text="@string/left_up_sliding_screen_mode" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="50.0dp" android:text="@string/step" />
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="50.0dp" android:text="@string/time" android:layout_toRightOf="@id/lu_step" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/lu_step" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="65.0dp" app:seekbarstyle="seekbar_dark" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/lu_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="65.0dp" android:layout_toRightOf="@id/lu_step" app:seekbarstyle="seekbar_dark" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:id="@id/rl_ru" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="18.0dp">
+                    <ImageView android:id="@id/iv_ru" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_kongxin" />
+                    <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dp" android:text="@string/right_up_sliding_screen_mode" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="50.0dp" android:text="@string/step" />
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="50.0dp" android:text="@string/time" android:layout_toRightOf="@id/ru_step" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/ru_step" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="65.0dp" app:seekbarstyle="seekbar_dark" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/ru_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="65.0dp" android:layout_toRightOf="@id/ru_step" app:seekbarstyle="seekbar_dark" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:id="@id/rl_ld" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="18.0dp">
+                    <ImageView android:id="@id/iv_ld" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_kongxin" />
+                    <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dp" android:text="@string/left_down_sliding_screen_mode" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="50.0dp" android:text="@string/step" />
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="50.0dp" android:text="@string/time" android:layout_toRightOf="@id/ld_step" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/ld_step" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="65.0dp" app:seekbarstyle="seekbar_dark" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/ld_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="65.0dp" android:layout_toRightOf="@id/ld_step" app:seekbarstyle="seekbar_dark" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:id="@id/rl_rd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="18.0dp">
+                    <ImageView android:id="@id/iv_rd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_kongxin" />
+                    <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dp" android:text="@string/right_down_sliding_screen_mode" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="50.0dp" android:text="@string/step" />
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="50.0dp" android:text="@string/time" android:layout_toRightOf="@id/rd_step" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/rd_step" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="65.0dp" app:seekbarstyle="seekbar_dark" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/rd_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="65.0dp" android:layout_toRightOf="@id/rd_step" app:seekbarstyle="seekbar_dark" />
+            </RelativeLayout>
+        </LinearLayout>
+        <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="28.0dp" android:layout_marginTop="20.0dp" android:text="@string/function_introduction" />
+        <TextView android:textSize="11.0sp" android:textColor="#999999" android:id="@id/tv_function_introduction" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="28.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="30.0dp" android:layout_marginBottom="8.0dp" android:text="@string/up_sliding_screen_function_introduce" />
+    </LinearLayout>
+</com.padtool.geekgamer.widget.SlowScrollView>

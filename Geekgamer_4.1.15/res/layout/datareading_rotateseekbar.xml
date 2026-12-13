@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/location_prompt_shape" android:layout_width="140.0dp" android:layout_height="80.0dp">
+        <TextView android:textSize="13.0sp" android:textColor="@color/tab_text" android:id="@id/tv_update" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:text="@string/datareading" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/iv_rotate" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginTop="15.0dp" android:layout_marginBottom="10.0dp" android:src="@mipmap/ic_rotate" android:layout_below="@id/tv_update" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</RelativeLayout>

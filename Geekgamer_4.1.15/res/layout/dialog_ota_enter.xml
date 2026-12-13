@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/ota_enter_dialog_shape" android:layout_width="250.0dp" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="100.0dp">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#1a1a1a" android:id="@id/tv_dialog_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+            <TextView android:textSize="12.0sp" android:textColor="@android:color/holo_blue_light" android:id="@id/tv_dialog_note" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/ota_note" android:layout_below="@id/tv_dialog_title" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@android:color/holo_blue_light" android:gravity="center" android:id="@id/tv_dialog_positive" android:background="@drawable/ota_dialog_button_selector" android:layout_width="match_parent" android:layout_height="50.0dp" android:text="@string/sure" />
+        <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@android:color/holo_blue_light" android:gravity="center" android:id="@id/tv_dialog_negative" android:background="@drawable/ota_dialog_bottom_button_selector" android:layout_width="match_parent" android:layout_height="50.0dp" android:text="@string/cancel" />
+        <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@android:color/holo_blue_light" android:gravity="center" android:id="@id/tv_dialog_cancel_repeat_prompt" android:background="@drawable/ota_dialog_bottom_button_selector" android:visibility="gone" android:layout_width="match_parent" android:layout_height="50.0dp" android:text="@string/no_longer_prompt" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="#01000000" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/corner_backgroud" android:layout_width="260.0dp" android:layout_height="400.0dp">
+        <TextView android:textSize="18.0dp" android:textStyle="bold" android:textColor="#191919" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:text="@string/get_mobile_info" />
+        <TextView android:textSize="13.0dp" android:textColor="#ff4d4d4d" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="25.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="25.0dp" android:text="@string/get_mobile_info_tip" android:maxLines="2" />
+        <LinearLayout android:orientation="horizontal" android:background="@drawable/shape_666666_bg_transparent_20dp" android:layout_width="match_parent" android:layout_height="55.0dp" android:layout_marginTop="20.0dp" android:layout_marginStart="33.0dp" android:layout_marginEnd="33.0dp">
+            <ImageView android:layout_gravity="center_vertical" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginLeft="25.0dp" android:src="@mipmap/test_permission" />
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <TextView android:textSize="12.0dp" android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="10.0dp" android:text="@string/mobile_info_permission" android:maxLines="1" />
+                <TextView android:textSize="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="5.0dp" android:text="@string/mobile_info_permission_tip" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:background="@drawable/shape_666666_bg_transparent_20dp" android:layout_width="match_parent" android:layout_height="55.0dp" android:layout_marginTop="10.0dp" android:layout_marginStart="33.0dp" android:layout_marginEnd="33.0dp">
+            <ImageView android:layout_gravity="center_vertical" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginLeft="25.0dp" android:src="@mipmap/devices_info_permission" />
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <TextView android:textSize="12.0dp" android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="10.0dp" android:text="@string/device_info_permission" android:maxLines="1" />
+                <TextView android:textSize="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="5.0dp" android:text="@string/device_info_permission_tip" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:background="@drawable/shape_666666_bg_transparent_20dp" android:layout_width="match_parent" android:layout_height="55.0dp" android:layout_marginTop="10.0dp" android:layout_marginStart="33.0dp" android:layout_marginEnd="33.0dp">
+            <ImageView android:layout_gravity="center_vertical" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginLeft="25.0dp" android:src="@mipmap/mobile_info_permission" />
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <TextView android:textSize="12.0dp" android:textColor="#333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="10.0dp" android:text="@string/permission_infos" android:maxLines="1" />
+                <TextView android:textSize="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="5.0dp" android:text="@string/permission_infos_tip" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textSize="16.0dp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/mobile_permission_enter" android:background="@drawable/button_purple" android:layout_width="match_parent" android:layout_height="35.0dp" android:layout_marginLeft="25.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="25.0dp" android:text="@string/permission_allow" />
+    </LinearLayout>
+    <ImageView android:id="@id/mobile_permission_exit" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginTop="40.0dp" android:src="@mipmap/permission_request_close" />
+</LinearLayout>

@@ -1,0 +1,1787 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="AK47">АК-47</string>
+    <string name="AK47_function_introduce">АКМ: диапазон величины управления отдачей - от 0 до 100, чем выше значение величины управления отдачей, тем сильнее эффект управления отдачей, в игре нажатие 1 (основное оружие) + F3 или 2 (дополнительное оружие) + F3 включает эффект управления отдачей для АКМ.</string>
+    <string name="Check_type">Проверка версии</string>
+    <string name="Config_File_No_Exists">Конфигурационный файл не существует</string>
+    <string name="Config_activing">Запись настроек...</string>
+    <string name="Config_no_selected">Конфигурация не выбрана</string>
+    <string name="Config_point_too_many">Слишком много точек конфигурации</string>
+    <string name="Config_write_exception">Ошибка записи настроек</string>
+    <string name="Config_write_fail">Не удалось записать настройки, возможно, слишком много точек конфигурации или Bluetooth не подключен</string>
+    <string name="Config_write_over">Настройки успешно записаны</string>
+    <string name="Configid_was_Morethan">Достигнуто максимальное количество пользовательских конфигураций</string>
+    <string name="Configname_is_exit">Имя конфигурационного файла уже существует</string>
+    <string name="Equipment_name">Название устройства</string>
+    <string name="Equipment_type">Модель устройства</string>
+    <string name="FPS">FPS</string>
+    <string name="Foreground_service_waring">Не выключайте эту службу во время игры</string>
+    <string name="It_is">Текущий режим:</string>
+    <string name="JL_OTA_CHECK">Проверка OTA</string>
+    <string name="JL_OTA_UPDATING">Обновление OTA</string>
+    <string name="LG_about_phone_open_developer">&lt;span style=color:red>Нажмите на информацию о программном обеспечении, непрерывно нажимайте номер внутренней версии 10 раз&lt;/span>, пока система не выдаст подсказку Вы уже являетесь разработчиком!</string>
+    <string name="Left_mouse_button_casting">Литье левой клавишей мыши</string>
+    <string name="MCU_update">Обновить новый MCU?</string>
+    <string name="MCU_update_failed">Ошибка обновления MCU</string>
+    <string name="My_Config">Моя конфигурация</string>
+    <string name="OTA_update">Обнаружено новое встроенное ПО, обновить?</string>
+    <string name="OTA_update_failed">Ошибка обновления ОТА</string>
+    <string name="Official_Config">Официальная конфигурация</string>
+    <string name="Official_Config_cannot_commit">Официальная конфигурация не может быть отправлена</string>
+    <string name="Open_the_game_please">Пожалуйста, запустите игру</string>
+    <string name="Perspective_mode">Режим перспективы</string>
+    <string name="Save_as_configuration">Сохранить конфигурацию как</string>
+    <string name="Save_configuration">Сохранить конфигурацию</string>
+    <string name="Screen_Projection_Setting">Настройки проекции на экран</string>
+    <string name="Toped">Уже закреплено</string>
+    <string name="UsbModeNotSupport">Проводной режим, эта операция не поддерживается</string>
+    <string name="VerListNoDowned">Список версий не загружен, проверьте подключение к сети</string>
+    <string name="WASD_properties">Свойства WASD</string>
+    <string name="a_8s_reboot">Пожалуйста, нажмите и удерживайте 8 секунд, чтобы сбросить устройство и попробовать снова!</string>
+    <string name="a_activation_recognition">Распознавание системы</string>
+    <string name="a_allow_background">Разрешить полностью работать в фоновом режиме</string>
+    <string name="a_allow_background_tip">Не ограничивать работу этого приложения в фоновом режиме, но это может привести к повышенному энергопотреблению.</string>
+    <string name="a_application_information">Информация о приложении</string>
+    <string name="a_ble_disconnect">Bluetooth отключен</string>
+    <string name="a_click_add">Пожалуйста, нажмите кнопку, чтобы добавить</string>
+    <string name="a_click_up_desc">Имитирует нажатие и мгновенный отпуск кнопки; обычно используется в паре с Одно нажатие, чтобы не вступали в конфликт две одинаковые кнопки.</string>
+    <string name="a_clicks_desc">Имитирует последовательные нажатия экрана</string>
+    <string name="a_connecting">Подключение...</string>
+    <string name="a_down_desc">Нажатие кнопки запускает серию действий, максимум 16 в одной макрокоманде</string>
+    <string name="a_download">Скачивание</string>
+    <string name="a_download_failure">Ошибка загрузки</string>
+    <string name="a_download_success">Скачивание завершено</string>
+    <string name="a_downup_desc">Отпускание кнопки запускает серию действий, максимум 16 в одной макрокоманде</string>
+    <string name="a_fire_desc">Для кнопки стрельбы в Battle Royale играх, поддерживает непрерывное нажатие</string>
+    <string name="a_floating_window">Разрешение на плавающее окно</string>
+    <string name="a_floating_window_tip">Это разрешение позволяет приложению отображаться поверх других приложений, что может повлиять на их отображение.</string>
+    <string name="a_getotafile_failure">Не удалось получить прошивку</string>
+    <string name="a_import_record">Импорт записанной макрос</string>
+    <string name="a_keyimport_macro">Импорт макрос</string>
+    <string name="a_location_information">Информация о местоположении</string>
+    <string name="a_location_information_tip">Используется для предоставления функций или услуг, основанных на географическом положении.</string>
+    <string name="a_long_click_desc">Имитирует длительное нажатие экрана</string>
+    <string name="a_look_over">Посмотреть</string>
+    <string name="a_moment_tips">Пожалуйста, подождите</string>
+    <string name="a_name">Название</string>
+    <string name="a_noinput_combo">Комбинация не введена, нажмите Отмена</string>
+    <string name="a_noota_file">Нет файла обновления прошивки</string>
+    <string name="a_norecord_macro">Нет записанных макрос</string>
+    <string name="a_permission_request">Запрос разрешений</string>
+    <string name="a_permission_request_subtitle">Менеджер игровых помощников Mokuyu требует следующие разрешения. Пожалуйста, включите их.</string>
+    <string name="a_presson_desc">Удержание кнопки запускает циклическую серию действий, максимум 16 в одной макрокоманде</string>
+    <string name="a_quick_view_app">Быстрый просмотр детальной информации о приложении</string>
+    <string name="a_rechoose_config">Пожалуйста, повторно выберите конфигурацию</string>
+    <string name="a_record_time">Время записи</string>
+    <string name="a_screen_recognition">Распознавание экрана</string>
+    <string name="a_sight_desc">Для кнопки прицела в Battle Royale играх, нажатие приводит к стабилизации</string>
+    <string name="a_start_upgrade">Начать обновление</string>
+    <string name="a_stop_gun_desc">Для временной остановки стабилизации, подходит для смены патронов, сброса гранат и т.д.</string>
+    <string name="a_the_model_no_activate">Режим записи экрана не требует активации</string>
+    <string name="a_to_turn_on">Включить</string>
+    <string name="a_turn_desc">Последовательные нажатия кнопки запускают серию действий, максимум 16 в одной макрокоманде</string>
+    <string name="a_turned_on">Включено</string>
+    <string name="a_upgrade_cancel">Обновление отменено</string>
+    <string name="a_upgrade_cancel_retry">Обновление прошивки отменено, попробуйте еще раз!</string>
+    <string name="a_upgrade_failed">Обновление не удалось</string>
+    <string name="a_upgrade_failed_connect">Ошибка обновления прошивки, пожалуйста, подключите Bluetooth и попробуйте еще раз!</string>
+    <string name="a_upgrade_failed_retry">Обновление прошивки не удалось, попробуйте еще раз!</string>
+    <string name="a_upgrade_success">Обновление успешно!</string>
+    <string name="a_upgrade_success_reboot">Обновление прошивки завершено, перезагрузите устройство.</string>
+    <string name="a_upgrading">Обновление...</string>
+    <string name="a_usage_access">Разрешение на доступ к использованию</string>
+    <string name="a_usage_access_tip">Это разрешение позволяет приложению отслеживать действия и частоту использования других приложений, а также получать информацию о операторе, настройках языка и других подробностях.</string>
+    <string name="about">О программе</string>
+    <string name="about_phone_open_developer">&lt;span style=color:red>Перейдите в настройки системы и найдите номер версии, непрерывно нажимайте его 10 раз&lt;/span>, пока система не выдаст подсказку Вы находитесь в режиме разработчика</string>
+    <string name="aboutgeekgamer">О Geek Gamer</string>
+    <string name="accessories_bar">панель аксессуаров</string>
+    <string name="activate_method_tips">1、Для активации с помощью проводов требуется использовать кабель данных, чтобы подключить порт активации и мобильный телефон;\\n 2、Беспроводная активация предназначена для системы Android 11 и выше, осуществляется путем ввода кода сопряжения, требуется подключение к точке доступа WiFi.</string>
+    <string name="activate_port">Порт активации:</string>
+    <string name="activate_port_tips">" Эта функция предназначена только для пользователей, выбравших беспроводную активацию, если после активации все еще отображается сообщение о неактивации, пожалуйста, введите номер порта вручную\\n Подсказка: номер порта находится в разделе【Настройки системы】-【Для разработчиков】-【Wireless Debug】, в строке【IP-адрес и порт】после ："</string>
+    <string name="activate_process">Процесс активации</string>
+    <string name="activate_step_five">5. Если сообщение об успешной активации не появилось, попробуйте отключить и снова подключить кабель данных</string>
+    <string name="activate_step_four">4. Подождите 6 секунд, приложение выдаст сообщение Активация выполнена успешно</string>
+    <string name="activate_step_one">1. Рекомендуется использовать оригинальный кабель для подключения порта активации</string>
+    <string name="activate_step_one_ah">1. Подключите кабель данных к переходнику и джойстику, как показано на рисунке (убедитесь, что заряд батареи джойстика достаточен)</string>
+    <string name="activate_step_one_aobing">1. Нажмите и удерживайте кнопку &lt;span style=color:red>BACK&lt;/span> на геймпаде, затем подключите кабель питания геймпада. Геймпад перейдет в &lt;span style=color:red>режим активации&lt;/span> (если кабель питания уже подключен, сначала отключите его, затем нажмите и удерживайте кнопку &lt;span style=color:red>BACK&lt;/span> и подключите кабель питания)</string>
+    <string name="activate_step_one_th15">1. Подключите активационный кабель к источнику питания, телефону и геймпаду, как показано на рисунке: - a. Подключите USB-разъем активационного кабеля к источнику питания - b. Подключите micro/Type-c разъем активационного кабеля к геймпаду - c. Подключите micro/Type-c разъем активационного кабеля к телефону</string>
+    <string name="activate_step_three">3. Когда телефон выдаст запрос на Разрешить отладку по USB, выберите Всегда разрешать отладку с этого компьютера и нажмите OK</string>
+    <string name="activate_step_two">2. Когда телефон выдаст запрос на способ подключения USB, выберите &lt;span style=color:red>Передача файлов&lt;/span></string>
+    <string name="activate_step_two_huawei">2. Когда телефон выдаст запрос на способ подключения USB, выберите &lt;span style=color:red>Только зарядка&lt;/span></string>
+    <string name="activate_wz_mapping_mode_step_five">5. Подождите 6-10 секунд, приложение выдаст сообщение Активация выполнена успешно (если сообщение об успешной активации не появилось, попробуйте отключить и снова подключить кабель данных)</string>
+    <string name="activate_wz_mapping_mode_step_four">4. Когда телефон выдаст запрос на Разрешить отладку по USB, отметьте Всегда разрешать отладку с этого компьютера и нажмите OK</string>
+    <string name="activate_wz_mapping_mode_step_one">1. Нажмите Ctrl+F3 на клавиатуре, чтобы перевести кресло в режим отображения, затем подключите Bluetooth и на главной странице нажмите Активировать, чтобы запустить мастер активации (если кресло уже в режиме отображения, начните со второго шага)</string>
+    <string name="activate_wz_mapping_mode_step_three">3. Когда телефон выдаст запрос на способ подключения USB, выберите &lt;span style=color:red>Передача файлов&lt;/span></string>
+    <string name="activate_wz_mapping_mode_step_three_hw">3. Когда телефон выдаст запрос на способ подключения USB, выберите &lt;span style=color:red>Только зарядка&lt;/span></string>
+    <string name="activate_wz_mapping_mode_step_two">2. Подключите телефон к порту активации с помощью оригинального кабеля данных, как показано на рисунке:</string>
+    <string name="activate_wz_step_four">4. Подождите 6-10 секунд, приложение выдаст сообщение Активация выполнена успешно (если сообщение об успешной активации не появилось, попробуйте отключить и снова подключить кабель данных)</string>
+    <string name="activate_wz_step_one">1. Подключите оригинальный кабель данных к порту для клавиатуры/мыши и телефону, как показано на рисунке:</string>
+    <string name="activate_wz_step_three">3. Когда телефон выдаст запрос на Разрешить отладку по USB, отметьте Всегда разрешать отладку с этого компьютера и нажмите OK</string>
+    <string name="activate_wz_step_two">2. Когда телефон выдаст запрос на способ подключения USB, выберите &lt;span style=color:red>Передача файлов&lt;/span></string>
+    <string name="activate_wz_step_two_hw">2. Когда телефон выдаст запрос на способ подключения USB, выберите &lt;span style=color:red>Только зарядка&lt;/span></string>
+    <string name="activated">Активировано</string>
+    <string name="activated_tip">Примечание: после перезагрузки телефона необходимо повторно активировать</string>
+    <string name="activation_pager">Страница активации</string>
+    <string name="activator_failed">Ошибка активации</string>
+    <string name="activator_successed">Активация успешна</string>
+    <string name="active">Приложение</string>
+    <string name="active_config">Применить конфигурацию</string>
+    <string name="activing">Активация...</string>
+    <string name="ad_game_download_tips">"    Expedition 2 пока не установлен, вы хотите загрузить и установить его сейчас?
+    Примечание: рекомендуется загружать в Wi-Fi-среде!"</string>
+    <string name="ad_game_download_title">Загрузка Expedition 2</string>
+    <string name="ad_jump">Пропустить</string>
+    <string name="adaptive_projection">Адаптация клавиш проекции на Redmagic/OnePlus/Blackshark не работает</string>
+    <string name="add">Добавить</string>
+    <string name="add_as">Добавить как</string>
+    <string name="add_config">Добавить конфигурацию</string>
+    <string name="add_key_tips">Пожалуйста, нажмите кнопку, чтобы добавить</string>
+    <string name="add_wasd">Добавить как WASD</string>
+    <string name="added">Добавлено</string>
+    <string name="addgame">Добавить игру</string>
+    <string name="ai_click">Автоматическая стрельба</string>
+    <string name="ai_click_adjust_tips">Пожалуйста, включите функцию автоматической стрельбы, прежде чем приступать к настройкам</string>
+    <string name="ai_click_title">Автоматическая стрельба</string>
+    <string name="ai_notice">уведомление об интеллектуальной стрельбе</string>
+    <string name="ai_peijian_switch_tips">Отключение «Распознавание аксессуаров» больше не будет распознавать информацию о насадках, рукоятках и прикладах оружия!</string>
+    <string name="ai_probe_sight">Распознавание открытия прицела</string>
+    <string name="ai_probe_sight_tips">Необходимо включить 【Автоматическое открытие прицела】 в настройках игры</string>
+    <string name="ai_probe_sight_tips_title">Инструкция по распознаванию открытия прицела</string>
+    <string name="ai_quick_sight">Распознавание прицела</string>
+    <string name="ai_sight_switch_tips">Отключение «Распознавание прицелов» больше не будет распознавать информацию о прицелах оружия!</string>
+    <string name="ai_sights_vibration">Вибрация при обнаружении прицела</string>
+    <string name="ai_touch_area">Область нажатия</string>
+    <string name="ai_touch_rect_ad_tips">"Объяснение области нажатия:
+ По умолчанию - правая половина экрана, при нажатии кнопки огня на геймпаде, прикосновение в этой области экрана будет вызывать нажатие. Пожалуйста, отрегулируйте эту область в соответствии с вашими привычками."</string>
+    <string name="ai_weapon_param">Выбор параметров</string>
+    <string name="ai_weapon_param_1">Параметр стабилизации 1</string>
+    <string name="ai_weapon_param_2">Параметр стабилизации 2</string>
+    <string name="ai_weapon_param_3">Параметр стабилизации 3</string>
+    <string name="ai_weapon_param_tip_1">Нажмите на оружие + F1</string>
+    <string name="ai_weapon_param_tip_2">Нажмите на оружие + F2</string>
+    <string name="ai_weapon_param_tip_3">Нажмите на оружие + F3</string>
+    <string name="aigun_active_prompt_content">Функция интеллектуального управления оружием требует активации, обнаружено, что она не активирована, хотите активировать?</string>
+    <string name="aigun_active_title">Активация интеллектуального удержания</string>
+    <string name="aigun_go_active">Перейти к активации</string>
+    <string name="aigun_gun_left_probe">Левый датчик</string>
+    <string name="aigun_gun_no_bullet">Нет патронов</string>
+    <string name="aigun_gun_rect1">Оружие 1</string>
+    <string name="aigun_gun_rect2">Оружие 2</string>
+    <string name="aigun_gun_rect_size">Размер рамки распознавания</string>
+    <string name="aigun_gun_right_probe">Правый датчик</string>
+    <string name="aigun_identify_prompt">"Пожалуйста, выполните следующие настройки:
+ 1. Перетащите соответствующие рамки распознавания на игровые значки, не допускайте наложения рамок
+ 2. Восстановите размер и прозрачность соответствующих игровых значков до 100% и убедитесь, что они не закрыты другими значками"</string>
+    <string name="aigun_identify_size_scale_prompt">"Калибровка размера значков:
+ 1. Перед этим шагом необходимо завершить операцию выделения оружия и аксессуаров
+ 2. Возьмите оружие и поместите его на основную позицию оружия (рекомендуется M416)
+ 3. Для основного оружия установите любой вертикальный упор
+ 4. Перед калибровкой размера аксессуаров необходимо открыть инвентарь
+ 5. После калибровки выйдите"</string>
+    <string name="aigun_no_modify">Без изменений</string>
+    <string name="aigun_nolooger_prompt">Больше не показывать</string>
+    <string name="aigun_peijian_identify_switch">Распознавание аксессуаров</string>
+    <string name="aigun_prompt_content" formatted="false">" 1. Глобальная чувствительность игры по умолчанию установлена на [Средняя] или [30%] чувствительность
+ 2. Восстановить стандартные клавиши игры: Настройки игры -> Настройки управления -> Выберите третий режим -> Пользовательская раскладка -> Сбросить клавиши (прозрачность рамки оружия, клавиша приседания обязательно должны быть 100%)
+ 3. Поддержка распознавания аксессуаров: откройте и закройте инвентарь для быстрого распознавания аксессуаров оружия
+ 4. Если амплитуда удержания не точная, можно нажать ~ + W увеличить / S уменьшить для изменения параметров
+ 5. ~ + F1 можно включить интеллектуальное удержание/ отображение/ скрытие рамки параметров
+ 6. ~ + F2 открывает редактор интеллектуального удержания, ~ + F3 отображает/скрывает всплывающее окно
+ 7. Рекомендуется включать функцию интеллектуального удержания после начала игры
+ 8. Если во время игры возникнут проблемы с распознаванием, пожалуйста, закройте и снова откройте функцию интеллектуального удержания во всплывающем окне "</string>
+    <string name="aigun_prompt_title">Подсказка настройки интеллектуального удержания</string>
+    <string name="aigun_range_reset0">Сбросить настройки отдачи</string>
+    <string name="aigun_range_reset1">Сбросить</string>
+    <string name="aigun_range_reset_prompt">После сброса параметры интеллектуального управления отдачей будут полностью восстановлены по умолчанию, пожалуйста, нажимайте осторожно</string>
+    <string name="aigun_sensitivity_30">30%</string>
+    <string name="aigun_sensitivity_m">Средний</string>
+    <string name="aigun_sight_ad_down">Прицел вниз</string>
+    <string name="aigun_sight_ad_up">Прицел вверх</string>
+    <string name="aigun_sight_identify_switch">Распознавание прицела</string>
+    <string name="aigun_sight_opt_invalid">Распознавание прицела включено, операция недействительна</string>
+    <string name="aigun_sights_ad_tips">" 1. Сначала откройте инвентарь, перейдите в калибровку инвентаря, сначала поместите правую сторону Патроны на соответствующую ячейку инвентаря
+ 2. Выберите элементы, которые нужно выделить для калибровки, рамка 1 - для прицела, рамка 2 - для аксессуаров оружия, и сохраните. При выделении ориентируйтесь на следующий рисунок: "</string>
+    <string name="aigun_sights_ad_warning">Примечание: Для обычных пользователей с нормальным распознаванием инвентаря нажмите Отмена для прямого выхода с этой страницы</string>
+    <string name="aigun_size_calibration"><u>Калибровка размера</u></string>
+    <string name="aigun_touch_adjust"><u>Настройка области нажатия</u></string>
+    <string name="allow">Разрешить</string>
+    <string name="allow_floatview_on_setting">"Разрешить накладывание
+ поверх настроек"</string>
+    <string name="already_owned">Уже есть</string>
+    <string name="android_s_ai_weapon_tip">Адаптация Android12 в процессе...</string>
+    <string name="answer1">"1. Прямой режим игры не поддерживает процессоры MTK, проверьте, что ваш процессор не MTK
+ 2. Откройте приложение и проверьте нормальное подключение Bluetooth
+ 3. См. Руководство для новичков -> Настройки игрового интерфейса, следуйте инструкциям по настройке игры
+ 4. Экран не перевернут ли
+ 5. Проверьте, что игровой интерфейс и значки на карте совмещены, если нет - необходимо точно отрегулировать положение кнопок."</string>
+    <string name="answer2">"Если вы меняете оружие или настраиваете отдачу, вам нужно повторно активировать эффект отдачи.
+ 1+F1: основное оружие + включить отдачу (автомат)
+ 1+F2: основное оружие + включить отдачу (винтовка)
+ 1+F3: основное оружие + включить отдачу (AK)
+ 1+ESC: основное оружие + выключить отдачу
+ 2+F1: вторичное оружие + включить отдачу (автомат)
+ 2+F2: вторичное оружие + включить отдачу (винтовка)
+ 2+F3: вторичное оружие + включить отдачу (AK)
+ 2+ESC: вторичное оружие + выключить отдачу"</string>
+    <string name="answer3">Нажатием средней кнопки мыши можно вызвать курсор, а повторное нажатие его скроет (после вызова курсора клавиатура не работает, чтобы вернуть, нужно его скрыть)</string>
+    <string name="answer4">Нажмите ctrl+X</string>
+    <string name="answer5">Установите в настройках игры Режим транспорта на второй</string>
+    <string name="answer6">Если стреляете без прицела, нажмите клавишу R, чтобы отключить отдачу, при использовании прицела эффект отдачи восстановится автоматически</string>
+    <string name="answer8">"Из-за проблем с адаптацией игры у некоторых моделей телефонов положение колес при езде и без нее не совпадают, что приводит к смещению вправо при вождении. Решение следующее: 
+ 1. Войдите в игру, в тренировочной зоне управляйте автомобилем, отредактируйте настройки умного гения, переместите клавиши WASD в положение, соответствующее колесам управления.
+ 2. Откройте настройки игры - настройте раскладку - плавно сдвиньте положение колес влево, чтобы оно совпадало с назначенными клавишами WASD."</string>
+    <string name="app_can_update">Доступно обновление приложения</string>
+    <string name="app_deleted">Приложение удалено</string>
+    <string name="app_downloading">Загрузка приложения...</string>
+    <string name="app_exit">Выход из приложения</string>
+    <string name="app_name">Умный дух</string>
+    <string name="app_name_beta">Проба чернил</string>
+    <string name="app_name_debug">Умный дух · Тестовая версия</string>
+    <string name="app_name_global">Умный дух Глобальный</string>
+    <string name="app_name_screen">Кальмар</string>
+    <string name="app_name_trial">Умный дух Опыт</string>
+    <string name="app_update">Обнаружена новая версия</string>
+    <string name="app_updated">Приложение обновлено до последней версии</string>
+    <string name="app_version">Версия приложения</string>
+    <string name="apply">применить</string>
+    <string name="apply_success">применено успешно</string>
+    <string name="appversionname">Версия приложения</string>
+    <string name="are_you_sure_exit_app">Вы уверены, что хотите выйти из приложения?</string>
+    <string name="auto_shoot_mode">Режим автоматической стрельбы</string>
+    <string name="auto_shoot_mode_hint">Режим автоматического стрельбы, не поддерживает связь с мышью!</string>
+    <string name="back_pack_set">1. Пожалуйста, откройте рюкзак. 2. Выровняйте правую панель пуля с игровой панелью предметов. 3. Откройте содержимое (прицел/аксессуар), которое нужно выбрать. Ориентируйтесь на примерное изображение и выровняйте рамки распознавания, помеченные как 1 и 2, с рамками прицела/аксессуара верхнего и нижнего оружия, и сохраните.</string>
+    <string name="back_to_app">Вернуться в приложение</string>
+    <string name="banner_jump">Пропустить</string>
+    <string name="banner_not_tip">Больше не показывать</string>
+    <string name="banner_open_game">Открыть игру</string>
+    <string name="banner_step_four">Настройки чувствительности</string>
+    <string name="banner_step_one">Настройки управления игрой</string>
+    <string name="banner_step_three">Настройки транспортного средства</string>
+    <string name="banner_step_two">Настройки перекомпоновки</string>
+    <string name="banner_test">Тест</string>
+    <string name="bind_email">Привязать Email</string>
+    <string name="bind_phone">Привязать телефон</string>
+    <string name="blackshark_about_phone_open_developer">&lt;span style=color:red>[Моя информация]->[Все параметры]->Непрерывно нажимайте [Версия JOYUI] 10 раз&lt;/span>, пока система не выдаст подсказку Вы находитесь в режиме разработчика</string>
+    <string name="bluetooth_cab_mode_tip">Для использования требуется подключение к телефону через кабель данных</string>
+    <string name="bluetooth_mt_mode">Проводной режим Bluetooth</string>
+    <string name="bluetooth_rebond">Повторное сопряжение по Bluetooth</string>
+    <string name="boot_device_connect_timeout">Превышено время соединения, перейдите в раздел информации об устройстве и нажмите сканировать устройство для обновления</string>
+    <string name="boot_scan_timeout">Превышено время сканирования устройства для обновления</string>
+    <string name="box_set">1. Перетащите рамку распознавания на соответствующую игровую иконку. Не перекрывайте рамку распознавания. 2. Восстановите размер и прозрачность соответствующей игровой иконки на 100% и убедитесь, что она не перекрывается другими иконками.</string>
+    <string name="buqiang">винтовка</string>
+    <string name="buqiang_function_introduce">Винтовка: диапазон величины управления отдачей - от 0 до 100, чем выше значение величины управления отдачей, тем сильнее эффект управления отдачей, в игре нажатие 1 (основное оружие 1) + F2 или 2 (дополнительное оружие) + F2 включает эффект управления отдачей для винтовки.</string>
+    <string name="butt1">Приклад 1</string>
+    <string name="butt2">Приклад 2</string>
+    <string name="butt_qt">приклад</string>
+    <string name="butt_tsb">щека</string>
+    <string name="butt_zsqt">тактический</string>
+    <string name="buttstock">приклад</string>
+    <string name="c_WASD_radius">Радиус WASD</string>
+    <string name="c_activation_methods">Метод выдоха</string>
+    <string name="c_add">Добавить</string>
+    <string name="c_ai_switch">Выключатель автоматической отдачи</string>
+    <string name="c_ai_switch_tip">Может использоваться для включения или отключения функции автоматической отдачи. В выключенном состоянии нет эффекта автоматической отдачи</string>
+    <string name="c_all">Выбрать все</string>
+    <string name="c_alpha_too_low">Прозрачность кнопки ниже 10%, что может повлиять на использование. Пожалуйста, увеличьте прозрачность.</string>
+    <string name="c_android_mode">Режим HID</string>
+    <string name="c_android_mode_desc">Подходит для оригинальных геймпадов, эмуляторов, обеспечивает высокую совместимость</string>
+    <string name="c_apply">Применить</string>
+    <string name="c_apply_save">Применить и сохранить</string>
+    <string name="c_argument">Параметр</string>
+    <string name="c_arrow_key">Стрелки на клавиатуре</string>
+    <string name="c_auto_press_gun">Автоматическая отдача</string>
+    <string name="c_basic_macro">Базовый макрос</string>
+    <string name="c_bind_keys">Привязать клавиши:</string>
+    <string name="c_binding_rocker">Связанный джойстик</string>
+    <string name="c_binding_rocker_desc">Используется для направленных навыков в играх типа Король воинов. После настройки связанного джойстика, удерживая кнопку и перемещая джойстик, можно контролировать направление использования навыка. Поддерживает связь с левым или правым джойстиком</string>
+    <string name="c_binding_rocker_desc1">Используется для направленных навыков в играх типа Король воинов</string>
+    <string name="c_cancel">Отменить</string>
+    <string name="c_cancel_skill">Отменить навык</string>
+    <string name="c_cannot_add">Эта кнопка больше не может быть добавлена</string>
+    <string name="c_cannot_same">Связывание с одной и той же кнопкой не поддерживается</string>
+    <string name="c_cannot_same_bind">Нельзя использовать ту же кнопку, что и для связывания указателя</string>
+    <string name="c_cannot_same_btn">Одинаковые кнопки не поддерживаются</string>
+    <string name="c_cannot_same_stop">Кнопка прекращения не поддерживает одинаковую кнопку</string>
+    <string name="c_center_radius">Радиус центра</string>
+    <string name="c_click_button">Нажатие кнопки</string>
+    <string name="c_click_desc">Эмуляция нажатия на экран человеческой рукой</string>
+    <string name="c_clicks_speed">Скорость кликов</string>
+    <string name="c_clicks_switch_tip">Используется для включения или выключения функции последовательных касаний кнопки, может быть обычной кнопкой с последовательными касаниями или кнопкой выстрела с эффектом последовательных касаний. В выключенном состоянии работает как обычное нажатие.</string>
+    <string name="c_clicks_tip">Держите кнопку, чтобы эмулировать последовательные касания экрана</string>
+    <string name="c_clicks_vibration">Вибрация при кликах</string>
+    <string name="c_clicks_vibration_tip">Кнопка, используемая для активации функции вибрации. Обратная связь вибрации контроллера будет меняться в зависимости от скорости последовательных нажатий кнопки.</string>
+    <string name="c_close">Закрыть</string>
+    <string name="c_combo">Комбо</string>
+    <string name="c_combo_input_help">"Комбинированные клавиши поддерживают несколько способов срабатывания:
+Одновременное нажатие A и B активирует комбинированную клавишу A+B.
+Обе клавиши реагируют: A, B и A+B одновременно срабатывают.
+Одиночная клавиша не срабатывает: реагирует только на комбинацию A+B.
+Клавиша 2 не срабатывает: реагирует только на A и A+B.
+Клавиша 1 не срабатывает: реагирует только на B и A+B (см. описание базовой функции макроса)"</string>
+    <string name="c_combo_use_desc">Окно сопоставления навыков поможет вам быстро и точно добавлять или импортировать макросы. Поставьте и перетащите окно сопоставления навыков на соответствующую иконку игры.</string>
+    <string name="c_config_cloud">Облачная конфигурация</string>
+    <string name="c_config_gun_warn">Внимание: интеллектуальные настройки отдачи пока не поддерживают несколько наборов. Импорт перезапишет текущие настройки.</string>
+    <string name="c_config_import">Импортировать</string>
+    <string name="c_config_local">Локальная конфигурация</string>
+    <string name="c_config_share">Поделиться конфигурацией</string>
+    <string name="c_configuration_information">Информация о конфигурации</string>
+    <string name="c_configuration_instructions">Инструкции по конфигурации</string>
+    <string name="c_confirm">Подтвердить</string>
+    <string name="c_continuous_key">Непрерывное нажатие</string>
+    <string name="c_continuous_switch">Выключатель непрерывного нажатия</string>
+    <string name="c_copy">Копировать</string>
+    <string name="c_create">Создать</string>
+    <string name="c_current_duration">Текущая продолжительность действия</string>
+    <string name="c_cycles">Количество циклов</string>
+    <string name="c_default_config">Конфигурация по умолчанию</string>
+    <string name="c_default_stand_squat">Клавиша станда/припадка/лежа по умолчанию</string>
+    <string name="c_delay_response">Задержка ответа</string>
+    <string name="c_delay_seconds">Задержка в секундах</string>
+    <string name="c_delay_time">Задержка ответа</string>
+    <string name="c_delete">Удалить</string>
+    <string name="c_delete_config">Вы уверены, что хотите удалить эту конфигурацию?</string>
+    <string name="c_delete_config_tip">После удаления этой конфигурации вы не сможете ее использовать</string>
+    <string name="c_direct_mode">Режим прямой игры Android</string>
+    <string name="c_direct_mode_desc">Используется для игр, не поддерживающих оригинальные геймпады, с помощью отображения кнопок в приложении</string>
+    <string name="c_direction_key">Кнопка направления</string>
+    <string name="c_dock_click_tip">Эмуляция нажатия на экран человеческой рукой, поддерживает длительное нажатие клавиши</string>
+    <string name="c_dock_lift_click">Нажатие с отпусканием</string>
+    <string name="c_dock_macro_desc">Функция, которая выполняет серию действий при нажатии клавиши. В одном макросе может быть до 16 действий.</string>
+    <string name="c_dock_press">Удержание нажатой</string>
+    <string name="c_dock_quick_clicks">Быстрое нажатие</string>
+    <string name="c_dock_rocker_tip">Управление передвижением персонажа с помощью виртуального джойстика, выровненного с джойстиком в игре</string>
+    <string name="c_dock_roller_tip">Нажатие и прокрутка колесика мыши для вертикального свайпа</string>
+    <string name="c_dock_single_click">Одиночное нажатие</string>
+    <string name="c_dock_vision_tip">Управление обзором персонажа в игре в жанре Battle Royale</string>
+    <string name="c_down">Вниз</string>
+    <string name="c_down_up_desc">Нажать и мгновенно отпустить кнопку для переключения экрана, подходит для игровых результатов и т.д.</string>
+    <string name="c_down_vibration">Вибрация при нажатии</string>
+    <string name="c_down_vibration_tip">Кнопка, используемая для активации функции вибрации. Независимо от того, нажата кнопка продолжительно или моментально, контроллер будет предоставлять только однократную обратную связь вибрации.</string>
+    <string name="c_download">Скачать</string>
+    <string name="c_download_cloud">Скачать облачную конфигурацию</string>
+    <string name="c_download_cover_same">Внимание: скачивание одинаковой конфигурации приведет к замене текущей</string>
+    <string name="c_download_gun_refresh">Параметры были обновлены, перезапустите автоматическую отдачу</string>
+    <string name="c_edit">Редактировать</string>
+    <string name="c_edit_macro">Редактировать макрос</string>
+    <string name="c_end">Конец</string>
+    <string name="c_exclusive">Эксклюзив</string>
+    <string name="c_exe_speed_sub">Настроить множитель скорости выполнения</string>
+    <string name="c_exe_times_sub">Можно прервать выполнение во время цикла</string>
+    <string name="c_execution_delay">Задержка выполнения</string>
+    <string name="c_execution_delay_sub">Задержка перед отпусканием макроса после нажатия</string>
+    <string name="c_execution_speed">Скорость выполнения</string>
+    <string name="c_execution_times">Количество выполнений</string>
+    <string name="c_exit">Выход</string>
+    <string name="c_export">Экспортировать</string>
+    <string name="c_export_macro">Экспортировать макрос</string>
+    <string name="c_fail">Ошибка</string>
+    <string name="c_fire_key">Клавиша стрельбы</string>
+    <string name="c_fire_tip">Используется как кнопка выстрела в играх-стрелялках. Чем выше значение отдачи, тем сильнее эффект отдачи. Поддерживает последовательные касания.</string>
+    <string name="c_fps_subweapon_desc">Для вспомогательного оружия в Battle Royale играх</string>
+    <string name="c_frequency">раз</string>
+    <string name="c_function_description">Описание функции</string>
+    <string name="c_game">Игра</string>
+    <string name="c_genera_macro_help">"Нажмите кнопку, чтобы выполнить серию действий. Вы можете настроить каждое поддействие в макросе: назначить кнопку и задержку времени. Макрос может состоять из максимум 16 поддействий. 
+Триггер при нажатии: макрос активируется при нажатии кнопки;
+Триггер при отпускании: макрос активируется при отпускании кнопки;
+Удержание: макрос активируется при удержании кнопки и прекращается при отпускании;
+Кнопка остановки: после активации макроса, нажатие этой кнопки прерывает макрос.
+ 
+Комбинированные действия: выровняйте кнопки макроса с навыками в игре, затем введите последовательность навыков текстом, чтобы создать комбинированный макрос. Кнопки макроса автоматически выравниваются с иконками навыков."</string>
+    <string name="c_genera_macro_tip">Нажатие на кнопку, чтобы выполнить серию действий. Макрос может состоять из максимум 16 поддействий.</string>
+    <string name="c_general_button_tip">Эмуляция обычного касания экрана пальцем. Подходит для большинства кнопок, требующих нажатия. Поддерживает длительное нажатие.</string>
+    <string name="c_general_click_tip">Эмуляция касания экрана пальцем. Настройте интервал и продолжительность в соответствии с реальным эффектом в игре. Не ставьте очень маленькие значения.</string>
+    <string name="c_gun_parameters">Параметры отдачи оружия</string>
+    <string name="c_gun_parameters_onlyone">Нельзя одновременно скачивать несколько параметров интеллектуальной отдачи. Проверьте параметры интеллектуальной отдачи.</string>
+    <string name="c_gun_parameters_tip">Редактирование параметров обычной стрельбы: поддерживается до трех наборов параметров для станда, припадка и лежа</string>
+    <string name="c_gun_range">Отдача</string>
+    <string name="c_gun_switch_tip">Используется для включения или выключения функции отдачи кнопки выстрела. Необходимо использовать с кнопкой выстрела.</string>
+    <string name="c_gyro_gun">Управление отдачей движением</string>
+    <string name="c_gyro_gun_tip">Удерживайте кнопку, чтобы контролировать прицеливание с учетом предварительно заданной силы отдачи. Встряхните контроллер, чтобы контролировать поле обзора.</string>
+    <string name="c_gyro_help">"Используйте управление движением для корректировки отдачи при стрельбе в игре. 
+Управление отдачей движением: Удерживайте кнопку, чтобы контролировать прицеливание с учетом предварительно заданной силы отдачи. Встряхните контроллер, чтобы контролировать поле обзора. 
+Управление обзором движением: Удерживайте кнопку, чтобы включить управление движением. Встряхните контроллер, чтобы контролировать точку зрения игры. Отпустите кнопку, чтобы отключить управление движением. 
+Всегда использовать движение: После настройки нажмите эту кнопку, чтобы всегда использовать управление движением. Нажмите еще раз, чтобы отключить постоянное использование движения."</string>
+    <string name="c_gyro_model">Режим движения</string>
+    <string name="c_gyro_on">Всегда использовать движение</string>
+    <string name="c_gyro_on_tip">Нажмите эту кнопку после настройки, чтобы всегда включать управление движением. Нажмите еще раз, чтобы отключить постоянное использование движения.</string>
+    <string name="c_gyro_sensitivity">Чувствительность движения</string>
+    <string name="c_gyro_sensitivity_lr">Чувствительность движения (влево-вправо)</string>
+    <string name="c_gyro_sensitivity_ud">Чувствительность движения (вверх-вниз)</string>
+    <string name="c_gyro_set">Настройки движения</string>
+    <string name="c_gyro_visual">Управление обзором движением</string>
+    <string name="c_gyro_visual_tip">Удерживайте кнопку, чтобы включить управление движением. Встряхните контроллер, чтобы контролировать точку зрения игры. Отпустите кнопку, чтобы отключить управление движением.</string>
+    <string name="c_hasgun_savecover">Полученная конфигурация содержит информацию о параметрах интеллектуальной отдачи. После сохранения они заменят существующие параметры. Вы уверены, что хотите сохранить?</string>
+    <string name="c_hold_trigger">Удержание триггера</string>
+    <string name="c_id_masking">Маскировка идентификатора</string>
+    <string name="c_import">Импортировать</string>
+    <string name="c_import_by_box">Импорт из окна сопоставления навыков (рекомендуется)</string>
+    <string name="c_import_code_err">Не обнаружены импортированные данные конфигурации. Проверьте правильность введенного кода конфигурации.</string>
+    <string name="c_import_default">Стандартный импорт</string>
+    <string name="c_import_method">Выберите способ импорта</string>
+    <string name="c_in_turn">Последовательная активация</string>
+    <string name="c_input_code">Введите код конфигурации</string>
+    <string name="c_input_code_here">Введите код конфигурации здесь</string>
+    <string name="c_input_combo">Введите комбо-макрос:</string>
+    <string name="c_input_macro_desc">Введите описание макроса</string>
+    <string name="c_input_macro_name">Введите название макроса</string>
+    <string name="c_joystick_association">Связь с джойстиком</string>
+    <string name="c_joystick_radius">Радиус джойстика</string>
+    <string name="c_joystick_sensitivity">Чувствительность джойстика</string>
+    <string name="c_joystick_sensitivity_lr">Чувствительность джойстика (влево-вправо)</string>
+    <string name="c_joystick_sensitivity_ud">Чувствительность джойстика (вверх-вниз)</string>
+    <string name="c_keep_vibration">Постоянная вибрация</string>
+    <string name="c_keep_vibration_tip">Кнопка, используемая для активации функции вибрации. При удержании указанной кнопки контроллер будет продолжительно вибрировать. Вибрация прекратится после отпускания кнопки.</string>
+    <string name="c_key_combination_editing">Редактирование комбинаций клавиш</string>
+    <string name="c_key_mode">Режим кнопок</string>
+    <string name="c_key_property_setting">Настройки свойств клавиш</string>
+    <string name="c_key_too_many">Слишком много кнопок данного типа</string>
+    <string name="c_key_type">Тип клавиши</string>
+    <string name="c_left">Влево</string>
+    <string name="c_left_down">Вниз-влево</string>
+    <string name="c_left_joystick">Левый джойстик</string>
+    <string name="c_left_up">Вверх-влево</string>
+    <string name="c_lie">Лежа</string>
+    <string name="c_lift_side">Поднять до края</string>
+    <string name="c_load_cloud_failed">Ошибка загрузки облачной конфигурации</string>
+    <string name="c_load_cloud_success">Облачная конфигурация успешно загружена</string>
+    <string name="c_local_conflict">Конфликт имен локальной конфигурации</string>
+    <string name="c_local_conflict_cover">В локальной конфигурации уже существует конфигурация с таким же именем. Продолжить скачивание и заменить текущую локальную конфигурацию?</string>
+    <string name="c_long_press">Долго нажимать</string>
+    <string name="c_macro_action">Действие макроса</string>
+    <string name="c_macro_definition">Определение макроса</string>
+    <string name="c_macro_desc">Описание макроса</string>
+    <string name="c_macro_name_title">Название макроса (обязательно)</string>
+    <string name="c_main_weapon">Основное оружие</string>
+    <string name="c_main_weapon_tip">Клавиша основного оружия для игр в жанре Battle Royale</string>
+    <string name="c_mapping_mode">Режим отображения</string>
+    <string name="c_mapping_mode_desc">Требуется активация для использования, подходит для телефонов MTK</string>
+    <string name="c_mirror_key">Клавиша прицеливания</string>
+    <string name="c_most_16">Поддерживается максимум 16 макрокоманд</string>
+    <string name="c_mouse_delay">Задержка реакции мыши</string>
+    <string name="c_mouse_sensitivity">Чувствительность мыши</string>
+    <string name="c_mouse_sensitivity_setting">Настройка чувствительности мыши</string>
+    <string name="c_my_config">Моя конфигурация</string>
+    <string name="c_my_macro">Мои макросы</string>
+    <string name="c_new_config">✚ Создать новую конфигурацию</string>
+    <string name="c_no_macro_action">Нет макрокоманд</string>
+    <string name="c_nomatch_game">Информация о конфигурации не соответствует игре. Проверьте правильность введенного кода конфигурации.</string>
+    <string name="c_normal_button">Обычная кнопка</string>
+    <string name="c_normal_click">Обычное нажатие</string>
+    <string name="c_normal_slide">Обычное свайп-действие</string>
+    <string name="c_normal_slide_tip">Имитация свайпа по экрану в направлении от кнопки к конечной точке</string>
+    <string name="c_ns_mode">Режим NS</string>
+    <string name="c_ns_mode_desc">Поддерживает игровую приставку Nintendo Switch</string>
+    <string name="c_official_configuration">Официальная конфигурация</string>
+    <string name="c_official_macro">Официальные макросы</string>
+    <string name="c_other_login">Аккаунт уже вошел на другом устройстве. Проверьте, что это ваша операция, или незамедлительно измените пароль!</string>
+    <string name="c_parallel_sliding">Параллельное скольжение</string>
+    <string name="c_phone_info">Информация о телефоне</string>
+    <string name="c_please_select_config">Пожалуйста, выберите конфигурацию</string>
+    <string name="c_pointer_binding_key">Клавиша привязки указателя</string>
+    <string name="c_pointer_sensitivity">Чувствительность указателя мыши</string>
+    <string name="c_pointer_slide">Свайп-действие указателя</string>
+    <string name="c_pointer_slide_tip">Свайп от кнопки к конечной точке, затем повторно нажмите, чтобы вернуться обратно к кнопке</string>
+    <string name="c_pointer_speed">Переключение скорости непрерывного нажатия указателя</string>
+    <string name="c_pointer_style">Стиль курсора</string>
+    <string name="c_position_mode">Режим перемещения</string>
+    <string name="c_press_lift">Нажать и отпустить</string>
+    <string name="c_press_repeat">Нажатие с повторением</string>
+    <string name="c_press_trigger">Активация при нажатии</string>
+    <string name="c_preview">Предпросмотр</string>
+    <string name="c_preview_record">Предварительный просмотр макроса</string>
+    <string name="c_previous_intervals">Интервал времени с предыдущим действием</string>
+    <string name="c_ps_mode">Режим PS</string>
+    <string name="c_ps_mode_desc">Подходит для устройств Apple с разъемом Type C</string>
+    <string name="c_quick_settings">Быстрые настройки</string>
+    <string name="c_raise_trigger">Активация при отпускании</string>
+    <string name="c_re_record">Записать снова</string>
+    <string name="c_record_macro">Запись макроса</string>
+    <string name="c_record_macro_edit_speed">Скорость умножения</string>
+    <string name="c_record_macro_help">"Вы можете записать действия касания экрана пальцем, это будет записанный макрос, который можно активировать через предварительно назначенную кнопку. Поддерживаются следующие режимы: 
+Триггер при нажатии: макрос активируется при нажатии кнопки; 
+Триггер при отпускании: макрос активируется при отпускании кнопки; 
+Удержание: макрос активируется при удержании кнопки и прекращается при отпускании;"</string>
+    <string name="c_record_macro_tip">Запись действий касания экрана пальцем. Это записанный макрос, который можно активировать через предварительно назначенную кнопку. Поддерживает изменение скорости воспроизведения.</string>
+    <string name="c_recording_not_started">Если не начата запись, нажмите сохранить: нет новой записи, нажмите Выход</string>
+    <string name="c_relation_direction">Связанное направление</string>
+    <string name="c_relation_pointer">Связь с указателем</string>
+    <string name="c_relation_vision">Связь с обзором</string>
+    <string name="c_replace">Заменить</string>
+    <string name="c_reset_shadow_key">Удалить теневую кнопку</string>
+    <string name="c_reset_shadow_key_tip">Очистить все настройки теневых кнопок для игры</string>
+    <string name="c_reverse">Обратный</string>
+    <string name="c_rifle">Винтовка</string>
+    <string name="c_right">Вправо</string>
+    <string name="c_right_Joystick">Правый джойстик</string>
+    <string name="c_right_down">Вниз-вправо</string>
+    <string name="c_right_up">Вверх-вправо</string>
+    <string name="c_rocker_effect_tip">Увеличение радиуса для бега, уменьшение радиуса для тихой ходьбы</string>
+    <string name="c_rocker_key_tip">Каждое направление джойстика (вверх, вниз, влево, вправо) можно отобразить на 4 отдельные кнопки, каждая из которых может иметь свои настройки</string>
+    <string name="c_rocker_monopoly">Монопольный джойстик</string>
+    <string name="c_rocker_radius">Радиус джойстика</string>
+    <string name="c_rocker_radius_setting">Быстрая настройка радиуса виртуального джойстика</string>
+    <string name="c_rocker_relation_help">"Используется в играх с направленными навыками. Направление кнопки будет соответствовать направлению джойстика. 
+ 
+Эксклюзив: при выделении этой опции джойстик управления персонажем не будет перемещаться вместе с управляющим джойстиком, что подходит для использования магических навыков стоя на месте. 
+Обратный: при выделении этой опции направление кнопки будет противоположным джойстику."</string>
+    <string name="c_rocker_reverse">Реверс джойстика</string>
+    <string name="c_rocker_switch_tip">Устранение лагов джойстика при входе/выходе из транспорта</string>
+    <string name="c_rocker_tip">Эмуляция виртуального джойстика для управления движением персонажа. Чем больше радиус, тем больше область джойстика.</string>
+    <string name="c_rocker_vision_tip">Используется в шутерах от первого лица для управления обзором с помощью джойстика. Чем выше чувствительность, тем быстрее перемещается обзор. Рекомендуется размещать иконку джойстика в центре экрана на правой половине.</string>
+    <string name="c_roller_radius">Радиус колесика мыши</string>
+    <string name="c_save">Сохранить</string>
+    <string name="c_save_as">Сохранить как</string>
+    <string name="c_save_configuration">Сохранить конфигурацию</string>
+    <string name="c_screenshot">Кнопка скриншота</string>
+    <string name="c_screenshot_tip">После настройки кнопка будет использоваться для создания снимков экрана. Эта функция не поддерживается на всех устройствах.</string>
+    <string name="c_second">секунд</string>
+    <string name="c_secondary_weapon">Дополнительное оружие</string>
+    <string name="c_select_configuration">Выберите конфигурацию</string>
+    <string name="c_sensitivity">Чувствительность</string>
+    <string name="c_sensitivity_lr">Чувствительность (влево-вправо)</string>
+    <string name="c_sensitivity_ud">Чувствительность (вверх-вниз)</string>
+    <string name="c_shadow_key">Теневая кнопка</string>
+    <string name="c_share">Поделиться</string>
+    <string name="c_sharer">Пользователь, с которым поделились</string>
+    <string name="c_sharing_failed">Ошибка при публикации</string>
+    <string name="c_single_click">Нажмите</string>
+    <string name="c_skill_map_box">Окно сопоставления навыков</string>
+    <string name="c_slide_back_forth">Туда и обратно свайп-действие</string>
+    <string name="c_slide_back_forth_tip">Имитация свайпа по экрану: нажатие начинается от кнопки и заканчивается в конечной точке, затем повторно нажмите, чтобы вернуться обратно</string>
+    <string name="c_slide_button">Свайп кнопки</string>
+    <string name="c_slide_key_limit">Поддерживается максимум 8 слайд-кнопок</string>
+    <string name="c_slide_mode">Режим свайпа</string>
+    <string name="c_slide_tip_down">Эмуляция свайпа вниз пальцем руки</string>
+    <string name="c_slide_tip_left">Эмуляция свайпа влево пальцем руки</string>
+    <string name="c_slide_tip_left_down">Эмуляция свайпа влево-вниз пальцем руки</string>
+    <string name="c_slide_tip_left_up">Эмуляция свайпа влево-вверх пальцем руки</string>
+    <string name="c_slide_tip_right">Эмуляция свайпа вправо пальцем руки</string>
+    <string name="c_slide_tip_right_down">Эмуляция свайпа вправо-вниз пальцем руки</string>
+    <string name="c_slide_tip_right_up">Эмуляция свайпа вправо-вверх пальцем руки</string>
+    <string name="c_slide_tip_up">Эмуляция свайпа вверх пальцем руки</string>
+    <string name="c_sliding_direction">Направление свайпа</string>
+    <string name="c_sliding_distance">Дистанция свайпа</string>
+    <string name="c_sliding_mode">Режим свайпа</string>
+    <string name="c_speed">Множитель скорости</string>
+    <string name="c_sprint">Бег</string>
+    <string name="c_squat">Припадок</string>
+    <string name="c_stand">Стойка</string>
+    <string name="c_stand_squat_lie_settings">Настройки стойки/припадка/лежа</string>
+    <string name="c_stand_squat_lie_tip">Настройте клавиши так же, как в игре</string>
+    <string name="c_standard_mode">Режим Xbox</string>
+    <string name="c_standard_mode_desc">Подходит для оригинального геймпада, стриминга, эмуляторов, поддерживает оригинальную вибрацию</string>
+    <string name="c_start_recording">Нажмите на экран, чтобы начать запись</string>
+    <string name="c_stop_gun">Приостановить отдачу</string>
+    <string name="c_stop_key">Клавиша остановки</string>
+    <string name="c_submachine_gun">Пистолет-пулемет</string>
+    <string name="c_success">Успешно</string>
+    <string name="c_swipe_direction">Направление свайпа</string>
+    <string name="c_swipe_mode">Режим свайпа</string>
+    <string name="c_swipe_radius">Радиус свайпа</string>
+    <string name="c_swipe_screen_tip">Эмуляция свайпа по экрану рукой.</string>
+    <string name="c_swipe_time">Время свайпа</string>
+    <string name="c_times">раз</string>
+    <string name="c_tips">Подсказка</string>
+    <string name="c_toggle_key">Клавиша переключения</string>
+    <string name="c_toggle_vison_sensitivity">Чувствительность обзора после переключения</string>
+    <string name="c_touch">Сенсорное нажатие</string>
+    <string name="c_transition_effect">Эффект перехода</string>
+    <string name="c_trigger_method">Способ активации</string>
+    <string name="c_turn_trigger">Последовательный триггер</string>
+    <string name="c_unmodified_recording">Если не было изменений, нажмите сохранить: нет новой записи, нажмите Выход</string>
+    <string name="c_up">Вверх</string>
+    <string name="c_up_vibration">Вибрация при отпускании</string>
+    <string name="c_up_vibration_tip">Кнопка, используемая для активации функции вибрации. Контроллер будет предоставлять обратную связь вибрации только при отпускании кнопки.</string>
+    <string name="c_upload">Загрузить</string>
+    <string name="c_upload_cover_same">Внимание: загрузка одинаковой конфигурации приведет к замене текущей</string>
+    <string name="c_upload_local_config">Загрузить локальную конфигурацию</string>
+    <string name="c_vibration_key">Кнопка вибрации</string>
+    <string name="c_vibration_switch">Переключатель вибрации</string>
+    <string name="c_view_map">Просмотр карты</string>
+    <string name="c_view_map_desc">Используется для просмотра карты в играх типа Король воинов. После настройки кнопки перетащите ее в правый верхний угол экрана, затем, удерживая кнопку, перемещайте джойстик для просмотра карты.</string>
+    <string name="c_view_mode">Режим обзора</string>
+    <string name="c_virtual_joystick">Виртуальный джойстик</string>
+    <string name="c_vision_radius">Радиус обзора</string>
+    <string name="c_vision_switch_tip">Устранение лагов визуального эффекта при входе/выходе из транспорта и при броске предметов</string>
+    <string name="c_vison_sensitivity">Чувствительность обзора</string>
+    <string name="c_vison_sensitivity2">Измененная чувствительность обзора</string>
+    <string name="c_walk_quietly">Тихая ходьба</string>
+    <string name="c_weapon_F1">Клавиша оружия + F1</string>
+    <string name="c_weapon_F2">Клавиша оружия + F2</string>
+    <string name="c_weapon_F3">Клавиша оружия + F3</string>
+    <string name="c_wheel_key">Колесо кнопок</string>
+    <string name="c_wired_mode">Режим проводной прямой игры Android</string>
+    <string name="c_wired_mode_desc">Используется для игр, не поддерживающих оригинальные геймпады, с помощью отображения кнопок в приложении</string>
+    <string name="cable_play_model">Проводной режим</string>
+    <string name="calibrate_result">Результат калибровки</string>
+    <string name="can_open_bluetooth">разрешить открывать внешние Bluetooth-устройства</string>
+    <string name="cancel">Отмена</string>
+    <string name="cancellation_of_skills_model">Режим отмены навыков</string>
+    <string name="cancellation_of_skills_model_function_introduce">Обычно используется в игре Король славы, когда этот ключ настраивается на позицию отмены навыка, чтобы во время применения навыка внезапно захотеть отменить его, сначала нажать клавишу отмены навыка, затем отпустить клавишу навыка, достигая эффекта отмены навыка.</string>
+    <string name="cfg_clear_prompt">После очистки конфигурации, пожалуйста, закройте приложение, затем перезапустите его, чтобы загрузить конфигурацию</string>
+    <string name="cfg_page_common_param">Быстрые настройки</string>
+    <string name="cfg_page_key_add">Добавить</string>
+    <string name="cfg_page_key_delete">Удалить</string>
+    <string name="cfg_page_key_edit">Редактировать</string>
+    <string name="cfg_page_select">Выбор страницы конфигурации</string>
+    <string name="cfg_page_select_advanced_mode">Расширенный режим</string>
+    <string name="cfg_page_select_advanced_mode_tips">Вы находитесь в режиме «Расширенный», который поддерживает полнофункциональные настройки кнопок.</string>
+    <string name="cfg_page_select_fast_mode">Быстрый режим</string>
+    <string name="cfg_page_select_fast_mode_tips">Вы находитесь в быстром режиме, описание быстрого режима, описание быстрого режима.</string>
+    <string name="cfg_page_select_simple_mode">Простой режим</string>
+    <string name="cfg_page_select_simple_mode_tips">Вы находитесь в режиме «Простой», который поддерживает удобные и понятные настройки свойств кнопок. Игры, доступные в настоящее время: PUBG и Мирный воин.</string>
+    <string name="change_config">Настроить конфигурацию</string>
+    <string name="change_nick">Изменить ник</string>
+    <string name="change_pwd">Изменить пароль</string>
+    <string name="character_position_attribute">Атрибуты позиции персонажа</string>
+    <string name="check_newversion">Обнаружена новая версия прошивки:</string>
+    <string name="checkfloathint">Пожалуйста, разрешите доступ к плавающим окнам, чтобы приложение могло работать нормально.</string>
+    <string name="checkusagehint">Пожалуйста, разрешите доступ к статусу работы системных приложений, чтобы приложение могло работать нормально.</string>
+    <string name="chongfengqiang">пистолет-пулемет</string>
+    <string name="chongfengqiang_function_introduce">Пистолет-пулемет: диапазон величины управления отдачей - от 0 до 100, чем выше значение величины управления отдачей, тем сильнее эффект управления отдачей, в игре нажатие 1 (основное оружие) + F1 или 2 (дополнительное оружие) + F1 включает эффект управления отдачей для пистолета-пулемета.</string>
+    <string name="click_connect_bluetooth">Нажмите, чтобы подключить Bluetooth</string>
+    <string name="click_to_view">Нажмите, чтобы просмотреть>></string>
+    <string name="close">Закрыть</string>
+    <string name="close_cancel">Закрыть и отменить</string>
+    <string name="close_normal_button">Выключить стандартные кнопки</string>
+    <string name="close_screening">выключить проецирование</string>
+    <string name="combi_key_hint_a1">Клавиша 2 не срабатывает: реагирует только на точки сопоставления A и A+B</string>
+    <string name="combi_key_hint_ab">Все клавиши срабатывают: A, B и A+B три точки сопоставления будут одновременно реагировать</string>
+    <string name="combi_key_hint_ab1">Одиночные клавиши не срабатывают: реагирует только на одну точку сопоставления комбинационной клавиши A+B</string>
+    <string name="combi_key_hint_b1">Клавиша 1 не срабатывает: реагирует только на точки сопоставления B и A+B</string>
+    <string name="combi_key_hint_sub">При одновременном нажатии A и B для активации комбинационной клавиши A+B</string>
+    <string name="combi_key_hint_title">Комбинационные клавиши поддерживают различные способы активации:</string>
+    <string name="combo_skill_1">Навык 1</string>
+    <string name="combo_skill_2">Навык 2</string>
+    <string name="combo_skill_3">Навык 3</string>
+    <string name="combo_skill_4">Навык 4</string>
+    <string name="combo_skill_attack">Атака A</string>
+    <string name="combo_skill_blink">Блинк F</string>
+    <string name="commit_config_app_name">Умная конфигурация</string>
+    <string name="commit_config_user_app_name">Пользовательская умная конфигурация</string>
+    <string name="commit_fail">Ошибка отправки</string>
+    <string name="commit_success">Отправлено успешно</string>
+    <string name="commom_question">Часто задаваемые вопросы</string>
+    <string name="common_handle_answer_eight">" （1）Сначала включите один контроллер Bluetooth, подключите его к приложению Интеллектуальный игровой эльф и войдите в игру, применив настройки
+ （2）Включите второй контроллер Bluetooth, подключите его к приложению Интеллектуальный игровой эльф, приложение распознает второй подключенный контроллер Bluetooth, войдите в игру и примените настройки
+ （3）Теперь можно использовать оба контроллера одновременно "</string>
+    <string name="common_handle_answer_eleven">" （1）Убедитесь, что на телефоне не включена функция Плавающий шар, если она включена, сначала отключите ее в настройках, затем снова подключите USB-кабель и попробуйте активировать
+ （2）Если первый шаг не решает проблему, возможно, это связано с тем, что приложение Интеллектуальный игровой эльф блокирует активацию, поэтому сначала закройте приложение Интеллектуальный игровой эльф, затем снова подключите USB-кабель и попробуйте активировать "</string>
+    <string name="common_handle_answer_five">(1) Откройте страницу тестирования кнопок, нажмите на кнопки и проверьте, появляются ли белые точки (2) Из-за различий в разрешении телефонов макрокоманды могут иметь погрешности, поэтому требуется тонкая настройка: войдите в тренировочный лагерь игры - нажмите на [{плавающее окно}] - [{Редактировать конфигурацию}] - нажмите на кнопку, чтобы перейти на страницу [{Редактирование кнопки}] - [{Макрос}] - [{Редактировать макрос}] - [{Переместить значок}] - сохранить</string>
+    <string name="common_handle_answer_four">(1) Регулирование силы отдачи по вертикали в основном контролируется параметром [{Параметры отдачи}] в конфигурации игры и чувствительностью прицела при стрельбе в игровых настройках (2) В настоящее время геймпад поддерживает только установку одного параметра отдачи, поэтому для адаптации к разным видам оружия и увеличениям необходимо регулировать чувствительность прицела при стрельбе в игровых настройках (3) Если при стрельбе ствол уходит вверх, увеличьте соответствующую чувствительность прицела при стрельбе, если ствол уходит вниз, уменьшите чувствительность прицела при стрельбе (4) Если при отдаче возникает боковая качка, необходимо включить гироскоп игры, чтобы решить эту проблему</string>
+    <string name="common_handle_answer_nine">Режим двойного управления означает, что поддерживается одновременное управление кнопками контроллера и сенсорным экраном телефона, они могут сосуществовать и не будут конфликтовать друг с другом</string>
+    <string name="common_handle_answer_one">(1) Отмените сопряжение Bluetooth (2) Перезагрузите геймпад (3) Снова включите Bluetooth на телефоне и подключитесь</string>
+    <string name="common_handle_answer_seven">" （1）Добавьте приложение Интеллектуальный игровой эльф в белый список
+ （2）Проверьте, включено ли разрешение всплывающего окна для Интеллектуального игрового эльфа
+ （3）Если разрешение включено, но возникли проблемы, попробуйте отключить, а затем снова включить разрешение всплывающих окон, перезапустите приложение, чтобы посмотреть, восстановилась ли работа (в основном это касается телефонов Oppo)
+ （4）Отключите оптимизацию аккумулятора в фоновом режиме "</string>
+    <string name="common_handle_answer_six">"（1）Нормальное активированное состояние, подключение к порту активации и телефону, телефон будет находиться в режиме зарядки, и на телефоне появится всплывающее окно USB-отладки
+ （2）Достаточный заряд батареи контроллера
+ （3）Используйте оригинальный кабель данных телефона для подключения
+ （4）При активации слегка встряхните порт активации контроллера, чтобы предотвратить ослабление контакта из-за плохого соединения
+ （5）Убедитесь, что необходимые для активации параметры не отключены
+ （6）Если все вышеперечисленные условия выполнены, а реакции по-прежнему нет, обратитесь в службу поддержки для решения проблемы"</string>
+    <string name="common_handle_answer_ten">Когда контроллер находится в режиме стрельбы, не рекомендуется использовать контроллер для выброса мин, пользователь может выполнить это действие непосредственно с помощью сенсорного экрана</string>
+    <string name="common_handle_answer_three">" (1) Редактируйте конфигурацию, нажмите на кнопку стрельбы (по умолчанию A), проверьте, установлена ли кнопка стрельбы и правильно ли настроены параметры отдачи (2) Перетащите значок кнопки A для стрельбы, чтобы он соответствовал кнопке стрельбы в игре (3) Нажмите и удерживайте кнопку питания на геймпаде в течение 1 секунды, чтобы переключиться в режим стрельбы (индикатор Bluetooth будет гореть постоянно) (4) Android: прикоснитесь пальцем к правой половине экрана телефона, чтобы стрелять, и проверьте эффект отдачи (5) Опускайте руку с кулаком вниз, если текущий режим отдачи работает нормально "</string>
+    <string name="common_handle_answer_two">(1) Подключитесь по Bluetooth, добавьте игру и войдите в игру (2) Нажмите на [{Плавающее окно}] - [{Изменить конфигурацию}], это приведёт вас на страницу редактирования конфигурации (3) Добавление кнопок: долго нажмите на экран, появится красный вопросительный знак, нажмите на кнопку геймпада, появится соответствующий значок кнопки (4) Нажмите на добавленный значок, это приведёт вас на страницу {Редактирование свойств кнопки} (5) Установите свойство кнопки как [{Режим стрельбы}], выберите кнопку стрельбы, отрегулируйте силу отдачи, можно настроить повторное нажатие (6) Рекомендуется использовать официальную конфигурацию и перетаскивать значки на нужное место</string>
+    <string name="common_handle_question_eight">Как одновременно использовать два геймпада?</string>
+    <string name="common_handle_question_eleven">Выдается сообщение Из-за того, что какое-то приложение блокирует окно запроса разрешений..., как это решить?</string>
+    <string name="common_handle_question_five">Функция одним нажатием для цепочки атак/покупки в Kings of Glory не работает?</string>
+    <string name="common_handle_question_four">Контроль отдачи оружия нестабилен, как это решить?</string>
+    <string name="common_handle_question_nine">Что такое двойной режим управления?</string>
+    <string name="common_handle_question_one">Как решить проблему с подключением Bluetooth?</string>
+    <string name="common_handle_question_seven">Всплывающее окно и конфигурация исчезают, как это решить?</string>
+    <string name="common_handle_question_six">Я не могу активировать устройство, следуя шагам активации, как решить эту проблему?</string>
+    <string name="common_handle_question_ten">Когда я бросаю гранату, камера смотрит вниз, как это исправить?</string>
+    <string name="common_handle_question_three">Я не могу контролировать отдачу оружия, как это исправить?</string>
+    <string name="common_handle_question_two">Как настроить конфигурацию?</string>
+    <string name="common_problem">Распространенные проблемы</string>
+    <string name="complete">Готово</string>
+    <string name="config_does_not_exist">Конфигурация не существует</string>
+    <string name="config_remote_gun">Оружие</string>
+    <string name="config_remote_item_desc">Разрешение</string>
+    <string name="config_remote_key">Клавиша</string>
+    <string name="config_remote_macro">Макро</string>
+    <string name="configname_cannot_space">Имя конфигурации не может содержать пробелы</string>
+    <string name="configname_isempty">Имя конфигурации не может быть пустым</string>
+    <string name="confirm">Подтвердить</string>
+    <string name="continuous_click">Непрерывный клик</string>
+    <string name="continuous_click_function_introduce">Непрерывное нажатие: при удержании клавиши можно достичь эффекта непрерывного быстрого нажатия; например: скорострельность СКС в Pubg, M16A4, миниган и т.д. Примечание: более высокая частота кадров игры дает лучший эффект, по умолчанию 33 последовательных нажатия, частота нажатия может различаться в разных телефонах в зависимости от частоты кадров, что является нормальным явлением.</string>
+    <string name="copied">Скопировано</string>
+    <string name="copy_info">Копирование информации одним нажатием</string>
+    <string name="copy_success">Успешно скопировано</string>
+    <string name="copyright">Copyright Shenzhen Smart Play Innovation Technology Co., Ltd.</string>
+    <string name="create_random">Создать случайный код</string>
+    <string name="current_version">Текущая версия прошивки:</string>
+    <string name="d_closeDebug">Отключить режим отладки</string>
+    <string name="d_openDebug">Включить режим отладки</string>
+    <string name="data_clear">Очистить</string>
+    <string name="data_read_failed">Не удалось прочитать данные, повторите попытку</string>
+    <string name="datareading">Загрузка данных...</string>
+    <string name="deferred_response">Отложенный отклик</string>
+    <string name="define_hint">Нажмите + и - для установки количества действий макроса, выберите клавишу, затем нажмите Редактировать макрос для настройки событий.</string>
+    <string name="define_link_right_rocker_function_introduce">Правый джойстик по умолчанию используется для связи с направленными навыками, управляющими направлением применения навыка или обзором.</string>
+    <string name="delay_out_time">Время задержки отклика</string>
+    <string name="delay_time">Время задержки</string>
+    <string name="delete">Удалить</string>
+    <string name="delete_or_not">Удалить?</string>
+    <string name="delete_success">Успешно удалено</string>
+    <string name="developer_guide_title">Если есть следующие опции, пожалуйста, выберите все</string>
+    <string name="developer_mode">Режим разработчика</string>
+    <string name="device_back_in_connection">устройство подключается повторно</string>
+    <string name="device_connect">Устройство подключено</string>
+    <string name="device_disconnect">Устройство не подключено</string>
+    <string name="device_info">Информация об устройстве</string>
+    <string name="device_info_permission">Разрешение на доступ к информации об устройстве</string>
+    <string name="device_info_permission_tip">Разрешить просмотр содержимого информации об устройстве</string>
+    <string name="device_mode_switch_failed">Не удалось переключить режим, повторите попытку</string>
+    <string name="device_mode_switching">Переключение режима устройства...</string>
+    <string name="device_type_pad">Планшет</string>
+    <string name="device_type_phone">Телефон</string>
+    <string name="device_version_is_new">Версия устройства обновлена</string>
+    <string name="devices_activation">Статус активации</string>
+    <string name="devices_firmware">Версия прошивки</string>
+    <string name="devices_info">Информация об устройствах</string>
+    <string name="devices_mode">Режим подключения</string>
+    <string name="devices_model">Модель устройства</string>
+    <string name="devices_name">Название устройства</string>
+    <string name="direct_play_mode">Режим прямого запуска</string>
+    <string name="direct_play_mode_tip">Можно играть без необходимости активации.</string>
+    <string name="direct_play_opened">Поддержка официальных игр</string>
+    <string name="down_sliding_screen_function_introduce">Проводка экрана вниз: имитация движения руки вниз по экрану.</string>
+    <string name="down_sliding_screen_mode">режим скольжения экрана вниз</string>
+    <string name="downloadfailed">Не удалось загрузить файл</string>
+    <string name="downloading_firmware">загружается прошивка</string>
+    <string name="drop_key">Прекратить клавишу:</string>
+    <string name="drop_key_function_introduce">Клавиша прерывания макроса: после запуска макроса нажатие на клавишу прерывания макроса прервет все последующие макродействия. В игре Королевские битвы при выборе триггера макроса по отпусканию клавиши, при удержании клавиши макроса первое макродействие (навык) переходит в режим прицеливания, если требуется отменить весь макрос, клавиша прерывания макроса и клавиша отмены навыка должны совпадать (по умолчанию A), если клавиша отмены навыка - A, а клавиша прерывания макроса - B, то A может отменить только первое макродействие (навык) в режиме прицеливания, B может отменить последующие макродействия, но не может отменить первое макродействие (навык).</string>
+    <string name="duration">Длительность</string>
+    <string name="dynamic_adjust_apply_success">Применение/сохранение успешно</string>
+    <string name="dynamic_adjust_ratio">Регулировать соотношение</string>
+    <string name="dynamic_cancel_edit_tips">Вы действительно хотите отменить текущее редактирование?</string>
+    <string name="dynamic_cancel_reset_tips">Вы уверены, что хотите сбросить настройки по умолчанию?</string>
+    <string name="dynamic_cost_time">Время затрачено</string>
+    <string name="dynamic_enter_no_weapon_tips">Оружие не определено</string>
+    <string name="dynamic_range_reset_success">Сброс успешен</string>
+    <string name="edit_ai_param">Параметры стабилизации</string>
+    <string name="edit_bluetoothname">Пожалуйста, введите имя Bluetooth</string>
+    <string name="edit_configname">Изменить имя конфигурации</string>
+    <string name="edit_key_properties">Изменить свойства кнопок</string>
+    <string name="edit_macro">Редактировать макрос</string>
+    <string name="eightfold">8x объектив</string>
+    <string name="enter_bluetooth_null">Имя Bluetooth не может быть пустым</string>
+    <string name="err_1">Неверное имя пользователя или пароль.</string>
+    <string name="err_2">Повторный выход из системы.</string>
+    <string name="err_3">Ошибка выхода из системы.</string>
+    <string name="et_bluetoothname_hint">Пожалуйста, введите от 4 до 16 цифр или букв</string>
+    <string name="exclusive_mode">Эксклюзивный режим</string>
+    <string name="exclusive_mode_function_introduce">Исключительная связь: При перемещении джойстика заклинатель не будет двигаться, а будет стоять на месте, что подходит для прицельных навыков магов.</string>
+    <string name="exit">Выход</string>
+    <string name="explanation_of_preventing_visual_angle_failure">Объяснение предотвращения сбоя угла обзора:</string>
+    <string name="explanation_of_preventing_visual_angle_failure_five">5. Время сброса: это имитация времени, в течение которого рука пользователя отрывается от экрана, если после включения функции предотвращения сбоев все еще происходит зависание, можно увеличить время сброса, но не рекомендуется изменять его слишком сильно.</string>
+    <string name="explanation_of_preventing_visual_angle_failure_four">4. Нажатие/отпускание + сброс мыши + сброс WASD: обычно используется в случае, когда сбоят и мышь, и WASD: например, сидя/стоя.</string>
+    <string name="explanation_of_preventing_visual_angle_failure_one">1. Нажатие/отпускание одного переключателя для предотвращения сбоя в визуальном угле не работает, необходимо сочетать сброс WASD/мыши.</string>
+    <string name="explanation_of_preventing_visual_angle_failure_six">6. Некоторые старые модели устройств не поддерживают эту функцию предотвращения сбоя визуального угла, поддерживается только функция предотвращения сбоя визуального угла в FPS, ожидайте обновления версии устройства~</string>
+    <string name="explanation_of_preventing_visual_angle_failure_three">3. Нажатие/отпускание + сброс WASD: обычно используется в случае сбоя WASD: например, десантирование.</string>
+    <string name="explanation_of_preventing_visual_angle_failure_two">2. Нажатие/отпускание + сброс мыши: обычно используется в случае сбоя мыши: например, воскрешение в соревнованиях, отмена броска гранаты, прицеливание, сбор предметов и т.д. заклинивающая камера.</string>
+    <string name="export_macro">Экспорт макроса</string>
+    <string name="export_macro_success">Макрос успешно экспортирован</string>
+    <string name="external_cache_dir_not_exist">Не удалось получить внешнюю папку кеша</string>
+    <string name="f1_hint">Горячая клавиша: Оружейная клавиша + F1</string>
+    <string name="f2_hint">Горячая клавиша: Оружейная клавиша + F2</string>
+    <string name="f3_hint">Горячая клавиша: Оружейная клавиша + F3</string>
+    <string name="fang_zhi_shi_jiao_qia_si">Режим предотвращения застревания обзора</string>
+    <string name="fang_zhi_shi_jiao_qia_si_function_introduce">Режим блокировки обзора, т.е. при входе и выходе из транспорта, подсбирании лута, бросании гранат возникает проблема невозможности перемещения обзора, настройка на режим блокировки обзора, по умолчанию срабатывает одно нажатие экрана и затем перемещение обзора, предотвращает блокировку обзора, после настройки при входе-выходе из транспорта и т.д. не будет возникать блокировки обзора.</string>
+    <string name="feedback">Отзыв</string>
+    <string name="fenghao_tip">Внимание: включение функции быстрого нажатия может привести к ограничениям игрового сервера, рекомендуется строго следовать политике различных игр при выборе использования.</string>
+    <string name="firearms">распознавание оружия</string>
+    <string name="firekey">ключ стрельбы</string>
+    <string name="firekey_function_introduce">Клавиша огня: переместите эту клавишу на позицию клавиши огня, в этом случае значок этой клавиши станет красным, при стрельбе в игре автоматически включается эффект управления отдачей, величина управления отдачей меняется в соответствии с настроенными вами значениями, диапазон количества последовательных нажатий - от 0 до 33, при удержании клавиши огня без движения срабатывает эффект соответствующего количества последовательных нажатий.</string>
+    <string name="firmware_update">Обновление прошивки</string>
+    <string name="firmware_upgrade">Обновление прошивки</string>
+    <string name="firmware_version">Версия прошивки</string>
+    <string name="firmware_version_code">Версия прошивки:</string>
+    <string name="first_ai_notice">1. Для включения интеллектуальной стрельбы требуется разрешение на запись экрана</string>
+    <string name="fitting_rect">Область регулировки аксессуаров</string>
+    <string name="float_permission_tips">Интеллектуальный помощник требует разрешений на всплывающее окно, чтение использования приложений и полное фоновое поведение, хотите ли вы активировать их сейчас?</string>
+    <string name="float_request_tips">Интеллектуальный помощник требует разрешения на всплывающее окно, хотите ли вы активировать его сейчас?</string>
+    <string name="float_usage_request_tips">Интеллектуальный помощник требует разрешений на всплывающее окно и чтение использования приложений, хотите ли вы активировать их сейчас?</string>
+    <string name="footer_retry">Повторить попытку</string>
+    <string name="forget_pwd">Забыли пароль?</string>
+    <string name="fourfold">4x объектив</string>
+    <string name="function_introduction">Введение в функции</string>
+    <string name="functon_tip_title">Описание функции</string>
+    <string name="fuwuqi">вспомогательный ключ оружия</string>
+    <string name="fuwuqi_function_introduce">Клавиша дополнительного оружия: переместите эту клавишу в область клавиши основного оружия 2, в этом случае значок этой клавиши станет красным, нажатие 2 + (F1 - пистолет-пулемет, F2 - винтовка, F3 - АК) вызывает эффект управления отдачей, величина управления отдачей меняется в соответствии с настроенными вами значениями.</string>
+    <string name="game_activity_settings">Посмотреть больше настроек >></string>
+    <string name="game_activity_settings_title">Настройки игрового интерфейса</string>
+    <string name="game_sensitivity">чувствительность:</string>
+    <string name="game_sensitivity_prompt_30" formatted="false">Чувствительность 30% требует установки параметров «красная точка, коллиматор, 2x, 3x, 4x, 6x» для чувствительности прицела в игре на 30%</string>
+    <string name="game_sensitivity_prompt_m">Средняя чувствительность требует установки игрового глобального значения чувствительности по умолчанию на «Средняя»</string>
+    <string name="game_sensitivity_set">Чувствительность игры</string>
+    <string name="geekgamer_name">Умный дух</string>
+    <string name="geekgamer_name_debug">Умный дух Бета-тест</string>
+    <string name="geekgamer_name_global">Умный дух Глобальный</string>
+    <string name="geekgamer_name_trial">Умный дух Наслаждение</string>
+    <string name="gesture_recognition">распознавание состояния:</string>
+    <string name="get_local_information">Получение информации об устройстве</string>
+    <string name="get_mobile_info">Получение информации о текущем устройстве</string>
+    <string name="get_mobile_info_tip">Разрешить Интеллектуальному игровому эльфу просмотр информации об устройстве, информации о телефоне и информации о разрешениях</string>
+    <string name="get_sms">Получить код</string>
+    <string name="grip">рукоятка</string>
+    <string name="grip1">Рукоять 1</string>
+    <string name="grip2">Рукоять 2</string>
+    <string name="grip_bjswb">укороченный</string>
+    <string name="grip_czwb">вертикальный</string>
+    <string name="grip_mzwb">упор для большого пальца</string>
+    <string name="grip_qxwb">легкий</string>
+    <string name="grip_zjqwb">прямой передний хват</string>
+    <string name="guide">не знаете, как пользоваться? нажмите здесь</string>
+    <string name="hand_device">Устройство геймпада</string>
+    <string name="harmony_system_ver">Версия Harmony OS</string>
+    <string name="hide_ai_float_view">Скрыть всплывающее окно</string>
+    <string name="hide_ai_float_view_tips">Скрывает всплывающий шар и окно интеллектуальной редакции, эта опция должна быть включена при настройке функций</string>
+    <string name="hide_config">Скрыть конфигурацию</string>
+    <string name="hint_nick">Введите ник</string>
+    <string name="hint_phone">Введите номер телефона</string>
+    <string name="history_Version">Предыдущие версии</string>
+    <string name="hit_count">Количество кликов за раз</string>
+    <string name="hold_down_the_loop">Удерживайте цикл</string>
+    <string name="hold_down_the_loop_function_introduce">Нажатие с удержанием: При удержании клавиши макрос будет повторяться циклически, при отпускании клавиши макрос остановится.</string>
+    <string name="hongdingyi">макросы</string>
+    <string name="hongdingyi_function_introduce">Макрос - это сочетание нескольких клавиш, объединенное в одну отдельную команду для выполнения серии действий. При нажатии одной клавиши происходит последовательное нажатие нескольких клавиш. Каждое действие в макросе называется макродействием, для каждого макродействия можно отдельно настроить свойства отображения и время срабатывания, один макрос может содержать до 16 макродействий.</string>
+    <string name="host_device">Главное устройство</string>
+    <string name="huanzidan">ключ замены боеприпасов</string>
+    <string name="huanzidan_function_introduce">Клавиша замены боеприпасов: переместите эту клавишу на позицию клавиши замены боеприпасов, в этом случае значок этой клавиши станет красным, при нажатии в игре клавиши замены боеприпасов автоматически приостанавливается эффект управления отдачей, чтобы предотвратить управление отдачей без прицеливания, нажатие при движении вперед активирует эффект скольжения экрана вниз, удержание при сбрасывании гранат также активирует эффект скольжения экрана вниз.</string>
+    <string name="huanzidanhint">замена боеприпасов автоматически приостанавливает ограничитель отдачи, чтобы избежать стрельбы без прицеливания</string>
+    <string name="huawei_handle_answer_eight">" (1) Добавьте приложение Разумный игровой помощник в белый список. (2) Проверьте, включено ли разрешение на всплывающее окно для Разумного игрового помощника. (3) Если проблема сохраняется после включения, попробуйте выключить, а затем снова включить разрешение на всплывающее окно, перезапустите приложение. Если это не помогает, перезагрузите телефон. (4) Отключите оптимизацию аккумулятора для фонового режима. "</string>
+    <string name="huawei_handle_answer_eleven">" (1) Сначала включите один геймпад через Bluetooth, подключите его через приложение Разумный игровой помощник и настройте его в игре. (2) Включите второй геймпад через Bluetooth, подключите его через приложение Разумный игровой помощник, оно определит второй геймпад и применит соответствующие настройки в игре. (3) Теперь можно использовать оба геймпада одновременно. "</string>
+    <string name="huawei_handle_answer_five">"(1) Отредактируйте конфигурацию, нажмите на кнопку стрельбы, проверьте, выбрана ли кнопка стрельбы и настроены ли параметры контроля отдачи
+ (2) Перетащите значок кнопки A и значок кнопки стрельбы игры, чтобы они совпадали
+ (3) Нажмите и удерживайте кнопку включения геймпада в течение 1 секунды, чтобы переключиться, геймпад переключится в режим контроля отдачи (светодиод Bluetooth будет гореть постоянно)
+ (4) Android: Коснитесь правой половины экрана телефона, стреляйте и проверьте эффект контроля отдачи
+ (5) Если при кулачном ударе камера опускается вниз, это"</string>
+    <string name="huawei_handle_answer_four">"(1) Подключите Bluetooth, добавьте игру и войдите в игру
+ (2) Нажмите на [Всплывающее окно] - [Настроить конфигурацию], чтобы перейти на страницу редактирования конфигурации
+ (3) Добавить кнопки: долго нажмите на экран, появится красный вопросительный знак, нажмите на кнопку геймпада, и на ней появится соответствующий значок кнопки
+ (4) Нажмите на добавленный значок, чтобы перейти на страницу [Редактирование свойств кнопки]
+ (5) Установите свойство кнопки как [Режим контроля отдачи], выберите кнопку стрельбы и отрегулируйте величину контроля отдачи, многократным нажатием можно отрегулировать в соответствии с потребностями.
+ (6) Рекомендуется применить официальную конфигурацию и перетащить значки кнопок"</string>
+    <string name="huawei_handle_answer_nine">Когда геймпад находится в режиме отдачи, не рекомендуется использовать его для броска гранаты, пользователям лучше использовать прямое управление рукой для выполнения этого действия.</string>
+    <string name="huawei_handle_answer_one">"(1) Официальная конфигурация в настоящее время совместима со следующими играми: Peace Elite, Kings of Glory
+ (2) Перезапустите приложение или переустановите его, чтобы посмотреть, восстановится ли
+ (3) Проверьте игровой профиль Huawei: Настройки телефона — Пользователи и учетные записи — Несколько пользователей — Переключиться на основную учетную запись"</string>
+    <string name="huawei_handle_answer_seven">" (1) Откройте страницу тестирования кнопок, нажмите на кнопки и проверьте, появляется ли белая точка. (2) Из-за различий в разрешении экранов смартфонов, макросы могут иметь погрешности, необходимо произвести точную настройку: (3) Войдите в тренировочный лагерь игры - нажмите на всплывающее окно - выберите Редактировать конфигурацию - нажмите на кнопку, чтобы перейти на страницу редактирования кнопок - выберите Макрос - выберите Редактировать макрос - передвиньте значок - сохраните. "</string>
+    <string name="huawei_handle_answer_six">(1) Диапазон вверх и вниз зависит в основном от параметра отдачи в настройках игры и от чувствительности прицела при стрельбе в игровых настройках. (2) В настоящее время геймпад поддерживает только одну настройку отдачи, поэтому для адаптации к различным видам оружия и прицелам необходимо регулировать чувствительность прицела при стрельбе в игровых настройках. (3) Если во время стрельбы ствол оружия смещается вверх, увеличьте соответствующую чувствительность прицела при стрельбе, если ствол смещается вниз, уменьшите чувствительность прицела при стрельбе. (4) Если при отдаче оружие качается влево и вправо, включите гироскоп в игре, чтобы решить эту проблему.</string>
+    <string name="huawei_handle_answer_ten">Двойной режим управления поддерживает одновременное использование как кнопок геймпада, так и сенсорного экрана телефона, они могут сосуществовать без конфликтов.</string>
+    <string name="huawei_handle_answer_three">"(1) В нормальном активированном состоянии, подключив порт активации к телефону, телефон будет находиться в режиме зарядки, и на телефоне появится всплывающее окно USB-отладки
+ (2) Убедитесь, что заряд геймпада достаточен
+ (3) Используйте оригинальный кабель данных телефона
+ (4) Качните немного порт активации во время активации, чтобы предотвратить плохой контакт из-за ослабления порта
+ (5) Проверьте, не были ли закрыты необходимые для активации параметры
+ (6) Если все вышеперечисленные условия выполнены, но по-прежнему нет реакции, обратитесь в службу поддержки для решения проблемы"</string>
+    <string name="huawei_handle_answer_twelve">" (1) Убедитесь, что на телефоне не включена функция Плавающей кнопки, если включена - отключите ее, снова вставьте USB-кабель и повторите попытку активации. (2) Если первый шаг не решил проблему, возможно, приложение Разумный игровой помощник блокирует активацию, закройте это приложение, снова вставьте USB-кабель и повторите попытку активации. "</string>
+    <string name="huawei_handle_answer_two">"(1) Отмените сопряжение Bluetooth
+ (2) Перезапустите геймпад
+ (3) Снова включите Bluetooth на телефоне и подключитесь"</string>
+    <string name="huawei_handle_question_eight">Как решить проблему, если всплывающее окно и конфигурация исчезают?</string>
+    <string name="huawei_handle_question_eleven">Как одновременно использовать два геймпада?</string>
+    <string name="huawei_handle_question_five">Как решить проблему, если не получается контроль отдачи?</string>
+    <string name="huawei_handle_question_four">Как настроить конфигурацию?</string>
+    <string name="huawei_handle_question_nine">Почему при броске гранаты камера смотрит вниз?</string>
+    <string name="huawei_handle_question_one">Как решить проблему, если для игры нет официальных конфигураций?</string>
+    <string name="huawei_handle_question_seven">Почему функция одного нажатия для комбинированной атаки/покупки в Королях не работает?</string>
+    <string name="huawei_handle_question_six">Как решить проблему, если контроль отдачи нестабилен?</string>
+    <string name="huawei_handle_question_ten">Что означает режим двойного управления?</string>
+    <string name="huawei_handle_question_three">Что делать, если активация по инструкции не работает?</string>
+    <string name="huawei_handle_question_twelve">Как решить проблему, когда появляется сообщение Некоторое приложение закрыло окно запроса разрешения...?</string>
+    <string name="huawei_handle_question_two">Что делать, если Bluetooth не может подключиться?</string>
+    <string name="identify_calibration"><u>выбор области распознавания</u></string>
+    <string name="import_macro">Импортировать макрос</string>
+    <string name="inactivated">Не активировано</string>
+    <string name="individual">шт.</string>
+    <string name="input_pwd">Введите пароль</string>
+    <string name="input_sms">Введите код подтверждения</string>
+    <string name="intelligent_press_gun">интеллектуальная стрельба</string>
+    <string name="jl_boot_device_reconnecting">Повторное подключение устройства Bluetooth</string>
+    <string name="jl_boot_device_scanning">Сканирование устройств Bluetooth</string>
+    <string name="jl_ota_stop">Не удалось обновить</string>
+    <string name="jump_developer_activity">Настройки для разработчиков</string>
+    <string name="just_charge_mode_allow_adb">Разрешить ADB в режиме Только зарядка</string>
+    <string name="kaijing">ключ прицеливания</string>
+    <string name="kaijing_1">ключ автоматического включения/выключения ограничителя отдачи</string>
+    <string name="kaijing_function_introduce">Клавиша прицеливания: переместите эту клавишу на позицию клавиши прицеливания, в этом случае значок этой клавиши станет красным, при прицеливании в игре автоматически включается эффект управления отдачей, величина управления отдачей меняется в соответствии с настроенными вами значениями.</string>
+    <string name="kaijinghint">прицеливание автоматически активирует ограничитель отдачи</string>
+    <string name="kaijinghint_1">с помощью этой клавиши включается/выключается ограничитель отдачи</string>
+    <string name="key_attr_edit_title">настройка атрибутов клавиш</string>
+    <string name="key_down_mode">Режим нажатия</string>
+    <string name="key_edit_common">Быстрые настройки</string>
+    <string name="key_edit_mouse_sensitivity">Чувствительность мыши</string>
+    <string name="key_edit_wasd_radius">Радиус WASD</string>
+    <string name="key_exception">Добавление этой клавиши пока не поддерживается</string>
+    <string name="key_map_cfg">Настройка клавиш</string>
+    <string name="key_map_cfg_reset">Очистить настройку клавиш</string>
+    <string name="key_up_mode">Режим отпускания</string>
+    <string name="keycount_max">Больше нельзя добавить этой кнопки</string>
+    <string name="km_device">Устройство клавиатуры и мыши</string>
+    <string name="l_and">и</string>
+    <string name="l_close_account">Закрыть учетную запись</string>
+    <string name="l_close_account_info">"1. Закрытие учетной записи - это необратимая операция. После успешного закрытия учетной записи вы не сможете войти или использовать эту учетную запись, а также не сможете восстановить или управлять содержимым, информацией или активами, связанными с этой учетной записью. Даже если вы зарегистрируетесь снова, это будет совершенно новая учетная запись; 
+2. После закрытия учетной записи Магического помощника игр будут удалены ваши личные данные или они будут анонимизированы в соответствии с применимыми законодательными и нормативными актами, за исключением случаев, предусмотренных законодательством и нормативными актами; 
+3. В течение 14 дней с момента подачи заявки на закрытие учетной записи вы можете восстановить свою учетную запись, снова войдя в систему. По истечении срока учетная запись будет удалена. 
+4. Запрос на закрытие - Пересмотреть"</string>
+    <string name="l_email">Email</string>
+    <string name="l_fail_edit">Не удалось изменить</string>
+    <string name="l_failed">Не удалось</string>
+    <string name="l_login_failed">Ошибка входа в систему</string>
+    <string name="l_login_incorrect">Ошибка входа в систему, неверное имя пользователя или пароль</string>
+    <string name="l_login_lock">Учетная запись заблокирована, пожалуйста, измените пароль и войдите снова</string>
+    <string name="l_login_success">Успешный вход в систему</string>
+    <string name="l_logout">Выйти из аккаунта</string>
+    <string name="l_logout_tip">Выйти из текущего аккаунта?</string>
+    <string name="l_modified_relogin">Успешно изменено, пожалуйста, войдите снова</string>
+    <string name="l_no_user">Учетная запись не существует</string>
+    <string name="l_notice_users">Важная информация для пользователей:</string>
+    <string name="l_password_hit">Введите новый пароль</string>
+    <string name="l_password_len_tip">Пароль должен содержать не менее 8 символов</string>
+    <string name="l_privacy_policy">с Политикой конфиденциальности</string>
+    <string name="l_read_agreen">Я прочитал и согласен</string>
+    <string name="l_registration_failed">Ошибка регистрации</string>
+    <string name="l_registration_success">Регистрация успешна</string>
+    <string name="l_risks_confirm">Я понимаю риски, подтверждаю</string>
+    <string name="l_successflu">Успешно</string>
+    <string name="l_successfully_modified">Успешно изменено</string>
+    <string name="l_user_agreement">с Пользовательским соглашением</string>
+    <string name="l_user_exists">Пользователь уже существует</string>
+    <string name="l_verification_code_failed">Не удалось получить код подтверждения</string>
+    <string name="l_verification_code_successfully">Код подтверждения успешно получен</string>
+    <string name="lastactiontime">Интервал до предыдущего действия</string>
+    <string name="left_down_sliding_screen_function_introduce">Проводка экрана влево-вниз: имитация движения руки влево-вниз по экрану.</string>
+    <string name="left_down_sliding_screen_mode">режим скольжения экрана влево-вниз</string>
+    <string name="left_handle">Левый контроллер ></string>
+    <string name="left_handle_hint">Можно добавить кнопки L1/L2</string>
+    <string name="left_handle_title">Левый контроллер</string>
+    <string name="left_right_sliding_screen_mode">Режим горизонтального скольжения экрана</string>
+    <string name="left_rocker">левый джойстик</string>
+    <string name="left_sliding_screen_function_introduce">Проводка экрана влево: имитация движения руки влево по экрану.</string>
+    <string name="left_sliding_screen_mode">режим скольжения экрана влево</string>
+    <string name="left_up_sliding_screen_function_introduce">Проводка экрана влево-вверх: имитация движения руки влево-вверх по экрану.</string>
+    <string name="left_up_sliding_screen_mode">режим скольжения экрана влево-вверх</string>
+    <string name="lift_to_prevent_failure_of_visual_angle">Поднять, чтобы предотвратить сбой визуального угла</string>
+    <string name="lift_up_click">Отпустить и кликнуть</string>
+    <string name="lift_up_click_function_introduce">Эффект нажатия срабатывает при отпускании, при длительности 0 срабатывает одно нажатие при отпускании, при другой длительности при отпускании этой клавиши эффект нажатия будет продолжаться в течение заданного времени (длительность 6, при отпускании срабатывает эффект длительного нажатия в течение 6 секунд).</string>
+    <string name="link_fangxiangjian">Связать с WASD</string>
+    <string name="link_left_rocker">Связать с левым джойстиком</string>
+    <string name="link_mouse">Связать мышь</string>
+    <string name="link_mouse_point">Связать с курсором мыши</string>
+    <string name="link_mouse_point_function_introduce">При нажатии этой клавиши можно вызвать курсор мыши.</string>
+    <string name="link_mouse_sight">Связать с обзором мыши</string>
+    <string name="link_mouse_weight_function_introduce">Связанный с обзором мыши, при нажатии этой клавиши и перемещении мыши, диапазон действия мыши будет сосредоточен вокруг этой клавиши, обычно используется для маленького глаза, удерживая клавишу, соответствующую маленькому глазу, и перемещая мышь, можно достичь эффекта осмотра окрестностей.</string>
+    <string name="link_person_location">Связать позицию персонажа</string>
+    <string name="link_right_rocker">Связать с правым джойстиком</string>
+    <string name="link_rocker">Связать с джойстиком</string>
+    <string name="link_shift">Связать с клавишей ускорения</string>
+    <string name="link_shift_function_introduce">Связанная клавиша ускорения, при нажатии этой клавиши срабатывает быстрое перетаскивание экрана, когда радиус свойств WASD недостаточно длинный, при нажатии связанной клавиши ускорения срабатывает быстрое перетаскивание экрана, что позволяет сразу запустить быстрый бег спецназовца.</string>
+    <string name="link_shift_silence_move">Связать с бесшумным движением</string>
+    <string name="link_silence_move_introduce">При настройке клавиши на связь со скрытым перемещением, при нажатии клавиши уменьшается радиус круга управления, достигая эффекта скрытого перемещения.</string>
+    <string name="link_to_usb_tip">Шаг 2: Подключите телефон к устройству с помощью кабеля данных, когда появится запрос на авторизацию USB-отладки, выберите ОК, после успешного подключения извлеките кабель.</string>
+    <string name="loading">Загрузка...</string>
+    <string name="loading_game">Войти</string>
+    <string name="location_deny_tips">Для сканирования Bluetooth-устройств необходимо разрешение на доступ к местоположению</string>
+    <string name="location_prompt">Пожалуйста, включите разрешение на определение местоположения для мобильного ассистента Zhiyou Jingshen в системных настройках. Спасибо.</string>
+    <string name="location_request">Мобильный ассистент Zhiyou Jingshen быстро ищет и автоматически подключается к устройствам при неожиданных разрывах Bluetooth-соединения во время игры (для поиска устройств по Bluetooth требуется разрешение на определение местоположения). Для нормальной работы этого приложения необходимо включить разрешение на определение местоположения. Разрешить?</string>
+    <string name="logcat">Журнал версий</string>
+    <string name="login">Войти</string>
+    <string name="logout_fail">Ошибка выхода из системы.</string>
+    <string name="logout_success">Вы успешно вышли из системы.</string>
+    <string name="m__bilateral_handle">Двусторонний геймпад</string>
+    <string name="m_about">О программе</string>
+    <string name="m_about_device">О устройстве</string>
+    <string name="m_accessories">Аксессуары</string>
+    <string name="m_accessories_resources">Ресурсы аксессуаров</string>
+    <string name="m_activate_mode">Режим распознавания системы</string>
+    <string name="m_activated">Активировано</string>
+    <string name="m_actived_desc1">Режим отображения требует активации перед запуском игры</string>
+    <string name="m_actived_desc2">Активировать дополнительные функции</string>
+    <string name="m_actived_desc3">Режим двойного управления на геймпаде требует активации перед запуском игры</string>
+    <string name="m_add_device">Добавить устройство</string>
+    <string name="m_add_game">Добавить игру</string>
+    <string name="m_add_game_tip">Выберите игру, которую вы хотите добавить. Вертикальные игры не поддерживаются в настоящее время.</string>
+    <string name="m_add_success">Успешно добавлено</string>
+    <string name="m_ai_mode_switch">Переключение режима интеллектуальной стрельбы</string>
+    <string name="m_all_devices">Все устройства</string>
+    <string name="m_app_uninstall">Приложение удалено, не добавлено</string>
+    <string name="m_ble_dis_re">Bluetooth отключено, пожалуйста, повторно подключите Bluetooth.</string>
+    <string name="m_ble_new_name">Bluetooth будет отключен, пожалуйста, переподключитесь к новому имени</string>
+    <string name="m_ble_off">Bluetooth выключен</string>
+    <string name="m_ble_on">Bluetooth включен</string>
+    <string name="m_bluetooth_mapping_mode">Режим Bluetooth-отображения</string>
+    <string name="m_bluetooth_mapping_mode_tip">Необходимо активировать перед использованием, подходит для телефонов MTK</string>
+    <string name="m_cancel">Отмена</string>
+    <string name="m_close">Закрыть</string>
+    <string name="m_close2">Закрыто</string>
+    <string name="m_close_">Закрыть</string>
+    <string name="m_collect_log">Собрать журнал</string>
+    <string name="m_common_question">Часто задаваемые вопросы</string>
+    <string name="m_confirm">Подтвердить</string>
+    <string name="m_conn_failed">Ошибка подключения</string>
+    <string name="m_conn_start">Пожалуйста, подключите устройство и запустите игру</string>
+    <string name="m_conn_toactive">Подключите устройство перед активацией</string>
+    <string name="m_connecting">Подключение устройства...</string>
+    <string name="m_current_mode">Текущий режим</string>
+    <string name="m_developer_required">Требуется активация разработчика</string>
+    <string name="m_device_info">Информация об устройстве</string>
+    <string name="m_device_manager">Менеджер устройств</string>
+    <string name="m_device_type">Модель устройства</string>
+    <string name="m_device_upgrade">Обновление устройства</string>
+    <string name="m_directly_mode">Режим прямого подключения по Bluetooth</string>
+    <string name="m_directly_mode_tip">Подключение по Bluetooth без необходимости активации для комфортной игры</string>
+    <string name="m_download">Загружено</string>
+    <string name="m_dual_control_mode">Режим двойного управления</string>
+    <string name="m_firearms">Оружие</string>
+    <string name="m_firearms_esources">Ресурсы оружия</string>
+    <string name="m_firmware_version">Версия прошивки</string>
+    <string name="m_found_new_version">Обнаружена новая версия</string>
+    <string name="m_free_mode">Режим без активации</string>
+    <string name="m_game_mode">Режим игры</string>
+    <string name="m_game_start">Начать</string>
+    <string name="m_goto">Перейти</string>
+    <string name="m_gun_device_use">Только для устройств с интеллектуальной отдачей</string>
+    <string name="m_gun_paramters">Параметры интеллектуального отдачи</string>
+    <string name="m_handle_not_support">Геймпад не поддерживается</string>
+    <string name="m_historic_version">Историческая версия</string>
+    <string name="m_inactive">Активировать</string>
+    <string name="m_input_ble_name">Изменить имя Bluetooth</string>
+    <string name="m_input_ble_name_hit">Пожалуйста, введите 4-16 цифр или букв</string>
+    <string name="m_intelligent_firearm_identification">Использовать интеллектуальное распознавание оружия</string>
+    <string name="m_international">Международный сервер</string>
+    <string name="m_isupgrade_toota">Обнаружено, что устройство находится в состоянии ожидания обновления. Чтобы использовать его нормально, нажмите на устройство, требующее обновления, чтобы завершить процесс обновления.</string>
+    <string name="m_keep_flash">2. Убедитесь, что индикатор мигает в режиме ожидания подключения</string>
+    <string name="m_keep_power_on">1. Постарайтесь оставить устройство включенным</string>
+    <string name="m_keep_power_on_sub">Устройства с клавиатурой и мышью должны быть подключены к источнику питания, а геймпады должны быть полностью заряжены</string>
+    <string name="m_km_device">Клавиатура и мышь</string>
+    <string name="m_left_hand_mode">Режим левой руки</string>
+    <string name="m_left_hand_mode_tip">Можно добавить кнопки L1/L2</string>
+    <string name="m_local_information">Информация об устройстве</string>
+    <string name="m_log">Журнал</string>
+    <string name="m_log_file">Файлы журнала</string>
+    <string name="m_login_toast1">Вы не вошли в систему, пожалуйста, войдите</string>
+    <string name="m_mapping_need_enable">Для использования режима отображения требуется активация</string>
+    <string name="m_mirror">Оптический прицел</string>
+    <string name="m_mirror_res">Ресурсы оптических прицелов</string>
+    <string name="m_mirror_res_tip">Использовать интеллектуальное распознавание оптических прицелов</string>
+    <string name="m_mode_not_support">Данная функция не поддерживается в текущем режиме</string>
+    <string name="m_mode_switching">Переключение режима...</string>
+    <string name="m_more_settings">Дополнительные настройки</string>
+    <string name="m_my_config">Мои настройки</string>
+    <string name="m_my_game">Мои игры</string>
+    <string name="m_national">Национальный сервер</string>
+    <string name="m_nav_device">Устройство</string>
+    <string name="m_nav_my">Мои</string>
+    <string name="m_new_noupgrade">У вас уже установлена последняя версия, обновление не требуется</string>
+    <string name="m_new_version">Новая версия</string>
+    <string name="m_new_version_desc">Содержание обновления</string>
+    <string name="m_newbie_guide">Руководство для новичков</string>
+    <string name="m_no_add_game">Игры не добавлены</string>
+    <string name="m_no_found_device">Устройства не найдены</string>
+    <string name="m_no_game">В настоящее время игры не обнаружены. Перейдите на главную страницу, чтобы добавить игру.</string>
+    <string name="m_no_grant">Не предоставлены все разрешения</string>
+    <string name="m_no_login">Вы не вошли в систему, пожалуйста, войдите снова!</string>
+    <string name="m_no_rename">Текущее устройство не поддерживает переименование</string>
+    <string name="m_no_tip">Не показывать снова</string>
+    <string name="m_no_trial_version">Нет тестовых версий</string>
+    <string name="m_nofound_title1">1. Индикатор мигает, но устройство не обнаружено</string>
+    <string name="m_nofound_title11">Не удалось выполнить сопряжение Bluetooth. Попробуйте удалить сопряжение в системных настройках Bluetooth и выполнить подключение заново</string>
+    <string name="m_nofound_title2">2. Индикатор постоянно горит, но не подключено к телефону</string>
+    <string name="m_nofound_title22">Проверьте, не подключено ли устройство к другому телефону</string>
+    <string name="m_nofound_title3">3. Индикатор не горит</string>
+    <string name="m_nofound_title33">Для клавиатуры и мыши проверьте правильность подключения к источнику питания, а для геймпадов - достаточность заряда</string>
+    <string name="m_nohistorical_version">Нет исторических версий</string>
+    <string name="m_none">Нет</string>
+    <string name="m_not_download">Не загружено</string>
+    <string name="m_notice">Уведомление</string>
+    <string name="m_ns_mode">Режим для Nintendo Switch</string>
+    <string name="m_open">Открыть</string>
+    <string name="m_open2">Открыто</string>
+    <string name="m_open_gps">Включите GPS</string>
+    <string name="m_ota_version_info">【Информация о версии】</string>
+    <string name="m_parameter_update_restart">Параметры интеллектуального отдачи были обновлены. Перезапустите программу.</string>
+    <string name="m_permission_request">Запрос разрешений для Умного путешественника</string>
+    <string name="m_persion_failed">Не удалось получить разрешения</string>
+    <string name="m_perssion_denied">Разрешения были навсегда отклонены. Пожалуйста, предоставьте разрешения вручную</string>
+    <string name="m_please_activate">Пожалуйста, активируйте перед использованием</string>
+    <string name="m_please_connect">Пожалуйста, подключите устройство</string>
+    <string name="m_please_connect_device">Пожалуйста, подключите устройство</string>
+    <string name="m_recognition_accessories">Использовать интеллектуальное распознавание аксессуаров</string>
+    <string name="m_register_login">Регистрация/Вход</string>
+    <string name="m_remove_nowork">После удаления этой игры конфигурация станет недоступной</string>
+    <string name="m_remove_ok">Удалить</string>
+    <string name="m_request_ble_permission">Для добавления Bluetooth-устройства мы запрашиваем доступ к информации о вашем местоположении и окружающим устройствам</string>
+    <string name="m_request_permission_ins">Инструкция по запросу разрешений</string>
+    <string name="m_res_manager">Менеджер ресурсов</string>
+    <string name="m_rescan">Повторить сканирование</string>
+    <string name="m_resolution">Разрешение:</string>
+    <string name="m_right_hand_mode">Режим правой руки</string>
+    <string name="m_right_hand_mode_tip">Можно добавить кнопки R1/R2</string>
+    <string name="m_saved">Сохранено</string>
+    <string name="m_scan_device">Обнаружить устройство</string>
+    <string name="m_scanning_device">Поиск устройств Bluetooth...</string>
+    <string name="m_screen_record_mode">Режим распознавания экрана</string>
+    <string name="m_select_game">Выберите игру</string>
+    <string name="m_sight">Прицел</string>
+    <string name="m_sight_res">Ресурсы прицелов</string>
+    <string name="m_sight_res_tip">Использовать интеллектуальное распознавание прицелов</string>
+    <string name="m_single_handle">Односторонний геймпад</string>
+    <string name="m_sleep_30">Автоматический сон (30 минут)</string>
+    <string name="m_space_station">Космическая станция Mokuyu</string>
+    <string name="m_standard_mode">Стандартный режим геймпада</string>
+    <string name="m_standard_mode_tip">Поддержка Android, iOS и оригинальных игр</string>
+    <string name="m_switch_android_mode">Переключите режим устройства на режим Android</string>
+    <string name="m_switch_device_mode">Переключение игрового устройства</string>
+    <string name="m_switch_game_mode">Переключение режима игры</string>
+    <string name="m_switch_mode_tip">Поддержка консоли Nintendo Switch</string>
+    <string name="m_test">Тест</string>
+    <string name="m_tips">Советы</string>
+    <string name="m_to_request">Запросить доступ</string>
+    <string name="m_to_turn_on">Включить</string>
+    <string name="m_to_upgrade">Обновить</string>
+    <string name="m_trial_version">Пробная версия</string>
+    <string name="m_trial_version_tip">Совет: это тестовая версия, пользователи могут обновиться, чтобы испытать последние функции. Возможны некоторые нестабильности. Ожидайте выпуска официальной версии. После обновления тестовой версии можно вернуться к исторической версии.</string>
+    <string name="m_two_point_handle">Двухточечный геймпад</string>
+    <string name="m_unpair">Отменить сопряжение</string>
+    <string name="m_upgrad_tip">Подсказка об обновлении</string>
+    <string name="m_upgrade">Ожидает обновления</string>
+    <string name="m_upgrade_immediately">Обновить сразу</string>
+    <string name="m_upgrade_now">Обновить сейчас</string>
+    <string name="m_upgrade_state">Обнаружено, что устройство находится в состоянии обновления. Пожалуйста, завершите обновление!</string>
+    <string name="m_upgrade_tip1">Не выходите из приложения и не выключайте устройство во время обновления</string>
+    <string name="m_upgrade_tip2">Появится уведомление об успешном обновлении. Пожалуйста, подождите.</string>
+    <string name="m_upgrading">Обновление...</string>
+    <string name="m_version_info">Информация о версии:</string>
+    <string name="m_waiting">Загрузка...</string>
+    <string name="m_wired_mode">Проводной режим</string>
+    <string name="m_wired_mode_tip">Подключение через USB-кабель для немедленной игры</string>
+    <string name="macro_action">Действие макроса:</string>
+    <string name="macro_introduction">Введение в макросы</string>
+    <string name="macro_invalid_key_tips">Недействительная кнопка</string>
+    <string name="macro_no_select">Макрос не выбран</string>
+    <string name="macro_out_of_max_tips">Превышен лимит</string>
+    <string name="main_feedbackhint">Пожалуйста, введите ваш отзыв, минимум 10 символов, спасибо!</string>
+    <string name="main_feedbacksend">Отправить</string>
+    <string name="mapping_mode">Режим сопоставления</string>
+    <string name="mapping_mode_tip">Необходимо включить отображение, чтобы нормально запустить игру и играть (если в режиме прямого воспроизведения не работает, рекомендуется выбрать отображение)</string>
+    <string name="mapping_opened">Режим сопоставления включен</string>
+    <string name="mcuupdate">Обновление MCU...</string>
+    <string name="miui_about_phone_open_developer">&lt;span style=color:red>[Моя информация]->[Все параметры]->Непрерывно нажимайте [Версия MIUI] 10 раз&lt;/span>, пока система не выдаст подсказку Вы находитесь в режиме разработчика</string>
+    <string name="moba">режим MOBA</string>
+    <string name="moba_link_left_rocker_function_introduce">Левый джойстик по умолчанию связан с клавишами навигации вверх, вниз, влево и вправо.</string>
+    <string name="moba_link_right_rocker_function_introduce">Правый джойстик по умолчанию используется для связи с направленными навыками, управляющими направлением применения навыка или обзором.</string>
+    <string name="mobile_battery_optimization">Полный фоновый режим</string>
+    <string name="mobile_brands">Бренд устройства</string>
+    <string name="mobile_cpu">Процессор</string>
+    <string name="mobile_developer_option">Опции для разработчиков</string>
+    <string name="mobile_display">Разрешение экрана</string>
+    <string name="mobile_floatview_permission">Разрешение на всплывающее окно</string>
+    <string name="mobile_info_permission">Разрешение на доступ к информации о телефоне</string>
+    <string name="mobile_info_permission_tip">Разрешить просмотр содержимого информации о телефоне</string>
+    <string name="mobile_local_information">Информация об устройстве</string>
+    <string name="mobile_model">Модель устройства</string>
+    <string name="mobile_network_point">Состояние сетевого порта</string>
+    <string name="mobile_repeat_activation">Повторить активацию</string>
+    <string name="mobile_system">Версия системы</string>
+    <string name="mobile_usage_stats">Разрешение на статистику использования</string>
+    <string name="mobile_usb_debugging">Отладка по USB</string>
+    <string name="mobile_usb_debugging_secure">Отладка по USB (в безопасном режиме)</string>
+    <string name="mode_is_active">Активирован</string>
+    <string name="mode_is_active_to_play">Активировано, можно играть</string>
+    <string name="mode_is_not_active">Нажмите, чтобы активировать</string>
+    <string name="more_setting">Дополнительные настройки</string>
+    <string name="mouse_left">Левая кнопка мыши</string>
+    <string name="mouse_middle">Средняя кнопка мыши</string>
+    <string name="mouse_middle_key_link_pointer">Связать среднюю кнопку мыши с указателем</string>
+    <string name="mouse_mode">режим мыши</string>
+    <string name="mouse_pointer_properties">Свойства указателя мыши</string>
+    <string name="mouse_pointer_sensitivity">Чувствительность указателя</string>
+    <string name="mouse_right">Правая кнопка мыши</string>
+    <string name="mouse_sensitivity">Чувствительность обзора</string>
+    <string name="mouse_sensitivity_switch_key">Клавиша переключения:</string>
+    <string name="mouse_side_down">Нижняя боковая кнопка мыши</string>
+    <string name="mouse_side_up">Верхняя боковая кнопка мыши</string>
+    <string name="mouse_sight_sensitivity">Переключение скорости обзора</string>
+    <string name="mouse_sight_speed">Скорость обзора мыши</string>
+    <string name="mouse_switch_sensitivity_tips">Нажмите и удерживайте клавишу переключения, чтобы изменить скорость обзора</string>
+    <string name="mouse_switching">Переключение мыши...</string>
+    <string name="moving_ratio">Скорость передвижения персонажа</string>
+    <string name="mut_contorl_mode">Двойной режим управления</string>
+    <string name="muzzle">дульный срез</string>
+    <string name="muzzle1">Дульный тормоз 1</string>
+    <string name="muzzle2">Дульный тормоз 2</string>
+    <string name="muzzle_bcq">компенсатор</string>
+    <string name="muzzle_xyan">пламегаситель</string>
+    <string name="muzzle_xyin">глушитель</string>
+    <string name="my_macro">Мой макрос</string>
+    <string name="mygame">Мои игры</string>
+    <string name="name_exit">Имя уже существует.</string>
+    <string name="need_open_gps">ПО хочет открыть ваш GPS</string>
+    <string name="negativemouse">виртуальная мышь</string>
+    <string name="network_err">Произошла сетевая ошибка. Пожалуйста, попробуйте еще раз позже.</string>
+    <string name="newbie_guide">Руководство для новичков</string>
+    <string name="next_step">Следующий шаг</string>
+    <string name="nick">Ник</string>
+    <string name="no_develop_tips">Пожалуйста, сначала включите соответствующие настройки для разработчиков</string>
+    <string name="no_firmware">Новая версия отсутствует</string>
+    <string name="no_key_edit_tips">Без изменений, для выхода нажмите Отмена</string>
+    <string name="no_longer_prompt">Больше не показывать</string>
+    <string name="no_macro_key_tips">Нет макросов</string>
+    <string name="no_quick_sight_rect_tips">Пожалуйста, обведите область прицела</string>
+    <string name="no_upgrade_required">Обновление не требуется</string>
+    <string name="none">Нет</string>
+    <string name="normal_key_mode">Обычный режим клавиши</string>
+    <string name="normalkey">базовый режим</string>
+    <string name="normalkey_function_introduce">Обычный режим клавиш: имитация нажатия экрана человеком, применимо для большинства нажатий клавиш.</string>
+    <string name="normalpress">Обычное нажатие</string>
+    <string name="not_optimized">Не оптимизировано</string>
+    <string name="not_owned">Отсутствует</string>
+    <string name="notification">Уведомление:</string>
+    <string name="now_update">Обновить сейчас</string>
+    <string name="office_mode">Офисная модель.</string>
+    <string name="official_macro">Официальный макрос</string>
+    <string name="official_macro_config">Официальная макро-конфигурация</string>
+    <string name="only_mouse_button_association_is_supported">Поддерживается только ассоциация кнопок мыши</string>
+    <string name="open_active">Необходимо активировать, чтобы запустить игру</string>
+    <string name="open_deceloper_hint">Необходимо включить разрешение режима разработчика, чтобы выполнить следующие действия. Убедитесь, что в меню разработчика открыты следующие опции:</string>
+    <string name="open_deceloper_pager">Включить режим разработчика</string>
+    <string name="open_deceloper_tip">Откройте учебник для разработчиков >></string>
+    <string name="open_map">Посмотреть карту</string>
+    <string name="open_screening">включить проецирование</string>
+    <string name="opened">Открыто</string>
+    <string name="oppo_handle_answer_eight">"(1) Откройте страницу тестирования кнопок, нажмите на кнопку и проверьте, появляется ли белая точка.
+ (2) Из-за различий в разрешении телефонов макросы могут иметь небольшие отклонения, поэтому требуется точная настройка:
+Войдите в тренировочный лагерь игры - нажмите на всплывающее окно - перейдите в [Редактирование конфигурации] - нажмите на кнопку, чтобы перейти на [Страницу редактирования кнопок] - [Макроопределение] - [Редактировать макрос] - [Переместить значок] - сохранить."</string>
+    <string name="oppo_handle_answer_eleven">"(1) Сначала включите один геймпад по Bluetooth, подключите его через приложение Smart Game Dasher и настройте в игре.
+ (2) Включите второй геймпад по Bluetooth, подключите его через приложение Smart Game Dasher, приложение распознает подключение второго геймпада и вы сможете настроить его в игре.
+ (3) Теперь вы можете использовать два геймпада одновременно."</string>
+    <string name="oppo_handle_answer_five">"(1) Подключите Bluetooth, добавьте игру и войдите в нее
+ (2) Нажмите на [Всплывающее Окно] - [Настроить Конфигурацию], чтобы перейти на страницу редактирования конфигурации
+ (3) Добавьте кнопку: длительно нажмите на экран, появится красный вопросительный знак, нажмите на кнопку геймпада, появится соответствующий значок кнопки
+ (4) Нажмите на добавленный значок, чтобы перейти на [Страницу Редактирования Свойств Кнопки]
+ (5) Установите свойство кнопки в режим [Управление Стрельбой], выберите кнопку стрельбы, отрегулируйте угол управления стрельбой, множественные нажатия можно отрегулировать в соответствии с потребностями.
+ (6) Рекомендуется применять официальную конфигурацию и перемещать расположение значков"</string>
+    <string name="oppo_handle_answer_four">"(1) В нормальном активированном состоянии, подключите порт активации к телефону, телефон будет заряжаться, и на телефоне появится всплывающее окно USB-отладки
+ (2) Поддерживайте достаточный заряд аккумулятора геймпада
+ (3) Используйте оригинальный кабель данных телефона для подключения
+ (4) При активации слегка покачайте порт активации, чтобы предотвратить ослабление контакта
+ (5) Проверьте, не были ли отключены необходимые для активации опции
+ (6) Если все вышеперечисленные условия выполнены, но реакции по-прежнему нет, обратитесь в службу поддержки для решения"</string>
+    <string name="oppo_handle_answer_nine">В режиме отдачи геймпада не рекомендуется использовать геймпад для броска гранат, вместо этого пользователь может выполнить этот прием непосредственно с помощью рук.</string>
+    <string name="oppo_handle_answer_one">Откройте [Игровое Пространство] на телефоне OPPO, нажмите на значок [+] в правом верхнем углу, чтобы вывести игру из Игрового Пространства</string>
+    <string name="oppo_handle_answer_seven">"(1) Величина вертикальной отдачи определяется в основном параметрами отдачи в настройках игры и чувствительностью камеры во время стрельбы.
+ (2) В настоящее время геймпад поддерживает только одну настройку отдачи, поэтому для адаптации к различным видам оружия и прицелов вам необходимо регулировать чувствительность камеры во время стрельбы в настройках игры.
+ (3) Если ствол уходит вверх во время стрельбы, увеличьте чувствительность камеры во время стрельбы, а если ствол уходит вниз, уменьшите ее.
+ (4) Если оружие трясется влево-вправо, необходимо включить гироскоп в игре, чтобы решить эту проблему."</string>
+    <string name="oppo_handle_answer_six">"(1) Отредактируйте конфигурацию, нажмите кнопку стрельбы (по умолчанию - A), проверьте, правильно ли выбрана кнопка стрельбы и настроены ли параметры отдачи.
+ (2) Переместите значок кнопки стрельбы A, чтобы он совпадал со значком кнопки стрельбы в игре.
+ (3) Кратко нажмите кнопку включения геймпада на 1 секунду, чтобы переключить его в режим отдачи (индикатор Bluetooth будет гореть постоянно).
+ (4) На Android: прикоснитесь пальцем к правой половине экрана телефона, нажмите кнопку стрельбы и проверьте эффект отдачи.
+ (5) В режиме стрельбы из пустых рук смотрите на визир, чтобы убедиться, что режим отдачи работает нормально."</string>
+    <string name="oppo_handle_answer_ten">Режим двойного управления позволяет одновременно использовать как кнопки геймпада, так и сенсорный экран телефона, без взаимных конфликтов.</string>
+    <string name="oppo_handle_answer_three">"(1) Отмените сопряжение Bluetooth
+ (2) Перезагрузите геймпад
+ (3) Снова откройте Bluetooth на телефоне и выполните поиск для подключения"</string>
+    <string name="oppo_handle_answer_twelve">" (1) Убедитесь, что на телефоне не включена функция Плавающий шар, если она включена, отключите ее в настройках, затем снова подключите USB-кабель и попробуйте активировать.
+ (2) Если первый шаг не решил проблему, возможно, приложение Smart Game Dasher мешает, поэтому сначала закройте это приложение, снова подключите USB-кабель и попробуйте активировать. "</string>
+    <string name="oppo_handle_answer_two">"(1) Добавьте приложение [Умный Игровой Ассистент] в белый список
+ (2) Проверьте, включено ли разрешение на всплывающее окно для [Умного Игрового Ассистента]
+ (3) Если окно открыто, но возникает сбой, попробуйте закрыть и снова открыть разрешение на всплывающее окно, перезапустите приложение, если это не помогает, перезагрузите телефон (в основном для телефонов OPPO)
+ (4) Настройки телефона->Аккумулятор->Замораживание приложений->Выключите [Умный Игровой Ассистент]"</string>
+    <string name="oppo_handle_question_eight">Конфигурация для одного касания связывания/покупки в Короле славы не работает, что делать?</string>
+    <string name="oppo_handle_question_eleven">Как использовать одновременно два геймпада?</string>
+    <string name="oppo_handle_question_five">Как настроить конфигурацию?</string>
+    <string name="oppo_handle_question_four">Не удаётся активировать устройство, следуя инструкциям, как решить проблему?</string>
+    <string name="oppo_handle_question_nine">Камера направляется вниз при выбрасывании гранаты, как решить проблему?</string>
+    <string name="oppo_handle_question_one">Не работают кнопки для игры, как решить проблему?</string>
+    <string name="oppo_handle_question_seven">Прижатие ствола нестабильно, как решить проблему?</string>
+    <string name="oppo_handle_question_six">Не получается прижимать ствол, как решить проблему?</string>
+    <string name="oppo_handle_question_ten">Что означает режим двойного управления?</string>
+    <string name="oppo_handle_question_three">Как решить проблему с подключением Bluetooth?</string>
+    <string name="oppo_handle_question_twelve">Выдаётся сообщение Из-за блокировки другим приложением окно запроса разрешения не отображается..., как решить проблему?</string>
+    <string name="oppo_handle_question_two">Плавающее окно исчезает, как решить проблему?</string>
+    <string name="optimized">Оптимизировано</string>
+    <string name="option_guide">Шаги действия:</string>
+    <string name="ota_note">Журнал обновлений</string>
+    <string name="other_settings">Другие настройки</string>
+    <string name="page_close_key">Закрыть интерфейс</string>
+    <string name="page_open_key">Открыть интерфейс</string>
+    <string name="peijian_calibration"><u>Калибровка инвентаря</u></string>
+    <string name="peijian_size_calibration"><u>Калибровка аксессуаров</u></string>
+    <string name="peijie_rect_reset_tips">Пожалуйста, подтвердите, чтобы сбросить</string>
+    <string name="permission_allow">Разрешить</string>
+    <string name="permission_info">Информация о разрешениях</string>
+    <string name="permission_infos">Информация о разрешениях</string>
+    <string name="permission_infos_tip">Разрешить просмотр содержимого информации о разрешениях</string>
+    <string name="permission_request">Запрос разрешения</string>
+    <string name="personalized_recommendation">Персонализированные рекомендации</string>
+    <string name="personalized_recommendation_tip">Когда эта функция включена, информация о вашем использовании этого приложения будет использоваться для рекомендации персонализированного контента, чтобы улучшить ваш опыт использования этого приложения</string>
+    <string name="perspective_properties">Свойства перспективы</string>
+    <string name="phone_info">Информация о телефоне</string>
+    <string name="pick_up_weapon_tips">Пожалуйста, сначала подберите оружие</string>
+    <string name="please_add_game">Добавьте это приложение в игровой список</string>
+    <string name="please_check_get_app_running_permission">Разрешение на запуск приложения не открыто!</string>
+    <string name="please_connect_activator">Попробуйте вставить/вынуть кабель еще раз</string>
+    <string name="please_connect_device">Пожалуйста, подключите устройство</string>
+    <string name="please_connect_usb">Пожалуйста, подключите USB</string>
+    <string name="please_create_random">Пожалуйста, создайте случайный код</string>
+    <string name="please_input_configuration_name">Пожалуйста, введите название конфигурации</string>
+    <string name="please_open_developer_option">Пожалуйста, откройте опции разработчика</string>
+    <string name="please_reactivate">Пожалуйста, активируйте заново</string>
+    <string name="please_use_data_line_to_link_device">Пожалуйста, подключите устройство с помощью кабеля данных</string>
+    <string name="pls_input_passwd">Пожалуйста, введите код сопряжения</string>
+    <string name="pls_input_port">Пожалуйста, введите номер порта</string>
+    <string name="pls_select_activate_method">Пожалуйста, выберите метод активации</string>
+    <string name="pls_select_edit_key">Пожалуйста, выберите клавишу для редактирования</string>
+    <string name="position_of_characters">Позиция персонажа</string>
+    <string name="pre_use_instructions">Перед использованием необходимо настроить:</string>
+    <string name="press_click">Нажать и кликнуть</string>
+    <string name="press_click_function_introduce">Длительность, при нажатии срабатывает эффект нажатия, при длительности 0 срабатывает одно нажатие, при другой длительности при нажатии этой клавиши эффект нажатия будет продолжаться в течение заданного времени (длительность 6, при нажатии срабатывает эффект длительного нажатия в течение 6 секунд).</string>
+    <string name="press_open_lift_close">Нажать открыть/отпустить закрыть</string>
+    <string name="press_open_or_close">Нажать вкл/выкл</string>
+    <string name="press_to_prevent_visual_angle_failure">Нажмите, чтобы предотвратить сбой визуального угла</string>
+    <string name="press_trigger">Нажмите триггер</string>
+    <string name="press_trigger_function_introduce">Нажатие на триггер: В момент нажатия клавиши активируется макрос.</string>
+    <string name="press_up_click">Нажать и отпустить, кликнуть</string>
+    <string name="press_up_click_function_introduce">Эффект нажатия срабатывает при нажатии и при отпускании клавиши, при длительности 0 срабатывает одно нажатие при нажатии и одно при отпускании, при другой длительности при нажатии этой клавиши эффект нажатия будет продолжаться в течение заданного времени (длительность 6, при нажатии срабатывает эффект длительного нажатия в течение 6 секунд, при отпускании также срабатывает эффект длительного нажатия в течение 6 секунд).</string>
+    <string name="presss_gun_force">параметры стрельбы</string>
+    <string name="prevent_view_failure_tips">1. Нажатие/отпускание одиночного выбора для предотвращения сбоя угла обзора недействительно, необходимо использовать в сочетании с сбросом WASD/мыши. 2. Нажатие/отпускание + сброс мыши: обычно используется для сбоя мыши, например, при возрождении в режиме состязаний, отмене установки мин, прицеливании, подборе предметов и других проблемах с углом обзора. 3. Нажатие/отпускание + сброс WASD: обычно используется для сбоя WASD, например, при десантировании. 4. Нажатие/отпускание + сброс мыши + сброс WASD: обычно используется для сбоя как мыши, так и WASD, например, при входе/выходе из транспортного средства. 5. Время сброса: это время, симулирующее момент, когда рука пользователя отрывается от экрана. Если после включения предотвращения сбоя все еще происходит зависание, можно немного увеличить время сброса, но не рекомендуется слишком сильно изменять его. 6. Некоторые старые устройства не поддерживают данную функцию предотвращения сбоя угла обзора, поддерживается только предотвращение сбоя угла обзора в FPS, ожидайте обновления устройства.</string>
+    <string name="privacy_agree">Согласен</string>
+    <string name="privacy_policy">Политика конфиденциальности</string>
+    <string name="privacy_policy_detail">STRING_TOO_LARGE</string>
+    <string name="privacy_protection">«Руководство по защите конфиденциальности Geek Gamer»</string>
+    <string name="privacy_reject">Не согласен</string>
+    <string name="privacy_review">Просмотреть соглашение</string>
+    <string name="privacy_tips">" &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Для лучшей защиты вашей конфиденциальности и безопасности личной информации мы разработали &lt;a href=http://fmns.zikway.com/policy/moyu/agreement.php>Пользовательское соглашение Zhi You Jing Ling&lt;/a> и &lt;a href=http://fmns.zikway.com/policy/moyu/privacypolicy.php>Политику конфиденциальности пользователей Zhi You Jing Ling&lt;/a> в соответствии с соответствующими национальными законами и стандартами. Пожалуйста, внимательно прочитайте их перед использованием. &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Zhi You Jing Ling интегрирует SDK Umeng+, которому необходимо собирать MAC-адрес вашего устройства и его уникальный идентификатор для предоставления услуг статистического анализа. Пожалуйста, ознакомьтесь с &lt;a href=https://www.umeng.com/page/policy>Политикой конфиденциальности Umeng&lt;/a> для получения дополнительной информации. &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;При использовании Zhi You Jing Ling нам также необходимо ваше разрешение на следующие разрешения: &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Хранение: для сохранения данных приложения. &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Вибрация: для оповещений. &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Сеть: для загрузки/выгрузки соответствующей конфигурационной информации. &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Местоположение: для поиска Bluetooth в приложении. &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Плавающее окно: для отображения конфигурации игры. &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Статус приложения: для получения установленных игр и их состояния. &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Без вашего согласия мы не будем получать, делиться или предоставлять вашу информацию третьим сторонам. Если вы согласны с вышеуказанной политикой конфиденциальности, пожалуйста, нажмите Согласен и начните пользоваться нашими продуктами и услугами. "</string>
+    <string name="privacy_tips1">Если вы не согласны с этой политикой конфиденциальности, к сожалению, мы не сможем предоставить вам услуги. Пожалуйста, подтвердите еще раз.</string>
+    <string name="privacy_title">Пользовательское соглашение и Политика конфиденциальности</string>
+    <string name="privacy_title1">Вы должны согласиться с этой политикой конфиденциальности, чтобы продолжить использование</string>
+    <string name="prompt_got">Понятно</string>
+    <string name="properties">Свойства</string>
+    <string name="q1">Не могу играть в игру, кнопки не работают?</string>
+    <string name="q2">Как настроить отдачу оружия?</string>
+    <string name="q3">Как вызвать/скрыть курсор мыши?</string>
+    <string name="q4">Клавиатура и мышь работают наоборот?</string>
+    <string name="q5">Не могу водить машину</string>
+    <string name="q6">Стреляю без прицела, вид автоматически смещается вниз</string>
+    <string name="q7">Официальные горячие клавиши Островов Мира</string>
+    <string name="q8">Во время вождения немного уходит вправо, как решить?</string>
+    <string name="quick_casting_skills">Быстрое применение навыков</string>
+    <string name="quick_click_mode">Режим быстрого клика</string>
+    <string name="quick_sight_rect_tips">Прицел</string>
+    <string name="quicksight_size_calibration"><u>Калибровка прицела</u></string>
+    <string name="radius">Радиус</string>
+    <string name="range_of_skills">Диапазон навыков</string>
+    <string name="reach_edge_lift">Оторвать край</string>
+    <string name="reactivation_notice">&lt;span style=color:red>Примечание: необходима повторная активация в случае перезагрузки телефона или отключения отладки по USB&lt;/span></string>
+    <string name="read_agree">Пожалуйста, ознакомьтесь и согласитесь с Пользовательским соглашением и Политикой конфиденциальности</string>
+    <string name="reboot_app_or_bluetooth">произошла неизвестная ошибка, перезагрузите приложение или Bluetooth, затем повторите попытку</string>
+    <string name="recommend_manage">Рекомендуемое управление</string>
+    <string name="record_log">Идет запись журнала</string>
+    <string name="recording_screen">запись экрана</string>
+    <string name="red_dot">коллиматорный/красная точка</string>
+    <string name="refuse">Отказать</string>
+    <string name="register">регистрация</string>
+    <string name="release_trigger">Отпустите триггер</string>
+    <string name="release_trigger_function_introduce">Отпускание триггера: В момент отпускания клавиши активируется макрос.</string>
+    <string name="reset_defalut_params">восстановить по умолчанию</string>
+    <string name="reset_mouse">Сброс мыши</string>
+    <string name="reset_time">Время сброса</string>
+    <string name="reset_wasd">Сбросить WASD</string>
+    <string name="restartGame">Пожалуйста, войдите в игру снова</string>
+    <string name="restart_app">Остановите приложение в Диспетчере приложений, затем откройте его заново</string>
+    <string name="restart_app_tips">Пожалуйста, перезапустите приложение и попробуйте снова</string>
+    <string name="restartup_tips">Настройка завершена, пожалуйста, принудительно выйдите и снова войдите в приложение</string>
+    <string name="retry">Повторить</string>
+    <string name="reverse_mode">Обратный режим</string>
+    <string name="reverse_mode_function_introduce">Обратная связь: После выбора направление навыка будет обратным направлению джойстика, например, для второго навыка Хана можно сделать, чтобы направление движения Хана совпадало с направлением движения связанного джойстика.</string>
+    <string name="right_down_sliding_screen_function_introduce">Проводка экрана вправо-вниз: имитация движения руки вправо-вниз по экрану.</string>
+    <string name="right_down_sliding_screen_mode">режим скольжения экрана вправо-вниз</string>
+    <string name="right_handle">Правый контроллер ></string>
+    <string name="right_handle_hint">Можно добавить кнопки R1/R2</string>
+    <string name="right_handle_title">Правый контроллер</string>
+    <string name="right_rocker">правый джойстик</string>
+    <string name="right_sliding_screen_function_introduce">Проводка экрана вправо: имитация движения руки вправо по экрану.</string>
+    <string name="right_sliding_screen_mode">режим скольжения экрана вправо</string>
+    <string name="right_up_sliding_screen_function_introduce">Проводка экрана вправо-вверх: имитация движения руки вправо-вверх по экрану.</string>
+    <string name="right_up_sliding_screen_mode">режим скольжения экрана вправо-вверх</string>
+    <string name="rockerpropertiessetting">настройка атрибутов джойстика</string>
+    <string name="rollerkey">клавиша колеса</string>
+    <string name="rollerproperties">свойства колеса</string>
+    <string name="rollerpropertiessetting">настройка атрибутов колеса</string>
+    <string name="routine_casting_skills">Обычные навыки литья</string>
+    <string name="running">включено</string>
+    <string name="samsung_about_phone_open_developer">&lt;span style=color:red>Нажмите на информацию о программном обеспечении, непрерывно нажимайте номер сборки 10 раз&lt;/span>, пока система не выдаст подсказку Вы находитесь в режиме разработчика</string>
+    <string name="save">Сохранить</string>
+    <string name="save_apply">Применить и сохранить</string>
+    <string name="save_failed">Не удалось сохранить</string>
+    <string name="save_success">Сохранено успешно</string>
+    <string name="sc_30_">30%</string>
+    <string name="sc_30_sensitivity">30% чувствительность</string>
+    <string name="sc_Identification_box">Выбор области идентификации</string>
+    <string name="sc_accessories_frame_selection">Выбор аксессуаров</string>
+    <string name="sc_adjust_size">Настройка размера</string>
+    <string name="sc_ai_backpack_off">Закрыть рюкзак</string>
+    <string name="sc_ai_backpack_on">Раскрыть рюкзак</string>
+    <string name="sc_ai_bcq">Компенсатор</string>
+    <string name="sc_ai_bjswb">Половинчатый ствольный наконечник</string>
+    <string name="sc_ai_czwb">Вертикальный ствольный наконечник</string>
+    <string name="sc_ai_db">Лезв</string>
+    <string name="sc_ai_gxue">Эрг</string>
+    <string name="sc_ai_jd">Колчан</string>
+    <string name="sc_ai_jguang">Лазер</string>
+    <string name="sc_ai_lie">Лежа</string>
+    <string name="sc_ai_lprobe">Левый смотрительный щит</string>
+    <string name="sc_ai_mzwb">Ствольный наконечник для большого пальца</string>
+    <string name="sc_ai_none">Без</string>
+    <string name="sc_ai_qguan">Ствол</string>
+    <string name="sc_ai_qt">Подствольник</string>
+    <string name="sc_ai_qxwb">Легкий ствольный наконечник</string>
+    <string name="sc_ai_reload">Перезарядить</string>
+    <string name="sc_ai_rprobe">Правый смотрительный щит</string>
+    <string name="sc_ai_scope">Прицел</string>
+    <string name="sc_ai_scope_off">Выключить прицел</string>
+    <string name="sc_ai_scope_on">Включить прицел</string>
+    <string name="sc_ai_squat">Присед</string>
+    <string name="sc_ai_ssq">Сжат.</string>
+    <string name="sc_ai_stand">Стойка</string>
+    <string name="sc_ai_touch_box">Область нажатия</string>
+    <string name="sc_ai_touch_title">Объяснение области нажатия: по умолчанию правая половина экрана. При нажатии на экран в этой области при нажатии на кнопку на рукоятке происходит эффект нажатия. Пожалуйста, настройте эту область в соответствии с вашими привычками.</string>
+    <string name="sc_ai_tsb">Штативная пластина</string>
+    <string name="sc_ai_xyang">Подавитель вспышки</string>
+    <string name="sc_ai_xying">Подавитель звука</string>
+    <string name="sc_ai_yz">Утка</string>
+    <string name="sc_ai_zdd">Лента</string>
+    <string name="sc_ai_zjqwb">Прямоугольный ствольный наконечник (впереди)</string>
+    <string name="sc_ai_zsqt">Тактический ствольный наконечник</string>
+    <string name="sc_ai_ztui">Тормоз</string>
+    <string name="sc_ai_zx">Тяж</string>
+    <string name="sc_apply">Применить</string>
+    <string name="sc_backpack_selection">Выбор рюкзака</string>
+    <string name="sc_cancel">Отмена</string>
+    <string name="sc_continuous_click">Непрерывное нажатие</string>
+    <string name="sc_example">Пример</string>
+    <string name="sc_fire_sensitivity">Чувствительность выстрела</string>
+    <string name="sc_fire_sensitivity_tip">"Рекомендуется использовать чувствительность «Общий - Средний».
+Вы можете изменить это в разделе «Другие настройки» приложения"</string>
+    <string name="sc_gun_identification">Распознавание оружия</string>
+    <string name="sc_gun_parameters">Параметры оружия</string>
+    <string name="sc_m_">Средний</string>
+    <string name="sc_m_sensitivity">Общий - Средний</string>
+    <string name="sc_magnification_frame_selection">Выбор прицела</string>
+    <string name="sc_matters_needing_attention">Важно о зоне выбора</string>
+    <string name="sc_medium">Средний</string>
+    <string name="sc_mirror_recognition">Распознавание прицела</string>
+    <string name="sc_pad">Планшет</string>
+    <string name="sc_parameter_selection">Выбор параметров</string>
+    <string name="sc_phone">Телефон</string>
+    <string name="sc_position_adjustment">Настройка положения</string>
+    <string name="sc_probe_mirror_recognition">Распознавание прицела при использовании зонда</string>
+    <string name="sc_recognition_speed">Скорость распознавания</string>
+    <string name="sc_reset">Сброс</string>
+    <string name="sc_reset_gun_parameter">Сбросить параметры удержания для данного оружия?</string>
+    <string name="sc_reset_gun_parameter_tip">После сброса все параметры удержания для данного оружия будут сброшены до значений по умолчанию. Это не повлияет на другие параметры оружия.</string>
+    <string name="sc_reset_identification_box">Сбросить область распознавания</string>
+    <string name="sc_reset_identification_box_tip">Сбросить текущее выделение области и восстановить значения по умолчанию.</string>
+    <string name="sc_sure">ОК</string>
+    <string name="sc_terminal_type">Тип терминала</string>
+    <string name="sc_terminal_type_tip">"Разные типы терминалов имеют разные значения для удержания оружия.
+Вы можете изменить это в разделе «Другие настройки» приложения"</string>
+    <string name="sc_tip_dialog_content">"1. Переместите области идентификации на соответствующие иконки игр, не перекрывая их.
+2. Установите размер и прозрачность иконок игр на 100% и убедитесь, что они не перекрываются другими иконками."</string>
+    <string name="sc_touch_down_area">Пользовательская область нажатия</string>
+    <string name="sc_vibration">Вибрация</string>
+    <string name="scan_device_update">Сканирование обновления устройства</string>
+    <string name="scan_success">Сканирование устройств успешно, пожалуйста, подождите</string>
+    <string name="screen_projection_size_title">Настройка разрешения проекции</string>
+    <string name="screen_set">Экранные настройки</string>
+    <string name="screen_set_flip">Настроить переворот экрана</string>
+    <string name="screen_set_flip_prompt">При использовании клавиатурно-мышевого адаптера на некоторых устройствах ориентация экрана может быть неправильной, можно выбрать режим переворота экрана</string>
+    <string name="screen_size_manual_input">Ручной ввод</string>
+    <string name="screenresolution">разрешение экрана</string>
+    <string name="sdouble">2x объектив</string>
+    <string name="second_ai_notice">" 2. После включения интеллектуальной стрельбы система автоматически распознает автоматические винтовки и пистолеты-пулеметы в игре, при первом успешном распознавании автоматически отрегулирует силу стрельбы. После изменения аксессуаров пользователь должен выбрать аксессуары и нажать Применить, чтобы изменить силу стрельбы. "</string>
+    <string name="select_config">Выбрать конфигурацию</string>
+    <string name="select_config_title">Выбрать конфигурацию</string>
+    <string name="select_handle">Выберите контроллер</string>
+    <string name="select_mode">Выбрать режим</string>
+    <string name="sensitivity">Чувствительность</string>
+    <string name="set_android_mt_mode">Установить режим Android Native</string>
+    <string name="setting">Настройки</string>
+    <string name="setting_up_screen">настройки проецирования экрана</string>
+    <string name="show_config">Показать конфигурацию</string>
+    <string name="shubiaoshijiao">угол обзора мыши</string>
+    <string name="sight">прицел</string>
+    <string name="sight1">прицел 1</string>
+    <string name="sight2">прицел 2</string>
+    <string name="sight_off">прицел выключен</string>
+    <string name="sight_sensitivity">Чувствительность обзора</string>
+    <string name="sight_turn_on">включить прицел</string>
+    <string name="sights_off">Прицел выкл.</string>
+    <string name="simple_edit_common_support_tips">Пожалуйста, установите в Общих параметрах</string>
+    <string name="simple_edit_no_support_tips">Текущий режим не поддерживает редактирование этой кнопки</string>
+    <string name="simple_key_edit_common">Обычная кнопка</string>
+    <string name="simple_key_edit_common_tips">Эквивалентно нажатию пальцем на экран, используется для большинства кнопок, которые требуют нажатия, поддерживает эффект длительного нажатия</string>
+    <string name="simple_key_edit_direction_tips">Применяется в играх, подобных DNF. Нажмите кнопку одновременно с направляющей кнопкой, чтобы быстро активировать определенные навыки</string>
+    <string name="simple_key_edit_eye_visual">Обзор поля зрения</string>
+    <string name="simple_key_edit_eye_visual_tips">Подходит для просмотра поля зрения в играх-battle royale, при нажатии кнопки и одновременном перемещении мыши можно осмотреть окрестности</string>
+    <string name="simple_key_edit_mouse_pointer">Переключение курсора</string>
+    <string name="simple_key_edit_mouse_pointer_tips">После нажатия кнопки можно вызвать курсор мыши, повторное нажатие скроет курсор, курсор можно использовать для нажатия на экран</string>
+    <string name="simple_key_edit_on_off_car">Кнопка входа/выхода из машины</string>
+    <string name="simple_key_edit_on_off_car_tips">Подходит для кнопок входа/выхода из машины в играх-battle royale, быстро возвращает эффект мыши и руля</string>
+    <string name="simple_key_edit_page_click">Переключение интерфейса</string>
+    <string name="simple_key_edit_page_click_tips">Установите две одинаковые кнопки, одну как Открыть интерфейс, другую как Закрыть интерфейс, и разместите их в местах открытия и закрытия страницы, чтобы использовать для переключения страниц, например, просмотра карты, просмотра статистики.</string>
+    <string name="simple_key_edit_single_click">Одиночный клик</string>
+    <string name="simple_key_edit_single_click_tips">"Скорость отклика при нажатии на экран выше, чем у обычной кнопки, но длительное нажатие не поддерживается;
+подходит для кнопок, которые не требуют длительного нажатия и легко влияют на угол обзора, например, подбор предметов в играх-battle royale"</string>
+    <string name="simple_key_edit_smart_click">Непрерывный клик</string>
+    <string name="simple_key_edit_smart_click_tips">Эквивалентно быстрому нажатию пальцем на экран</string>
+    <string name="simple_key_edit_smart_visual_angle">Предотвращение блокировки обзора</string>
+    <string name="simple_key_edit_smart_visual_angle_tips">Применяется для восстановления блокировки обзора в большинстве случаев в играх-battle royale, например, при смене транспорта, прыжках с парашютом, отмене бросания гранат, также может использоваться как кнопка быстрого восстановления</string>
+    <string name="simple_key_edit_stop_ai_weapon">Кнопка паузы стрельбы</string>
+    <string name="simple_key_edit_stop_ai_weapon_tips">Подходит для использования при паузе стрельбы в играх-battle royale</string>
+    <string name="single_side_handle">Однобокий геймпад</string>
+    <string name="sixfold">6x объектив</string>
+    <string name="slidingscreen">скольжение по экрану</string>
+    <string name="slidingscreenmode">режим скольжения по экрану</string>
+    <string name="smart_click_speed">Скорость непрерывного клика</string>
+    <string name="space">Пробел</string>
+    <string name="spaces_are_not_allowed_for_naming">Наименования не должны содержать пробелы</string>
+    <string name="speed_1">Медленно</string>
+    <string name="speed_2">Обычно</string>
+    <string name="speed_3">Рекомендуется</string>
+    <string name="speed_4">Быстро</string>
+    <string name="speed_5">Очень быстро</string>
+    <string name="start_developer_activity">Открыть страницу параметров для разработчиков</string>
+    <string name="start_developer_activity_title">Шаг 1: Если на странице параметров для разработчиков есть следующие параметры, установите все флажки.</string>
+    <string name="start_wireless_activate">Активировать</string>
+    <string name="step">Шаг</string>
+    <string name="str_device_connect">Текущее подключенное устройство:</string>
+    <string name="straight_click_switch">Выключатель автоматического курка</string>
+    <string name="straight_click_switch_tips">Эта функция используется для включения/выключения автоматического курка при стрельбе из оружия M16A4/Mini14/QBU/SKS/SLR/Mk14/Mk47 и т.д.</string>
+    <string name="suitable_huawei_phone_headset">Совместимость с наушниками при проекции на телефоны Huawei, после переключения вставьте/извлеките наушники!</string>
+    <string name="sure">Подтвердить</string>
+    <string name="switch_android_title">"Текущее устройство находится в режиме iOS,
+требуется переключение в режим Android!"</string>
+    <string name="switch_mode">Переключить режим</string>
+    <string name="switch_mouse">Переключение мыши</string>
+    <string name="switch_mouse_title">Переключение режима мыши!</string>
+    <string name="system_mouse">Системная мышь</string>
+    <string name="systemmouse">системная мышь</string>
+    <string name="test">Тест кнопок</string>
+    <string name="theactiontime">Продолжительность текущего действия</string>
+    <string name="threefold">3x объектив</string>
+    <string name="time">Время</string>
+    <string name="timeout">Время ожидания подключения истекло</string>
+    <string name="times_mirror_rect">Область регулировки прицела</string>
+    <string name="to_open">Перейти к открытию</string>
+    <string name="to_up">Закрепить</string>
+    <string name="toast_1">Нет необходимости обновлять, так как установлена та же версия</string>
+    <string name="toast_2">Bluetooth отключен, пожалуйста, переподключитесь к Bluetooth.</string>
+    <string name="today_show">Не показывать сегодня</string>
+    <string name="trail_tip">" Примечание: Текущая версия - пробная, пользователи могут обновиться для опыта использования новейших функций, функциональность может быть нестабильной, ждем официальной версии~ После обновления до пробной версии нажмите Посмотреть предыдущие версии, чтобы вернуться к предыдущей версии "</string>
+    <string name="trial_version">Пробная версия</string>
+    <string name="turn_off">Выключено</string>
+    <string name="turn_on">Включено</string>
+    <string name="tv_cancel_skill_desc">"Разместите настройку кнопки в правом верхнем углу экрана, чтобы использовать ее для отмены навыка. 
+Примечание: для отмены заклинания сначала нажмите кнопку отмены, а затем отпустите кнопку навыка."</string>
+    <string name="tv_screen_size_setting_prompt">Для адаптации проекции к разным разрешениям, если клавиши неверны после проекции, можно выбрать или вручную ввести разрешение монитора</string>
+    <string name="tv_vison_sensitivity_tip2">Нажатие на кнопку переключения связанного джойстика позволяет изменять чувствительность джойстика, обычно используется для мелкой прицельной стрельбы</string>
+    <string name="two_point_handle">Двухточечный геймпад</string>
+    <string name="unknown">неизвестно</string>
+    <string name="unopened">Не включено</string>
+    <string name="unpair_bluetooth">Пожалуйста, отмените сопряжение Bluetooth</string>
+    <string name="unsupport_ota_update">Обновление прошивки не поддерживается</string>
+    <string name="up_down_sliding_screen_mode">Режим вертикального скольжения экрана</string>
+    <string name="up_sliding_screen_function_introduce">Проводка экрана вверх: имитация движения руки вверх по экрану.</string>
+    <string name="up_sliding_screen_mode">режим скольжения экрана вверх</string>
+    <string name="update_version">Обновленная версия</string>
+    <string name="update_waring">Во время обновления не выходите из приложения и не отключайте устройство</string>
+    <string name="updating">Обновление...</string>
+    <string name="upgrade">Обновить</string>
+    <string name="upgrade_file">обновление файла</string>
+    <string name="upgrade_success">Обновление успешно</string>
+    <string name="upgrade_title">Обновление</string>
+    <string name="usage_request_tips">Интеллектуальный помощник требует разрешения на чтение использования приложений, хотите ли вы активировать его сейчас?</string>
+    <string name="usb_connected">USB подключен</string>
+    <string name="usb_debug_mode">Режим USB-отладки</string>
+    <string name="usb_debugging_is_open">Отладка USB включена</string>
+    <string name="usb_device">Устройство USB</string>
+    <string name="usb_disconnect">USB отключен</string>
+    <string name="usb_line_mode">Режим USB-кабель</string>
+    <string name="usb_security_mode">USB-отладка (безопасный режим)</string>
+    <string name="usb_simulation_click">Симуляция клика по USB</string>
+    <string name="used_to_control_skill_direction">Используется для управления направлением навыка</string>
+    <string name="user_agreement">Пользовательское соглашение</string>
+    <string name="user_confirm_tips">Пожалуйста, подтвердите самостоятельно</string>
+    <string name="user_info">Личная информация</string>
+    <string name="user_register">Регистрация нового пользователя</string>
+    <string name="using">Использовать</string>
+    <string name="using_the_wizard">Использование мастера</string>
+    <string name="verification_file">проверка файла</string>
+    <string name="version_code">Номер версии</string>
+    <string name="version_info">[Информация о версии]</string>
+    <string name="versionupdate">Обновление версии</string>
+    <string name="view_historyVersion">Просмотреть предыдущие версии</string>
+    <string name="virtual_mouse">Виртуальная мышь</string>
+    <string name="vivo_about_phone_open_developer">&lt;span style=color:red>Непрерывно нажимайте номер версии программного обеспечения 10 раз&lt;/span>, пока система не выдаст подсказку Вы находитесь в режиме разработчика</string>
+    <string name="vivo_handle_answer_eight">"(1) Откройте страницу тестирования кнопок, нажмите на кнопки, чтобы проверить, есть ли белые точки
+ (2) Из-за различий в разрешении телефона макросы могут иметь ошибки в позиционировании, поэтому требуется точная настройка:
+Зайдите в учебный лагерь игры - нажмите на всплывающее окно - 【Редактировать конфигурацию】 - нажмите на кнопку, чтобы перейти на страницу 【Редактирование кнопки】 - 【Макроопределение】 - 【Редактировать макрос】 - 【Переместить значок】 - сохранить"</string>
+    <string name="vivo_handle_answer_eleven">(1) Сначала откройте одно Bluetooth-подключение геймпада, подключитесь к Bluetooth через приложение Smart Game Companion и войдите в игру, приложение конфигурируется (2) Откройте второе Bluetooth-подключение геймпада, подключитесь к Bluetooth через приложение Smart Game Companion, приложение Smart Game Companion распознает второе Bluetooth-подключение геймпада, войдите в игру и применéт конфигурацию (3) Теперь можно одновременно использовать два геймпада</string>
+    <string name="vivo_handle_answer_five">"(1) Подключите Bluetooth, добавьте игру и войдите в игру
+ (2) Нажмите 【Плавающее окно】 - 【Настроить конфигурацию】, вы перейдете на страницу редактирования конфигурации
+ (3) Добавьте кнопку: длительно нажмите на экран, появится красный вопрос, нажмите кнопку на контроллере, появится соответствующий значок кнопки
+ (4) Нажмите на добавленный значок, перейдите на страницу 【Редактирование свойств кнопки】
+ (5) Установите свойство кнопки на 【Режим контроля отдачи】, выберите кнопку стрельбы, отрегулируйте величину контроля отдачи, режим множественных нажатий можно настроить по необходимости.
+ (6) Советуем использовать официальную конфигурацию и перетаскивать значки в нужные места"</string>
+    <string name="vivo_handle_answer_four">"(1) В нормальном активированном состоянии, при подключении к порту активации и телефону, телефон будет заряжаться, и появится окно USB-отладки.
+ (2) Аккумулятор геймпада должен быть достаточно заряжен.
+ (3) Используйте оригинальный кабель данных телефона.
+ (4) Слегка встряхните порт активации геймпада, чтобы предотвратить плохой контакт из-за ослабления порта.
+ (5) Проверьте, не отключены ли необходимые для активации параметры.
+ (6) Если все вышеперечисленные условия выполнены, но реакции по-прежнему нет, обратитесь в службу поддержки."</string>
+    <string name="vivo_handle_answer_nine">Когда контроллер находится в режиме контроля отдачи, не рекомендуется использовать контроллер для выбрасывания гранат, пользователь может выполнять это действие непосредственно руками</string>
+    <string name="vivo_handle_answer_one">"(1) Добавьте [Smart Game Dasher] в белый список.
+ (2) Откройте i-Менеджер - Управление разрешениями - Приложения - Предоставьте все разрешения для [Smart Game Dasher].
+ (3) Настройки - Батарея - Высокоэнергопотребляющие фоновые приложения - Разрешить [Smart Game Dasher] работать в фоновом режиме.
+ (4) Откройте настройки, найдите Игровую коробку - Выключите режим киберспорта.
+ (5) Или переместите игру из Игровой коробки: откройте приложение Игровая коробка, нажмите на Добавить, снимите галочку с этой игры."</string>
+    <string name="vivo_handle_answer_seven">"(1) Величина контроля отдачи вверх-вниз в основном контролируется 【Параметрами контроля отдачи】 в конфигурации игры и настройками чувствительности прицела при стрельбе в игре
+ (2) В настоящее время контроллер поддерживает установку только одного параметра контроля отдачи, поэтому для адаптации к различным видам оружия и кратности оптического прицела необходимо регулировать чувствительность прицела при стрельбе в настройках игры
+ (3) Если при стрельбе ствол оружия смещается вверх, увеличьте соответствующую чувствительность прицела при стрельбе, если смещается вниз - уменьшите
+ (4) Если при контроле отдачи ствол оружия качается влево-вправо, необходимо включить гироскоп в игре, чтобы решить эту проблему"</string>
+    <string name="vivo_handle_answer_six">"(1) Отредактируйте конфигурацию, нажмите на кнопку стрельбы, проверьте, выбрана ли кнопка стрельбы в свойствах кнопки, правильно ли настроены параметры контроля отдачи
+ (2) Перетащите значок кнопки A и совместите его со значком кнопки стрельбы в игре
+ (3) Коротко нажмите кнопку включения на контроллере в течение 1 секунды, чтобы переключиться в режим контроля отдачи (индикатор Bluetooth будет гореть постоянно)
+ (4) На Android: прикоснитесь пальцем к правой половине экрана телефона, стреляйте и проверьте эффект контроля отдачи
+ (5) Опускайте палец с экрана в режиме вида от первого лица, это указывает на нормальную работу режима контроля отдачи"</string>
+    <string name="vivo_handle_answer_ten">Режим двойного управления позволяет одновременно использовать кнопки контроллера и сенсорный экран телефона, они могут сосуществовать и не будут мешать друг другу</string>
+    <string name="vivo_handle_answer_three">"(1) Отключите сопряжение Bluetooth.
+ (2) Перезагрузите геймпад.
+ (3) Повторно включите Bluetooth на телефоне и подключите геймпад."</string>
+    <string name="vivo_handle_answer_twelve">" (1) Убедитесь, что на вашем телефоне отключена функция плавающего шара, если она включена, сначала отключите ее в настройках, затем вставьте USB-кабель и снова попытайтесь активировать (2) Если первый шаг не решает проблему, это может быть вызвано блокировкой приложения Smart Game Companion, сначала закройте приложение Smart Game Companion, затем вставьте USB-кабель и снова попытайтесь активировать. "</string>
+    <string name="vivo_handle_answer_two">Проверьте, не включена ли в Параметрах разработчика опция [Эмуляция касаний USB] или опция в Безопасности, при необходимости включите их.</string>
+    <string name="vivo_handle_question_eight">Функция одним нажатием для цепочки атак/покупки в Kings of Glory не работает?</string>
+    <string name="vivo_handle_question_eleven">Как одновременно использовать два геймпада?</string>
+    <string name="vivo_handle_question_five">Как настроить конфигурацию?</string>
+    <string name="vivo_handle_question_four">Я не могу активировать устройство, следуя шагам активации, как решить эту проблему?</string>
+    <string name="vivo_handle_question_nine">Когда я бросаю гранату, камера смотрит вниз, как это исправить?</string>
+    <string name="vivo_handle_question_one">Когда я захожу в игру, окно плавающего виджета Умный игровой помощник исчезает, как это решить?</string>
+    <string name="vivo_handle_question_seven">Контроль отдачи оружия нестабилен, как это решить?</string>
+    <string name="vivo_handle_question_six">Я не могу контролировать отдачу оружия, как это исправить?</string>
+    <string name="vivo_handle_question_ten">Что такое двойной режим управления?</string>
+    <string name="vivo_handle_question_three">Как решить проблему с подключением Bluetooth?</string>
+    <string name="vivo_handle_question_twelve">Выдается сообщение Из-за того, что какое-то приложение блокирует окно запроса разрешений..., как это решить?</string>
+    <string name="vivo_handle_question_two">Когда я захожу в игру, она зависает, и я не могу нажимать на экран?</string>
+    <string name="wait_moment">вы нажали слишком быстро, подождите немного</string>
+    <string name="watch_logcat">Посмотреть журнал версий>></string>
+    <string name="watch_map">Посмотреть карту</string>
+    <string name="wave_keylink_pointer">Связать волновую клавишу с указателем</string>
+    <string name="weapon_size_calibration"><u>Калибровка оружия</u></string>
+    <string name="whether_to_repeat_the_prompt_or_not">Повторить ли запрос</string>
+    <string name="wifi_active">Активация сети</string>
+    <string name="wifi_connect_adb">Беспроводная отладка</string>
+    <string name="wire_activate_passwd">Код сопряжения:</string>
+    <string name="wire_active">Проводная активация</string>
+    <string name="wire_pair_port">Номер порта:</string>
+    <string name="wired_office">Кабельное управление</string>
+    <string name="wireless_active">Беспроводная активация</string>
+    <string name="wireless_active_success">" Активация успешна:&lt;br/> 1、Пожалуйста, проверьте&lt;span style=color:green>【Wireless Debug】-【IP-адрес и порт】&lt;/span>, чтобы убедиться, что 5-значный номер порт после : совпадает с отображаемым в поле ввода, в противном случае введите его вручную&lt;br/> 2、Обратите внимание: номер порта, который вы видите здесь, является номером порта на странице【Wireless Debug】, а не номером порта при сопряжении "</string>
+    <string name="wireless_active_tips">"Шаги операции:
+ 1. Перейти в【Беспроводная отладка】
+ 2. Нажать【Подключить устройство с помощью кода сопряжения】
+ 3. Ввести 6-значный код WLAN для сопряжения"</string>
+    <string name="wireless_active_tips1">" Шаги действия:&lt;br/> 1、Перейдите в【Wireless Debug】&lt;br/> 2、Нажмите на【Сопарить устройство с помощью кода сопряжения】&lt;br/> 3、Введите в поле ввода шестизначный код сопряжения WLAN&lt;br/> &lt;span style=color:green>4、Если номер порта не получен, введите вручную 5-значный номер порта после ：&lt;/span> "</string>
+    <string name="wireless_office">Беспроводное управление</string>
+    <string name="write_pemission_denied">Пожалуйста, предоставьте разрешение на чтение и запись в приложении</string>
+    <string name="xiaomi_handle_answer_eight">"(1) Степень подавления отдачи по вертикали в основном контролируется параметром [Подавление отдачи] в конфигурации игры и чувствительностью камеры при стрельбе в игровых настройках
+ (2) В настоящее время геймпад поддерживает установку только одного параметра подавления отдачи, поэтому для адаптации к различным видам оружия и кратности увеличения необходимо регулировать чувствительность камеры при стрельбе в игровых настройках
+ (3) Если ствол при стрельбе уходит вверх, увеличьте соответствующую чувствительность камеры при стрельбе, а если ствол уходит вниз, уменьшите чувствительность камеры при стрельбе
+ (4) Если при подавлении отдачи оружие трясется влево-вправо, необходимо включить гироскоп игры, чтобы решить эту проблему"</string>
+    <string name="xiaomi_handle_answer_eleven">При нахождении геймпада в режиме управления стрельбой, не рекомендуется использовать геймпад для действий по сбросу гранат, вместо этого пользователь может выполнять эти действия напрямую с помощью рук</string>
+    <string name="xiaomi_handle_answer_five">"(1) В нормальном активированном состоянии, подключите порт активации к телефону, телефон будет находиться в состоянии зарядки, и на телефоне появится окно отладки по USB
+ (2) Сохраняйте достаточный уровень заряда геймпада
+ (3) Используйте оригинальный кабель данных телефона
+ (4) При активации немного встряхните порт активации, чтобы предотвратить ослабление контакта
+ (5) Проверьте, не отключены ли необходимые для активации параметры
+ (6) Если все вышеперечисленные условия выполнены, но реакции по-прежнему нет, обратитесь в службу поддержки"</string>
+    <string name="xiaomi_handle_answer_four">"(1) Отмените сопряжение Bluetooth
+ (2) Перезапустите геймпад
+ (3) Снова включите Bluetooth на телефоне и подключитесь"</string>
+    <string name="xiaomi_handle_answer_fourteen">" (1) Убедитесь, что на телефоне не включена функция Плавающий шар, если она включена, сначала отключите ее в настройках, затем снова вставьте USB-кабель и попробуйте активировать
+ (2) Если первый шаг не решил проблему, возможно, виной тому приложение Умный Игровой Ассистент, закройте его, снова вставьте USB-кабель и попробуйте активировать. "</string>
+    <string name="xiaomi_handle_answer_nine">"(1) Откройте страницу тестирования кнопок, нажмите на кнопку и проверьте, появился ли белый пункт
+ (2) Из-за разницы в разрешении телефонов, макродействия могут иметь смещение, поэтому требуется точная настройка:
+войдите в Игровой Тренировочный Лагерь — нажмите на всплывающее окно — выберите [Редактировать Конфигурацию] — нажмите на кнопку, чтобы войти на [Страницу Редактирования Кнопок] — [Макроопределение] — [Редактировать Макрос] — [Переместить Расположение Значка] — подтвердите и сохраните"</string>
+    <string name="xiaomi_handle_answer_one">"(1) Войдите в учетную запись Xiaomi
+ (2) Откройте параметры разработчика - USB отладка (безопасные настройки)"</string>
+    <string name="xiaomi_handle_answer_seven">"(1) Отредактируйте конфигурацию, нажмите на кнопку стрельбы, проверьте, выбрана ли кнопка стрельбы и правильно ли настроены параметры подавления отдачи
+ (2) Перетащите значок кнопки A на значок кнопки стрельбы в игре
+ (3) Коротко нажмите на кнопку питания геймпада в течение 1 секунды, чтобы переключиться в режим подавления отдачи (индикатор Bluetooth будет гореть постоянно)
+ (4) На Android: прикоснитесь пальцем к правой половине экрана телефона, чтобы стрелять, и проверьте эффект подавления отдачи
+ (5) Перейдите в режим от первого лица и опустите экран вниз, если текущий режим подавления отдачи работает нормально
+ (6) Если при стрельбе ввод с сенсорного экрана прерывается, значит, действие кнопки и действие сенсорного экрана конфликтуют, проверьте, вошли ли вы в [учетную запись Xiaomi] и включена ли [USB (безопасные настройки)]
+ (7) Если шестой шаг все еще не помог, пожалуйста, сообщите модель телефона в службу поддержки"</string>
+    <string name="xiaomi_handle_answer_six">"(1) Подключите Bluetooth, добавьте игру и зайдите в игру
+ (2) Нажмите [Плавающее окно] - [Настроить конфигурацию], чтобы перейти к странице редактирования конфигурации
+ (3) Добавить кнопки: длительно нажмите на экран, появится красный вопросительный знак, нажмите кнопку геймпада, и появится соответствующий значок кнопки
+ (4) Нажмите на добавленный значок, чтобы перейти на страницу [Редактирование свойств кнопки]
+ (5) Установите свойство кнопки на [Режим подавления отдачи], выберите кнопку стрельбы, отрегулируйте степень подавления отдачи, мульти-нажатие можно отрегулировать в соответствии с потребностями.
+ (6) Рекомендуется использовать официальную конфигурацию и перемещать значки"</string>
+    <string name="xiaomi_handle_answer_ten">"(1) Добавьте приложение [Умный Игровой Ассистент] в белый список
+ (2) Проверьте, включено ли разрешение на всплывающее окно для [Умного Игрового Ассистента]
+ (3) Если окно открыто, но возникает сбой, попробуйте закрыть и снова открыть разрешение на всплывающее окно, перезапустите приложение, если это не помогает, перезагрузите телефон (в основном для телефонов OPPO)
+ (4) Установите безлимитный режим энергосбережения"</string>
+    <string name="xiaomi_handle_answer_thirteen">"(1) Сначала включите один геймпад Bluetooth, подключите его через приложение Умный Игровой Ассистент и войдите в игру, настройте приложение
+ (2) Включите второй геймпад Bluetooth, подключите его через приложение Умный Игровой Ассистент, Умный Игровой Ассистент распознает подключение второго геймпада, войдите в игру и настройте его
+ (3) Теперь вы можете использовать оба геймпада одновременно"</string>
+    <string name="xiaomi_handle_answer_three">"(1) В официальной конфигурации в настоящее время поддерживаются игры: Peace Elite, King of Glory
+ (2) Переустановите приложение и посмотрите, восстановится ли
+ (3) Переключите игровой клон Xiaomi: Настройки телефона - Специальные функции - Клон телефона - Другие настройки - Переключить клон"</string>
+    <string name="xiaomi_handle_answer_twelve">Двойной режим управления означает, что кнопки геймпада и сенсорный экран могут одновременно воздействовать на экран телефона, они могут сосуществовать и не будут конфликтовать друг с другом</string>
+    <string name="xiaomi_handle_answer_two">"(1) Установите параметры батареи: нажмите на рабочий стол [Smart Game Booster] - Сведения о приложении - Режим энергосбережения - Без ограничений
+ (2) Добавьте [Smart Game Booster] в белый список"</string>
+    <string name="xiaomi_handle_question_eight">Как решить проблему с нестабильным прижатием ствола?</string>
+    <string name="xiaomi_handle_question_eleven">Камера направляется вниз при выбрасывании гранаты, как решить проблему?</string>
+    <string name="xiaomi_handle_question_five">Не удаётся активировать устройство, следуя инструкциям, как решить проблему?</string>
+    <string name="xiaomi_handle_question_four">Как решить проблему с подключением Bluetooth?</string>
+    <string name="xiaomi_handle_question_fourteen">Выдаётся сообщение Из-за блокировки другим приложением окно запроса разрешения не отображается..., как решить проблему?</string>
+    <string name="xiaomi_handle_question_nine">Конфигурация для одного касания связывания/покупки в Короле славы не работает, что делать?</string>
+    <string name="xiaomi_handle_question_one">Не работают кнопки для игры, как решить проблему?</string>
+    <string name="xiaomi_handle_question_seven">Как решить проблему с невозможностью прижимать ствол?</string>
+    <string name="xiaomi_handle_question_six">Как настроить конфигурацию?</string>
+    <string name="xiaomi_handle_question_ten">Плавающее окно и конфигурация исчезли, что делать?</string>
+    <string name="xiaomi_handle_question_thirteen">Как использовать одновременно два геймпада?</string>
+    <string name="xiaomi_handle_question_three">Нет официальной конфигурации игры, как решить проблему?</string>
+    <string name="xiaomi_handle_question_twelve">Что означает режим двойного управления?</string>
+    <string name="xiaomi_handle_question_two">Игра теряет активность во время игрового процесса, как решить проблему?</string>
+    <string name="xinshouzhiyin">Руководство для новичков</string>
+    <string name="yaqiang">Параметры отдачи</string>
+    <string name="yaqiang_ak">AK</string>
+    <string name="yaqiang_down">Лежа</string>
+    <string name="yaqiang_f1_hint">Оружие клавиша+F1</string>
+    <string name="yaqiang_f2_hint">Оружие клавиша+F2</string>
+    <string name="yaqiang_f3_hint">Оружие клавиша+F3</string>
+    <string name="yaqiang_function_introduce">Параметры отдачи: диапазон отдачи составляет от 0 до 100, чем выше значение отдачи, тем сильнее эффект отдачи.</string>
+    <string name="yaqiang_middle">Приседание</string>
+    <string name="yaqiang_new_introduction">Введение в функцию распознавания стоя-присед-лёжа и отдачи оружия:</string>
+    <string name="yaqiang_new_introduction_step_one">"1. Настройка кнопок стойки, приседа и лёжа: три стойки по умолчанию - 'стоя пробел', 'присед C', 'лёжа Z', пользователь также может настроить по своему усмотрению, нажав 'Удалить', появится знак вопроса, нажав клавишу на клавиатуре, можно добавить заново;"</string>
+    <string name="yaqiang_new_introduction_step_three">3. После активации функции отдачи с помощью 1/2+F1/F2/F3, нажав на кнопку стойки, приседа или лёжа, можно достичь различных эффектов отдачи путём распознавания различных параметров отдачи в разных стойках</string>
+    <string name="yaqiang_new_introduction_step_two">2. Стойка, присед и лёжа соответствуют разным параметрам отдачи, пользователь может настраивать эти 9 параметров отдачи в соответствии с фактическими потребностями;</string>
+    <string name="yaqiang_new_introduction_title">Функция отдачи оружия может автоматически распознавать стойки стоя, присед, лёжа и применять соответствующие параметры отдачи</string>
+    <string name="yaqiang_params_title">Настройки отдачи оружия</string>
+    <string name="yaqiang_rifle">Винтовка</string>
+    <string name="yaqiang_submachine_gun">Пистолет-пулемёт</string>
+    <string name="yaqiang_up">Стоя</string>
+    <string name="yaqiangfudu">степень ограничения отдачи</string>
+    <string name="yaqiangmodel">режим ограничения отдачи</string>
+    <string name="zhuwuqi">основной ключ оружия</string>
+    <string name="zhuwuqi_function_introduce">Клавиша основного оружия: переместите эту клавишу в область клавиши основного оружия 1, в этом случае значок этой клавиши станет красным, нажатие 1 + (F1 - пистолет-пулемет, F2 - винтовка, F3 - АК) вызывает эффект управления отдачей, величина управления отдачей меняется в соответствии с настроенными вами значениями.</string>
+</resources>

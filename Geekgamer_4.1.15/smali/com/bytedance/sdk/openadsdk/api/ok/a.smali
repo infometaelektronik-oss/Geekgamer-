@@ -1,0 +1,954 @@
+.class public Lcom/bytedance/sdk/openadsdk/api/ok/a;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lcom/bykv/vk/openvk/api/proto/Bridge;
+
+
+# instance fields
+.field private ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+
+# direct methods
+.method public constructor <init>(Lcom/ss/android/download/api/download/DownloadEventConfig;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lcom/ss/android/download/api/download/DownloadEventConfig;->getClickButtonTag()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+.end method
+
+.method public bl()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lcom/ss/android/download/api/download/DownloadEventConfig;->getClickItemTag()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+.end method
+
+.method public call(ILcom/bykv/vk/openvk/api/proto/ValueSet;Ljava/lang/Class;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(I",
+            "Lcom/bykv/vk/openvk/api/proto/ValueSet;",
+            "Ljava/lang/Class<",
+            "TT;>;)TT;"
+        }
+    .end annotation
+
+    .line 1
+    const p3, 0x3691b
+
+    .line 2
+    .line 3
+    .line 4
+    if-eq p1, p3, :cond_1
+
+    .line 5
+    .line 6
+    const p3, 0x3691d
+
+    .line 7
+    .line 8
+    .line 9
+    if-eq p1, p3, :cond_0
+
+    .line 10
+    .line 11
+    goto :goto_0
+
+    .line 12
+    :cond_0
+    if-eqz p2, :cond_2
+
+    .line 13
+    .line 14
+    const p1, 0x3691e
+
+    .line 15
+    .line 16
+    .line 17
+    const-class p3, Ljava/lang/String;
+
+    .line 18
+    .line 19
+    invoke-interface {p2, p1, p3}, Lcom/bykv/vk/openvk/api/proto/ValueSet;->objectValue(ILjava/lang/Class;)Ljava/lang/Object;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p1
+
+    .line 23
+    check-cast p1, Ljava/lang/String;
+
+    .line 24
+    .line 25
+    invoke-virtual {p0, p1}, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok(Ljava/lang/String;)V
+
+    .line 26
+    .line 27
+    .line 28
+    goto :goto_0
+
+    .line 29
+    :cond_1
+    if-eqz p2, :cond_2
+
+    .line 30
+    .line 31
+    const p1, 0x3691c
+
+    .line 32
+    .line 33
+    .line 34
+    const-class p3, Ljava/lang/Integer;
+
+    .line 35
+    .line 36
+    invoke-interface {p2, p1, p3}, Lcom/bykv/vk/openvk/api/proto/ValueSet;->objectValue(ILjava/lang/Class;)Ljava/lang/Object;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object p1
+
+    .line 40
+    check-cast p1, Ljava/lang/Integer;
+
+    .line 41
+    .line 42
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result p1
+
+    .line 46
+    invoke-virtual {p0, p1}, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok(I)V
+
+    .line 47
+    .line 48
+    .line 49
+    :cond_2
+    :goto_0
+    const/4 p1, 0x0
+
+    .line 50
+    return-object p1
+.end method
+
+.method public h()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lcom/ss/android/download/api/download/DownloadEventConfig;->getClickContinueLabel()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+.end method
+
+.method public j()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lcom/ss/android/download/api/download/DownloadEventConfig;->isEnableClickEvent()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return v0
+.end method
+
+.method public k()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lcom/ss/android/download/api/download/DownloadEventConfig;->getExtraEventObject()Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+.end method
+
+.method public kf()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lcom/ss/android/download/api/download/DownloadEventConfig;->getClickPauseLabel()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+.end method
+
+.method public n()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lcom/ss/android/download/api/download/DownloadEventConfig;->getClickStartLabel()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+.end method
+
+.method public ok()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+    if-eqz v0, :cond_0
+
+    .line 2
+    invoke-interface {v0}, Lcom/ss/android/download/api/download/DownloadEventConfig;->getRefer()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public ok(I)V
+    .locals 1
+
+    .line 3
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+    if-eqz v0, :cond_0
+
+    .line 4
+    invoke-interface {v0, p1}, Lcom/ss/android/download/api/download/DownloadEventConfig;->setDownloadScene(I)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public ok(Ljava/lang/String;)V
+    .locals 1
+
+    .line 5
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+    if-eqz v0, :cond_0
+
+    .line 6
+    invoke-interface {v0, p1}, Lcom/ss/android/download/api/download/DownloadEventConfig;->setRefer(Ljava/lang/String;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public p()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lcom/ss/android/download/api/download/DownloadEventConfig;->getClickInstallLabel()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+.end method
+
+.method public q()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lcom/ss/android/download/api/download/DownloadEventConfig;->getStorageDenyLabel()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+.end method
+
+.method public r()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lcom/ss/android/download/api/download/DownloadEventConfig;->getDownloadScene()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return v0
+.end method
+
+.method public rh()Lorg/json/JSONObject;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lcom/ss/android/download/api/download/DownloadEventConfig;->getExtraJson()Lorg/json/JSONObject;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+.end method
+
+.method public s()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lcom/ss/android/download/api/download/DownloadEventConfig;->getClickLabel()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+.end method
+
+.method public t()Lorg/json/JSONObject;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lcom/ss/android/download/api/download/DownloadEventConfig;->getParamsJson()Lorg/json/JSONObject;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+.end method
+
+.method public values()Lcom/bykv/vk/openvk/api/proto/ValueSet;
+    .locals 3
+
+    .line 1
+    invoke-static {}, Lc1/a;->b()Lc1/a;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    const v1, 0x3690c
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok()Ljava/lang/String;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v2
+
+    .line 12
+    invoke-virtual {v0, v1, v2}, Lc1/a;->i(ILjava/lang/String;)Lc1/a;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    const v1, 0x3690d
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-virtual {p0}, Lcom/bytedance/sdk/openadsdk/api/ok/a;->a()Ljava/lang/String;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v2
+
+    .line 23
+    invoke-virtual {v0, v1, v2}, Lc1/a;->i(ILjava/lang/String;)Lc1/a;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v0
+
+    .line 27
+    const v1, 0x3690e
+
+    .line 28
+    .line 29
+    .line 30
+    invoke-virtual {p0}, Lcom/bytedance/sdk/openadsdk/api/ok/a;->bl()Ljava/lang/String;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v2
+
+    .line 34
+    invoke-virtual {v0, v1, v2}, Lc1/a;->i(ILjava/lang/String;)Lc1/a;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v0
+
+    .line 38
+    const v1, 0x3690f
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-virtual {p0}, Lcom/bytedance/sdk/openadsdk/api/ok/a;->s()Ljava/lang/String;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v2
+
+    .line 45
+    invoke-virtual {v0, v1, v2}, Lc1/a;->i(ILjava/lang/String;)Lc1/a;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object v0
+
+    .line 49
+    const v1, 0x36910
+
+    .line 50
+    .line 51
+    .line 52
+    invoke-virtual {p0}, Lcom/bytedance/sdk/openadsdk/api/ok/a;->n()Ljava/lang/String;
+
+    .line 53
+    .line 54
+    .line 55
+    move-result-object v2
+
+    .line 56
+    invoke-virtual {v0, v1, v2}, Lc1/a;->i(ILjava/lang/String;)Lc1/a;
+
+    .line 57
+    .line 58
+    .line 59
+    move-result-object v0
+
+    .line 60
+    const v1, 0x36911
+
+    .line 61
+    .line 62
+    .line 63
+    invoke-virtual {p0}, Lcom/bytedance/sdk/openadsdk/api/ok/a;->kf()Ljava/lang/String;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object v2
+
+    .line 67
+    invoke-virtual {v0, v1, v2}, Lc1/a;->i(ILjava/lang/String;)Lc1/a;
+
+    .line 68
+    .line 69
+    .line 70
+    move-result-object v0
+
+    .line 71
+    const v1, 0x36912
+
+    .line 72
+    .line 73
+    .line 74
+    invoke-virtual {p0}, Lcom/bytedance/sdk/openadsdk/api/ok/a;->h()Ljava/lang/String;
+
+    .line 75
+    .line 76
+    .line 77
+    move-result-object v2
+
+    .line 78
+    invoke-virtual {v0, v1, v2}, Lc1/a;->i(ILjava/lang/String;)Lc1/a;
+
+    .line 79
+    .line 80
+    .line 81
+    move-result-object v0
+
+    .line 82
+    const v1, 0x36913
+
+    .line 83
+    .line 84
+    .line 85
+    invoke-virtual {p0}, Lcom/bytedance/sdk/openadsdk/api/ok/a;->p()Ljava/lang/String;
+
+    .line 86
+    .line 87
+    .line 88
+    move-result-object v2
+
+    .line 89
+    invoke-virtual {v0, v1, v2}, Lc1/a;->i(ILjava/lang/String;)Lc1/a;
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object v0
+
+    .line 93
+    const v1, 0x36914
+
+    .line 94
+    .line 95
+    .line 96
+    invoke-virtual {p0}, Lcom/bytedance/sdk/openadsdk/api/ok/a;->q()Ljava/lang/String;
+
+    .line 97
+    .line 98
+    .line 99
+    move-result-object v2
+
+    .line 100
+    invoke-virtual {v0, v1, v2}, Lc1/a;->i(ILjava/lang/String;)Lc1/a;
+
+    .line 101
+    .line 102
+    .line 103
+    move-result-object v0
+
+    .line 104
+    const v1, 0x36915
+
+    .line 105
+    .line 106
+    .line 107
+    invoke-virtual {p0}, Lcom/bytedance/sdk/openadsdk/api/ok/a;->k()Ljava/lang/Object;
+
+    .line 108
+    .line 109
+    .line 110
+    move-result-object v2
+
+    .line 111
+    invoke-virtual {v0, v1, v2}, Lc1/a;->h(ILjava/lang/Object;)Lc1/a;
+
+    .line 112
+    .line 113
+    .line 114
+    move-result-object v0
+
+    .line 115
+    const v1, 0x36916
+
+    .line 116
+    .line 117
+    .line 118
+    invoke-virtual {p0}, Lcom/bytedance/sdk/openadsdk/api/ok/a;->r()I
+
+    .line 119
+    .line 120
+    .line 121
+    move-result v2
+
+    .line 122
+    invoke-virtual {v0, v1, v2}, Lc1/a;->f(II)Lc1/a;
+
+    .line 123
+    .line 124
+    .line 125
+    move-result-object v0
+
+    .line 126
+    const v1, 0x36917
+
+    .line 127
+    .line 128
+    .line 129
+    invoke-virtual {p0}, Lcom/bytedance/sdk/openadsdk/api/ok/a;->j()Z
+
+    .line 130
+    .line 131
+    .line 132
+    move-result v2
+
+    .line 133
+    invoke-virtual {v0, v1, v2}, Lc1/a;->j(IZ)Lc1/a;
+
+    .line 134
+    .line 135
+    .line 136
+    move-result-object v0
+
+    .line 137
+    const v1, 0x36918
+
+    .line 138
+    .line 139
+    .line 140
+    invoke-virtual {p0}, Lcom/bytedance/sdk/openadsdk/api/ok/a;->z()Z
+
+    .line 141
+    .line 142
+    .line 143
+    move-result v2
+
+    .line 144
+    invoke-virtual {v0, v1, v2}, Lc1/a;->j(IZ)Lc1/a;
+
+    .line 145
+    .line 146
+    .line 147
+    move-result-object v0
+
+    .line 148
+    const v1, 0x36919
+
+    .line 149
+    .line 150
+    .line 151
+    invoke-virtual {p0}, Lcom/bytedance/sdk/openadsdk/api/ok/a;->rh()Lorg/json/JSONObject;
+
+    .line 152
+    .line 153
+    .line 154
+    move-result-object v2
+
+    .line 155
+    invoke-virtual {v0, v1, v2}, Lc1/a;->h(ILjava/lang/Object;)Lc1/a;
+
+    .line 156
+    .line 157
+    .line 158
+    move-result-object v0
+
+    .line 159
+    const v1, 0x3691a
+
+    .line 160
+    .line 161
+    .line 162
+    invoke-virtual {p0}, Lcom/bytedance/sdk/openadsdk/api/ok/a;->t()Lorg/json/JSONObject;
+
+    .line 163
+    .line 164
+    .line 165
+    move-result-object v2
+
+    .line 166
+    invoke-virtual {v0, v1, v2}, Lc1/a;->h(ILjava/lang/Object;)Lc1/a;
+
+    .line 167
+    .line 168
+    .line 169
+    move-result-object v0
+
+    .line 170
+    invoke-virtual {v0}, Lc1/a;->a()Lcom/bykv/vk/openvk/api/proto/ValueSet;
+
+    .line 171
+    .line 172
+    .line 173
+    move-result-object v0
+
+    .line 174
+    return-object v0
+.end method
+
+.method public z()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/api/ok/a;->ok:Lcom/ss/android/download/api/download/DownloadEventConfig;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lcom/ss/android/download/api/download/DownloadEventConfig;->isEnableV3Event()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return v0
+.end method

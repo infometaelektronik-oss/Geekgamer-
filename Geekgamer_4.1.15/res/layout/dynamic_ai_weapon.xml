@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/pressgun_force_bg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textColor="@color/floatview_text_white_color" android:gravity="center" android:id="@id/tv_dynamic_weapon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="枪械" android:layout_marginStart="8.0dp" />
+            <TextView android:textColor="@color/ai_identify_color" android:gravity="center" android:id="@id/tv_cur_weapon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="M416" android:layout_marginStart="12.0dp" android:layout_toEndOf="@id/tv_dynamic_weapon" />
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <TextView android:textColor="@color/floatview_text_white_color" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dynamic_cost_time" />
+                <TextView android:textColor="@color/ai_identify_color" android:gravity="center" android:id="@id/tv_ai_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0ms" android:layout_marginStart="16.0dp" />
+            </LinearLayout>
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_ai_weapon_chart" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.github.mikephil.charting.charts.BarChart android:id="@id/ai_weapon_chart" android:background="#34143f00" android:layout_width="300.0dp" android:layout_height="180.0dp" />
+                <SeekBar android:id="@id/ai_time_progress" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="286.0dp" android:layout_height="26.0dp" android:max="3600" android:progress="1" android:thumb="@null" android:layout_centerVertical="true" android:layout_marginStart="8.0dp" android:layout_marginEnd="2.0dp" android:progressTint="@color/ai_dynamic_color" android:progressBackgroundTint="#ffffffff" />
+            </RelativeLayout>
+            <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+                <TextView android:textSize="@dimen/ai_view_text_size" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_ai_identify_rect_ad" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dynamic_adjust_ratio" />
+                <com.padtool.geekgamer.widget.PressGunSeekbar android:id="@id/dynamic_aiweapon_ad_bar" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginStart="6.0dp" />
+                <TextView android:textSize="10.0sp" android:textColor="#4dd6ff" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_dynamic_value" android:padding="2.0dp" android:layout_width="26.0dp" android:layout_height="wrap_content" android:text="0" android:layout_marginStart="6.0dp" />
+            </LinearLayout>
+        </LinearLayout>
+        <RelativeLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/ll_ai_identify_ad_peijian" android:layout_width="300.0dp" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                <TextView android:textSize="@dimen/ai_view_text_size" android:textColor="#feffff" android:gravity="center" android:id="@id/tv_dynamic_ad_close" android:background="@drawable/pressgun_bt_bg" android:padding="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/close_cancel" />
+                <TextView android:textSize="@dimen/ai_view_text_size" android:textColor="#feffff" android:gravity="center" android:id="@id/tv_dynamic_ad_reset" android:background="@drawable/pressgun_bt_bg" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/aigun_range_reset1" android:paddingStart="14.0dp" android:paddingEnd="14.0dp" android:layout_marginStart="16.0dp" />
+                <TextView android:textSize="@dimen/ai_view_text_size" android:textColor="#feffff" android:gravity="center" android:id="@id/tv_dynamic_ad_apply" android:background="@drawable/pressgun_bt_bg" android:padding="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/save_apply" android:layout_marginStart="16.0dp" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_dynamic_ad_show_or_hide" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/floatview_hide" />
+</LinearLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/select_cfg_toolbar" android:background="@mipmap/key_config_bar" android:layout_width="match_parent" android:layout_height="wrap_content" app:contentInsetStart="0.0dp">
+        <RelativeLayout android:gravity="bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="9.0dp">
+            <TextView android:textSize="19.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/select_config_title" android:layout_centerHorizontal="true" />
+            <ImageView android:id="@id/iv_back" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@mipmap/ic_back" android:layout_marginStart="20.0dp" />
+            <TextView android:textSize="11.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:id="@id/CommitOfficialConfig" android:background="@drawable/active_config_shape" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="25.0dp" android:text="上传官方配置" android:layout_marginEnd="48.0dp" android:layout_alignParentEnd="true" />
+            <TextView android:textSize="11.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:id="@id/CommitMarcoConfig" android:background="@drawable/active_config_shape" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="25.0dp" android:text="上传宏导入配置" android:layout_marginEnd="10.0dp" android:layout_toStartOf="@id/CommitOfficialConfig" />
+        </RelativeLayout>
+    </androidx.appcompat.widget.Toolbar>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/select_cfg_toolbar">
+        <RelativeLayout android:background="@mipmap/key_config_menu" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:id="@id/tv_official_config" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="26.0dp" android:text="@string/Official_Config" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="13.0sp" android:textColor="@color/dark" android:id="@id/tv_my_config" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="65.0dp" android:text="@string/My_Config" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center" android:id="@id/rl_properties" android:background="@color/float_content_bg" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="5.0">
+            <ListView android:id="@id/lv_configs" android:focusable="true" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="20.0dp" android:layout_marginTop="12.0dp" android:layout_marginRight="20.0dp" />
+        </RelativeLayout>
+    </LinearLayout>
+    <RelativeLayout android:id="@id/del_pop_diss_view" android:background="@color/aigun_status_bar_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="14.0sp" android:textColor="@color/black" android:id="@id/tv_cfg_item_del" android:background="@drawable/float_delete_shape" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/delete" android:layout_centerInParent="true" android:paddingStart="18.0dp" android:paddingEnd="18.0dp" />
+    </RelativeLayout>
+</RelativeLayout>

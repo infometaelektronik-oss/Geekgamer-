@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="50.0dp">
+        <ImageView android:id="@id/iv_jian" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_seek_jian_dark" android:layout_centerVertical="true" />
+        <SeekBar android:id="@id/seekbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="25.0dp" android:maxHeight="8.0dp" android:max="100" android:indeterminateOnly="false" android:progressDrawable="@drawable/seekbar_dark" android:minHeight="8.0dp" android:thumb="@mipmap/ic_thumb_dark" android:layout_toRightOf="@id/iv_jian" android:layout_alignBottom="@id/iv_jian" android:paddingStart="9.0dp" android:paddingEnd="9.0dp" android:splitTrack="false" />
+        <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:id="@id/tv_seek" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="0" android:layout_above="@id/seekbar" android:layout_alignLeft="@id/seekbar" />
+        <ImageView android:id="@id/iv_plus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_seek_plus_dark" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</RelativeLayout>

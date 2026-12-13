@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/start_act_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/add_game_act_title" layout="@layout/titlebar" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_below="@id/add_game_act_title">
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_game_area" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp">
+            <ImageView android:id="@id/iv_game_act_ad_banner" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@mipmap/game_ad_banner" android:scaleType="centerCrop" />
+            <RelativeLayout android:background="@drawable/game_ad_bg_shape" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/iv_game_act_ad_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/game_ad_icon" android:scaleType="fitCenter" android:layout_centerVertical="true" android:layout_marginStart="8.0dp" />
+                <TextView android:textSize="13.0sp" android:textColor="#4187ff" android:id="@id/tv_game_act_ad_btn" android:background="@drawable/game_ad_tips_shape" android:paddingLeft="18.0dp" android:paddingTop="11.0dp" android:paddingRight="18.0dp" android:paddingBottom="11.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:text="试玩" android:layout_marginEnd="8.0dp" android:layout_alignParentEnd="true" />
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" android:layout_toStartOf="@id/tv_game_act_ad_btn" android:layout_toEndOf="@id/iv_game_act_ad_icon">
+                    <TextView android:textSize="13.0sp" android:textColor="#2e2e2e" android:id="@id/tv_game_act_ad_game_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="远征2" />
+                    <TextView android:textSize="11.0sp" android:textColor="#868686" android:id="@id/tv_game_act_ad_game_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="10.0dp" android:text="开放世界万人同屏国战" />
+                </LinearLayout>
+            </RelativeLayout>
+        </LinearLayout>
+        <ListView android:id="@id/lv_show_my_game" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="13.0dp" android:layout_marginRight="13.0dp" />
+    </LinearLayout>
+    <ImageView android:id="@id/iv_rotate" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@mipmap/ic_rotate" android:layout_centerInParent="true" />
+</RelativeLayout>

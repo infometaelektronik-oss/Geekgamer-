@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/start_act_bg" />
+    <item android:top="72.0dp">
+        <bitmap android:gravity="center|top" android:src="@mipmap/bg_splash_title" />
+    </item>
+    <item android:bottom="150.0dp">
+        <bitmap android:gravity="center|bottom" android:src="@mipmap/bg_splash_version" />
+    </item>
+    <item android:gravity="center|bottom" android:height="120.0dp" android:width="400.0dp" android:bottom="0.0dp">
+        <layer-list>
+            <item>
+                <shape>
+                    <solid android:color="#fff" />
+                </shape>
+            </item>
+            <item>
+                <bitmap android:gravity="center" android:src="@mipmap/bg_splash_logo" />
+            </item>
+        </layer-list>
+    </item>
+</layer-list>

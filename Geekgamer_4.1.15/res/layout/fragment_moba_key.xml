@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.padtool.geekgamer.widget.SlowScrollView android:background="@color/float_content_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/fragment_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="30.0dp">
+            <RelativeLayout android:id="@id/rl_cancellation_of_skills_model" android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_weight="5.0">
+                <ImageView android:id="@id/iv_cancellation_of_skills_model" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:src="@mipmap/ic_shixin" android:layout_centerVertical="true" />
+                <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="@string/cancellation_of_skills_model" android:layout_toRightOf="@id/iv_cancellation_of_skills_model" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rl_left" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="15.0">
+                <RelativeLayout android:id="@id/rl_left_rocker" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="18.0dp">
+                    <ImageView android:id="@id/iv_left_rocker" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_kongxin" />
+                    <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dp" android:text="@string/link_left_rocker" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="50.0dp" android:text="@string/radius" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/left_rocker_seekbar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="65.0dp" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_toRightOf="@id/left_rocker_seekbar" android:layout_alignTop="@id/left_rocker_seekbar">
+                    <RelativeLayout android:layout_gravity="center_vertical" android:id="@id/rl_1" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:id="@id/iv_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:src="@mipmap/ic_noselect" android:layout_centerVertical="true" />
+                        <TextView android:textSize="15.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="@string/reverse_mode" android:layout_toRightOf="@id/iv_1" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:layout_gravity="center_vertical" android:id="@id/rl_2" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:id="@id/iv_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:src="@mipmap/ic_noselect" android:layout_centerVertical="true" />
+                        <TextView android:textSize="15.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="@string/exclusive_mode" android:layout_toRightOf="@id/iv_2" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                </LinearLayout>
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rl_right" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="15.0">
+                <RelativeLayout android:id="@id/rl_right_rocker" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="18.0dp">
+                    <ImageView android:id="@id/iv_right_rocker" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_kongxin" />
+                    <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dp" android:text="@string/link_right_rocker" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="50.0dp" android:text="@string/radius" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/right_rocker_seekbar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="65.0dp" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_toRightOf="@id/right_rocker_seekbar" android:layout_alignTop="@id/right_rocker_seekbar">
+                    <RelativeLayout android:layout_gravity="center_vertical" android:id="@id/rl_3" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:id="@id/iv_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:src="@mipmap/ic_noselect" android:layout_centerVertical="true" />
+                        <TextView android:textSize="15.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="@string/reverse_mode" android:layout_toRightOf="@id/iv_3" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:layout_gravity="center_vertical" android:id="@id/rl_4" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:id="@id/iv_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:src="@mipmap/ic_noselect" android:layout_centerVertical="true" />
+                        <TextView android:textSize="15.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="@string/exclusive_mode" android:layout_toRightOf="@id/iv_4" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                </LinearLayout>
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rl_map" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="15.0">
+                <RelativeLayout android:id="@id/rl_watch_map" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="18.0dp">
+                    <ImageView android:id="@id/iv_watch_map" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_kongxin" />
+                    <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dp" android:text="@string/watch_map" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <TextView android:textSize="10.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="50.0dp" android:text="@string/sensitivity" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/map_seekbar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="65.0dp" />
+            </RelativeLayout>
+        </LinearLayout>
+        <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="28.0dp" android:layout_marginTop="20.0dp" android:text="@string/function_introduction" />
+        <TextView android:textSize="11.0sp" android:textColor="#999999" android:id="@id/tv_function_introduction" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="28.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="30.0dp" android:layout_marginBottom="8.0dp" />
+    </LinearLayout>
+</com.padtool.geekgamer.widget.SlowScrollView>

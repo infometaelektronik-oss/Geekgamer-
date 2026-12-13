@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center" android:background="@drawable/activator_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/tv_privacy_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/privacy_title" android:layout_centerHorizontal="true" android:layout_marginStart="26.0dp" android:layout_marginEnd="26.0dp" />
+    <RelativeLayout android:id="@id/rv_privacy_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_below="@id/tv_privacy_title" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp">
+        <ScrollView android:id="@id/sv_privacy_tips" android:layout_width="match_parent" android:layout_height="320.0dp">
+            <TextView android:autoLink="web" android:id="@id/tv_privacy_tips" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/privacy_tips" />
+        </ScrollView>
+        <TextView android:autoLink="web" android:id="@id/tv_privacy_tips1" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/privacy_tips1" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="16.0dp" android:layout_below="@id/rv_privacy_content" android:layout_centerHorizontal="true" android:layout_marginStart="32.0dp" android:layout_marginEnd="32.0dp">
+        <RelativeLayout android:gravity="center" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textColor="@color/aigun_status_bar_bg" android:gravity="center" android:id="@id/tv_privacy_reject" android:background="@drawable/privacy_reject_btn_bg" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="80.0dp" android:layout_height="wrap_content" android:text="@string/privacy_reject" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textColor="@color/white" android:gravity="center" android:id="@id/tv_privacy_agree" android:background="@drawable/privacy_agree_btn_bg" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="80.0dp" android:layout_height="wrap_content" android:text="@string/privacy_agree" />
+        </RelativeLayout>
+    </LinearLayout>
+</RelativeLayout>

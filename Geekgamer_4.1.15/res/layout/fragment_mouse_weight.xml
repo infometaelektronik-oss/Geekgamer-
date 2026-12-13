@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.padtool.geekgamer.widget.SlowScrollView android:background="@color/float_content_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/fragment_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="30.0dp">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:gravity="center" android:id="@id/tv_rocker" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="10.0dp" android:text="@string/mouse_sight_speed" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/other_setting_prompt_color" android:gravity="center" android:id="@id/tv_mousesensitivity" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="5.0dp" android:text="@string/mouse_sensitivity" android:layout_below="@id/tv_rocker" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/other_setting_prompt_color" android:gravity="center" android:id="@id/tv_radius" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="5.0dp" android:text="@string/radius" android:layout_toRightOf="@id/rocker_time_seekbar" android:layout_below="@id/tv_rocker" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/rocker_time_seekbar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/tv_radius" android:layout_marginStart="18.0dp" app:seekbarstyle="seekbar_light" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/rocker_radius_seekbar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/tv_mousesensitivity" android:layout_centerVertical="true" android:layout_marginStart="20.0dp" android:layout_toEndOf="@id/rocker_time_seekbar" app:seekbarstyle="seekbar_light" />
+            </RelativeLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_sensitivity_switch" android:background="@drawable/fragment_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="30.0dp">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:layout_marginStart="20.0dp">
+                <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mouse_sight_sensitivity" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/other_setting_prompt_color" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mouse_switch_sensitivity_tips" android:layout_marginStart="18.0dp" />
+                <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mouse_sensitivity_switch_key" android:layout_marginStart="20.0dp" />
+                <RelativeLayout android:layout_gravity="center_vertical" android:id="@id/rl_switch_icon_hold" android:background="@drawable/sensitivity_switch_key_bg_unfocus" android:layout_width="58.0dp" android:layout_height="30.0dp" android:layout_marginStart="8.0dp">
+                    <ImageView android:id="@id/iv_switch_key" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="27.0dp" android:layout_height="27.0dp" android:src="@mipmap/ic_mark" android:layout_centerInParent="true" />
+                    <TextView android:textSize="11.0sp" android:textColor="#1a1a1a" android:gravity="center" android:id="@id/tv_switch_key_add" android:background="@drawable/macro_light" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/add" android:layout_centerInParent="true" />
+                </RelativeLayout>
+                <TextView android:textSize="11.0sp" android:textColor="#1a1a1a" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_switch_key_delete" android:background="@drawable/macro_light" android:layout_width="58.0dp" android:layout_height="30.0dp" android:text="@string/delete" android:layout_marginStart="8.0dp" />
+            </LinearLayout>
+            <TextView android:textSize="10.0sp" android:textColor="@color/other_setting_prompt_color" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/mouse_sensitivity" android:layout_marginStart="20.0dp" />
+            <com.padtool.geekgamer.widget.MySeekbar android:id="@id/sb_sight_sensitivity" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="20.0dp" app:seekbarstyle="seekbar_light" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:background="@drawable/fragment_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="30.0dp">
+            <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="15.0dp" android:text="@string/mouse_pointer_properties" />
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_mouse_pointer_sensitivity" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginStart="20.0dp">
+                <TextView android:textSize="10.0sp" android:textColor="@color/other_setting_prompt_color" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mouse_pointer_sensitivity" />
+                <com.padtool.geekgamer.widget.MySeekbar android:id="@id/sb_mouse_pointer_sensitivity" android:layout_width="wrap_content" android:layout_height="wrap_content" app:seekbarstyle="seekbar_light" />
+            </LinearLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="40.0dp">
+                <RelativeLayout android:id="@id/rl_wave_key_link_pointer" android:layout_width="wrap_content" android:layout_height="match_parent">
+                    <ImageView android:id="@id/iv_wave_key_link_pointer" android:layout_width="22.0dp" android:layout_height="22.0dp" android:layout_marginLeft="18.0dp" android:src="@mipmap/ic_noselect" android:layout_centerVertical="true" />
+                    <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="@string/wave_keylink_pointer" android:layout_toRightOf="@id/iv_wave_key_link_pointer" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginRight="20.0dp" android:layout_alignParentRight="true">
+                    <RelativeLayout android:id="@id/rl_wave_press_open_or_close" android:layout_width="wrap_content" android:layout_height="match_parent">
+                        <ImageView android:id="@id/iv_wave_press_open_or_close" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginLeft="10.0dp" android:src="@mipmap/ic_shixin" android:layout_centerVertical="true" />
+                        <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="@string/press_open_or_close" android:layout_toRightOf="@id/iv_wave_press_open_or_close" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/rl_wave_press_open_lift_close" android:layout_width="wrap_content" android:layout_height="match_parent">
+                        <ImageView android:id="@id/iv_wave_press_open_lift_close" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginLeft="20.0dp" android:src="@mipmap/ic_kongxin" android:layout_centerVertical="true" />
+                        <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="@string/press_open_lift_close" android:layout_toRightOf="@id/iv_wave_press_open_lift_close" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                </LinearLayout>
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="50.0dp">
+                <RelativeLayout android:id="@id/rl_mouse_middle_key_link_pointer" android:layout_width="wrap_content" android:layout_height="match_parent">
+                    <ImageView android:id="@id/iv_mouse_middle_key_link_pointer" android:layout_width="22.0dp" android:layout_height="22.0dp" android:layout_marginLeft="18.0dp" android:src="@mipmap/ic_noselect" android:layout_centerVertical="true" />
+                    <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="@string/mouse_middle_key_link_pointer" android:layout_toRightOf="@id/iv_mouse_middle_key_link_pointer" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginRight="20.0dp" android:layout_alignParentRight="true">
+                    <RelativeLayout android:id="@id/rl_mouse_press_open_or_close" android:layout_width="wrap_content" android:layout_height="match_parent">
+                        <ImageView android:id="@id/iv_mouse_press_open_or_close" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginLeft="10.0dp" android:src="@mipmap/ic_shixin" android:layout_centerVertical="true" />
+                        <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="@string/press_open_or_close" android:layout_toRightOf="@id/iv_mouse_press_open_or_close" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/rl_mouse_press_open_lift_close" android:layout_width="wrap_content" android:layout_height="match_parent">
+                        <ImageView android:id="@id/iv_mouse_press_open_lift_close" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginLeft="20.0dp" android:src="@mipmap/ic_kongxin" android:layout_centerVertical="true" />
+                        <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="@string/press_open_lift_close" android:layout_toRightOf="@id/iv_mouse_press_open_lift_close" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                </LinearLayout>
+            </RelativeLayout>
+        </LinearLayout>
+        <TextView android:textSize="13.0sp" android:textColor="@android:color/background_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="28.0dp" android:layout_marginTop="20.0dp" android:text="@string/function_introduction" />
+        <TextView android:textSize="11.0sp" android:textColor="#999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="28.0dp" android:layout_marginTop="8.0dp" />
+    </LinearLayout>
+</com.padtool.geekgamer.widget.SlowScrollView>

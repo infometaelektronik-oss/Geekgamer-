@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="vertical" android:background="@drawable/switch_android_dialog_bg" android:layout_width="300.0dp" android:layout_height="200.0dp">
+        <TextView android:textSize="15.0sp" android:textColor="#080808" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="50.0dp" android:text="@string/switch_android_title" android:layout_centerHorizontal="true" />
+        <Button android:textSize="15.0sp" android:textColor="@android:color/white" android:id="@id/bt_switch" android:layout_width="200.0dp" android:layout_height="wrap_content" android:layout_marginTop="110.0dp" android:text="@string/switch_mode" android:singleLine="true" android:layout_centerHorizontal="true" android:backgroundTint="#3bc58a" />
+    </RelativeLayout>
+</LinearLayout>

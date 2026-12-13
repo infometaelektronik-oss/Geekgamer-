@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="14.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_key_edit_title" android:background="@drawable/key_edit_title_shape" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_edit_common" android:layout_weight="23.0" />
+        <RelativeLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="77.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/key_edit_list_shape" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="23.0">
+            <ListView android:scrollbarSize="1.0dp" android:id="@id/tv_key_edit_list" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@drawable/key_edit_list_dip_shape" android:dividerHeight="1.0dp" />
+        </RelativeLayout>
+        <RelativeLayout android:background="@drawable/key_edit_content_shape" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="77.0">
+            <include android:id="@id/fast_cfg_view" android:visibility="gone" layout="@layout/key_edit_fast" />
+            <include android:id="@id/simple_cfg_view" android:visibility="gone" layout="@layout/key_edit_simple" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/tv_key_edit_complete" android:background="@drawable/blue_btn_shape" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="14.0dp" android:text="@string/complete" android:layout_alignParentBottom="true" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" android:layout_marginEnd="14.0dp" android:layout_alignParentEnd="true" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/tv_key_edit_cancel" android:background="@drawable/blue_btn_shape" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="14.0dp" android:text="@string/cancel" android:layout_alignParentBottom="true" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" android:layout_marginEnd="20.0dp" android:layout_toStartOf="@id/tv_key_edit_complete" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/float_content_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="10.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="30.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@android:color/white" android:id="@id/tv_official_config" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/official_macro_config" />
+        <TextView android:textSize="14.0sp" android:textColor="#c0c0c0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/macro_introduction" android:layout_alignLeft="@id/tv_introduction" />
+        <com.padtool.geekgamer.widget.SlowScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_toLeftOf="@id/tv_introduction" android:layout_below="@id/tv_official_config">
+            <RadioGroup android:orientation="vertical" android:id="@id/rg" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </com.padtool.geekgamer.widget.SlowScrollView>
+        <TextView android:textSize="14.0sp" android:textColor="#c0c0c0" android:id="@id/tv_introduction" android:background="@drawable/fragment_bg" android:paddingLeft="14.0dp" android:paddingTop="8.0dp" android:paddingRight="8.0dp" android:layout_width="200.0dp" android:layout_height="match_parent" android:layout_below="@id/tv_official_config" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+</LinearLayout>

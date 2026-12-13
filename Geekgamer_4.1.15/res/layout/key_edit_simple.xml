@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/white" android:id="@id/tv_function_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/functon_tip_title" android:layout_marginStart="16.0dp" />
+    <LinearLayout android:orientation="vertical" android:id="@id/simple_cfg_common" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_below="@id/tv_function_title" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+        <TextView android:textSize="11.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/simple_key_edit_common_tips" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/simple_cfg_single_click" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_below="@id/tv_function_title" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+        <TextView android:textSize="11.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/simple_key_edit_single_click_tips" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/simple_cfg_on_off_car" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_below="@id/tv_function_title" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+        <TextView android:textSize="11.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/simple_key_edit_on_off_car_tips" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/simple_cfg_smart_visual_angle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_below="@id/tv_function_title" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+        <TextView android:textSize="11.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/simple_key_edit_smart_visual_angle_tips" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/simple_cfg_stop_ai_weapon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_below="@id/tv_function_title" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+        <TextView android:textSize="11.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/simple_key_edit_stop_ai_weapon_tips" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/simple_cfg_smart_click" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_below="@id/tv_function_title" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+        <TextView android:textSize="11.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/simple_key_edit_smart_click_tips" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+            <TextView android:textSize="11.0sp" android:textColor="@color/white" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/smart_click_speed" />
+            <com.padtool.geekgamer.widget.MySeekbar android:id="@id/sb_ai_click_speed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="14.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/simple_cfg_page_click" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_below="@id/tv_function_title" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+        <TextView android:textSize="11.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/simple_key_edit_page_click_tips" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+            <RadioGroup android:orientation="horizontal" android:id="@id/rg_page_ctrl" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <RadioButton android:textSize="11.0sp" android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@id/cb_page_open" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/page_open_key" android:drawableStart="@drawable/checkbox_selector_1" style="@style/simple_checkbox" />
+                <RadioButton android:textSize="11.0sp" android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@id/cb_page_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:text="@string/page_close_key" android:drawableStart="@drawable/checkbox_selector_1" android:layout_marginStart="28.0dp" style="@style/simple_checkbox" />
+            </RadioGroup>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/simple_cfg_eye_visual" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_below="@id/tv_function_title" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+        <TextView android:textSize="11.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/simple_key_edit_eye_visual_tips" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/simple_cfg_mouse_pointer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_below="@id/tv_function_title" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+        <TextView android:textSize="11.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/simple_key_edit_mouse_pointer_tips" />
+    </LinearLayout>
+</RelativeLayout>
