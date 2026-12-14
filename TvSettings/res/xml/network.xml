@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/connectivity_network_category_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto">
+    <SwitchPreference android:persistent="true" android:title="@string/wifi_setting_enable_wifi" android:key="wifi_enable" />
+    <com.android.tv.settings.connectivity.CollapsibleCategory android:title="@string/wifi_setting_available_networks" android:key="wifi_list" />
+    <Preference android:title="@string/wifi_setting_see_all" android:key="wifi_collapse" />
+    <PreferenceCategory android:title="@string/wifi_setting_header_other_options" android:key="wifi_other">
+        <com.android.settingslib.RestrictedPreference android:title="@string/wifi_setting_other_options_add_network" android:key="wifi_add" custom:userRestriction="no_config_wifi">
+            <intent android:targetPackage="com.android.tv.settings" android:targetClass="com.android.tv.settings.connectivity.AddWifiNetworkActivity" />
+        </com.android.settingslib.RestrictedPreference>
+        <Preference android:title="@string/wifi_setting_other_options_hotspot" android:key="wifi_hotspot" android:fragment="com.android.tv.settings.connectivity.HotspotFragment" />
+        <com.android.tv.twopanelsettings.slices.SlicePreference android:title="@string/title_data_saver" android:key="data_saver_slice" android:summary="@string/summary_data_saver" android:fragment="com.android.tv.twopanelsettings.slices.SliceFragment" custom:uri="content://com.google.android.apps.nbu.smartconnect.tv/datasaver" />
+        <com.android.tv.twopanelsettings.slices.SlicePreference android:title="@string/title_data_alert" android:key="data_alert_slice" android:fragment="com.android.tv.twopanelsettings.slices.SliceFragment" custom:uri="content://com.google.android.apps.nbu.smartconnect.tv/dataalert" />
+        <SwitchPreference android:persistent="true" android:title="@string/wifi_setting_always_scan" android:key="wifi_always_scan" android:summary="@string/wifi_setting_always_scan_context" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/connectivity_ethernet" android:key="ethernet">
+        <Preference android:title="@string/not_connected" android:key="ethernet_status" />
+        <Preference android:title="@string/title_wifi_proxy_settings" android:key="ethernet_proxy" />
+        <Preference android:title="@string/title_wifi_ip_settings" android:key="ethernet_dhcp" />
+        <Preference android:title="@string/pppoe_title" android:key="pppoe" android:fragment="com.android.tv.settings.connectivity.PppoeFragment" />
+    </PreferenceCategory>
+    <Preference android:icon="@drawable/ic_network_check" android:title="@string/connectivity_network_diagnostics" android:key="network_diagnostics" />
+</PreferenceScreen>

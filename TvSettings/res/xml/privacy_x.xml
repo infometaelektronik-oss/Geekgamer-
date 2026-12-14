@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/privacy_category_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/privacy_device_settings_category" />
+    <Preference android:title="@string/system_location" android:key="location" android:fragment="com.android.tv.settings.system.LocationFragment" />
+    <Preference android:title="@string/microphone" android:key="microphone" android:fragment="com.android.tv.settings.privacy.MicrophoneFragment" />
+    <Preference android:title="@string/camera" android:key="camera" android:fragment="com.android.tv.settings.privacy.SensorFragment" />
+    <com.android.tv.twopanelsettings.slices.SlicePreference android:title="@string/system_diagnostic" android:key="usageAndDiag" android:fragment="com.android.tv.twopanelsettings.slices.SliceFragment" custom:uri="content://com.google.android.settings.usage/usagediagnostics">
+        <intent android:action="com.google.android.settings.USAGE_AND_DIAGNOSTICS_SETTING" />
+    </com.android.tv.twopanelsettings.slices.SlicePreference>
+    <com.android.tv.twopanelsettings.slices.CustomContentDescriptionPreference android:title="@string/about_ads" android:key="ads" android:fragment="com.android.tv.settings.privacy.AdsInfoFragment" />
+    <PreferenceCategory android:visible="false" android:title="@string/privacy_account_settings_category" android:key="accountSettings" />
+    <com.android.tv.twopanelsettings.slices.SlicePreference android:title="@string/privacy_assistant_settings_title" android:key="assistant" android:fragment="com.android.tv.twopanelsettings.slices.SliceFragment" custom:isPreferenceVisible="false" custom:uri="@string/privacy_assistant_slice_uri" />
+    <com.android.tv.twopanelsettings.slices.SlicePreference android:visible="false" android:title="@string/privacy_purchases_settings_title" android:key="purchases" android:fragment="com.android.tv.twopanelsettings.slices.SliceFragment" custom:isPreferenceVisible="false" custom:uri="@string/privacy_purchases_slice_uri" />
+    <PreferenceCategory android:title="@string/privacy_app_settings_category" />
+    <com.android.tv.twopanelsettings.slices.SlicePreference android:title="@string/update_slice_title" android:key="update" android:fragment="com.android.tv.twopanelsettings.slices.SliceFragment" custom:uri="@string/update_slice_uri" />
+    <Preference android:title="@string/device_apps_permissions" android:key="permissions">
+        <intent android:action="android.intent.action.MANAGE_PERMISSIONS" />
+    </Preference>
+    <Preference android:title="@string/special_access" android:key="specialAccess" android:fragment="com.android.tv.settings.device.apps.specialaccess.SpecialAppAccess" />
+    <Preference android:title="@string/system_security" android:key="security" android:fragment="com.android.tv.settings.system.SecurityFragment" />
+    <com.android.tv.twopanelsettings.slices.SlicePreference android:title="@string/overlay_security_slice_title" android:key="overlay_security" android:fragment="com.android.tv.twopanelsettings.slices.SliceFragment" custom:uri="@string/overlay_security_slice_uri" />
+</PreferenceScreen>

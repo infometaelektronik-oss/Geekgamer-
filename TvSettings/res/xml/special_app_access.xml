@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/special_access"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:title="@string/high_power_apps" android:key="high_power_apps" android:fragment="com.android.tv.settings.device.apps.specialaccess.HighPower" />
+    <Preference android:title="@string/usage_access" android:key="AppUsage" android:fragment="com.android.tv.settings.device.apps.specialaccess.AppUsageAccess" />
+    <Preference android:title="@string/manage_notification_access_title" android:key="notification_access" android:fragment="com.android.tv.settings.device.apps.specialaccess.NotificationAccess" />
+    <Preference android:title="@string/manage_external_storage_title" android:key="all_files_access" android:fragment="com.android.tv.settings.device.apps.specialaccess.AllFilesAccess" />
+    <Preference android:title="@string/system_alert_window_settings" android:key="system_alert_window" android:fragment="com.android.tv.settings.device.apps.specialaccess.SystemAlertWindow" />
+    <Preference android:title="@string/write_system_settings" android:key="write_settings" android:fragment="com.android.tv.settings.device.apps.specialaccess.WriteSettings" />
+    <Preference android:title="@string/picture_in_picture_title" android:key="picture_in_picture" android:fragment="com.android.tv.settings.device.apps.specialaccess.PictureInPicture" />
+    <Preference android:title="@string/alarms_and_reminders_title" android:key="alarms_and_reminders" android:fragment="com.android.tv.settings.device.apps.specialaccess.AlarmsAndReminders" />
+    <Preference android:title="@string/turn_screen_on_title" android:key="turn_screen_on" android:fragment="com.android.tv.settings.device.apps.specialaccess.TurnScreenOn" />
+</PreferenceScreen>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/device_storage"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/storage_device_storage_section" android:key="device_storage" />
+    <PreferenceCategory android:title="@string/storage_removable_storage_section" android:key="removable_storage" />
+    <Preference android:title="@string/ram_info" android:key="ram_info" />
+    <Preference android:title="@string/storage_free_up" android:key="free_up_storage" android:fragment="com.android.tv.settings.device.storage.FreeUpStorageFragment" />
+</PreferenceScreen>

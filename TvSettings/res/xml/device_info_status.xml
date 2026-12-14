@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/device_status_title"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:persistent="false" android:title="@string/battery_status_title" android:key="battery_status" android:summary="@string/status_unavailable" />
+    <Preference android:persistent="false" android:title="@string/battery_level_title" android:key="battery_level" android:summary="@string/status_unavailable" />
+    <Preference android:persistent="false" android:title="@string/title_ip_address" android:key="wifi_ip_address" android:summary="@string/status_unavailable" />
+    <Preference android:persistent="false" android:title="@string/eth_title_mac_address" android:key="eth_mac_address" android:summary="@string/status_unavailable" />
+    <Preference android:persistent="false" android:title="@string/wifi_title_mac_address" android:key="wifi_mac_address" android:summary="@string/status_unavailable" />
+    <Preference android:persistent="false" android:title="@string/status_bt_address" android:key="bt_address" android:summary="@string/status_unavailable" />
+    <Preference android:persistent="false" android:title="@string/about_serial" android:key="serial_number" android:summary="@string/status_unavailable" />
+    <Preference android:persistent="false" android:title="@string/status_up_time" android:key="up_time" android:summary="@string/status_unavailable" />
+    <Preference android:persistent="false" android:enabled="false" android:title="@string/ims_reg_title" android:key="ims_reg_state" android:shouldDisableView="false" />
+</PreferenceScreen>

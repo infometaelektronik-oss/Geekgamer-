@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/device_info_title"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:title="@string/cpu_title" android:key="cpu" android:summary="@string/status_unavailable" />
+    <Preference android:title="@string/memory_total" android:key="memory" android:summary="@string/status_unavailable" />
+    <Preference android:title="@string/storage_total" android:key="storage" android:summary="@string/status_unavailable" />
+</PreferenceScreen>

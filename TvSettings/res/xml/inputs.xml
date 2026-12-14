@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/inputs_inputs"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/inputs_header_cec" android:key="cec">
+        <com.android.tv.settings.widget.SwitchWithSoundPreference android:persistent="true" android:title="@string/inputs_hdmi_control" android:key="hdmi_control" android:summary="@string/inputs_hdmi_control_desc" />
+        <com.android.tv.settings.widget.SwitchWithSoundPreference android:persistent="true" android:title="@string/inputs_device_auto_off" android:key="device_auto_off" android:summary="@string/inputs_device_auto_off_desc" />
+        <com.android.tv.settings.widget.SwitchWithSoundPreference android:persistent="true" android:title="@string/inputs_tv_auto_on" android:key="tv_auto_on" android:summary="@string/inputs_tv_auto_on_desc" />
+        <SwitchPreference android:persistent="true" android:title="@string/inputs_tv_auto_set_language" android:key="tv_auto_set_language" android:summary="@string/inputs_tv_auto_set_language_desc" />
+        <SwitchPreference android:persistent="true" android:title="@string/inputs_tv_auto_input_passthrough" android:key="tv_auto_input_passthrough" android:summary="@string/inputs_tv_auto_input_passthrough_desc" />
+    </PreferenceCategory>
+    <PreferenceCategory android:layout="@layout/preference_category_compact_layout" android:orderingFromXml="false" android:key="connected_inputs" />
+    <PreferenceCategory android:layout="@layout/preference_category_compact_layout" android:orderingFromXml="false" android:key="standby_inputs" />
+    <PreferenceCategory android:layout="@layout/preference_category_compact_layout" android:orderingFromXml="false" android:key="disconnected_inputs" />
+</PreferenceScreen>

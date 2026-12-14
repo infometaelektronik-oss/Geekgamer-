@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="abc_action_bar_embed_tabs">true</bool>
+    <bool name="abc_config_actionMenuItemAllCaps">true</bool>
+    <bool name="config_additional_system_update_setting_enable">false</bool>
+    <bool name="config_check_scroll_state">false</bool>
+    <bool name="config_easyconnect_enabled">true</bool>
+    <bool name="config_enableSystemSounds">false</bool>
+    <bool name="config_energy_mode_high_enabled">true</bool>
+    <bool name="config_energy_mode_low_enabled">true</bool>
+    <bool name="config_energy_mode_moderate_enabled">true</bool>
+    <bool name="config_energy_mode_unrestricted_enabled">false</bool>
+    <bool name="config_hspa_data_distinguishable">false</bool>
+    <bool name="config_materialPreferenceIconSpaceReserved">false</bool>
+    <bool name="config_quick_settings_enabled">true</bool>
+    <bool name="config_quick_settings_show_take_bugreport">true</bool>
+    <bool name="config_showMin3G">false</bool>
+    <bool name="config_show_manual">false</bool>
+    <bool name="config_show_regulatory_info">false</bool>
+    <bool name="config_show_standby_timeout">false</bool>
+    <bool name="enable_energy_modes">true</bool>
+    <bool name="energy_mode_high_enabled">true</bool>
+    <bool name="energy_mode_low_enabled">true</bool>
+    <bool name="energy_mode_moderate_enabled">true</bool>
+    <bool name="energy_mode_unrestricted_enabled">false</bool>
+    <bool name="mtrl_btn_textappearance_all_caps">true</bool>
+    <bool name="settingslib_config_allow_divider">false</bool>
+    <bool name="settingslib_config_icon_space_reserved">false</bool>
+    <bool name="show_bluetooth_toggle">false</bool>
+    <bool name="simple_cache_enable_im_memory">false</bool>
+    <bool name="suc_footer_bar_button_align_end">false</bool>
+    <bool name="sudUseTabletLayout">false</bool>
+    <bool name="wifi_scan_optimisation_enabled">false</bool>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/match_content_frame_rate_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:key="match_content_frame_rate_option">
+        <com.android.tv.settings.RadioPreference android:persistent="true" android:title="@string/match_content_frame_rate_seamless" android:key="match_content_frame_rate_seamless" app:radioGroup="match_content_frame_rate_option" />
+        <com.android.tv.settings.RadioPreference android:persistent="true" android:title="@string/match_content_frame_rate_non_seamless" android:key="match_content_frame_rate_non_seamless" app:radioGroup="match_content_frame_rate_option" />
+        <com.android.tv.settings.RadioPreference android:persistent="true" android:title="@string/match_content_frame_rate_never" android:key="match_content_frame_rate_never" app:radioGroup="match_content_frame_rate_option" />
+    </PreferenceCategory>
+</PreferenceScreen>

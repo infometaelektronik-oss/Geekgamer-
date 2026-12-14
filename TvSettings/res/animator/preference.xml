@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true" android:state_pressed="true">> 
+        <set>
+            <objectAnimator android:interpolator="@android:anim/accelerate_interpolator" android:duration="160" android:valueTo="6.0dp" android:valueType="floatType" android:propertyName="translationZ" />
+            <objectAnimator android:interpolator="@android:anim/accelerate_interpolator" android:duration="160" android:valueTo="1.025" android:valueType="floatType" android:propertyName="scaleX" />
+            <objectAnimator android:interpolator="@android:anim/accelerate_interpolator" android:duration="160" android:valueTo="1.025" android:valueType="floatType" android:propertyName="scaleY" />
+        </set>
+    </item>
+    <item android:state_focused="true" android:state_pressed="false">
+        <set>
+            <objectAnimator android:interpolator="@android:anim/accelerate_interpolator" android:duration="320" android:valueTo="12.0dp" android:valueType="floatType" android:propertyName="translationZ" />
+            <objectAnimator android:interpolator="@android:anim/accelerate_interpolator" android:duration="320" android:valueTo="1.05" android:valueType="floatType" android:propertyName="scaleX" />
+            <objectAnimator android:interpolator="@android:anim/accelerate_interpolator" android:duration="320" android:valueTo="1.05" android:valueType="floatType" android:propertyName="scaleY" />
+        </set>
+    </item>
+    <item android:state_focused="false">
+        <set>
+            <objectAnimator android:interpolator="@android:anim/decelerate_interpolator" android:duration="320" android:valueTo="0.0dp" android:valueType="floatType" android:propertyName="translationZ" />
+            <objectAnimator android:interpolator="@android:anim/decelerate_interpolator" android:duration="320" android:valueTo="1" android:valueType="floatType" android:propertyName="scaleX" />
+            <objectAnimator android:interpolator="@android:anim/decelerate_interpolator" android:duration="320" android:valueTo="1" android:valueType="floatType" android:propertyName="scaleY" />
+        </set>
+    </item>
+</selector>

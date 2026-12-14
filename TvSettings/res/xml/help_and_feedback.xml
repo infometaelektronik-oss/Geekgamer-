@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/help_and_feedback_category_title"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:title="@string/send_feedback" android:key="feedback" />
+    <Preference android:visible="false" android:title="@string/launch_help" android:key="help_center">
+        <intent android:action="com.android.settings.action.LAUNCH_HELP" />
+    </Preference>
+</PreferenceScreen>

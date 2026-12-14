@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/install_other_apps"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:title="@string/security_unknown_sources_confirm_desc" android:selectable="false" android:key="header" android:singleLineTitle="false" />
+</PreferenceScreen>

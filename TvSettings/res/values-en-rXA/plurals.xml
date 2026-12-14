@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">[%d ðåý åĝö one two]</item>
+        <item quantity="other">[%d ðåýš åĝö one two]</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">[%d ḿîñ åĝö one two]</item>
+        <item quantity="other">[%d ḿîñ åĝö one two]</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">[%d ýŕ åĝö one two]</item>
+        <item quantity="other">[%d ýŕ åĝö one two]</item>
+    </plurals>
+    <plurals name="inputs_header_connected_input">
+        <item quantity="one">[Çöññéçţéð Îñþûţ one two three]</item>
+        <item quantity="other">[Çöññéçţéð Îñþûţš one two three]</item>
+    </plurals>
+    <plurals name="inputs_header_disconnected_input">
+        <item quantity="one">[Ñöţ Çöññéçţéð Îñþûţ one two three]</item>
+        <item quantity="other">[Ñöţ Çöññéçţéð Îñþûţš one two three]</item>
+    </plurals>
+    <plurals name="inputs_header_standby_input">
+        <item quantity="one">[Šţåñðɓý Îñþûţ one two]</item>
+        <item quantity="other">[Šţåñðɓý Îñþûţš one two three]</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">[%d ñéŵ ñöţîƒîçåţîöñ one two three]</item>
+        <item quantity="other">[%d ñéŵ ñöţîƒîçåţîöñš one two three]</item>
+    </plurals>
+</resources>

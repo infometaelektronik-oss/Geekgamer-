@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/device_daydream"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto">
+    <Preference android:persistent="true" android:title="@string/device_daydreams_test" android:key="dreamNow" />
+    <com.android.tv.twopanelsettings.slices.SlicePreference android:title="@string/ambient_settings_title" android:key="ambient_settings" android:fragment="com.android.tv.twopanelsettings.slices.SliceFragment" custom:isPreferenceVisible="false" custom:uri="@string/ambient_slice_uri" />
+</PreferenceScreen>

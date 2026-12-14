@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/device_display" android:key="display_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/hdmi_setting" android:key="hdmi_setting">
+        <ListPreference android:entries="@array/hdmi_output_mode_entries" android:title="@string/hdmi_output_mode" android:key="hdmi_output_mode" android:summary="@string/hdmi_output_mode_summary" android:entryValues="@array/hdmi_output_mode_values" />
+        <SeekBarPreference android:title="@string/display_percentage_title" android:key="hdmi_percentage" android:summary="@string/display_percentage_summary" />
+        <Preference android:title="@string/display_percentage_title" android:key="hdmi_percentage_entry" android:summary="@string/display_percentage_summary" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/cvbs_setting" android:key="cvbs_setting">
+        <ListPreference android:entries="@array/cvbs_output_mode_entries" android:title="@string/cvbs_output_mode_title" android:key="cvbs_output_mode" android:summary="@string/cvbs_output_mode_summary" android:entryValues="@array/cvbs_output_mode_values" />
+        <SeekBarPreference android:title="@string/display_percentage_title" android:key="cvbs_percentage" android:summary="@string/display_percentage_summary" />
+        <Preference android:title="@string/display_percentage_title" android:key="cvbs_percentage_entry" android:summary="@string/display_percentage_summary" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/hdmi_advance_setting" android:key="hdmi_advance_setting">
+        <ListPreference android:entries="@array/hdmi_color_entries" android:title="@string/hdmi_color_space_and_deep" android:key="hdmi_color_mode" android:summary="@string/current_mode_summary" android:entryValues="@array/hdmi_color_values" />
+        <ListPreference android:entries="@array/hdmi_hdr_entries" android:title="@string/tv_hdr_mode" android:key="hdr_mode" android:summary="@string/current_mode_summary" android:entryValues="@array/hdmi_hdr_values" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/advanced_display_settings_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/hdmi_setting" android:key="hdmi_setting">
+        <ListPreference android:entries="@array/hdmi_output_mode_entries" android:title="@string/hdmi_output_mode" android:key="hdmi_output_mode" android:summary="@string/hdmi_output_mode_summary" android:entryValues="@array/hdmi_output_mode_values" />
+        <SeekBarPreference android:title="@string/display_percentage_title" android:key="hdmi_percentage" android:summary="@string/display_percentage_summary" />
+        <Preference android:title="@string/display_percentage_title" android:key="hdmi_percentage_entry" android:summary="@string/display_percentage_summary" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/cvbs_setting" android:key="cvbs_setting">
+        <ListPreference android:entries="@array/cvbs_output_mode_entries" android:title="@string/cvbs_output_mode_title" android:key="cvbs_output_mode" android:summary="@string/cvbs_output_mode_summary" android:entryValues="@array/cvbs_output_mode_values" />
+        <SeekBarPreference android:title="@string/display_percentage_title" android:key="cvbs_percentage" android:summary="@string/display_percentage_summary" />
+        <Preference android:title="@string/display_percentage_title" android:key="cvbs_percentage_entry" android:summary="@string/display_percentage_summary" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/hdmi_advance_setting" android:key="hdmi_advance_setting">
+        <ListPreference android:entries="@array/hdmi_color_entries" android:title="@string/hdmi_color_space_and_deep" android:key="hdmi_color_mode" android:summary="@string/current_mode_summary" android:entryValues="@array/hdmi_color_values" />
+        <ListPreference android:entries="@array/hdmi_hdr_entries" android:title="@string/tv_hdr_mode" android:key="hdr_mode" android:summary="@string/current_mode_summary" android:entryValues="@array/hdmi_hdr_values" />
+        <ListPreference android:entries="@array/maxminance_entries" android:title="@string/maxminance_mode" android:key="maxluminance_mode" android:summary="@string/current_mode_summary" android:entryValues="@array/maxminance_values" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/screen_orientation_settings" android:key="screen_orientation_settings">
+        <ListPreference android:entries="@array/screen_rotation_entries" android:title="@string/screen_rotation_title" android:key="screen_rotation" android:summary="@string/screen_rotation_summary" android:entryValues="@array/screen_rotation_values" />
+    </PreferenceCategory>
+    <com.android.tv.settings.widget.SwitchWithSoundPreference android:persistent="true" android:title="@string/game_mode_title" android:key="game_mode" />
+    <Preference android:persistent="true" android:title="@string/hdr_format_selection_title" android:key="hdr_format_selection" android:fragment="com.android.tv.settings.device.displaysound.HdrFormatSelectionFragment" />
+</PreferenceScreen>

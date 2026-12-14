@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/wifi_hotspot_category_title"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <SwitchPreference android:persistent="true" android:title="@string/hotspot_setting_enable_hotspot" android:key="hotspot_enable" />
+    <PreferenceCategory android:title="@string/hotspot_setup" android:key="hotspot_setup">
+        <Preference android:title="@string/hotspot_name" android:key="hotspot_name" android:summary="">
+            <intent android:targetPackage="com.android.tv.settings" android:targetClass="com.android.tv.settings.connectivity.HotspotNameActivity" />
+        </Preference>
+        <Preference android:title="@string/hotspot_security" android:key="hotspot_security" android:summary="">
+            <intent android:targetPackage="com.android.tv.settings" android:targetClass="com.android.tv.settings.connectivity.HotspotSecurityActivity" />
+        </Preference>
+        <Preference android:title="@string/hotspot_password" android:key="hotspot_password" android:summary="">
+            <intent android:targetPackage="com.android.tv.settings" android:targetClass="com.android.tv.settings.connectivity.HotspotPasswordActivity" />
+        </Preference>
+        <SwitchPreference android:persistent="true" android:title="@string/hotspot_turn_off_auto" android:key="hotspot_turn_off_auto" android:summary="@string/wifi_hotspot_auto_off_summary" />
+        <Preference android:title="@string/ap_band" android:key="ap_band" android:summary="">
+            <intent android:targetPackage="com.android.tv.settings" android:targetClass="com.android.tv.settings.connectivity.HotspotApbandActivity" />
+        </Preference>
+    </PreferenceCategory>
+</PreferenceScreen>

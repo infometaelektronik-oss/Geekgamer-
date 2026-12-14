@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/permit_manage_external_storage"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:title="@string/allow_manage_external_storage_description" android:selectable="false" android:key="header" android:singleLineTitle="false" />
+</PreferenceScreen>

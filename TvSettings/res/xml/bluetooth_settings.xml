@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/bluetooth_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <SwitchPreference android:icon="@drawable/ic_settings_bluetooth" android:persistent="true" android:title="@string/bluetooth_enable_title" android:key="bluetooth_enable" />
+    <Preference android:key="device_name" />
+    <PreferenceCategory android:title="@string/bluetooth_paired_device_title" android:key="paired_devices" />
+    <Preference android:icon="@drawable/ic_menu_add" android:title="@string/bluetooth_pairing_pref_title" android:key="bt_pair" android:fragment="com.android.tv.settings.bluetooth.BluetoothPairingDetail" />
+    <Preference android:icon="@drawable/ic_devices_other" android:title="@string/paired_device_management_title" android:key="paired_device_management" android:fragment="com.android.tv.settings.bluetooth.PairedDeviceFragment" />
+    <Preference android:icon="@drawable/ic_settings_devicename" android:title="@string/bluetooth_device_name" android:key="bt_rename_device" android:summary="@string/summary_placeholder" />
+    <Preference android:icon="@drawable/ic_folder_vd_theme_24" android:title="@string/bluetooth_show_received_files" android:key="bt_received_files" />
+</PreferenceScreen>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="true" android:state_checked="true" android:color="@color/tp_preference_switch_track_on_default_color" />
+    <item android:state_enabled="false" android:state_checked="true" android:color="@color/tp_preference_switch_track_disabled_color" />
+    <item android:state_enabled="true" android:state_checked="false" android:color="@color/tp_preference_switch_track_off_default_color" />
+    <item android:state_enabled="false" android:state_checked="false" android:color="@color/tp_preference_switch_track_disabled_color" />
+</selector>

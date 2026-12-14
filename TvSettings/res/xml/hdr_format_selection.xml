@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/hdr_format_selection_title" android:key="hdr_format_selection_screen"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:key="hdr_format_selection_option">
+        <com.android.tv.settings.RadioPreference android:persistent="true" android:title="@string/hdr_format_selection_auto_title" android:key="hdr_format_selection_auto" android:summary="@string/hdr_format_selection_auto_desc" app:radioGroup="hdr_format_selection_option" />
+        <com.android.tv.settings.RadioPreference android:persistent="true" android:title="@string/hdr_format_selection_manual_title" android:key="hdr_format_selection_manual" android:summary="@string/hdr_format_selection_manual_desc" app:radioGroup="hdr_format_selection_option" />
+    </PreferenceCategory>
+</PreferenceScreen>

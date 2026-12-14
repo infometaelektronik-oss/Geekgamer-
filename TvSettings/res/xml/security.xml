@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/system_security"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:title="@string/security_unknown_sources_title" android:key="unknown_sources" android:summary="@string/security_unknown_sources_desc" android:fragment="com.android.tv.settings.device.apps.specialaccess.ExternalSources" />
+    <PreferenceCategory android:title="@string/user_new_profile_name" android:key="restricted_profile_group">
+        <Preference android:title="@string/restricted_profile_switch_to" android:key="restricted_profile_enter" />
+        <Preference android:title="@string/restricted_profile_switch_out" android:key="restricted_profile_exit" />
+        <Preference android:title="@string/restricted_profile_configure_apps_title" android:key="restricted_profile_apps" android:fragment="com.android.tv.settings.users.AppRestrictionsFragment" />
+        <Preference android:title="@string/restricted_profile_change_password_title" android:key="restricted_profile_pin" />
+        <Preference android:title="@string/restricted_profile_create_title" android:key="restricted_profile_create" />
+        <Preference android:title="@string/restricted_profile_delete_title" android:key="restricted_profile_delete" />
+    </PreferenceCategory>
+    <PreferenceCategory android:key="security_settings_device_admin_category">
+        <Preference android:title="@string/manage_device_admin" android:key="manage_device_admin" android:fragment="com.android.tv.settings.deviceadmin.DeviceAdminSettings" />
+        <Preference android:title="@string/enterprise_privacy_settings" android:key="enterprise_privacy" android:fragment="com.android.tv.settings.enterprise.EnterprisePrivacySettingsFragment" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/guided_step_text_input_item_background_focused" />
+    <corners android:radius="@dimen/guided_action_background_radius" />
+</shape>

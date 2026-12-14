@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:title="@string/accessory_change_name" android:key="changeName" android:fragment="com.android.tv.settings.bluetooth.PairedDeviceOperationFragment$ChangeNameFragment" />
+    <Preference android:title="@string/accessory_unpair" android:key="unpair" android:fragment="com.android.tv.settings.bluetooth.PairedDeviceOperationFragment$UnpairConfirmFragment" />
+    <Preference android:key="battery" />
+</PreferenceScreen>

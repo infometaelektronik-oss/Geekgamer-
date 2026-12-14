@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/settings_app_name"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/basic_mode_suggestion_category_title" android:key="basic_mode_suggestion" android:order="0">
+        <Preference android:icon="@drawable/ic_tv_x" android:title="@string/basic_mode_exit_preference_title" android:key="basic_mode_exit" android:summary="@string/basic_mode_exit_preference_subtitle" android:fragment="com.android.tv.settings.basic.BasicModeExitSuggestionInfoFragment" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/header_category_general_settings" android:key="general_settings" android:order="2">
+        <com.android.tv.twopanelsettings.slices.SlicePreference android:icon="@drawable/ic_photo_size_select_actual" android:title="@string/channels_and_inputs_title" android:key="channels_and_inputs_slice" android:summary="@string/channels_and_inputs_summary" android:fragment="com.android.tv.twopanelsettings.slices.SliceFragment" custom:isPreferenceVisible="false" custom:uri="@string/channels_and_inputs_slice_uri" />
+        <Preference android:icon="@drawable/ic_photo_size_select_actual" android:title="@string/device_display_sound" android:key="display_and_sound" android:fragment="com.android.tv.settings.device.displaysound.DisplaySoundFragment" custom:isPreferenceVisible="false" />
+        <Preference android:icon="@drawable/ic_network" android:title="@string/connectivity_network_category_title" android:key="network" android:fragment="com.android.tv.settings.connectivity.NetworkFragment" />
+        <Preference android:icon="@drawable/ic_add_an_account" android:title="@string/accounts_category_title" android:key="accounts_and_sign_in" android:fragment="com.android.tv.settings.accounts.AccountsFragment" />
+        <com.android.tv.twopanelsettings.slices.SlicePreference android:icon="@drawable/ic_add_an_account" android:title="@string/accounts_category_title" android:key="accounts_and_sign_in_slice" android:fragment="com.android.tv.settings.accounts.AccountsSliceFragment" custom:uri="@string/account_slice_uri" />
+        <Preference android:icon="@drawable/ic_add_an_account" android:title="@string/accounts_category_title" android:key="accounts_and_sign_in_basic_mode" android:summary="@string/unavailable" android:fragment="com.android.tv.settings.basic.BasicModeAccountsAndSignInInfoFragment" />
+        <Preference android:icon="@drawable/ic_volume_up" android:visible="false" android:title="@string/sound_category_title" android:key="sound">
+            <intent android:action="com.android.tv.settings.SOUND" />
+        </Preference>
+        <Preference android:icon="@drawable/ic_policy" android:title="@string/privacy_category_title" android:key="privacy" android:fragment="com.android.tv.settings.privacy.PrivacyFragment" custom:isPreferenceVisible="false" />
+        <Preference android:icon="@drawable/ic_applications" android:title="@string/applications_category_title" android:key="applications" android:fragment="com.android.tv.settings.device.apps.AppsFragment" />
+        <Preference android:icon="@drawable/ic_device_prefs" android:title="@string/device_pref_category_title" android:key="device_pref" android:fragment="com.android.tv.settings.device.DevicePrefFragment" />
+        <Preference android:icon="@drawable/ic_accessibility_new" android:title="@string/accessibility_category_title" android:key="accessibility" android:fragment="com.android.tv.settings.accessibility.AccessibilityFragment" />
+        <Preference android:icon="@drawable/ic_remotes_and_accessories" android:title="@string/remotes_and_accessories_category_title" android:key="remotes_and_accessories" android:fragment="com.android.tv.settings.accessories.AccessoriesFragment">
+            <intent android:targetPackage="com.android.tv.settings" android:targetClass="com.android.tv.settings.accessories.AddAccessoryActivity" />
+        </Preference>
+        <Preference android:icon="@drawable/ic_remotes_and_accessories" android:visible="false" android:title="@string/remotes_and_accessories_category_title" android:key="connected_devices">
+            <intent android:action="com.android.tv.settings.CONNECTED_DEVICES" />
+        </Preference>
+        <com.android.tv.twopanelsettings.slices.SlicePreference android:icon="@drawable/ic_remotes_and_accessories" android:title="@string/remotes_and_accessories_category_title" android:key="connected_devices_slice" android:fragment="com.android.tv.twopanelsettings.slices.SliceFragment" custom:isPreferenceVisible="false" custom:uri="@string/connected_devices_slice_uri" />
+        <Preference android:icon="@drawable/ic_help_outline" android:title="@string/help_and_feedback_category_title" android:key="help_and_feedback" android:fragment="com.android.tv.settings.help.HelpFragment" />
+    </PreferenceCategory>
+</PreferenceScreen>

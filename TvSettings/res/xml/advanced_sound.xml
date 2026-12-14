@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/surround_sound_select_formats"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:key="advanced_sound_settings_option">
+        <com.android.tv.settings.RadioPreference android:persistent="true" android:title="@string/surround_sound_auto_title" android:key="surround_sound_auto" app:radioGroup="advanced_sound_settings_option" />
+        <com.android.tv.settings.RadioPreference android:persistent="true" android:title="@string/surround_sound_none_title" android:key="surround_sound_none" app:radioGroup="advanced_sound_settings_option" />
+        <com.android.tv.settings.RadioPreference android:persistent="true" android:title="@string/surround_sound_manual_title" android:key="surround_sound_manual" app:radioGroup="advanced_sound_settings_option" />
+    </PreferenceCategory>
+</PreferenceScreen>

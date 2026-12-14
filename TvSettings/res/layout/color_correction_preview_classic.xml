@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/lb_preference_decor_list_background" android:layout_width="@dimen/color_correction_preview_layout_width_classic" android:layout_height="match_parent" android:paddingStart="@dimen/color_correction_preview_padding_start_classic"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/color_correction_palette" />
+</FrameLayout>

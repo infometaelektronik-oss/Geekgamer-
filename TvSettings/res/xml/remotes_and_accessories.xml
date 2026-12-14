@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/remotes_and_accessories_category_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.android.settingslib.RestrictedPreference android:icon="@drawable/ic_bluetooth" android:title="@string/accessories_add" android:key="add_accessory" settings:userRestriction="no_config_bluetooth">
+        <intent android:targetPackage="com.android.tv.settings" android:targetClass="com.android.tv.settings.accessories.AddAccessoryActivity" />
+    </com.android.settingslib.RestrictedPreference>
+</PreferenceScreen>

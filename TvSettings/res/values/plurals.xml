@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d day ago</item>
+        <item quantity="other">%d days ago</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d min ago</item>
+        <item quantity="other">%d min ago</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d yr ago</item>
+        <item quantity="other">%d yr ago</item>
+    </plurals>
+    <plurals name="inputs_header_connected_input">
+        <item quantity="one">Connected Input</item>
+        <item quantity="other">Connected Inputs</item>
+    </plurals>
+    <plurals name="inputs_header_disconnected_input">
+        <item quantity="one">Not Connected Input</item>
+        <item quantity="other">Not Connected Inputs</item>
+    </plurals>
+    <plurals name="inputs_header_standby_input">
+        <item quantity="one">Standby Input</item>
+        <item quantity="other">Standby Inputs</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d new notification</item>
+        <item quantity="other">%d new notifications</item>
+    </plurals>
+</resources>

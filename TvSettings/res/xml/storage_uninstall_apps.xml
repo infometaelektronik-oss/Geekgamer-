@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android:PreferenceScreen android:title="@string/all_apps_title"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/all_apps_installed" android:key="AllAppsPreferenceGroup" />
+</android:PreferenceScreen>

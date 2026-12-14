@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/help_and_feedback_category_title"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:icon="@drawable/ic_send_feedback" android:title="@string/send_feedback" android:key="feedback">
+        <intent android:action="com.google.android.apps.tv.launcherx.feedback.LAUNCH_FEEDBACK_UI" />
+    </Preference>
+    <Preference android:visible="false" android:title="@string/launch_help" android:key="help_center">
+        <intent android:action="com.android.settings.action.LAUNCH_HELP" />
+    </Preference>
+    <Preference android:enabled="false" android:title="@string/help_center_title" android:selectable="false" android:key="help_center_info" android:summary="@string/help_center_link" />
+</PreferenceScreen>

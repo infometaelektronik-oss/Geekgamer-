@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/pppoe_title"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:title="@string/pppoe_setup" android:key="pppoe_setup" />
+    <SwitchPreference android:persistent="true" android:title="@string/pppoe_enable" android:key="pppoe_enable" />
+    <Preference android:title="@string/local_address" android:key="local_address" android:summary="@string/pppoe_local_string" />
+    <Preference android:title="@string/remote_address" android:key="remote_address" android:summary="@string/pppoe_remote_string" />
+    <Preference android:title="@string/pppoe_dns" android:key="pppoe_dns" android:summary="@string/pppoe_dns_string" />
+</PreferenceScreen>

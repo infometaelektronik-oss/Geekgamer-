@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/device_display_sound"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto">
+    <com.android.tv.twopanelsettings.slices.SlicePreference android:title="@string/hdmi_cec_settings_title" android:key="cec" android:fragment="com.android.tv.twopanelsettings.slices.SliceFragment" custom:isPreferenceVisible="false" custom:uri="@string/cec_settings_slice_uri" />
+    <PreferenceCategory android:title="@string/display_category_title" android:key="display_category" />
+    <Preference android:title="@string/font_scale_settings_title" android:key="font_scale" android:fragment="com.android.tv.settings.device.displaysound.FontScalePreferenceFragment" />
+    <Preference android:title="@string/match_content_frame_rate_title" android:key="match_content_frame_rate" android:fragment="com.android.tv.settings.device.displaysound.MatchContentFrameRateFragment" />
+    <Preference android:title="@string/advanced_display_settings_title" android:key="advanced_display_settings" android:fragment="com.android.tv.settings.device.displaysound.AdvancedDisplayFragment" />
+    <PreferenceCategory android:title="@string/device_sound" android:key="sound_category" />
+    <SwitchPreference android:persistent="true" android:title="@string/device_sound_effects" android:key="sound_effects" />
+    <PreferenceCategory android:title="@string/audio_output_mode_title" android:key="audio_output_mode_preference_category">
+        <ListPreference android:persistent="false" android:title="@string/audio_output_mode_title" android:key="audio_output_mode_passthrough" android:summary="@string/audio_output_mode_summary" />
+        <MultiSelectListPreference android:persistent="false" android:title="@string/audio_output_mode_title" android:key="audio_output_mode" android:summary="@string/audio_output_mode_summary" style="@style/SettingsMultiSelectListPreference" />
+    </PreferenceCategory>
+    <SwitchPreference android:persistent="true" android:title="@string/enable_passthrough" android:key="enable_passthrough" android:summary="@string/enable_passthrough_summary" />
+    <SwitchPreference android:persistent="true" android:title="@string/sfxmgmt_sounds_title" android:key="sfxmgmt_sounds" />
+    <Preference android:title="@string/advanced_sound_settings_title" android:key="advanced_sound_settings" android:fragment="com.android.tv.settings.device.displaysound.AdvancedVolumeFragment" />
+</PreferenceScreen>

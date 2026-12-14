@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:tint="?colorControlNormal" android:height="48.0dp" android:width="48.0dp" android:viewportWidth="960.0" android:viewportHeight="960.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/preference_icon_color" android:pathData="M637.26,352.09Q707.63,433.73 734.81,513.36Q762,593 766.58,656.82Q773,731 756.12,799.2Q748.08,800 730.39,800Q609,800 505.05,749.93Q401.1,699.85 321.64,607.72Q251,526 223.8,446.56Q196.6,367.12 192.6,303.25Q187,229 203.88,160.8Q211.92,160 229.61,160Q351,160 454.55,210.02Q558.1,260.05 637.26,352.09ZM702,735Q711,647 681.5,556Q652,465 589.21,392.69Q524,318 440.5,275Q357,232 258,225L702,735Z" />
+</vector>

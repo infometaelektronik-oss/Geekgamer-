@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_select_autofill_service"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.tv.settings.RadioPreference android:persistent="false" android:layout="@layout/preference_reversed_widget" android:title="@string/autofill_none" android:key="_none_" app:radioGroup="autofill_service_group" />
+</PreferenceScreen>

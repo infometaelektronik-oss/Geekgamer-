@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/power_and_energy"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto">
+    <com.android.tv.settings.widget.SwitchWithSoundPreference android:title="@string/limit_network_in_standby_toggle_title" android:key="limit_network_in_standby" android:summary="@string/limit_network_in_standby_toggle_summary" android:fragment="com.android.tv.settings.device.eco.LimitNetworkInStandbyInfoFragment" />
+    <Preference android:icon="@drawable/ic_settings_eco" android:title="@string/energy_modes" android:key="energy_modes" android:fragment="com.android.tv.settings.device.eco.EnergyModesFragment" />
+    <Preference android:icon="@drawable/ic_settings_energy_saver" android:title="@string/device_energy_saver" android:key="shutofftimer" android:summary="@string/device_energy_saver_summary" android:fragment="com.android.tv.settings.device.display.daydream.EnergySaverFragment" />
+    <com.android.tv.twopanelsettings.slices.SlicePreference android:icon="@drawable/ic_settings_power" android:title="@string/power_on_behavior" android:key="power_on_behavior" android:fragment="com.android.tv.twopanelsettings.slices.SliceFragment" custom:isPreferenceVisible="false" custom:uri="@string/power_boot_resume_slice_uri" />
+    <CheckBoxPreference android:title="@string/force_standby" android:key="force_standby" android:summary="@string/force_standby_summary" />
+</PreferenceScreen>

@@ -1,0 +1,58 @@
+.class Lcom/android/tv/settings/app_lock/ActivityController$1;
+.super Ljava/lang/Object;
+.source "ActivityController.java"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/android/tv/settings/app_lock/ActivityController;->activityStarting(Landroid/content/Intent;Ljava/lang/String;)Z
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/android/tv/settings/app_lock/ActivityController;
+
+.field final synthetic val$s:Ljava/lang/String;
+
+
+# direct methods
+.method constructor <init>(Lcom/android/tv/settings/app_lock/ActivityController;Ljava/lang/String;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .line 56
+    iput-object p1, p0, Lcom/android/tv/settings/app_lock/ActivityController$1;->this$0:Lcom/android/tv/settings/app_lock/ActivityController;
+
+    iput-object p2, p0, Lcom/android/tv/settings/app_lock/ActivityController$1;->val$s:Ljava/lang/String;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 1
+
+    .line 59
+    iget-object v0, p0, Lcom/android/tv/settings/app_lock/ActivityController$1;->this$0:Lcom/android/tv/settings/app_lock/ActivityController;
+
+    iget-object p0, p0, Lcom/android/tv/settings/app_lock/ActivityController$1;->val$s:Ljava/lang/String;
+
+    invoke-static {v0, p0}, Lcom/android/tv/settings/app_lock/ActivityController;->-$$Nest$menterPasswordWindow(Lcom/android/tv/settings/app_lock/ActivityController;Ljava/lang/String;)V
+
+    return-void
+.end method

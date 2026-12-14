@@ -1,0 +1,19 @@
+.class public interface abstract Lcom/android/tv/settings/device/storage/ClearCachedDataPreference$ConfirmationFragment$OnOkListener;
+.super Ljava/lang/Object;
+.source "ClearCachedDataPreference.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/android/tv/settings/device/storage/ClearCachedDataPreference$ConfirmationFragment;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "OnOkListener"
+.end annotation
+
+
+# virtual methods
+.method public abstract onOk()V
+.end method

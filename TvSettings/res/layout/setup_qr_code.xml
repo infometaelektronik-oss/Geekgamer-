@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center_vertical" android:id="@id/wifi_container" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="40.0dp" android:layout_marginStart="40.0dp" app:layout_constraintStart_toEndOf="@id/setup_qrcode_guideline" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/setup_qrcode_view" android:layout_width="280.0dp" android:layout_height="280.0dp" android:src="@android:color/transparent" />
+        <ProgressBar android:layout_gravity="center" android:id="@id/setup_qrcode_progress" android:layout_width="@dimen/setup_progress_spinner_size" android:layout_height="@dimen/setup_progress_spinner_size" android:indeterminate="true" android:indeterminateTint="@color/setup_list_item_background_focused" android:indeterminateTintMode="src_in" style="@android:style/Widget.Material.Light.ProgressBar.Large" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginStart="120.0dp" android:layout_marginEnd="40.0dp" app:layout_constraintEnd_toStartOf="@id/setup_qrcode_guideline" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="32.0sp" android:textColor="#e8eaed" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginTop="20.0dp" android:text="@string/title_wifi_scan_qr_code" />
+        <TextView android:textSize="15.0sp" android:textColor="#9aa0a6" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/wifi_scan_qr_code_description" android:lineSpacingExtra="6.0sp" android:layout_marginVertical="24.0dp" />
+        <TextView android:textSize="12.0sp" android:textColor="#5f6368" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/wifi_scan_qr_code_back_description" />
+    </LinearLayout>
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/setup_qrcode_guideline" android:layout_width="wrap_content" android:layout_height="match_parent" app:layout_constraintGuide_percent="0.55" />
+</androidx.constraintlayout.widget.ConstraintLayout>

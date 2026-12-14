@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/accessibility_color_correction"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.tv.settings.widget.SwitchWithSoundPreference android:persistent="true" android:title="@string/color_correction_usage" android:key="toggle_color_correction" android:fragment="com.android.tv.settings.accessibility.AccessibilityColorCorrectionPreviewFragment" />
+    <PreferenceCategory android:title="@string/color_correction_color_mode" android:key="color_correction_mode">
+        <com.android.tv.settings.RadioPreference android:persistent="true" android:title="@string/color_correction_mode_deuteranomaly" android:key="color_correction_mode_deuteranomaly" android:summary="@string/color_correction_mode_deuteranomaly_summary" android:fragment="com.android.tv.settings.accessibility.AccessibilityColorCorrectionPreviewFragment" app:radioGroup="color_correction_mode" />
+        <com.android.tv.settings.RadioPreference android:persistent="true" android:title="@string/color_correction_mode_protanomaly" android:key="color_correction_mode_protanomaly" android:summary="@string/color_correction_mode_protanomaly_summary" android:fragment="com.android.tv.settings.accessibility.AccessibilityColorCorrectionPreviewFragment" app:radioGroup="color_correction_mode" />
+        <com.android.tv.settings.RadioPreference android:persistent="true" android:title="@string/color_correction_mode_tritanomaly" android:key="color_correction_mode_tritanomaly" android:summary="@string/color_correction_mode_tritanomaly_summary" android:fragment="com.android.tv.settings.accessibility.AccessibilityColorCorrectionPreviewFragment" app:radioGroup="color_correction_mode" />
+        <com.android.tv.settings.RadioPreference android:persistent="true" android:title="@string/color_correction_mode_grayscale" android:key="color_correction_mode_grayscale" android:fragment="com.android.tv.settings.accessibility.AccessibilityColorCorrectionPreviewFragment" app:radioGroup="color_correction_mode" />
+    </PreferenceCategory>
+</PreferenceScreen>

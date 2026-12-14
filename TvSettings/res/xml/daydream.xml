@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/device_daydream"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ListPreference android:persistent="true" android:title="@string/device_daydreams_select" android:key="activeDream" android:summary="%s" android:dialogTitle="@string/device_daydreams_select" />
+    <com.android.tv.settings.device.display.daydream.DreamTimePreference android:persistent="true" android:entries="@array/sleep_timeout_entries" android:title="@string/device_daydreams_sleep" android:key="dreamTime" android:summary="@string/device_daydreams_sleep_summary" android:dialogTitle="@string/device_daydreams_sleep" android:entryValues="@array/sleep_timeout_values" />
+    <Preference android:persistent="true" android:title="@string/device_daydreams_test" android:key="dreamNow" />
+</PreferenceScreen>

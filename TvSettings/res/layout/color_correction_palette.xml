@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:theme="@style/ColorCorrectionPaletteTextViewStyle" android:orientation="vertical" android:id="@id/palette_view" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="noHideDescendants"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/color_correction_palette_textview_red" android:text="@string/palette_color_red" />
+    <TextView android:id="@id/color_correction_palette_textview_orange" android:text="@string/palette_color_orange" />
+    <TextView android:id="@id/color_correction_palette_textview_yellow" android:text="@string/palette_color_yellow" />
+    <TextView android:id="@id/color_correction_palette_textview_green" android:text="@string/palette_color_green" />
+    <TextView android:id="@id/color_correction_palette_textview_cyan" android:text="@string/palette_color_cyan" />
+    <TextView android:id="@id/color_correction_palette_textview_blue" android:text="@string/palette_color_blue" />
+    <TextView android:id="@id/color_correction_palette_textview_purple" android:text="@string/palette_color_purple" />
+    <TextView android:id="@id/color_correction_palette_textview_gray" android:text="@string/palette_color_gray" />
+</LinearLayout>

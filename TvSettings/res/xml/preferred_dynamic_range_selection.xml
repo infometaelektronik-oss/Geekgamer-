@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/preferred_dynamic_range_title" android:key="preferred_dynamic_range_selection_screen"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:key="preferred_dynamic_range_selection_option">
+        <com.android.tv.settings.RadioPreference android:persistent="true" android:title="@string/preferred_dynamic_range_selection_system_title" android:key="preferred_dynamic_range_selection_system" android:summary="@string/preferred_dynamic_range_selection_system_desc" app:radioGroup="preferred_dynamic_range_selection_option" />
+        <com.android.tv.settings.RadioPreference android:persistent="true" android:title="@string/match_content_dynamic_range_title" android:key="preferred_dynamic_range_selection_passthrough" android:summary="@string/preferred_dynamic_range_selection_passthrough_desc" app:radioGroup="preferred_dynamic_range_selection_option" />
+        <com.android.tv.settings.RadioPreference android:persistent="true" android:title="@string/preferred_dynamic_range_selection_force_title" android:key="preferred_dynamic_range_selection_force" android:summary="@string/preferred_dynamic_range_selection_force_desc" app:radioGroup="preferred_dynamic_range_selection_option" />
+    </PreferenceCategory>
+</PreferenceScreen>

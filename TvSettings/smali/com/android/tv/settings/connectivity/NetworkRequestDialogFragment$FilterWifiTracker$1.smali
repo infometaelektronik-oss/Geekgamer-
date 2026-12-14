@@ -1,0 +1,75 @@
+.class Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment$FilterWifiTracker$1;
+.super Ljava/lang/Object;
+.source "NetworkRequestDialogFragment.java"
+
+# interfaces
+.implements Lcom/android/settingslib/wifi/WifiTracker$WifiListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment$FilterWifiTracker;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$1:Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment$FilterWifiTracker;
+
+
+# direct methods
+.method constructor <init>(Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment$FilterWifiTracker;)V
+    .locals 0
+
+    .line 533
+    iput-object p1, p0, Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment$FilterWifiTracker$1;->this$1:Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment$FilterWifiTracker;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onAccessPointsChanged()V
+    .locals 0
+
+    .line 547
+    iget-object p0, p0, Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment$FilterWifiTracker$1;->this$1:Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment$FilterWifiTracker;
+
+    iget-object p0, p0, Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment$FilterWifiTracker;->this$0:Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment;
+
+    invoke-virtual {p0}, Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment;->notifyAdapterRefresh()V
+
+    return-void
+.end method
+
+.method public onConnectedChanged()V
+    .locals 0
+
+    .line 542
+    iget-object p0, p0, Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment$FilterWifiTracker$1;->this$1:Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment$FilterWifiTracker;
+
+    iget-object p0, p0, Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment$FilterWifiTracker;->this$0:Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment;
+
+    invoke-virtual {p0}, Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment;->notifyAdapterRefresh()V
+
+    return-void
+.end method
+
+.method public onWifiStateChanged(I)V
+    .locals 0
+
+    .line 537
+    iget-object p0, p0, Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment$FilterWifiTracker$1;->this$1:Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment$FilterWifiTracker;
+
+    iget-object p0, p0, Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment$FilterWifiTracker;->this$0:Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment;
+
+    invoke-virtual {p0}, Lcom/android/tv/settings/connectivity/NetworkRequestDialogFragment;->notifyAdapterRefresh()V
+
+    return-void
+.end method

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/enable_adb_wireless"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:key="adb_wireless_selection_option">
+        <com.android.tv.settings.RadioPreference android:title="@string/disabled" android:key="adb_wireless_selection_disable" app:radioGroup="adb_wireless_selection_option" />
+        <com.android.tv.settings.RadioPreference android:title="@string/enabled" android:key="adb_wireless_selection_enable" app:radioGroup="adb_wireless_selection_option" />
+    </PreferenceCategory>
+    <Preference android:title="@string/adb_pair_method_code_title" android:key="adb_pair_method_code_pref" android:fragment="com.android.tv.settings.system.development.WirelessDebuggingFragment$PairingCodeFragment" />
+    <Preference android:title="@string/device_name" android:selectable="false" android:key="adb_device_name_pref" />
+    <Preference android:title="@string/adb_wireless_ip_addr_preference_title" android:selectable="false" android:key="adb_ip_addr_pref" />
+    <PreferenceCategory android:title="@string/adb_paired_devices_title" android:key="adb_paired_devices_category" />
+</PreferenceScreen>

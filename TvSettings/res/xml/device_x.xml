@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/device_pref_category_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto">
+    <Preference android:icon="@drawable/ic_info_outline" android:title="@string/about_preference" android:key="about_device" android:fragment="com.android.tv.settings.about.AboutFragment" />
+    <Preference android:icon="@drawable/ic_settings_power_and_energy" android:title="@string/power_and_energy" android:key="power_and_energy" android:fragment="com.android.tv.settings.device.eco.PowerAndEnergyFragment" custom:isPreferenceVisible="false" />
+    <Preference android:icon="@drawable/ic_access_time" android:title="@string/system_date_time" android:key="date_time" android:fragment="com.android.tv.settings.system.DateTimeFragment" />
+    <Preference android:icon="@drawable/ic_language" android:title="@string/system_language" android:key="language" android:fragment="com.android.tv.settings.system.locale.LanguagePickerFragment" />
+    <Preference android:icon="@drawable/ic_keyboard" android:title="@string/system_keyboard" android:key="keyboard" android:fragment="com.android.tv.settings.inputmethod.KeyboardFragment" />
+    <Preference android:icon="@drawable/ic_storage" android:title="@string/device_storage" android:key="storage" android:fragment="com.android.tv.settings.device.StorageSummaryFragmentX" />
+    <Preference android:icon="@drawable/ic_home" android:title="@string/system_home" android:key="home">
+        <intent android:action="com.google.android.tvlauncher.SETTINGS" />
+    </Preference>
+    <Preference android:icon="@drawable/ic_settings_system_daydream" android:title="@string/device_daydream" android:key="daydream" android:fragment="com.android.tv.settings.device.display.daydream.DaydreamFragment" />
+    <Preference android:icon="@drawable/ic_settings_energy_saver" android:title="@string/device_energy_saver" android:key="energysaver" android:fragment="com.android.tv.settings.device.display.daydream.EnergySaverFragment" />
+    <Preference android:icon="@drawable/ic_developer_mode" android:title="@string/system_developer_options" android:key="developer" android:fragment="com.android.tv.settings.system.development.DevelopmentFragment" />
+    <com.android.tv.twopanelsettings.slices.SlicePreference android:icon="@drawable/ic_cast" android:title="@string/cast_settings_title" android:key="cast_settings" android:fragment="com.android.tv.twopanelsettings.slices.SliceFragment" custom:uri="@string/cast_settings_slice_uri" />
+    <com.android.tv.twopanelsettings.slices.SlicePreference android:icon="@drawable/ic_assistant_broadcast" android:title="@string/assistant_broadcast_title" android:key="assistant_broadcast" android:fragment="com.android.tv.twopanelsettings.slices.SliceFragment" custom:isPreferenceVisible="false" custom:uri="@string/assistant_broadcast_slice_uri" />
+    <com.android.tv.twopanelsettings.slices.SlicePreference android:icon="@drawable/ic_internal_settings" android:title="@string/overlay_internal_slice_title" android:key="overlay_internal" android:fragment="com.android.tv.twopanelsettings.slices.SliceFragment" custom:isPreferenceVisible="false" custom:uri="@string/overlay_internal_slice_uri" />
+    <com.android.tv.twopanelsettings.slices.SlicePreference android:icon="@drawable/ic_devices_other" android:title="@string/device_fastpair" android:key="fastpair_slice" android:fragment="com.android.tv.twopanelsettings.slices.SliceFragment" custom:isPreferenceVisible="false" custom:uri="@string/fastpair_slice_uri" />
+    <com.android.tv.settings.LongClickPreference android:icon="@drawable/ic_restart_alt" android:title="@string/restart_button_label" android:key="reboot" android:fragment="com.android.tv.settings.about.RebootConfirmFragment" />
+</PreferenceScreen>

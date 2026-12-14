@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/guided_action_text_size" android:textColor="?android:textColorPrimary" android:id="@id/pairing_code_title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:textSize="@dimen/lb_content_fragment_title_text_size" android:textColor="?android:textColorPrimary" android:id="@id/pairing_code" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:textSize="@dimen/guided_action_text_size" android:textColor="?android:textColorPrimary" android:id="@id/ip_address_port_title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:textSize="@dimen/guided_action_text_size" android:textColor="?android:textColorPrimary" android:id="@id/ip_address_port" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

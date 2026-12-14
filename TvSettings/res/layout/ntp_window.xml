@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="#ff707070" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="24.0sp" android:textColor="#ffffff" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="Please enter your NTP server" />
+    <EditText android:textSize="16.0sp" android:textColor="#ffffff" android:id="@id/edt_ntp_server" android:background="@drawable/ntp_edt_selector" android:paddingLeft="2.0dp" android:layout_width="match_parent" android:layout_height="46.0dp" android:layout_marginLeft="40.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="40.0dp" android:layout_marginBottom="15.0dp" />
+    <TextView android:textSize="16.0sp" android:textColor="#000" android:gravity="center" android:id="@id/tv_save" android:background="@drawable/ntp_btn_selector" android:layout_width="match_parent" android:layout_height="46.0dp" android:layout_marginLeft="40.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="40.0dp" android:layout_marginBottom="15.0dp" android:text="SAVE" />
+</LinearLayout>
